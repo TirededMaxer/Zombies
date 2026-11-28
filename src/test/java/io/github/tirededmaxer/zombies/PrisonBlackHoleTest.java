@@ -74,11 +74,10 @@ public class PrisonBlackHoleTest {
   }
   @Test public void wallRestrictionAndSourceFeedbackCannotLeakToOtherProfiles() throws Exception {
     JsonObject runtime=DomainFixtures.PROFILE.document("weapon-runtime-adopted");
-    for (JsonElement entry : runtime.getAsJsonArray("weapons")) {
-      JsonObject weapon=entry.getAsJsonObject();
-      if (weapon.get("weapon_id").getAsString().equals("rifle"))
-        weapon.addProperty("wall_refill_allowed", false);
-    }
+    JsonObject restrictedGun=gun();
+    restrictedGun.remove("headshots_enabled");
+    restrictedGun.remove("black_hole");
+    runtime.getAsJsonArray("weapons").add(restrictedGun);
     for (String map : Arrays.asList("dead_end_v1", "bad_blood_v1")) {
       try {
         DomainFixtures.withDocuments(Collections.singletonMap("weapon-runtime-adopted", runtime),
