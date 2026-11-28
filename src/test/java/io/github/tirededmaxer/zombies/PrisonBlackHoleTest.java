@@ -73,7 +73,22 @@ public class PrisonBlackHoleTest {
     assertEquals(8,gun.clip()+gun.reserve());assertTrue(gun.full());assertEquals(gold-p.teamMachine.ammoPrice,f.buyer().wallet.balance());
   }
   @Test public void wallRestrictionAndSourceFeedbackCannotLeakToOtherProfiles() throws Exception {
-    for(String map:Arrays.asList("dead_end_v1","bad_blood_v1"))try {profile(map);fail();}catch(DefinitionException expected) {assertTrue(expected.getMessage().contains("Wall refill restriction requires the Prison"));}
+    JsonObject runtime=DomainFixtures.PROFILE.document("weapon-runtime-adopted");
+    for (JsonElement entry : runtime.getAsJsonArray("weapons")) {
+      JsonObject weapon=entry.getAsJsonObject();
+      if (weapon.get("weapon_id").getAsString().equals("rifle"))
+        weapon.addProperty("wall_refill_allowed", false);
+    }
+    for (String map : Arrays.asList("dead_end_v1", "bad_blood_v1")) {
+      try {
+        DomainFixtures.withDocuments(Collections.singletonMap("weapon-runtime-adopted", runtime),
+            manifest -> manifest.addProperty("profileId", map));
+        fail("Wall refill restriction accepted in " + map);
+      } catch (DefinitionException expected) {
+        assertTrue(expected.getMessage(),
+            expected.getMessage().contains("Wall refill restriction requires the Prison"));
+      }
+    }
     TextCatalog texts=new TextCatalog(profile("prison_v1"));assertEquals("\u00a7cYou cannot refill this weapon's ammo!",texts.render("prison.weapon.wall_refill_blocked","en_us",Collections.emptyMap()));
     assertEquals("§c这把武器无法在墙购点补充弹药！",
         texts.render("prison.weapon.wall_refill_blocked","zh_cn",Collections.emptyMap()));
