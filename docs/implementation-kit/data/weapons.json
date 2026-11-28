@@ -1,0 +1,2685 @@
+{
+  "entries": [
+    {
+      "id": "skyline-00",
+      "weapon_id": "rifle",
+      "name_visible": "Rifle",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 5.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 5.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 256,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 256"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 32"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        }
+      },
+      "tooltip_lines": [
+        "Rifle",
+        "Shoots at a faster rate than the",
+        "Pistol.",
+        "",
+        "· Damage: 5.0 HP",
+        "· Ammo: 256",
+        "· Clip Ammo: 32",
+        "· Fire Rate: 0.2s",
+        "· Reload: 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/0",
+      "source_url": "https://imgur.com/wy8pU0i",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:20 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/1443f834719a-weapon-tooltip-wy8pU0i.png"
+      ]
+    },
+    {
+      "id": "skyline-01",
+      "weapon_id": "rifle",
+      "name_visible": "Rifle Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 6.0,
+          "base_or_previous_upgrade_display": 5.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 5.0 HP → 6.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 280,
+          "base_or_previous_upgrade_display": 256,
+          "arrow_present": true,
+          "source_literal": "Ammo: 256 → 280"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 35,
+          "base_or_previous_upgrade_display": 32,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 32 → 35"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Rifle Ultimate",
+        "Shoots at a faster rate than the",
+        "Pistol.",
+        "",
+        "· Damage: 5.0 HP → 6.0 HP",
+        "· Ammo: 256 → 280",
+        "· Clip Ammo: 32 → 35",
+        "· Fire Rate: 0.2s",
+        "· Reload: 1.5s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/1",
+      "source_url": "https://imgur.com/Q347l93",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:47 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/b6a5cd42746e-weapon-tooltip-Q347l93.png"
+      ]
+    },
+    {
+      "id": "skyline-02",
+      "weapon_id": "sniper",
+      "name_visible": "Sniper Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 40.0,
+          "base_or_previous_upgrade_display": 30.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 30.0 HP → 40.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 60,
+          "base_or_previous_upgrade_display": 40,
+          "arrow_present": true,
+          "source_literal": "Ammo: 40 → 60"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": 4,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 4 → 5"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 1.0s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": 2.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 2.0s → 1.5s"
+        }
+      },
+      "tooltip_lines": [
+        "Sniper Ultimate",
+        "Deals high damage from long",
+        "distances. Bullets can penetrate",
+        "multiple enemies.",
+        "",
+        "· Damage: 30.0 HP → 40.0 HP",
+        "· Ammo: 40 → 60",
+        "· Clip Ammo: 4 → 5",
+        "· Fire Rate: 1.0s",
+        "· Reload: 2.0s → 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/2",
+      "source_url": "https://imgur.com/1MJNxNw",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:57 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/229139b65522-weapon-tooltip-1MJNxNw.png"
+      ]
+    },
+    {
+      "id": "skyline-03",
+      "weapon_id": "pistol",
+      "name_visible": "Pistol",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 6.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 6.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 300,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 300"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        }
+      },
+      "tooltip_lines": [
+        "Pistol",
+        "This is your starter gun. You're",
+        "gonna want to upgrade this at",
+        "some point.",
+        "",
+        "· Damage: 6.0 HP",
+        "· Ammo: 300",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/3",
+      "source_url": "https://imgur.com/hFg3dPj",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:46 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/370bd4793e0e-weapon-pistol-hFg3dPj.png"
+      ]
+    },
+    {
+      "id": "skyline-04",
+      "weapon_id": "pistol",
+      "name_visible": "Pistol Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 6.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 6.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 450,
+          "base_or_previous_upgrade_display": 300,
+          "arrow_present": true,
+          "source_literal": "Ammo: 300 → 450"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 15,
+          "base_or_previous_upgrade_display": 10,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 10 → 15"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.4,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.4s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Pistol Ultimate",
+        "This is your starter gun. You're",
+        "gonna want to upgrade this at",
+        "some point.",
+        "",
+        "· Damage: 6.0 HP",
+        "· Ammo: 300 → 450",
+        "· Clip Ammo: 10 → 15",
+        "· Fire Rate: 0.5s → 0.4s",
+        "· Reload: 1.5s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/4",
+      "source_url": "https://imgur.com/PR6UQk4",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:45 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/d7a0a16e83de-weapon-tooltip-PR6UQk4.png"
+      ]
+    },
+    {
+      "id": "skyline-05",
+      "weapon_id": "shotgun",
+      "name_visible": "Shotgun",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 4.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 4.5 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 65,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 65"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 5"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 1.4s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        }
+      },
+      "tooltip_lines": [
+        "Shotgun",
+        "Shoots a barrage of bullets.",
+        "Good for close range combat.",
+        "",
+        "· Damage: 4.5 HP",
+        "· Ammo: 65",
+        "· Clip Ammo: 5",
+        "· Fire Rate: 1.4s",
+        "· Reload: 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/5",
+      "source_url": "https://imgur.com/Uw3RNwR",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:56 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/9b9a72e071c8-weapon-tooltip-Uw3RNwR.png"
+      ]
+    },
+    {
+      "id": "skyline-06",
+      "weapon_id": "shotgun",
+      "name_visible": "Shotgun Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 4.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 4.5 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 80,
+          "base_or_previous_upgrade_display": 65,
+          "arrow_present": true,
+          "source_literal": "Ammo: 65 → 80"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 5"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.4,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 1.4s → 1.0s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Shotgun Ultimate",
+        "Shoots a barrage of bullets.",
+        "Good for close range combat.",
+        "",
+        "· Damage: 4.5 HP",
+        "· Ammo: 65 → 80",
+        "· Clip Ammo: 5",
+        "· Fire Rate: 1.4s → 1.0s",
+        "· Reload: 1.5s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/6",
+      "source_url": "https://imgur.com/WkhtaB7",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:54 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/3b94437edc9d-weapon-tooltip-WkhtaB7.png"
+      ]
+    },
+    {
+      "id": "skyline-07",
+      "weapon_id": "knife",
+      "name_visible": "Knife",
+      "state": "base",
+      "stats": {},
+      "tooltip_lines": [
+        "Knife",
+        "Basic melee weapon. It is not",
+        "recommended to use this",
+        "regularly.",
+        "",
+        "When in main hand:",
+        "7.6 Attack Speed",
+        "6 Attack Damage",
+        "Unbreakable"
+      ],
+      "colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/7",
+      "source_url": "https://imgur.com/GZMw8uN",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:28 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/54a61792b908-weapon-tooltip-GZMw8uN.png"
+      ]
+    },
+    {
+      "id": "skyline-08",
+      "weapon_id": "knife",
+      "name_visible": "Knife Ultimate",
+      "state": "ultimate",
+      "stats": {},
+      "tooltip_lines": [
+        "Knife Ultimate",
+        "Smite II",
+        "Basic melee weapon. It is not",
+        "recommended to use this",
+        "regularly.",
+        "",
+        "When in main hand:",
+        "7.6 Attack Speed",
+        "6 Attack Damage",
+        "Unbreakable"
+      ],
+      "colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": "gray"
+      },
+      "enchantment": "Smite II",
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/8",
+      "source_url": "https://imgur.com/ROgLWa2",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:19 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/5f138131caa8-weapon-tooltip-ROgLWa2.png"
+      ]
+    },
+    {
+      "id": "skyline-09",
+      "weapon_id": "the_puncher",
+      "name_visible": "The Puncher",
+      "state": "base",
+      "stats": {
+        "enemies_affected_display": {
+          "unit": "targets_display",
+          "display_value": 3,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Enemies Affected: 3"
+        },
+        "knockback_cooldown_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 5.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Knockback Cooldown: 5.0s"
+        }
+      },
+      "tooltip_lines": [
+        "The Puncher",
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down.",
+        "",
+        "· Enemies Affected: 3",
+        "· Knockback Cooldown: 5.0s",
+        "",
+        "When in main hand:",
+        "7 Attack Speed",
+        "9 Attack Damage",
+        "Unbreakable"
+      ],
+      "colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/9",
+      "source_url": "https://imgur.com/2Rlf1x7",
+      "source_date": [
+        "Sun Feb 11 2018 06:47:00 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/4ef0b0771298-weapon-tooltip-2Rlf1x7.png"
+      ]
+    },
+    {
+      "id": "skyline-10",
+      "weapon_id": "the_puncher",
+      "name_visible": "The Puncher Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "enemies_affected_display": {
+          "unit": "targets_display",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": 3,
+          "arrow_present": true,
+          "source_literal": "Enemies Affected: 3 → 5"
+        },
+        "knockback_cooldown_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": 5.0,
+          "arrow_present": true,
+          "source_literal": "Knockback Cooldown: 5.0s → 3.0s"
+        }
+      },
+      "tooltip_lines": [
+        "The Puncher Ultimate",
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down.",
+        "",
+        "· Enemies Affected: 3 → 5",
+        "· Knockback Cooldown: 5.0s → 3.0s",
+        "",
+        "When in main hand:",
+        "7 Attack Speed",
+        "9 Attack Damage",
+        "Unbreakable"
+      ],
+      "colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/10",
+      "source_url": "https://imgur.com/C0WDahJ",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:58 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/523bfe85d9ff-weapon-tooltip-C0WDahJ.png"
+      ]
+    },
+    {
+      "id": "skyline-11",
+      "weapon_id": "rocket_launcher",
+      "name_visible": "Rocket Launcher",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 13.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 13.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 20,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 20"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 2.0s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 3.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Rocket Launcher",
+        "Launches fire rockets that",
+        "explode on impact.",
+        "",
+        "· Damage: 13.0 HP",
+        "· Ammo: 20",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 2.0s",
+        "· Reload: 3.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/11",
+      "source_url": "https://imgur.com/5Kes5Nb",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:53 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/b3c92d53a9a2-weapon-tooltip-5Kes5Nb.png"
+      ]
+    },
+    {
+      "id": "skyline-12",
+      "weapon_id": "rocket_launcher",
+      "name_visible": "Rocket Launcher Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 18.0,
+          "base_or_previous_upgrade_display": 13.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 13.0 HP → 18.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": 20,
+          "arrow_present": true,
+          "source_literal": "Ammo: 20 → 32"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": 2.0,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 2.0s → 1.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": 3.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 3.0s → 2.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Rocket Launcher Ultimate",
+        "Launches fire rockets that",
+        "explode on impact.",
+        "",
+        "· Damage: 13.0 HP → 18.0 HP",
+        "· Ammo: 20 → 32",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 2.0s → 1.5s",
+        "· Reload: 3.0s → 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/12",
+      "source_url": "https://imgur.com/4MrmlE8",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:49 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/0d8f21bf3e9d-weapon-tooltip-4MrmlE8.png"
+      ]
+    },
+    {
+      "id": "skyline-13",
+      "weapon_id": "zombie_zapper",
+      "name_visible": "Zombie Zapper",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 12.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 12.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 2.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Zombie Zapper",
+        "When you shoot an enemy, nearby",
+        "enemies are electrified.",
+        "",
+        "· Damage: 12.0 HP",
+        "· Ammo: 100",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/13",
+      "source_url": "https://imgur.com/UCsz6QE",
+      "source_date": [
+        "Sun Feb 11 2018 06:47:05 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/b2201c49c76a-weapon-tooltip-UCsz6QE.png"
+      ]
+    },
+    {
+      "id": "skyline-14",
+      "weapon_id": "zombie_zapper",
+      "name_visible": "Zombie Zapper Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 18.0,
+          "base_or_previous_upgrade_display": 12.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 12.0 HP → 18.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 120,
+          "base_or_previous_upgrade_display": 100,
+          "arrow_present": true,
+          "source_literal": "Ammo: 100 → 120"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": 2.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 2.0s → 1.5s"
+        }
+      },
+      "tooltip_lines": [
+        "Zombie Zapper Ultimate",
+        "When you shoot an enemy, nearby",
+        "enemies are electrified.",
+        "",
+        "· Damage: 12.0 HP → 18.0 HP",
+        "· Ammo: 100 → 120",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 2.0s → 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/14",
+      "source_url": "https://imgur.com/IQciYEC",
+      "source_date": [
+        "Sun Feb 11 2018 06:47:04 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/308962bf09a2-weapon-tooltip-IQciYEC.png"
+      ]
+    },
+    {
+      "id": "skyline-15",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger Ultimate",
+      "state": "ultimate_1",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 8.0,
+          "base_or_previous_upgrade_display": 6.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 6.0 HP → 8.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": 70,
+          "arrow_present": true,
+          "source_literal": "Ammo: 70 → 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": 7,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 7 → 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.4,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.4s"
+        }
+      },
+      "tooltip_lines": [
+        "Gold Digger Ultimate",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 6.0 HP → 8.0 HP",
+        "· Ammo: 70 → 100",
+        "· Clip Ammo: 7 → 10",
+        "· Fire Rate: 0.5s → 0.5s",
+        "· Reload: 1.5s → 1.4s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/15",
+      "source_url": "https://imgur.com/nCbpd7I",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:44 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/8755e0adc556-weapon-tooltip-nCbpd7I.png"
+      ]
+    },
+    {
+      "id": "skyline-16",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger Ultimate II",
+      "state": "ultimate_2",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 10.0,
+          "base_or_previous_upgrade_display": 8.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 8.0 HP → 10.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 130,
+          "base_or_previous_upgrade_display": 100,
+          "arrow_present": true,
+          "source_literal": "Ammo: 100 → 130"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 13,
+          "base_or_previous_upgrade_display": 10,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 10 → 13"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.4,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.4s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.3,
+          "base_or_previous_upgrade_display": 1.4,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.4s → 1.3s"
+        }
+      },
+      "tooltip_lines": [
+        "Gold Digger Ultimate II",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 8.0 HP → 10.0 HP",
+        "· Ammo: 100 → 130",
+        "· Clip Ammo: 10 → 13",
+        "· Fire Rate: 0.5s → 0.4s",
+        "· Reload: 1.4s → 1.3s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/16",
+      "source_url": "https://imgur.com/fSGzmvA",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:32 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/8f85b997f5be-weapon-tooltip-fSGzmvA.png"
+      ]
+    },
+    {
+      "id": "skyline-17",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger Ultimate III",
+      "state": "ultimate_3",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 12.0,
+          "base_or_previous_upgrade_display": 10.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 10.0 HP → 12.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 160,
+          "base_or_previous_upgrade_display": 130,
+          "arrow_present": true,
+          "source_literal": "Ammo: 130 → 160"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 16,
+          "base_or_previous_upgrade_display": 13,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 13 → 16"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.3,
+          "base_or_previous_upgrade_display": 0.4,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.4s → 0.3s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.2,
+          "base_or_previous_upgrade_display": 1.3,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.3s → 1.2s"
+        }
+      },
+      "tooltip_lines": [
+        "Gold Digger Ultimate III",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 10.0 HP → 12.0 HP",
+        "· Ammo: 130 → 160",
+        "· Clip Ammo: 13 → 16",
+        "· Fire Rate: 0.4s → 0.3s",
+        "· Reload: 1.3s → 1.2s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/17",
+      "source_url": "https://imgur.com/N0AGC6L",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:33 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/13688d776a66-weapon-tooltip-N0AGC6L.png"
+      ]
+    },
+    {
+      "id": "skyline-18",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger Ultimate IV",
+      "state": "ultimate_4",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 15.0,
+          "base_or_previous_upgrade_display": 12.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 12.0 HP → 15.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 200,
+          "base_or_previous_upgrade_display": 160,
+          "arrow_present": true,
+          "source_literal": "Ammo: 160 → 200"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 20,
+          "base_or_previous_upgrade_display": 16,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 16 → 20"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.3,
+          "base_or_previous_upgrade_display": 0.3,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.3s → 0.3s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.1,
+          "base_or_previous_upgrade_display": 1.2,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.2s → 1.1s"
+        }
+      },
+      "tooltip_lines": [
+        "Gold Digger Ultimate IV",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 12.0 HP → 15.0 HP",
+        "· Ammo: 160 → 200",
+        "· Clip Ammo: 16 → 20",
+        "· Fire Rate: 0.3s → 0.3s",
+        "· Reload: 1.2s → 1.1s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/18",
+      "source_url": "https://imgur.com/VX5bYdU",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:35 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/dfce4fe3e97a-weapon-tooltip-VX5bYdU.png"
+      ]
+    },
+    {
+      "id": "skyline-19",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger Ultimate V",
+      "state": "ultimate_5",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 20.0,
+          "base_or_previous_upgrade_display": 15.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 15.0 HP → 20.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 250,
+          "base_or_previous_upgrade_display": 200,
+          "arrow_present": true,
+          "source_literal": "Ammo: 200 → 250"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 25,
+          "base_or_previous_upgrade_display": 20,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 20 → 25"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": 0.3,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.3s → 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.1,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.1s → 1.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Gold Digger Ultimate V",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 15.0 HP → 20.0 HP",
+        "· Ammo: 200 → 250",
+        "· Clip Ammo: 20 → 25",
+        "· Fire Rate: 0.3s → 0.2s",
+        "· Reload: 1.1s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/19",
+      "source_url": "https://imgur.com/VEVD2nh",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:42 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/9393f79bbf75-weapon-tooltip-VEVD2nh.png"
+      ]
+    },
+    {
+      "id": "skyline-20",
+      "weapon_id": "elder_gun",
+      "name_visible": "Elder Gun",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 15.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 15.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 60,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 60"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.9,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.9s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 2.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Elder Gun",
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them.",
+        "",
+        "· Damage: 15.0 HP",
+        "· Ammo: 60",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 0.9s",
+        "· Reload: 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/20",
+      "source_url": "https://imgur.com/QDF0FuD",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:27 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/507a19ecb480-weapon-tooltip-QDF0FuD.png"
+      ]
+    },
+    {
+      "id": "skyline-21",
+      "weapon_id": "elder_gun",
+      "name_visible": "Elder Gun Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 20.0,
+          "base_or_previous_upgrade_display": 15.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 15.0 HP → 20.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": 60,
+          "arrow_present": true,
+          "source_literal": "Ammo: 60 → 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.8,
+          "base_or_previous_upgrade_display": 0.9,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.9s → 0.8s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 2.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Elder Gun Ultimate",
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them.",
+        "",
+        "· Damage: 15.0 HP → 20.0 HP",
+        "· Ammo: 60 → 100",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 0.9s → 0.8s",
+        "· Reload: 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/21",
+      "source_url": "https://imgur.com/AvGa4YX",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:25 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/b4b742e0b45a-weapon-tooltip-AvGa4YX.png"
+      ]
+    },
+    {
+      "id": "skyline-22",
+      "weapon_id": "blow_dart",
+      "name_visible": "Blow Dart",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 10.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 10.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 3.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Blow Dart",
+        "Shoots poisonous darts, briefly",
+        "poisoning and slowing any hit",
+        "enemies!",
+        "",
+        "· Damage: 10.0 HP",
+        "· Ammo: 100",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 3.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/22",
+      "source_url": "https://imgur.com/PbZbZNx",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:23 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/476cf99eabf3-weapon-tooltip-PbZbZNx.png"
+      ]
+    },
+    {
+      "id": "skyline-23",
+      "weapon_id": "blow_dart",
+      "name_visible": "Blow Dart Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 10.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 10.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 150,
+          "base_or_previous_upgrade_display": 100,
+          "arrow_present": true,
+          "source_literal": "Ammo: 100 → 150"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.3,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.3s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.8,
+          "base_or_previous_upgrade_display": 3.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 3.0s → 1.8s"
+        }
+      },
+      "tooltip_lines": [
+        "Blow Dart Ultimate",
+        "Shoots poisonous darts, briefly",
+        "poisoning and slowing any hit",
+        "enemies!",
+        "",
+        "· Damage: 10.0 HP",
+        "· Ammo: 100 → 150",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s → 0.3s",
+        "· Reload: 3.0s → 1.8s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/23",
+      "source_url": "https://imgur.com/WloV1iQ",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:24 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/5bc1af9204c7-weapon-tooltip-WloV1iQ.png"
+      ]
+    },
+    {
+      "id": "skyline-24",
+      "weapon_id": "flamethrower",
+      "name_visible": "Flamethrower",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 2.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 350,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 350"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 50,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 50"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.1,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.1s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 3.0s"
+        }
+      },
+      "tooltip_lines": [
+        "Flamethrower",
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies.",
+        "",
+        "· Damage: 2.0 HP",
+        "· Ammo: 350",
+        "· Clip Ammo: 50",
+        "· Fire Rate: 0.1s",
+        "· Reload: 3.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/24",
+      "source_url": "https://imgur.com/yt8KbRE",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:29 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/8314e7a040ec-weapon-tooltip-yt8KbRE.png"
+      ]
+    },
+    {
+      "id": "skyline-25",
+      "weapon_id": "flamethrower",
+      "name_visible": "Flamethrower Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 2.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 500,
+          "base_or_previous_upgrade_display": 350,
+          "arrow_present": true,
+          "source_literal": "Ammo: 350 → 500"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 50,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 50"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.1,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.1s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.8,
+          "base_or_previous_upgrade_display": 3.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 3.0s → 1.8s"
+        }
+      },
+      "tooltip_lines": [
+        "Flamethrower Ultimate",
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies.",
+        "",
+        "· Damage: 2.0 HP",
+        "· Ammo: 350 → 500",
+        "· Clip Ammo: 50",
+        "· Fire Rate: 0.1s",
+        "· Reload: 3.0s → 1.8s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/25",
+      "source_url": "https://imgur.com/NYN7hPW",
+      "source_date": [
+        "Sun Feb 11 2018 06:46:30 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/dc853b7266a4-weapon-tooltip-NYN7hPW.png"
+      ]
+    },
+    {
+      "id": "skyline-26",
+      "weapon_id": "zombie_soaker",
+      "name_visible": "Zombie Soaker",
+      "state": "base",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 5.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 5.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 256,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 256"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 32"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        },
+        "bonus_damage_display": {
+          "unit": "raw",
+          "display_value": "3blockX",
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Bonus Damage: 3blockX"
+        }
+      },
+      "tooltip_lines": [
+        "Zombie Soaker",
+        "Deals bonus damage to fire",
+        "zombies!",
+        "",
+        "· Damage: 5.0 HP",
+        "· Ammo: 256",
+        "· Clip Ammo: 32",
+        "· Fire Rate: 0.2s",
+        "· Reload: 1.5s",
+        "· Bonus Damage: 3blockX",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/26",
+      "source_url": "https://imgur.com/OLdQPUd",
+      "source_date": [
+        "Sun Feb 11 2018 06:47:03 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/8b20e5141845-weapon-tooltip-OLdQPUd.png"
+      ]
+    },
+    {
+      "id": "skyline-27",
+      "weapon_id": "zombie_soaker",
+      "name_visible": "Zombie Soaker Ultimate",
+      "state": "ultimate",
+      "stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 8.0,
+          "base_or_previous_upgrade_display": 5.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 5.0 HP → 8.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 320,
+          "base_or_previous_upgrade_display": 256,
+          "arrow_present": true,
+          "source_literal": "Ammo: 256 → 320"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 32"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": 0.2,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.2s → 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        },
+        "bonus_damage_display": {
+          "unit": "raw",
+          "display_value": "4blockX",
+          "base_or_previous_upgrade_display": "3blockX",
+          "arrow_present": true,
+          "source_literal": "Bonus Damage: 3blockX → 4blockX"
+        }
+      },
+      "tooltip_lines": [
+        "Zombie Soaker Ultimate",
+        "Deals bonus damage to fire",
+        "zombies!",
+        "",
+        "· Damage: 5.0 HP → 8.0 HP",
+        "· Ammo: 256 → 320",
+        "· Clip Ammo: 32",
+        "· Fire Rate: 0.2s → 0.2s",
+        "· Reload: 1.5s → 1.0s",
+        "· Bonus Damage: 3blockX → 4blockX",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "enchantment": null,
+      "source_snapshot": "evidence/current-skyline-weapon-tooltips.json",
+      "source_pointer": "/entries/27",
+      "source_url": "https://imgur.com/AfZaRaC",
+      "source_date": [
+        "Sun Feb 11 2018 06:47:02 GMT+0800 (中国标准时间)"
+      ],
+      "date_kind": "upload_not_capture",
+      "map_confirmed": false,
+      "original_client_confirmed": false,
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/1722f954cd31-weapon-tooltip-AfZaRaC.png"
+      ]
+    },
+    {
+      "id": "littlephilip-00",
+      "weapon_id": "rifle",
+      "name_visible": "Rifle",
+      "base_display": {
+        "damage_hp_display": 6,
+        "ammo_display": 288,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.5
+      },
+      "upgrade_display": {
+        "damage_hp_display": 8,
+        "ammo_display": 315,
+        "clip_display": 35,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/0",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-9_14-11-28-png.1006567/",
+      "source_date": "upload_2018-9-9_14-11-28.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/a7fd38bc794c-guide-004.png"
+      ]
+    },
+    {
+      "id": "littlephilip-01",
+      "weapon_id": "sniper",
+      "name_visible": "Sniper",
+      "base_display": {
+        "damage_hp_display": 30,
+        "ammo_display": 40,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 1.0,
+        "reload_seconds_display": 2.0
+      },
+      "upgrade_display": {
+        "damage_hp_display": 40,
+        "ammo_display": 60,
+        "clip_display": 5,
+        "fire_interval_seconds_display": 1.0,
+        "reload_seconds_display": 1.5
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/1",
+      "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-2-48-png.783207/",
+      "source_date": "upload_2017-12-21_12-2-48.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/b0da371726ce-guide-011.png"
+      ]
+    },
+    {
+      "id": "littlephilip-02",
+      "weapon_id": "flamethrower",
+      "name_visible": "Flamethrower",
+      "base_display": {
+        "damage_hp_display": 2,
+        "ammo_display": 350,
+        "clip_display": 50,
+        "fire_interval_seconds_display": 0.1,
+        "reload_seconds_display": 3.0
+      },
+      "upgrade_display": {
+        "damage_hp_display": 2,
+        "ammo_display": 500,
+        "clip_display": 50,
+        "fire_interval_seconds_display": 0.1,
+        "reload_seconds_display": 1.8
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/2",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-30_22-12-8-png.1018527/",
+      "source_date": "upload_2018-9-30_22-12-8.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/b90e6a74f959-guide-012.png"
+      ]
+    },
+    {
+      "id": "littlephilip-03",
+      "weapon_id": "zombie_soaker",
+      "name_visible": "Zombie Soaker",
+      "base_display": {
+        "damage_hp_display": 5,
+        "ammo_display": 256,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.5
+      },
+      "upgrade_display": {
+        "damage_hp_display": 8,
+        "ammo_display": 320,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/3",
+      "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-4-56-png.783213/",
+      "source_date": "upload_2017-12-21_12-4-56.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/bdd8d70999ee-guide-013.png"
+      ]
+    },
+    {
+      "id": "littlephilip-04",
+      "weapon_id": "zombie_zapper",
+      "name_visible": "Zombie Zapper",
+      "base_display": {
+        "damage_hp_display": 12,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 2.0
+      },
+      "upgrade_display": {
+        "damage_hp_display": 18,
+        "ammo_display": 120,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.5
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/4",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-8_20-49-18-png.982391/",
+      "source_date": "upload_2018-8-8_20-49-18.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/eaa19e12374e-guide-014.png"
+      ]
+    },
+    {
+      "id": "littlephilip-05",
+      "weapon_id": "elder_gun",
+      "name_visible": "Elder Gun",
+      "base_display": {
+        "damage_hp_display": 15,
+        "ammo_display": 60,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 0.9,
+        "reload_seconds_display": 2.0
+      },
+      "upgrade_display": {
+        "damage_hp_display": 20,
+        "ammo_display": 100,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 0.8,
+        "reload_seconds_display": 2.0
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/5",
+      "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-3-35-png.783209/",
+      "source_date": "upload_2017-12-21_12-3-35.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/d1294b0ca437-guide-016.png"
+      ]
+    },
+    {
+      "id": "littlephilip-06",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger I",
+      "base_display": {
+        "damage_hp_display": 6,
+        "ammo_display": 70,
+        "clip_display": 7,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.5
+      },
+      "upgrade_display": {
+        "damage_hp_display": 8,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.4
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/6",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-36-6-png.1007451/",
+      "source_date": "upload_2018-9-10_20-36-6.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/ddc66315f457-guide-017.png"
+      ]
+    },
+    {
+      "id": "littlephilip-07",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger II",
+      "base_display": {
+        "damage_hp_display": 8,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.4
+      },
+      "upgrade_display": {
+        "damage_hp_display": 10,
+        "ammo_display": 130,
+        "clip_display": 13,
+        "fire_interval_seconds_display": 0.4,
+        "reload_seconds_display": 1.3
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/7",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-36-50-png.1007452/",
+      "source_date": "upload_2018-9-10_20-36-50.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/f94a2c9fde90-guide-018.png"
+      ]
+    },
+    {
+      "id": "littlephilip-08",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger III",
+      "base_display": {
+        "damage_hp_display": 10,
+        "ammo_display": 130,
+        "clip_display": 13,
+        "fire_interval_seconds_display": 0.4,
+        "reload_seconds_display": 1.3
+      },
+      "upgrade_display": {
+        "damage_hp_display": 12,
+        "ammo_display": 160,
+        "clip_display": 16,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.2
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/8",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-37-34-png.1007453/",
+      "source_date": "upload_2018-9-10_20-37-34.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/6ed2ed344eed-guide-019.png"
+      ]
+    },
+    {
+      "id": "littlephilip-09",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger IV",
+      "base_display": {
+        "damage_hp_display": 12,
+        "ammo_display": 160,
+        "clip_display": 16,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.2
+      },
+      "upgrade_display": {
+        "damage_hp_display": 15,
+        "ammo_display": 200,
+        "clip_display": 20,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.1
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/9",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-38-13-png.1007454/",
+      "source_date": "upload_2018-9-10_20-38-13.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/1ad16e0d86f0-guide-020.png"
+      ]
+    },
+    {
+      "id": "littlephilip-10",
+      "weapon_id": "gold_digger",
+      "name_visible": "Gold Digger V",
+      "base_display": {
+        "damage_hp_display": 15,
+        "ammo_display": 200,
+        "clip_display": 20,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.1
+      },
+      "upgrade_display": {
+        "damage_hp_display": 20,
+        "ammo_display": 250,
+        "clip_display": 25,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/10",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-38-53-png.1007455/",
+      "source_date": "upload_2018-9-10_20-38-53.png",
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/3214e9e7d532-guide-021.png"
+      ]
+    },
+    {
+      "id": "littlephilip-11",
+      "weapon_id": "the_puncher",
+      "name_visible": "The Puncher",
+      "base_display": {
+        "enemies_affected_display": 3,
+        "knockback_cooldown_seconds_display": 5.0
+      },
+      "upgrade_display": {
+        "enemies_affected_display": 5,
+        "knockback_cooldown_seconds_display": 3.0
+      },
+      "source_snapshot": "evidence/previous-historical-weapon-ui.json",
+      "source_pointer": "/entries/11",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-35-0-png.1007449/",
+      "source_date": null,
+      "date_kind": "attachment_label_not_capture",
+      "use": "historical_ui_fixture",
+      "runtime_damage_verified": false,
+      "assets": [
+        "assets/reference/51fdd2fb2142-guide-015.png"
+      ]
+    },
+    {
+      "id": "soaker-chat-2024",
+      "weapon_id": "zombie_soaker",
+      "name_visible": "水枪",
+      "display_summary": {
+        "name_visible": "水枪",
+        "english_identity": "Zombie Soaker; cross-source identification from existing weapon catalog",
+        "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+        "lines_normalized": [
+          "伤害: 5.0生命值",
+          "弹药: 256",
+          "弹夹弹药: 32",
+          "射速: 0.25s",
+          "装填: 1.5s",
+          "额外伤害: 3x"
+        ],
+        "colors": {
+          "labels": "gray",
+          "values": "green"
+        },
+        "stats": {
+          "display_damage_hp": 5.0,
+          "display_ammo": 256,
+          "display_clip_ammo": 32,
+          "display_fire_interval_seconds": 0.25,
+          "display_reload_seconds": 1.5,
+          "display_bonus_multiplier": 3
+        },
+        "not_established": [
+          "Exact damage implementation, bonus target set, range, penetration, armor/headshot interaction.",
+          "Whether reserve ammo excludes the loaded clip; both UI values retained without recomputation.",
+          "Hover lore; this is a chat summary, not an item tooltip."
+        ]
+      },
+      "date": "2024-08-08",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/soaker_claim_summary",
+      "use": "later_chat_display_fixture_not_hover_lore",
+      "assets": [
+        "assets/reference/46c4553a60ae-BV1ZeYYeeEDm-509.494-soaker-held.png"
+      ]
+    }
+  ],
+  "notes": [
+    "Fire Rate保留来源单位s，不转为每秒发数或调度tick。",
+    "Arrow是基础/上一升级→本升级，不是日期变化。",
+    "Ammo是否包含Clip未知，不先减去弹夹。",
+    "Soaker0.2s/0.25s保留各自显示，未证明真实改速或舍入规则。",
+    "近战属性栏不能当服务器1.8.9物品lore。"
+  ],
+  "pistol_override": {
+    "clip_display": 14,
+    "ammo_display": 448,
+    "source_patch": "sep2018",
+    "scope": "仅目标档；不修改历史fixture"
+  }
+}

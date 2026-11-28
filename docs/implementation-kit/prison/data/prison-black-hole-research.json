@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "weapon": "black_hole_gun",
+  "status": "research_template_incomplete_parameters_do_not_load_as_weapon_behavior",
+  "source_observations": "docs/research/prison/extracted/black-hole-combat-observations.json",
+  "black_hole": {
+    "lifetime_ticks": null,
+    "speed_blocks_per_tick": null,
+    "collision_radius": null,
+    "pull_radius": null,
+    "pull_horizontal": null,
+    "pull_vertical": null,
+    "blast_radius": null,
+    "pull_line_of_sight": null,
+    "blast_line_of_sight": null
+  },
+  "known_behavior": [
+    "Single-level gun: source tooltip20 HP,8 total ammo,1 clip,40tick fire and60tick reload.",
+    "Coal-block appearance travels slowly, stops at terrain, attracts enemies, then explodes once.",
+    "Attraction also affects bosses; it is distinct from normal knockback immunity.",
+    "Wall refill is rejected; author directs players to team supplies. Do not globally disable refill."
+  ],
+  "unverified": [
+    "KR approximate7 seconds does not fix exact lifetime or its origin relative to first terrain contact.",
+    "Horizontal/vertical force, radii, movement speed and collision dimensions need measurement.",
+    "LOS, armor, targets that left the attraction area, perk and Insta Kill interactions require original-server comparison.",
+    "Walking boss attraction is supported; stationary boss exception is an engineering choice and Prison-specific native behavior remains untested.",
+    "Packet-only falling coal block is a rendering candidate; original entity type, scale, client gravity jitter and effect palette are not validated."
+  ],
+  "full_profile_compiled": false,
+  "native_weapon_validated": false,
+  "released": false
+}

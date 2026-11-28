@@ -1,0 +1,301 @@
+{
+  "video_source": {
+    "id": "GCrF0ews6H8",
+    "url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+    "title": "Hypixel Zombies Easter Eggs (Knowledge)",
+    "uploader": "WEVOO",
+    "publication_date": "2017-08-07",
+    "scoreboard_date_visible": "08/06/17",
+    "map": "Dead End",
+    "difficulty_claim": null,
+    "duration_seconds": 222.481,
+    "client_version": null,
+    "language": "English",
+    "resource_pack": "modified font and textures",
+    "mods": "CPS, direction, Sprint enabled and potion HUD overlays",
+    "video_downloaded": false,
+    "audio_extracted": false,
+    "limitations": [
+      "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+      "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+      "Potion HUD is a client/mod rendering, not original server UI.",
+      "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+    ],
+    "observations": [
+      {
+        "file": "images/easter-wevoo-011.jpg",
+        "video_time_seconds": 11,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "早期开局说明英文、多句排水沟反馈；侧栏Round1/8只，日期08/06/17。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-025.960.jpg",
+        "video_time_seconds": 25.960304,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "修窗三种反馈及Max Ammo提示；尚无吸收HUD。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-030.170.jpg",
+        "video_time_seconds": 30.170084,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "面向Hotel旁蘑菇，未见吸收HUD或额外心形，侧栏0:58。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-031.106.jpg",
+        "video_time_seconds": 31.10559,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "蘑菇发现消息，Absorption II 0:59，四枚额外金色心形，侧栏0:59。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-040.jpg",
+        "video_time_seconds": 39.992902,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "同局Absorption II 0:41，侧栏1:17；录像段落存在加速。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-091.446.jpg",
+        "video_time_seconds": 91.445758,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Hotel开关附近，金币252，击杀17，侧栏3:15。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-092.615.jpg",
+        "video_time_seconds": 92.615141,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "仍在Hotel大厅，手臂向开关挥动，金币252，侧栏3:16。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-093.785.jpg",
+        "video_time_seconds": 93.784525,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "已在隐藏房间，+24 Gold，侧栏金币仍252，时间3:17。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-097.527.jpg",
+        "video_time_seconds": 97.52655,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "隐藏房间角落，金币346，24/37/33 Gold，时间3:21。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-098.462.jpg",
+        "video_time_seconds": 98.462057,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "已返回Hotel大厅，金币346，返回拟声字红色，时间3:22。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-100.099.jpg",
+        "video_time_seconds": 100.099193,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "返回后的近距离TNT头小怪战斗；隐藏房间奖励三条仍可读。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-175.641.jpg",
+        "video_time_seconds": 175.641342,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "接近巴士，血条明显不足，侧栏5:19。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-176.343.jpg",
+        "video_time_seconds": 176.342972,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "准星指向挂钩下的巴士侧面石按钮；血条不足，5:20。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-177.512.jpg",
+        "video_time_seconds": 177.512355,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "已满十枚心形并有红色斜体治疗消息，5:21；HUD显示Regeneration 0:02。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-180.319.jpg",
+        "video_time_seconds": 180.318874,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "血条仍满，治疗消息仍可读；HUD恢复Regeneration III，5:24。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/easter-wevoo-200.432.jpg",
+        "video_time_seconds": 200.432264,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "另一队友组合的Round3/Gallery画面，So calm and powerful!黄色斜体。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      }
+    ]
+  },
+  "mushroom": {
+    "before": "images/easter-wevoo-030.170.jpg",
+    "after": "images/easter-wevoo-031.106.jpg",
+    "later": "images/easter-wevoo-040.jpg",
+    "client_hud_label": "Absorption II",
+    "first_observed_remaining": "0:59",
+    "later_remaining": "0:41",
+    "visible_extra_hearts": 4,
+    "candidate_initial_duration_seconds": 60,
+    "candidate_status": "Inference only from first0:59 display and before/after; no exact initial tick count, no expiry sequence or raw potion packet.",
+    "retrigger_or_scope": null
+  },
+  "hidden_room": {
+    "before": "images/easter-wevoo-092.615.jpg",
+    "inside_first": "images/easter-wevoo-093.785.jpg",
+    "inside_last": "images/easter-wevoo-097.527.jpg",
+    "returned": "images/easter-wevoo-098.462.jpg",
+    "entry_video_interval_seconds": [
+      92.615141,
+      93.784525
+    ],
+    "exit_video_interval_seconds": [
+      97.52655,
+      98.462057
+    ],
+    "implied_video_duration_bounds_seconds": [
+      3.742025,
+      5.846916
+    ],
+    "scoreboard_times": [
+      "3:16",
+      "3:17",
+      "3:21",
+      "3:22"
+    ],
+    "timing_decision": "Approximately5s candidate supported by this sequence; bounds depend on no undiscovered cut/speed change. Not a server-wide fixed5s proof, no tick precision.",
+    "reward_messages": [
+      24,
+      37,
+      33
+    ],
+    "balance_before": 252,
+    "balance_after": 346,
+    "difference": 94,
+    "sum_rewards": 94,
+    "kill_count_before_after": [
+      17,
+      17
+    ],
+    "double_gold_bar_visible": false,
+    "double_gold_boundary": "No Double Gold bar in these samples; no claim about every unsampled tick.",
+    "teleport_chat": "Entry gold/yellow, return red; W...sh. spelling not certified. Guide Whooosh! not imported as actual screenshot text.",
+    "reward_boundary": "Three observed values are not a proven10–50 range or per-chest distribution. No inventory GUI visible."
+  },
+  "bus_healing": {
+    "before": "images/easter-wevoo-176.343.jpg",
+    "after": "images/easter-wevoo-177.512.jpg",
+    "later": "images/easter-wevoo-180.319.jpg",
+    "before_hearts": "clearly below full; exact half-heart count not certified",
+    "after_hearts": 10,
+    "message": "There you go, sir! Fully healed.",
+    "appearance": "red italic",
+    "hud_after": "Regeneration 0:02, later Regeneration III",
+    "boundary": "Close before/after association supports healing event. Natural regen/status overlays confound exact mechanism; no forced conclusion about setHealth, potion amplifier, delay, cooldown or once-per-player."
+  },
+  "gallery": {
+    "frame": "images/easter-wevoo-200.432.jpg",
+    "text": "So calm and powerful!",
+    "appearance": "yellow italic",
+    "other_three_lines_directly_observed": false,
+    "boundary": "Later montage section has new teammates and earlier round/time. No repeated cycle observed."
+  },
+  "other_visible_ui": {
+    "frame": "images/easter-wevoo-025.960.jpg",
+    "texts": [
+      "You can't repair windows while enemies are nearby!",
+      "Repairing windows. Keep holding SNEAK to continue repairing.",
+      "Stopped repairing. Hold SNEAK to continue repairing!"
+    ],
+    "colors": [
+      "red",
+      "green",
+      "red"
+    ],
+    "boundary": "Visual transcription; exact bytes/space/format codes unavailable. Max Ammo in blue visible but not parsed as sound."
+  },
+  "source_claims_only": {
+    "url": "https://hypixel.net/threads/guide-all-easter-eggs.1705101/post-13228396",
+    "author": "jovanmunja",
+    "date": "2018-06-17",
+    "claims": [
+      "Chest rewards10–50, five-second timer, cannot return during same game.",
+      "Fountain message colors randomly yellow/aqua/pink; interaction hook on blue glass upstairsOffice nearExtraWeapon.",
+      "Four clickable bookshelves nextShotgun.",
+      "About5–10 apartment buttons; one awards100.",
+      "Gallery Brown painting by gold helmet/chestplate, click painting not sign."
+    ],
+    "boundaries": [
+      "All9 embedded graphics are32x32 broken placeholders. Fountain original image.prntscr URL also returns404.",
+      "5s agrees approximately with this2017montage but not exact independent measurement.",
+      "Do not certify quotedWhooosh! against blurredvideo W...sh."
+    ]
+  },
+  "map_candidates": "data/easter-map-point-candidates.json",
+  "unresolved": [
+    "fountain original image/video and exact per-message colors",
+    "remainingGallery responses/cycle",
+    "exacttriggercoordinates andhitboxes",
+    "rewarddistributions",
+    "cooldowns/usecounts/reset",
+    "fulloriginalsounds",
+    "officialSimplifiedChinese",
+    "singlecompletebuild"
+  ]
+}

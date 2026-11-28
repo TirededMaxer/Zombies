@@ -1,0 +1,111 @@
+{
+  "status": "native_body_visibility_persistence_passed",
+  "probe": "build/prison/native-shady-visibility",
+  "properties": {
+    "hide_reveal_hide_effect_and_flag_persisted": "true",
+    "client_render_validated": "false",
+    "status": "passed",
+    "candidate_head_id_data_preserved": "397:0",
+    "native_complete_arena_validated": "false",
+    "spawned_entity_removed": "true",
+    "native_ticks": "60"
+  },
+  "closed": true,
+  "native_complete_arena_validated": false,
+  "client_render_validated": false,
+  "original_shady_head_certified": false,
+  "released": false,
+  "scope": "Actual NativeMobPlatform.setBodyInvisible on a native Skeleton for60world ticks; hide/reveal/hide and candidate skull397:0 equipment survive effect refresh. No player proximity input, original texture, client rendering or complete mob battle is certified.",
+  "probe_jar_sha256": "37443fa0e11ca3243e63976f68de0d1677bd598925001f8ad17563d39d469d8e",
+  "result_sha256": "bbe135b90ef4365d598d8f2601ba9762cd5d24523ae0998b6271e2d63aa8f6ec",
+  "inputs": [
+    {
+      "path": "tools/prison/native-survey/prepare.py",
+      "sha256": "72b2301c68ed2a87fbc118cd29b504e683900d7a3779a0a2921e36d24a94a8dd"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWorkbenchSurvey.java",
+      "sha256": "e79f234a472aea1a5b9807c7bc5947a33706f4a45e8b1e94a665cd3136ebc7ba"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+      "sha256": "653f6f273d95cc9b0ce50289b51d1d0db6500ae3a72a4182e06e0d037b314ca1"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWindowMotionSurvey.java",
+      "sha256": "eea966d0dfd61bf8ba3c8a4f0a98f2f2e6fbc099495a53868156bcd18ddff445"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonPartsSurvey.java",
+      "sha256": "13ce494d1bf72d279cbaa2cb72662f07c2f39d3bc38f749c0de739b2f280ab20"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+      "sha256": "f628135a1b729c5a99ea20337c8024b20d0eae9310cc46ae5e1021778cc46d47"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+      "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+      "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+      "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+      "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+      "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+      "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "93d1c6c7b62f6e5488783b0766519badf10621c65f056fe39bae509eee5ede60"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+      "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+      "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+    },
+    {
+      "path": "tools/prison/native-enemy-behavior/prepare.py",
+      "sha256": "cebfbdcf3d403fb90dd4b4b54468d73904fd681d03595331a523cd2ae8a5874f"
+    },
+    {
+      "path": "tools/prison/native-enemy-behavior/PrisonEnemyBehaviorSurvey.java",
+      "sha256": "c1aa890eb34c1ce5fba20e97c69cc6583edb66ac12fb566d7bc4f544e3dfbe58"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/mob-visuals-candidate.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCombatPort.java",
+      "sha256": "b07308fb521359d6cb4ffcb6a73398ec2d2e9c06a032d7b5bc87405613eb16e8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/mob/MobAiService.java",
+      "sha256": "c7ff667a5c553a1073959e3a00c26718c19b607e91472c771486a12a3e560404"
+    }
+  ]
+}

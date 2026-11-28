@@ -1,0 +1,133 @@
+{
+  "purpose": "供未来实现使用的观察样本；不是本次已运行游戏测试",
+  "cases": [
+    {
+      "id": "CTRL-01",
+      "scope": "历史官方基础操作",
+      "input": "右键武器",
+      "expected": "触发射击；左键为装填，潜行用于修窗/救援",
+      "evidence": "data/rules.json",
+      "status": "official_rule_working_inheritance"
+    },
+    {
+      "id": "PISTOL-01",
+      "scope": "2018-09补丁后的工作配置",
+      "input": "载入终极手枪显示值",
+      "expected": "clip=14,maxAmmo=448；不得覆盖历史图15/450",
+      "evidence": "data/rules.json",
+      "status": "working_target_config"
+    },
+    {
+      "id": "WIN-01",
+      "scope": "2024-06-26窗口距离节点",
+      "input": "生成旧地图窗口启用配置",
+      "expected": "radius=50；距离公式仍须WIN/WAVE取证",
+      "evidence": "data/rules.json",
+      "status": "explicit_numeric_anchor"
+    },
+    {
+      "id": "TEAM-01",
+      "scope": "2018-11-16英语菜单fixture",
+      "input": "打开27格团队机器",
+      "expected": "13槽金苹果data0；Full Revive对应完整英文悬停",
+      "evidence": "data/menus.json",
+      "status": "historical_visual_fixture"
+    },
+    {
+      "id": "TEAM-02",
+      "scope": "2022-04-25简体画面fixture",
+      "input": "悬停11槽",
+      "expected": "名字仍为Ammo Supply，正文中文，显示1000金钱",
+      "evidence": "data/menus.json",
+      "status": "historical_visual_fixture"
+    },
+    {
+      "id": "COST-01",
+      "scope": "Percy2018样本",
+      "input": "两次Full Revive",
+      "expected": "16997→14997→12997；计分板可晚于消息更新",
+      "evidence": "data/economy.json",
+      "status": "observed_transaction"
+    },
+    {
+      "id": "COST-02",
+      "scope": "2022教程样本",
+      "input": "Ammo Supply一次",
+      "expected": "9563→8563",
+      "evidence": "data/economy.json",
+      "status": "observed_transaction"
+    },
+    {
+      "id": "COST-03",
+      "scope": "2022教程样本",
+      "input": "狙击枪强化一次",
+      "expected": "3074→1574",
+      "evidence": "data/economy.json",
+      "status": "observed_transaction"
+    },
+    {
+      "id": "COST-04",
+      "scope": "2024幸运箱样本",
+      "input": "开箱一次",
+      "expected": "2773→1773",
+      "evidence": "data/economy.json",
+      "status": "observed_transaction"
+    },
+    {
+      "id": "RIP-10",
+      "scope": "社区调度输入",
+      "input": "读取RIP第10回合",
+      "expected": "不得丢掉960tick额外波；它的怪种仍未知",
+      "evidence": "data/rounds-rip.json",
+      "status": "candidate_parser_fixture"
+    },
+    {
+      "id": "RIP-20",
+      "scope": "社区调度输入",
+      "input": "读取RIP第20回合",
+      "expected": "不得丢掉1040tick额外波；它的怪种仍未知",
+      "evidence": "data/rounds-rip.json",
+      "status": "candidate_parser_fixture"
+    },
+    {
+      "id": "TEXT-01",
+      "scope": "原英文样本",
+      "input": "救起1人",
+      "expected": "保持原样You revived 1 players!，不擅自纠正文法",
+      "evidence": "data/text-fixtures.json",
+      "status": "historical_visual_fixture"
+    },
+    {
+      "id": "STATE-01",
+      "scope": "Gaara2017单局",
+      "input": "R14死亡→R15返回",
+      "expected": "金币1313保持、枪恢复、两个技能图标消失；22→26弹药不推通用公式",
+      "evidence": "data/player.json",
+      "status": "historical_case_only"
+    },
+    {
+      "id": "STATE-02",
+      "scope": "2022救援序列",
+      "input": "救援期间切枪/开火",
+      "expected": "该样本进度仍继续；不推出所有受击/走远情况",
+      "evidence": "data/player.json",
+      "status": "historical_case_only"
+    },
+    {
+      "id": "UI-01",
+      "scope": "2017结算样本",
+      "input": "比较胜利和失败",
+      "expected": "两者侧栏均可有Game Over!；不能仅此判败",
+      "evidence": "data/player.json",
+      "status": "historical_visual_fixture"
+    },
+    {
+      "id": "LOCALE-01",
+      "scope": "混合语言样本",
+      "input": "中文菜单加载未翻译名称",
+      "expected": "保留英文名称，不把自行翻译标成官方简中",
+      "evidence": "data/text-fixtures.json",
+      "status": "presentation_constraint"
+    }
+  ]
+}

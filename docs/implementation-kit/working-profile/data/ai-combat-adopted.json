@@ -1,0 +1,61 @@
+{
+  "status": "user_approved_provisional",
+  "original_verified": false,
+  "runtime_integrated": false,
+  "provider": "ZAP b5bb6c2637a5fb7b2ab6382026b1f2728e1c8bf6",
+  "target_selection": {
+    "candidate": "same_world AND alive AND inGame AND gamemode in {SURVIVAL,ADVENTURE}",
+    "distance": "euclidean_squared",
+    "line_of_sight_filter": false,
+    "retarget_ticks": 20,
+    "tie": "first encountered; stable internal order proposed"
+  },
+  "pathfinding": {
+    "recalculate_interval_ticks": 10,
+    "off_path_interval_ticks": 15,
+    "engine": "adapt ZAP goal contracts to 1.8.8 navigation; do not import 1.16/1.17 NMS classes"
+  },
+  "melee": {
+    "attack_interval_ticks": 10,
+    "reach_parameter_squared": 2,
+    "hit_test": "distanceSquared <= mobWidth*mobWidth*reachParameterSquared + targetWidth",
+    "damage": "按怪种绑定有效伤害；mobs.json中的attack_attribute不能直接当最终伤害。先解析武器/状态/特殊能力的基础伤害，再应用工作难度系数一次，避免Strength重复计算。"
+  },
+  "window": {
+    "break_interval_ticks": 20,
+    "break_count": 1,
+    "reach_squared": 9,
+    "reach_comparison": "eye-to-window-center squared < reach_squared",
+    "repath_when": "no path OR inactive path at recalculation interval"
+  },
+  "hitscan": {
+    "start": "player eyes",
+    "block_collision": "ZAP BasicBeam with explicit window/barrier treatment",
+    "entity_order": "nearest hit distance first",
+    "headshot": "2*eyeY-heightY <= hitY <= heightY",
+    "penetration": "per-weapon configurable"
+  },
+  "shotgun": {
+    "sampling": "yaw and pitch independently uniform in [-coneAngle,+coneAngle)",
+    "pellets": "per-weapon configurable",
+    "knockback": "per-pellet factor divided by pellet count"
+  },
+  "zapper": {
+    "topology": "each direct hit queries nearby mobs; deduplicated, nonrecursive",
+    "sort": "source iteration order",
+    "radius_max_targets_damage_factor": "per-weapon configurable"
+  },
+  "remaining_engineering": [
+    "ZAP NMS/现代Bukkit方法移植",
+    "逐怪种和逐枪配置绑定",
+    "调度/碰撞回归测试"
+  ],
+  "reference_ids": [
+    "RP-015",
+    "RP-016",
+    "RP-017",
+    "RP-021",
+    "RP-022",
+    "RP-042"
+  ]
+}

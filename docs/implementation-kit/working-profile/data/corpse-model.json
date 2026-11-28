@@ -1,0 +1,25 @@
+{
+  "status": "user_required_player_model_with_source_matching",
+  "skin": "copy actual player GameProfile textures/signature; never replace with a zombie or head-only armor stand",
+  "equipment": "snapshot current main hand plus four armor ItemStacks/NBT at down/quit time; independent of later spectator inventory",
+  "position": "downed foot coordinate +Y0.05; body horizontal along captured yaw",
+  "representation": "1.8 packet-only fake player in sleeping pose, unique entity ID; player-info add for skin, named-player spawn, metadata/sleeping pose and equipment packets; remove tab entry after skin ready; adapter must preserve already-real player tab entry separately",
+  "bed": "if legacy client requires a bed block for sleeping, send per-listener temporary virtual bed and restore actual block before cleanup; never modify shared world",
+  "viewers": "arena players/spectators within48blocks, resync on join/chunk visibility; no cross-arena recipients",
+  "collision": false,
+  "damageable": false,
+  "ai": false,
+  "drop_items": false,
+  "body_updates": "none while down/dead; update only entity visibility; held item/armor freeze",
+  "lifecycle": "persist after full death and disconnect; remove on any successful revival, next-round cleanup, or match teardown",
+  "source_refs": [
+    "user DEATH-11",
+    "data/rules.json#rule.corpse.remains_after_death_or_leaving",
+    "replica-supplement/sources/zapzombies__zombies/src/main/java/io/github/zap/zombies/game/corpse/Corpse.java"
+  ],
+  "not_runtime_verified": [
+    "lying body with original skin and armor in vanilla1.8.9",
+    "hidden fake tab entry and restored virtual bed",
+    "camera/pose without actual player becoming mobile"
+  ]
+}

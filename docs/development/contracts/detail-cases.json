@@ -1,0 +1,354 @@
+{
+  "cases": [
+    {
+      "id": "DET-001",
+      "topic": "clock_result",
+      "chapter": "details/01-kernel.md",
+      "given": "比赛terminal后simulationTick冻结",
+      "when": "推进400serviceTick",
+      "then": "正常触发返还",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-002",
+      "topic": "clock_pause",
+      "chapter": "details/01-kernel.md",
+      "given": "箱子领取剩20且暂停200服务tick",
+      "when": "恢复比赛",
+      "then": "领取仍剩20模拟tick",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-003",
+      "topic": "bleed_first",
+      "chapter": "details/01-kernel.md",
+      "given": "T首次倒地500",
+      "when": "到T和T+1",
+      "then": "分别500和499",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-004",
+      "topic": "rescue_first",
+      "chapter": "details/01-kernel.md",
+      "given": "T首次有效普通/Fast救援",
+      "when": "连续至T+29/T+5",
+      "then": "恰好完成",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-005",
+      "topic": "dot_last",
+      "chapter": "details/01-kernel.md",
+      "given": "T火40毒60",
+      "when": "到各endTick",
+      "then": "最后周期先伤再移除",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-006",
+      "topic": "input_flood",
+      "chapter": "details/01-kernel.md",
+      "given": "输入队列已100",
+      "when": "玩家断线",
+      "then": "安全断线仍立即处理",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-007",
+      "topic": "wrath_quote",
+      "chapter": "details/03-operation-branches.md",
+      "given": "旧Wrath菜单价3000现在4000",
+      "when": "点旧项",
+      "then": "STALE_VIEW无扣费，刷新后再次点击",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-008",
+      "topic": "rescue_action",
+      "chapter": "details/03-operation-branches.md",
+      "given": "救援中成功开火和失败购买两分支",
+      "when": "提交输入",
+      "then": "前者取消后者不取消",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-009",
+      "topic": "free_gate",
+      "chapter": "details/03-operation-branches.md",
+      "given": "两侧区已开而连接门关闭",
+      "when": "右键",
+      "then": "免费开门不加付费开门统计",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-010",
+      "topic": "caps_atomic",
+      "chapter": "details/02-models-interfaces.md",
+      "given": "子容量95两个父分裂",
+      "when": "同tick预留",
+      "then": "最多一个新增预留，没有超96",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-011",
+      "topic": "legacy_bridge",
+      "chapter": "details/06-platform-packets.md",
+      "given": "一枪同时出现事件与packet",
+      "when": "单次右键",
+      "then": "只一发一个ShotId",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-012",
+      "topic": "same_restore",
+      "chapter": "details/08-storage-recovery.md",
+      "given": "临时断线同场回归",
+      "when": "受保护重绑定",
+      "then": "原restoreId不被DEAD工具覆盖",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-013",
+      "topic": "save_order",
+      "chapter": "details/08-storage-recovery.md",
+      "given": "原状已应用未存playerdata",
+      "when": "此处crash重连",
+      "then": "重新覆盖和保存，未误标RESTORED",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-014",
+      "topic": "released_stale",
+      "chapter": "details/08-storage-recovery.md",
+      "given": "恢复已完成后获得新物品",
+      "when": "重启",
+      "then": "旧快照不覆盖新资产",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-015",
+      "topic": "setup_only",
+      "chapter": "details/09-build-config.md",
+      "given": "lobby=null首次启动",
+      "when": "管理员setlobby",
+      "then": "可配置；普通join在此前拒绝",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-016",
+      "topic": "foreign_schema",
+      "chapter": "details/09-build-config.md",
+      "given": "schemaVersion2数据",
+      "when": "旧schema1读",
+      "then": "隔离拒绝，不覆盖",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-017",
+      "topic": "restore_stop",
+      "chapter": "details/08-storage-recovery.md",
+      "given": "停服IO阻塞",
+      "when": "2秒到",
+      "then": "保留durable还原记录，不无限阻塞",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-018",
+      "topic": "spectator_tools",
+      "chapter": "details/06-platform-packets.md",
+      "given": "DEAD Adventure+flight",
+      "when": "点击指南针",
+      "then": "工具可用但任何攻击无效",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-019",
+      "topic": "repair_anchor",
+      "chapter": "details/05-spatial-algorithms.md",
+      "given": "window01内侧低楼面",
+      "when": "在insideLanding潜行",
+      "then": "修复可达；附近敌人AABB阻止",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-020",
+      "topic": "safe_search",
+      "chapter": "details/05-spatial-algorithms.md",
+      "given": "原脚点实心块",
+      "when": "安全搜索",
+      "then": "确定性3格内，不进未开区域",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-021",
+      "topic": "negative_coords",
+      "chapter": "details/05-spatial-algorithms.md",
+      "given": "x=-.2射线/区域",
+      "when": "转换方块",
+      "then": "floor为-1",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-022",
+      "topic": "elder_radius",
+      "chapter": "details/04-combat-algorithms.md",
+      "given": "Elder默认radius.05与beam.12",
+      "when": "查询",
+      "then": "有效.12而非.17",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-023",
+      "topic": "title_priority",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "同tickpowerup/round/win",
+      "when": "render",
+      "then": "仅win标题，其他聊天按合同",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-024",
+      "topic": "nonce_oldclose",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "旧菜单close延迟至新菜单后",
+      "when": "事件回调",
+      "then": "旧nonce不关新菜单",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-025",
+      "topic": "connector_color",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "免费门已解锁状态",
+      "when": "渲染",
+      "then": "绿色免费提示，不显示收费",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-026",
+      "topic": "timed_buff",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "两个buff结束tick相同",
+      "when": "bossbar选择",
+      "then": "按ID稳定选择，退出无fake残留",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-027",
+      "topic": "two_beds",
+      "chapter": "details/06-platform-packets.md",
+      "given": "两尸体共享虚拟床块",
+      "when": "释放一个再另一个",
+      "then": "引用计数最后才还原live block",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-028",
+      "topic": "rng_isolation",
+      "chapter": "details/02-models-interfaces.md",
+      "given": "相同战斗seed不同观众粒子",
+      "when": "运行抽奖",
+      "then": "奖品相同，无视觉消耗业务流",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-029",
+      "topic": "round_repair",
+      "chapter": "details/01-kernel.md",
+      "given": "间歇中装填修窗",
+      "when": "下一回合",
+      "then": "按时计进度但正式枪攻击拒绝",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-030",
+      "topic": "stat_result",
+      "chapter": "details/08-storage-recovery.md",
+      "given": "result已durable且aggregate重放两遍",
+      "when": "重启汇总",
+      "then": "个人统计只加一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-031",
+      "topic": "settings_schema",
+      "chapter": "details/09-build-config.md",
+      "given": "错误配置bool当integer/多余key",
+      "when": "解析",
+      "then": "严格拒绝",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-032",
+      "topic": "attribute_growth",
+      "chapter": "details/04-combat-algorithms.md",
+      "given": "Zombie R10 Hard对无甲",
+      "when": "近战",
+      "then": "4.071HP只计算一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-033",
+      "topic": "text_semantics",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "倒数、倒地、救援启动和完成均有各自事件",
+      "when": "依次执行上述转换",
+      "then": "取消倒数不提示重启；倒地广播含攻击者；开始才显示正在救援；成功广播正确的救援者与目标",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-034",
+      "topic": "repair_text",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "窗缺两块板",
+      "when": "逐块修复",
+      "then": "第一块只有对应金币反馈；最后一块才提示整窗完成；金币不重复发放",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "DET-035",
+      "topic": "text_context",
+      "chapter": "details/07-ui-renderer.md",
+      "given": "中英文模板与不可信玩家展示名、缺失placeholder上下文",
+      "when": "渲染全部文本及失败样例",
+      "then": "声明token全部有resolver；两语言同token；缺值不输出原token；玩家输入不能注入颜色；选枪槽错误不提示已拥有此枪",
+      "status": "planned",
+      "evidence": []
+    }
+  ]
+}

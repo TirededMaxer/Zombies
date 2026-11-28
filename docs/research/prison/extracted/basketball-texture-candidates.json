@@ -1,0 +1,41 @@
+{
+  "status": "public_head_candidates_not_original_confirmed",
+  "candidates": [
+    {
+      "id": "282",
+      "texture_hash": "edf84715a64dc45586f7a6079f8e49a9477c0fe96589b4cfd71cba32254ac8",
+      "asset": "docs/research/prison/assets/basketball-candidate-282.png",
+      "result": 0,
+      "sha256": "feae388920ba6c0fc0f323292ad2eb39672871ca27390e92e6728b0ceb057c42"
+    },
+    {
+      "id": "84054",
+      "texture_hash": "cdc6fcb1a545d93651fbe9cef0798cbefdbe2f94c377d8bab57e793e8f878747",
+      "asset": "docs/research/prison/assets/basketball-candidate-84054.png",
+      "result": 0,
+      "sha256": "cdc6fcb1a545d93651fbe9cef0798cbefdbe2f94c377d8bab57e793e8f878747"
+    },
+    {
+      "id": "46224",
+      "texture_hash": "f92fe35681683f5f363dcdc5323bab777ff9fbbf9bae5059fbba29fce8fe25b9",
+      "asset": "docs/research/prison/assets/basketball-candidate-46224.png",
+      "result": 0,
+      "sha256": "f92fe35681683f5f363dcdc5323bab777ff9fbbf9bae5059fbba29fce8fe25b9"
+    }
+  ],
+  "reference_frame": "build/prison/key-guide-basketball-points/frame-0007.png",
+  "sources": [
+    "https://minecraft-heads.com/custom-heads/head/282-basketball",
+    "https://minecraft-heads.com/custom-heads/head/84054-basketball",
+    "https://mcheads.ru/en/decoration/zoqd"
+  ],
+  "reference_observation": "Exact frame at 285 seconds visibly shows an orange head with two broad dark horizontal bands on the front, a dark seam/cross on the right face and a lighter center on top. Candidate 282 is visually consistent with the broad-band pattern. Candidates 84054 and 46224 differ in seam width/top treatment. No exact texel identity or all-four-part skin equivalence established.",
+  "preferred_candidate_for_next_native_comparison": "282",
+  "adopted_in_part_content": [
+    "orange_basketball",
+    "striped_basketball",
+    "basketball_flavored_basketball",
+    "basketball"
+  ],
+  "adoption_scope": "Candidate 282 provisionally reused for all four to exercise complete type coverage. Only orange has a useful close-up; each original texture/facing/pose remains unverified. This is not evidence that all four originally share one skin."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "source_draining_leads_not_complete_environment_profile",
+  "sources": [
+    {
+      "url": "https://www.namu.moe/w/Prison(%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies)",
+      "retained": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd",
+      "facts": [
+        "Boiler activation is free and begins draining The Deep.",
+        "KR explicitly says15 seconds until drained.",
+        "Start feedback: It's beginning to get hot in here..."
+      ]
+    }
+  ],
+  "source_discrepancy": "2026 player proposal describes approximately20 seconds; its proposed1 heart/second damage is a suggestion, not an adopted source rule.",
+  "native_water_inventory": {
+    "prepared_template_water_blocks": 1,
+    "deep_water_blocks": 0,
+    "scope": "Actual native block survey of downloaded geometry. Dynamic flood volume must be measured; do not mistake drained geometry for initial runtime state."
+  },
+  "other_facts": [
+    "JP/KR confirm nine Blazes at activation; excluded from fixed wave counts."
+  ],
+  "unverified": [
+    "Exact water volume, top surface, draining levels/animation and damage",
+    "Original boiler switch point and original Blaze locations",
+    "Same-version first source confirmation of15s versus approximate forum20s"
+  ],
+  "released": false
+}

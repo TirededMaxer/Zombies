@@ -1,0 +1,8222 @@
+{
+  "status": "native_geometry_measured_bindings_pending",
+  "windows": [
+    {
+      "id": "window_01",
+      "lo": [
+        16,
+        73,
+        25
+      ],
+      "hi": [
+        16,
+        74,
+        26
+      ],
+      "center": [
+        16.5,
+        74.0,
+        26.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            16,
+            73,
+            25
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            73,
+            26
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            74,
+            25
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            74,
+            26
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            16,
+            72,
+            25
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            72,
+            26
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        14.5,
+        72.0,
+        21.5
+      ],
+      "source_room": "Guard's Gunroom",
+      "source_ordinal": 2,
+      "region_candidate": "guards_gunroom",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_01",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              15.0,
+              72.0,
+              26.0
+            ],
+            "positive_side": [
+              18.0,
+              71.0,
+              26.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              14.0,
+              72.0,
+              26.0
+            ],
+            "positive_side": [
+              19.0,
+              71.0,
+              26.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_02",
+      "lo": [
+        16,
+        73,
+        46
+      ],
+      "hi": [
+        16,
+        74,
+        47
+      ],
+      "center": [
+        16.5,
+        74.0,
+        47.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            16,
+            73,
+            46
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            73,
+            47
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            74,
+            46
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            74,
+            47
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            16,
+            72,
+            46
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            72,
+            47
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        14.5,
+        72.0,
+        43.5
+      ],
+      "source_room": "Isolation",
+      "source_ordinal": 2,
+      "region_candidate": "isolation",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_02",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              15.0,
+              72.0,
+              47.0
+            ],
+            "positive_side": [
+              18.0,
+              71.0,
+              47.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              14.0,
+              72.0,
+              47.0
+            ],
+            "positive_side": [
+              19.0,
+              72.0,
+              47.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_03",
+      "lo": [
+        16,
+        75,
+        40
+      ],
+      "hi": [
+        16,
+        76,
+        41
+      ],
+      "center": [
+        16.5,
+        76.0,
+        41.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            16,
+            75,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            75,
+            41
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            76,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            76,
+            41
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            16,
+            74,
+            40
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            74,
+            41
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        14.5,
+        74.0,
+        37.5
+      ],
+      "source_room": "Guard's Gunroom",
+      "source_ordinal": 1,
+      "region_candidate": "guards_gunroom",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_03",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              15.0,
+              74.0,
+              41.0
+            ],
+            "positive_side": [
+              18.0,
+              73.0,
+              41.0
+            ],
+            "crossing_y": 74.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              14.0,
+              74.0,
+              41.0
+            ],
+            "positive_side": [
+              19.0,
+              73.0,
+              41.0
+            ],
+            "crossing_y": 74.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_04",
+      "lo": [
+        20,
+        73,
+        -5
+      ],
+      "hi": [
+        20,
+        74,
+        -4
+      ],
+      "center": [
+        20.5,
+        74.0,
+        -4.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            20,
+            73,
+            -5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            73,
+            -4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            74,
+            -5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            74,
+            -4
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            20,
+            72,
+            -5
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            72,
+            -4
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        18.5,
+        72.0,
+        -5.5
+      ],
+      "source_room": "Showers",
+      "source_ordinal": 2,
+      "region_candidate": "shower_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_04",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              19.0,
+              72.0,
+              -4.0
+            ],
+            "positive_side": [
+              22.0,
+              71.0,
+              -4.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              18.0,
+              72.0,
+              -4.0
+            ],
+            "positive_side": [
+              23.0,
+              71.0,
+              -4.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_05",
+      "lo": [
+        20,
+        73,
+        8
+      ],
+      "hi": [
+        20,
+        74,
+        9
+      ],
+      "center": [
+        20.5,
+        74.0,
+        9.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            20,
+            73,
+            8
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            73,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            74,
+            8
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            74,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            20,
+            72,
+            8
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            72,
+            9
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        18.5,
+        72.0,
+        7.5
+      ],
+      "source_room": "Showers",
+      "source_ordinal": 1,
+      "region_candidate": "shower_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_05",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              19.0,
+              72.0,
+              9.0
+            ],
+            "positive_side": [
+              22.0,
+              71.0,
+              9.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              18.0,
+              72.0,
+              9.0
+            ],
+            "positive_side": [
+              23.0,
+              71.0,
+              9.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_06",
+      "lo": [
+        32,
+        75,
+        19
+      ],
+      "hi": [
+        33,
+        76,
+        19
+      ],
+      "center": [
+        33.0,
+        76.0,
+        19.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            32,
+            75,
+            19
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            32,
+            76,
+            19
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            33,
+            75,
+            19
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            33,
+            76,
+            19
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            32,
+            74,
+            19
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            33,
+            74,
+            19
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        28.5,
+        74.0,
+        17.5
+      ],
+      "source_room": "Guard's Quarters",
+      "source_ordinal": 2,
+      "region_candidate": "guards_quarters",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_06",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              33.0,
+              74.0,
+              18.0
+            ],
+            "positive_side": [
+              33.0,
+              73.0,
+              21.0
+            ],
+            "crossing_y": 74.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              33.0,
+              74.0,
+              17.0
+            ],
+            "positive_side": [
+              33.0,
+              74.0,
+              22.0
+            ],
+            "crossing_y": 74.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_07",
+      "lo": [
+        34,
+        64,
+        4
+      ],
+      "hi": [
+        35,
+        65,
+        4
+      ],
+      "center": [
+        35.0,
+        65.0,
+        4.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            34,
+            64,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            34,
+            65,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            64,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            65,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            34,
+            63,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            63,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        32.5,
+        63.0,
+        2.5
+      ],
+      "source_room": "Guard's Gunroom",
+      "source_ordinal": 3,
+      "region_candidate": "guards_gunroom",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_07",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              35.0,
+              63.0,
+              3.0
+            ],
+            "positive_side": [
+              35.0,
+              62.0,
+              6.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              35.0,
+              63.0,
+              2.0
+            ],
+            "positive_side": [
+              35.0,
+              62.0,
+              7.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": false,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_08",
+      "lo": [
+        36,
+        75,
+        39
+      ],
+      "hi": [
+        37,
+        76,
+        39
+      ],
+      "center": [
+        37.0,
+        76.0,
+        39.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            36,
+            75,
+            39
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            76,
+            39
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            75,
+            39
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            76,
+            39
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            36,
+            74,
+            39
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            74,
+            39
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        41.5,
+        74.0,
+        41.5
+      ],
+      "source_room": "Guard's Quarters",
+      "source_ordinal": 1,
+      "region_candidate": "guards_quarters",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_08",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              37.0,
+              73.0,
+              38.0
+            ],
+            "positive_side": [
+              37.0,
+              74.0,
+              41.0
+            ],
+            "crossing_y": 74.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              37.0,
+              73.0,
+              37.0
+            ],
+            "positive_side": [
+              37.0,
+              74.0,
+              42.0
+            ],
+            "crossing_y": 74.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_09",
+      "lo": [
+        37,
+        73,
+        85
+      ],
+      "hi": [
+        37,
+        74,
+        86
+      ],
+      "center": [
+        37.5,
+        74.0,
+        86.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            37,
+            73,
+            85
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            73,
+            86
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            74,
+            85
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            74,
+            86
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            37,
+            72,
+            85
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            72,
+            86
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        35.5,
+        72.0,
+        81.5
+      ],
+      "source_room": "Offices",
+      "source_ordinal": 5,
+      "region_candidate": "offices",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_09",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              36.0,
+              72.0,
+              86.0
+            ],
+            "positive_side": [
+              39.0,
+              71.0,
+              86.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              35.0,
+              72.0,
+              86.0
+            ],
+            "positive_side": [
+              40.0,
+              71.0,
+              86.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_10",
+      "lo": [
+        39,
+        73,
+        47
+      ],
+      "hi": [
+        39,
+        74,
+        48
+      ],
+      "center": [
+        39.5,
+        74.0,
+        48.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            39,
+            73,
+            47
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            39,
+            73,
+            48
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            39,
+            74,
+            47
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            39,
+            74,
+            48
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            39,
+            72,
+            47
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            39,
+            72,
+            48
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        37.5,
+        72.0,
+        45.5
+      ],
+      "source_room": "Isolation",
+      "source_ordinal": 1,
+      "region_candidate": "isolation",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_10",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              38.0,
+              72.0,
+              48.0
+            ],
+            "positive_side": [
+              41.0,
+              71.0,
+              48.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_11",
+      "lo": [
+        41,
+        80,
+        81
+      ],
+      "hi": [
+        41,
+        81,
+        82
+      ],
+      "center": [
+        41.5,
+        81.0,
+        82.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            41,
+            80,
+            81
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            80,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            81,
+            81
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            81,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            41,
+            79,
+            81
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            79,
+            82
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        39.5,
+        79.0,
+        84.5
+      ],
+      "source_room": "Head Manager's Office",
+      "source_ordinal": 4,
+      "region_candidate": "head_managers_office",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_11",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              40.0,
+              79.0,
+              82.0
+            ],
+            "positive_side": [
+              43.0,
+              78.0,
+              82.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              39.0,
+              79.0,
+              82.0
+            ],
+            "positive_side": [
+              44.0,
+              79.0,
+              82.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_12",
+      "lo": [
+        41,
+        80,
+        90
+      ],
+      "hi": [
+        41,
+        81,
+        91
+      ],
+      "center": [
+        41.5,
+        81.0,
+        91.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            41,
+            80,
+            90
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            80,
+            91
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            81,
+            90
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            81,
+            91
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            41,
+            79,
+            90
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            79,
+            91
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        39.5,
+        79.0,
+        88.5
+      ],
+      "source_room": "Head Manager's Office",
+      "source_ordinal": 3,
+      "region_candidate": "head_managers_office",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_12",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              40.0,
+              79.0,
+              91.0
+            ],
+            "positive_side": [
+              43.0,
+              78.0,
+              91.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              39.0,
+              79.0,
+              91.0
+            ],
+            "positive_side": [
+              44.0,
+              78.0,
+              91.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_13",
+      "lo": [
+        53,
+        73,
+        88
+      ],
+      "hi": [
+        54,
+        74,
+        88
+      ],
+      "center": [
+        54.0,
+        74.0,
+        88.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            53,
+            73,
+            88
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            53,
+            74,
+            88
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            73,
+            88
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            74,
+            88
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            53,
+            72,
+            88
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            72,
+            88
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        49.5,
+        72.0,
+        90.5
+      ],
+      "source_room": "Offices",
+      "source_ordinal": 3,
+      "region_candidate": "offices",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_13",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              54.0,
+              71.0,
+              87.0
+            ],
+            "positive_side": [
+              54.0,
+              72.0,
+              90.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              54.0,
+              71.0,
+              86.0
+            ],
+            "positive_side": [
+              54.0,
+              72.0,
+              91.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_14",
+      "lo": [
+        54,
+        64,
+        -4
+      ],
+      "hi": [
+        54,
+        65,
+        -3
+      ],
+      "center": [
+        54.5,
+        65.0,
+        -3.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            54,
+            64,
+            -4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            64,
+            -3
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            65,
+            -4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            65,
+            -3
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            54,
+            63,
+            -4
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            63,
+            -3
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        53.5,
+        63.0,
+        -5.5
+      ],
+      "source_room": "Boiler Room",
+      "source_ordinal": 1,
+      "region_candidate": "boiler_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_14",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              53.0,
+              63.0,
+              -3.0
+            ],
+            "positive_side": [
+              56.0,
+              62.0,
+              -3.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              52.0,
+              63.0,
+              -3.0
+            ],
+            "positive_side": [
+              57.0,
+              62.0,
+              -3.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_15",
+      "lo": [
+        54,
+        73,
+        57
+      ],
+      "hi": [
+        55,
+        74,
+        57
+      ],
+      "center": [
+        55.0,
+        74.0,
+        57.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            54,
+            73,
+            57
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            54,
+            74,
+            57
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            73,
+            57
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            57
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            54,
+            72,
+            57
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            72,
+            57
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        53.5,
+        72.0,
+        60.5
+      ],
+      "source_room": "Yard",
+      "source_ordinal": 3,
+      "region_candidate": "yard",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_15",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              55.0,
+              71.0,
+              56.0
+            ],
+            "positive_side": [
+              55.0,
+              72.0,
+              59.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              55.0,
+              71.0,
+              55.0
+            ],
+            "positive_side": [
+              55.0,
+              72.0,
+              60.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_16",
+      "lo": [
+        55,
+        73,
+        -7
+      ],
+      "hi": [
+        56,
+        74,
+        -7
+      ],
+      "center": [
+        56.0,
+        74.0,
+        -6.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            55,
+            73,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            56,
+            73,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            56,
+            74,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            55,
+            72,
+            -7
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            56,
+            72,
+            -7
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        54.5,
+        72.0,
+        -9.5
+      ],
+      "source_room": "Cell Blocks",
+      "source_ordinal": 2,
+      "region_candidate": "cell_block",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_16",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              56.0,
+              72.0,
+              -8.0
+            ],
+            "positive_side": [
+              56.0,
+              71.0,
+              -5.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              56.0,
+              72.0,
+              -9.0
+            ],
+            "positive_side": [
+              56.0,
+              71.0,
+              -4.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_17",
+      "lo": [
+        55,
+        73,
+        7
+      ],
+      "hi": [
+        56,
+        74,
+        7
+      ],
+      "center": [
+        56.0,
+        74.0,
+        7.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            55,
+            73,
+            7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            56,
+            73,
+            7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            56,
+            74,
+            7
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            55,
+            72,
+            7
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            56,
+            72,
+            7
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        54.5,
+        72.0,
+        10.5
+      ],
+      "source_room": "Cell Blocks",
+      "source_ordinal": 1,
+      "region_candidate": "cell_block",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_17",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              56.0,
+              71.0,
+              6.0
+            ],
+            "positive_side": [
+              56.0,
+              72.0,
+              9.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              56.0,
+              71.0,
+              5.0
+            ],
+            "positive_side": [
+              56.0,
+              72.0,
+              10.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_18",
+      "lo": [
+        55,
+        73,
+        65
+      ],
+      "hi": [
+        55,
+        74,
+        66
+      ],
+      "center": [
+        55.5,
+        74.0,
+        66.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            55,
+            73,
+            65
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            73,
+            66
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            65
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            66
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            55,
+            72,
+            65
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            72,
+            66
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        50.5,
+        72.0,
+        66.5
+      ],
+      "source_room": "Alleyway",
+      "source_ordinal": 1,
+      "region_candidate": "alleyway",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_18",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              54.0,
+              72.0,
+              66.0
+            ],
+            "positive_side": [
+              57.0,
+              71.0,
+              66.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              53.0,
+              72.0,
+              66.0
+            ],
+            "positive_side": [
+              58.0,
+              71.0,
+              66.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_19",
+      "lo": [
+        55,
+        73,
+        81
+      ],
+      "hi": [
+        55,
+        74,
+        82
+      ],
+      "center": [
+        55.5,
+        74.0,
+        82.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            55,
+            73,
+            81
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            73,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            81
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            74,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            55,
+            72,
+            81
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            55,
+            72,
+            82
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        61.5,
+        72.0,
+        81.5
+      ],
+      "source_room": "Offices",
+      "source_ordinal": 4,
+      "region_candidate": "offices",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_19",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              54.0,
+              71.0,
+              82.0
+            ],
+            "positive_side": [
+              57.0,
+              72.0,
+              82.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              53.0,
+              71.0,
+              82.0
+            ],
+            "positive_side": [
+              58.0,
+              72.0,
+              82.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_20",
+      "lo": [
+        57,
+        66,
+        -21
+      ],
+      "hi": [
+        58,
+        67,
+        -21
+      ],
+      "center": [
+        58.0,
+        67.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            57,
+            66,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            57,
+            67,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            58,
+            66,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            58,
+            67,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            57,
+            65,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            58,
+            65,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        53.5,
+        65.0,
+        -22.5
+      ],
+      "source_room": "Boiler Room",
+      "source_ordinal": 4,
+      "region_candidate": "boiler_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_20",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              58.0,
+              65.0,
+              -22.0
+            ],
+            "positive_side": [
+              58.0,
+              64.0,
+              -19.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              58.0,
+              65.0,
+              -23.0
+            ],
+            "positive_side": [
+              58.0,
+              64.0,
+              -18.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_21",
+      "lo": [
+        66,
+        64,
+        10
+      ],
+      "hi": [
+        67,
+        65,
+        10
+      ],
+      "center": [
+        67.0,
+        65.0,
+        10.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            66,
+            64,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            66,
+            65,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            64,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            65,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            66,
+            63,
+            10
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            63,
+            10
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        62.5,
+        63.0,
+        12.5
+      ],
+      "source_room": "Boiler Room",
+      "source_ordinal": 2,
+      "region_candidate": "boiler_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_21",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              67.0,
+              62.0,
+              9.0
+            ],
+            "positive_side": [
+              67.0,
+              63.0,
+              12.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              67.0,
+              62.0,
+              8.0
+            ],
+            "positive_side": [
+              67.0,
+              63.0,
+              13.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_22",
+      "lo": [
+        66,
+        66,
+        -21
+      ],
+      "hi": [
+        67,
+        67,
+        -21
+      ],
+      "center": [
+        67.0,
+        67.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            66,
+            66,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            66,
+            67,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            66,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            67,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            66,
+            65,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            65,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": null,
+      "source_room": null,
+      "source_ordinal": null,
+      "region_candidate": "boiler_room",
+      "assignment": "boiler_geometry_candidate_reference_mismatch",
+      "native_opening_observations": {
+        "id": "window_22",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              67.0,
+              65.0,
+              -22.0
+            ],
+            "positive_side": [
+              67.0,
+              64.0,
+              -19.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              67.0,
+              65.0,
+              -23.0
+            ],
+            "positive_side": [
+              67.0,
+              64.0,
+              -18.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_23",
+      "lo": [
+        73,
+        73,
+        62
+      ],
+      "hi": [
+        74,
+        74,
+        62
+      ],
+      "center": [
+        74.0,
+        74.0,
+        62.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            73,
+            73,
+            62
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            73,
+            74,
+            62
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            74,
+            73,
+            62
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            74,
+            74,
+            62
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            73,
+            72,
+            62
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            74,
+            72,
+            62
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        73.5,
+        72.0,
+        58.5
+      ],
+      "source_room": "Alleyway",
+      "source_ordinal": 2,
+      "region_candidate": "alleyway",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_23",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              74.0,
+              72.0,
+              61.0
+            ],
+            "positive_side": [
+              74.0,
+              71.0,
+              64.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              74.0,
+              72.0,
+              60.0
+            ],
+            "positive_side": [
+              74.0,
+              71.0,
+              65.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_24",
+      "lo": [
+        73,
+        73,
+        99
+      ],
+      "hi": [
+        73,
+        74,
+        100
+      ],
+      "center": [
+        73.5,
+        74.0,
+        100.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            73,
+            73,
+            99
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            73,
+            73,
+            100
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            73,
+            74,
+            99
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            73,
+            74,
+            100
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            73,
+            72,
+            99
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            73,
+            72,
+            100
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        75.5,
+        72.0,
+        95.5
+      ],
+      "source_room": "Offices",
+      "source_ordinal": 2,
+      "region_candidate": "offices",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_24",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              72.0,
+              71.0,
+              100.0
+            ],
+            "positive_side": [
+              75.0,
+              72.0,
+              100.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              71.0,
+              71.5,
+              100.0
+            ],
+            "positive_side": [
+              76.0,
+              72.0,
+              100.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_25",
+      "lo": [
+        78,
+        73,
+        82
+      ],
+      "hi": [
+        79,
+        74,
+        82
+      ],
+      "center": [
+        79.0,
+        74.0,
+        82.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            78,
+            73,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            78,
+            74,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            79,
+            73,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            79,
+            74,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            78,
+            72,
+            82
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            79,
+            72,
+            82
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        76.5,
+        72.0,
+        80.5
+      ],
+      "source_room": "Offices",
+      "source_ordinal": 1,
+      "region_candidate": "offices",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_25",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              79.0,
+              72.0,
+              81.0
+            ],
+            "positive_side": [
+              79.0,
+              71.0,
+              84.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_26",
+      "lo": [
+        80,
+        64,
+        -21
+      ],
+      "hi": [
+        81,
+        65,
+        -21
+      ],
+      "center": [
+        81.0,
+        65.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            80,
+            64,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            80,
+            65,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            81,
+            64,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            81,
+            65,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            80,
+            63,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            81,
+            63,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        83.5,
+        63.0,
+        -22.5
+      ],
+      "source_room": "The Deep",
+      "source_ordinal": 1,
+      "region_candidate": "the_deep",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_26",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              81.0,
+              63.0,
+              -22.0
+            ],
+            "positive_side": [
+              81.0,
+              62.0,
+              -19.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              81.0,
+              63.0,
+              -23.0
+            ],
+            "positive_side": [
+              81.0,
+              62.0,
+              -18.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_27",
+      "lo": [
+        83,
+        62,
+        4
+      ],
+      "hi": [
+        84,
+        63,
+        4
+      ],
+      "center": [
+        84.0,
+        63.0,
+        4.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            83,
+            62,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            83,
+            63,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            84,
+            62,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            84,
+            63,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            83,
+            61,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            84,
+            61,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        81.5,
+        61.0,
+        6.5
+      ],
+      "source_room": "The Deep",
+      "source_ordinal": 2,
+      "region_candidate": "the_deep",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_27",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              84.0,
+              60.0,
+              3.0
+            ],
+            "positive_side": [
+              84.0,
+              61.0,
+              6.0
+            ],
+            "crossing_y": 61.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              84.0,
+              60.0,
+              2.0
+            ],
+            "positive_side": [
+              84.0,
+              61.0,
+              7.0
+            ],
+            "crossing_y": 61.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_28",
+      "lo": [
+        87,
+        80,
+        81
+      ],
+      "hi": [
+        87,
+        81,
+        82
+      ],
+      "center": [
+        87.5,
+        81.0,
+        82.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            87,
+            80,
+            81
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            80,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            81,
+            81
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            81,
+            82
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            87,
+            79,
+            81
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            79,
+            82
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        89.5,
+        79.0,
+        84.5
+      ],
+      "source_room": "Head Manager's Office",
+      "source_ordinal": 1,
+      "region_candidate": "head_managers_office",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_28",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              86.0,
+              78.0,
+              82.0
+            ],
+            "positive_side": [
+              89.0,
+              79.0,
+              82.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_29",
+      "lo": [
+        87,
+        80,
+        90
+      ],
+      "hi": [
+        87,
+        81,
+        91
+      ],
+      "center": [
+        87.5,
+        81.0,
+        91.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            87,
+            80,
+            90
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            80,
+            91
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            81,
+            90
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            81,
+            91
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            87,
+            79,
+            90
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            87,
+            79,
+            91
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        89.5,
+        79.0,
+        88.5
+      ],
+      "source_room": "Head Manager's Office",
+      "source_ordinal": 2,
+      "region_candidate": "head_managers_office",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_29",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              86.0,
+              78.0,
+              91.0
+            ],
+            "positive_side": [
+              89.0,
+              79.0,
+              91.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              85.0,
+              78.0,
+              91.0
+            ],
+            "positive_side": [
+              90.0,
+              79.0,
+              91.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": false,
+            "adult_crossing_clear": false,
+            "tall_crossing_clear": false,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_30",
+      "lo": [
+        90,
+        73,
+        40
+      ],
+      "hi": [
+        90,
+        74,
+        41
+      ],
+      "center": [
+        90.5,
+        74.0,
+        41.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            90,
+            73,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            73,
+            41
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            74,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            74,
+            41
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            90,
+            72,
+            40
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            72,
+            41
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        92.5,
+        72.0,
+        39.5
+      ],
+      "source_room": "Yard",
+      "source_ordinal": 1,
+      "region_candidate": "yard",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_30",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              89.0,
+              71.0,
+              41.0
+            ],
+            "positive_side": [
+              92.0,
+              72.0,
+              41.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              88.0,
+              71.0,
+              41.0
+            ],
+            "positive_side": [
+              93.0,
+              72.0,
+              41.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_31",
+      "lo": [
+        90,
+        73,
+        59
+      ],
+      "hi": [
+        90,
+        74,
+        60
+      ],
+      "center": [
+        90.5,
+        74.0,
+        60.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            90,
+            73,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            73,
+            60
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            74,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            74,
+            60
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            90,
+            72,
+            59
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            90,
+            72,
+            60
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        94.5,
+        72.0,
+        59.5
+      ],
+      "source_room": "Yard",
+      "source_ordinal": 2,
+      "region_candidate": "yard",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_31",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              89.0,
+              71.0,
+              60.0
+            ],
+            "positive_side": [
+              92.0,
+              72.0,
+              60.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              88.0,
+              71.0,
+              60.0
+            ],
+            "positive_side": [
+              93.0,
+              72.0,
+              60.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_32",
+      "lo": [
+        92,
+        62,
+        4
+      ],
+      "hi": [
+        93,
+        63,
+        4
+      ],
+      "center": [
+        93.0,
+        63.0,
+        4.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            92,
+            62,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            92,
+            63,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            93,
+            62,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            93,
+            63,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            92,
+            61,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            93,
+            61,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        96.5,
+        61.0,
+        6.5
+      ],
+      "source_room": "The Deep",
+      "source_ordinal": 3,
+      "region_candidate": "the_deep",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_32",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              93.0,
+              60.0,
+              3.0
+            ],
+            "positive_side": [
+              93.0,
+              61.0,
+              6.0
+            ],
+            "crossing_y": 61.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              93.0,
+              60.0,
+              2.0
+            ],
+            "positive_side": [
+              93.0,
+              61.0,
+              7.0
+            ],
+            "crossing_y": 61.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_33",
+      "lo": [
+        94,
+        80,
+        -5
+      ],
+      "hi": [
+        94,
+        81,
+        -4
+      ],
+      "center": [
+        94.5,
+        81.0,
+        -4.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            94,
+            80,
+            -5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            80,
+            -4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            81,
+            -5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            81,
+            -4
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            94,
+            79,
+            -5
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            79,
+            -4
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        96.5,
+        79.0,
+        -8.5
+      ],
+      "source_room": "Cell Blocks",
+      "source_ordinal": 3,
+      "region_candidate": "cell_block",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_33",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              93.0,
+              78.0,
+              -4.0
+            ],
+            "positive_side": [
+              96.0,
+              79.0,
+              -4.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              92.0,
+              78.0,
+              -4.0
+            ],
+            "positive_side": [
+              97.0,
+              79.0,
+              -4.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_34",
+      "lo": [
+        94,
+        80,
+        4
+      ],
+      "hi": [
+        94,
+        81,
+        5
+      ],
+      "center": [
+        94.5,
+        81.0,
+        5.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            94,
+            80,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            80,
+            5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            81,
+            4
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            81,
+            5
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            94,
+            79,
+            4
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            94,
+            79,
+            5
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        96.5,
+        79.0,
+        9.5
+      ],
+      "source_room": "Cell Blocks",
+      "source_ordinal": 4,
+      "region_candidate": "cell_block",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_34",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              93.0,
+              78.0,
+              5.0
+            ],
+            "positive_side": [
+              96.0,
+              79.0,
+              5.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              92.0,
+              78.0,
+              5.0
+            ],
+            "positive_side": [
+              97.0,
+              79.0,
+              5.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_35",
+      "lo": [
+        97,
+        64,
+        -31
+      ],
+      "hi": [
+        97,
+        65,
+        -30
+      ],
+      "center": [
+        97.5,
+        65.0,
+        -30.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            97,
+            64,
+            -31
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            97,
+            64,
+            -30
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            97,
+            65,
+            -31
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            97,
+            65,
+            -30
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            97,
+            63,
+            -31
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            97,
+            63,
+            -30
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        95.5,
+        63.0,
+        -33.5
+      ],
+      "source_room": "???",
+      "source_ordinal": 1,
+      "region_candidate": "secret_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_35",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              96.0,
+              63.0,
+              -30.0
+            ],
+            "positive_side": [
+              99.0,
+              62.0,
+              -30.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_36",
+      "lo": [
+        99,
+        73,
+        9
+      ],
+      "hi": [
+        100,
+        74,
+        9
+      ],
+      "center": [
+        100.0,
+        74.0,
+        9.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            99,
+            73,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            99,
+            74,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            73,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            74,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            99,
+            72,
+            9
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            72,
+            9
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        94.5,
+        72.0,
+        10.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 1,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_36",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              100.0,
+              71.0,
+              8.0
+            ],
+            "positive_side": [
+              100.0,
+              72.0,
+              11.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              100.0,
+              71.0,
+              7.0
+            ],
+            "positive_side": [
+              100.0,
+              72.0,
+              12.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_37",
+      "lo": [
+        99,
+        73,
+        14
+      ],
+      "hi": [
+        100,
+        74,
+        14
+      ],
+      "center": [
+        100.0,
+        74.0,
+        14.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            99,
+            73,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            99,
+            74,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            73,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            74,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            99,
+            72,
+            14
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            72,
+            14
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        94.5,
+        72.0,
+        12.5
+      ],
+      "source_room": "Cafeteria",
+      "source_ordinal": 2,
+      "region_candidate": "cafeteria",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_37",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              100.0,
+              72.0,
+              13.0
+            ],
+            "positive_side": [
+              100.0,
+              71.0,
+              16.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              100.0,
+              72.0,
+              12.0
+            ],
+            "positive_side": [
+              100.0,
+              71.0,
+              17.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_38",
+      "lo": [
+        100,
+        66,
+        13
+      ],
+      "hi": [
+        101,
+        67,
+        13
+      ],
+      "center": [
+        101.0,
+        67.0,
+        13.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            100,
+            66,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            67,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            66,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            67,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            100,
+            65,
+            13
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            65,
+            13
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        96.5,
+        65.0,
+        15.5
+      ],
+      "source_room": "Basement Corridor",
+      "source_ordinal": 2,
+      "region_candidate": "basement_corridor",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_38",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              101.0,
+              64.0,
+              12.0
+            ],
+            "positive_side": [
+              101.0,
+              65.0,
+              15.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              101.0,
+              64.0,
+              11.0
+            ],
+            "positive_side": [
+              101.0,
+              65.0,
+              16.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_39",
+      "lo": [
+        100,
+        80,
+        -3
+      ],
+      "hi": [
+        100,
+        81,
+        -2
+      ],
+      "center": [
+        100.5,
+        81.0,
+        -2.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            100,
+            80,
+            -3
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            80,
+            -2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            81,
+            -3
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            81,
+            -2
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            100,
+            79,
+            -3
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            79,
+            -2
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        98.5,
+        79.0,
+        1.5
+      ],
+      "source_room": "Monitor Room",
+      "source_ordinal": 2,
+      "region_candidate": "monitor_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_39",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              99.0,
+              79.0,
+              -2.0
+            ],
+            "positive_side": [
+              102.0,
+              78.0,
+              -2.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_40",
+      "lo": [
+        101,
+        64,
+        -31
+      ],
+      "hi": [
+        101,
+        65,
+        -30
+      ],
+      "center": [
+        101.5,
+        65.0,
+        -30.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            101,
+            64,
+            -31
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            64,
+            -30
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            65,
+            -31
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            65,
+            -30
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            101,
+            63,
+            -31
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            63,
+            -30
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        103.5,
+        63.0,
+        -33.5
+      ],
+      "source_room": "???",
+      "source_ordinal": 2,
+      "region_candidate": "secret_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_40",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              100.0,
+              62.0,
+              -30.0
+            ],
+            "positive_side": [
+              103.0,
+              63.0,
+              -30.0
+            ],
+            "crossing_y": 63.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_41",
+      "lo": [
+        104,
+        80,
+        10
+      ],
+      "hi": [
+        105,
+        81,
+        10
+      ],
+      "center": [
+        105.0,
+        81.0,
+        10.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            104,
+            80,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            104,
+            81,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            105,
+            80,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            105,
+            81,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            104,
+            79,
+            10
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            105,
+            79,
+            10
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        100.5,
+        79.0,
+        12.5
+      ],
+      "source_room": "Monitor Room",
+      "source_ordinal": 1,
+      "region_candidate": "monitor_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_41",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              105.0,
+              78.0,
+              9.0
+            ],
+            "positive_side": [
+              105.0,
+              79.0,
+              12.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              105.0,
+              78.0,
+              8.0
+            ],
+            "positive_side": [
+              105.0,
+              79.0,
+              13.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_42",
+      "lo": [
+        105,
+        80,
+        24
+      ],
+      "hi": [
+        106,
+        81,
+        24
+      ],
+      "center": [
+        106.0,
+        81.0,
+        24.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            105,
+            80,
+            24
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            105,
+            81,
+            24
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            106,
+            80,
+            24
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            106,
+            81,
+            24
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            105,
+            79,
+            24
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            106,
+            79,
+            24
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        111.5,
+        79.0,
+        26.5
+      ],
+      "source_room": "Medical Bay",
+      "source_ordinal": 2,
+      "region_candidate": "medical_bay",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_42",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              106.0,
+              78.0,
+              23.0
+            ],
+            "positive_side": [
+              106.0,
+              79.0,
+              26.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_43",
+      "lo": [
+        109,
+        73,
+        76
+      ],
+      "hi": [
+        110,
+        74,
+        76
+      ],
+      "center": [
+        110.0,
+        74.0,
+        76.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            109,
+            73,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            109,
+            74,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            110,
+            73,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            110,
+            74,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            109,
+            72,
+            76
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            110,
+            72,
+            76
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        105.5,
+        72.0,
+        78.5
+      ],
+      "source_room": "The Courts",
+      "source_ordinal": 3,
+      "region_candidate": "the_courts",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_43",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              110.0,
+              71.0625,
+              75.0
+            ],
+            "positive_side": [
+              110.0,
+              72.0,
+              78.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_44",
+      "lo": [
+        110,
+        66,
+        -21
+      ],
+      "hi": [
+        111,
+        67,
+        -21
+      ],
+      "center": [
+        111.0,
+        67.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            110,
+            66,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            110,
+            67,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            111,
+            66,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            111,
+            67,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            110,
+            65,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            111,
+            65,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        113.5,
+        65.0,
+        -22.5
+      ],
+      "source_room": "Stockage",
+      "source_ordinal": 2,
+      "region_candidate": "stockage",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_44",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              111.0,
+              65.0,
+              -22.0
+            ],
+            "positive_side": [
+              111.0,
+              64.0,
+              -19.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              111.0,
+              65.0,
+              -23.0
+            ],
+            "positive_side": [
+              111.0,
+              64.0,
+              -18.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_45",
+      "lo": [
+        112,
+        73,
+        -7
+      ],
+      "hi": [
+        112,
+        74,
+        -6
+      ],
+      "center": [
+        112.5,
+        74.0,
+        -6.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            112,
+            73,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            73,
+            -6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            74,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            74,
+            -6
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            112,
+            72,
+            -7
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            72,
+            -6
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        109.5,
+        72.0,
+        -10.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 3,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_45",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              111.0,
+              72.0,
+              -6.0
+            ],
+            "positive_side": [
+              114.0,
+              71.0,
+              -6.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              110.0,
+              72.0,
+              -6.0
+            ],
+            "positive_side": [
+              115.0,
+              71.0,
+              -6.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_46",
+      "lo": [
+        112,
+        80,
+        -7
+      ],
+      "hi": [
+        112,
+        81,
+        -6
+      ],
+      "center": [
+        112.5,
+        81.0,
+        -6.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            112,
+            80,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            80,
+            -6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            81,
+            -7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            81,
+            -6
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            112,
+            79,
+            -7
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            112,
+            79,
+            -6
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        110.5,
+        79.0,
+        -10.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 5,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_46",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              111.0,
+              79.0,
+              -6.0
+            ],
+            "positive_side": [
+              114.0,
+              78.0,
+              -6.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              110.0,
+              79.0,
+              -6.0
+            ],
+            "positive_side": [
+              115.0,
+              78.0,
+              -6.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_47",
+      "lo": [
+        113,
+        66,
+        13
+      ],
+      "hi": [
+        114,
+        67,
+        13
+      ],
+      "center": [
+        114.0,
+        67.0,
+        13.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            113,
+            66,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            113,
+            67,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            114,
+            66,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            114,
+            67,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            113,
+            65,
+            13
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            114,
+            65,
+            13
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        115.5,
+        65.0,
+        14.5
+      ],
+      "source_room": "Basement Corridor",
+      "source_ordinal": 1,
+      "region_candidate": "basement_corridor",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_47",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              114.0,
+              64.0,
+              12.0
+            ],
+            "positive_side": [
+              114.0,
+              65.0,
+              15.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_48",
+      "lo": [
+        116,
+        73,
+        -21
+      ],
+      "hi": [
+        117,
+        74,
+        -21
+      ],
+      "center": [
+        117.0,
+        74.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            116,
+            73,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            116,
+            74,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            117,
+            73,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            117,
+            74,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            116,
+            72,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            117,
+            72,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        116.5,
+        72.0,
+        -24.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 4,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_48",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              117.0,
+              72.0,
+              -22.0
+            ],
+            "positive_side": [
+              117.0,
+              71.0,
+              -19.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": false,
+            "adult_crossing_clear": false,
+            "tall_crossing_clear": false,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              117.0,
+              72.0,
+              -23.0
+            ],
+            "positive_side": [
+              117.0,
+              71.0,
+              -18.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": false,
+            "adult_crossing_clear": false,
+            "tall_crossing_clear": false,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      },
+      "route_note": "Inside low beam prevents a level straight sweep, but the production adult Zombie naturally crosses and descends to its landing in the retained movement probe."
+    },
+    {
+      "id": "window_49",
+      "lo": [
+        118,
+        66,
+        -12
+      ],
+      "hi": [
+        118,
+        67,
+        -11
+      ],
+      "center": [
+        118.5,
+        67.0,
+        -11.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            118,
+            66,
+            -12
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            118,
+            66,
+            -11
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            118,
+            67,
+            -12
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            118,
+            67,
+            -11
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            118,
+            65,
+            -12
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            118,
+            65,
+            -11
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        120.5,
+        65.0,
+        -12.5
+      ],
+      "source_room": "Stockage",
+      "source_ordinal": 1,
+      "region_candidate": "stockage",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_49",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              117.0,
+              64.0,
+              -11.0
+            ],
+            "positive_side": [
+              120.0,
+              65.0,
+              -11.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              116.0,
+              64.0,
+              -11.0
+            ],
+            "positive_side": [
+              121.0,
+              65.0,
+              -11.0
+            ],
+            "crossing_y": 65.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_50",
+      "lo": [
+        119,
+        73,
+        34
+      ],
+      "hi": [
+        120,
+        74,
+        34
+      ],
+      "center": [
+        120.0,
+        74.0,
+        34.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            119,
+            73,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            119,
+            74,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            120,
+            73,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            120,
+            74,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            119,
+            72,
+            34
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            120,
+            72,
+            34
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        124.5,
+        72.0,
+        36.5
+      ],
+      "source_room": "Cafeteria",
+      "source_ordinal": 1,
+      "region_candidate": "cafeteria",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_50",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              120.0,
+              71.0,
+              33.0
+            ],
+            "positive_side": [
+              120.0,
+              72.0,
+              36.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              120.0,
+              71.0,
+              32.0
+            ],
+            "positive_side": [
+              120.0,
+              72.0,
+              37.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_51",
+      "lo": [
+        121,
+        73,
+        13
+      ],
+      "hi": [
+        122,
+        74,
+        13
+      ],
+      "center": [
+        122.0,
+        74.0,
+        13.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            121,
+            73,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            121,
+            74,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            73,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            74,
+            13
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            121,
+            72,
+            13
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            72,
+            13
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        125.5,
+        72.0,
+        15.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 2,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_51",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              122.0,
+              71.0,
+              12.0
+            ],
+            "positive_side": [
+              122.0,
+              72.0,
+              15.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_52",
+      "lo": [
+        122,
+        80,
+        6
+      ],
+      "hi": [
+        123,
+        81,
+        6
+      ],
+      "center": [
+        123.0,
+        81.0,
+        6.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            122,
+            80,
+            6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            81,
+            6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            123,
+            80,
+            6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            123,
+            81,
+            6
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            122,
+            79,
+            6
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            123,
+            79,
+            6
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        127.5,
+        79.0,
+        4.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 6,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_52",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              123.0,
+              79.0,
+              5.0
+            ],
+            "positive_side": [
+              123.0,
+              78.0,
+              8.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              123.0,
+              79.0,
+              4.0
+            ],
+            "positive_side": [
+              123.0,
+              78.0,
+              9.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_53",
+      "lo": [
+        122,
+        80,
+        19
+      ],
+      "hi": [
+        122,
+        81,
+        20
+      ],
+      "center": [
+        122.5,
+        81.0,
+        20.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            122,
+            80,
+            19
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            80,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            81,
+            19
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            81,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            122,
+            79,
+            19
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            122,
+            79,
+            20
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        124.5,
+        79.0,
+        15.5
+      ],
+      "source_room": "Medical Bay",
+      "source_ordinal": 1,
+      "region_candidate": "medical_bay",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_53",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              121.0,
+              78.0,
+              20.0
+            ],
+            "positive_side": [
+              124.0,
+              79.0,
+              20.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              120.0,
+              78.0,
+              20.0
+            ],
+            "positive_side": [
+              125.0,
+              79.0,
+              20.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_54",
+      "lo": [
+        125,
+        73,
+        76
+      ],
+      "hi": [
+        126,
+        74,
+        76
+      ],
+      "center": [
+        126.0,
+        74.0,
+        76.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            125,
+            73,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            125,
+            74,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            126,
+            73,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            126,
+            74,
+            76
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            125,
+            72,
+            76
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            126,
+            72,
+            76
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        123.5,
+        72.0,
+        78.5
+      ],
+      "source_room": "The Courts",
+      "source_ordinal": 2,
+      "region_candidate": "the_courts",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_54",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              126.0,
+              71.0625,
+              75.0
+            ],
+            "positive_side": [
+              126.0,
+              72.0,
+              78.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_55",
+      "lo": [
+        127,
+        73,
+        -21
+      ],
+      "hi": [
+        128,
+        74,
+        -21
+      ],
+      "center": [
+        128.0,
+        74.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            127,
+            73,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            127,
+            74,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            128,
+            73,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            128,
+            74,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            127,
+            72,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            128,
+            72,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        130.5,
+        72.0,
+        -22.5
+      ],
+      "source_room": "Visitor's Room",
+      "source_ordinal": 1,
+      "region_candidate": "visitors_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_55",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              128.0,
+              72.0,
+              -22.0
+            ],
+            "positive_side": [
+              128.0,
+              71.0,
+              -19.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              128.0,
+              72.0,
+              -23.0
+            ],
+            "positive_side": [
+              128.0,
+              71.0,
+              -18.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_56",
+      "lo": [
+        128,
+        73,
+        17
+      ],
+      "hi": [
+        129,
+        74,
+        17
+      ],
+      "center": [
+        129.0,
+        74.0,
+        17.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            128,
+            73,
+            17
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            128,
+            74,
+            17
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            129,
+            73,
+            17
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            129,
+            74,
+            17
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            128,
+            72,
+            17
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            129,
+            72,
+            17
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        130.5,
+        72.0,
+        16.5
+      ],
+      "source_room": "Kitchen",
+      "source_ordinal": 1,
+      "region_candidate": "kitchen",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_56",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              129.0,
+              72.0,
+              16.0
+            ],
+            "positive_side": [
+              129.0,
+              71.0,
+              19.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              129.0,
+              72.0,
+              15.0
+            ],
+            "positive_side": [
+              129.0,
+              71.0,
+              20.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_57",
+      "lo": [
+        130,
+        80,
+        -1
+      ],
+      "hi": [
+        130,
+        81,
+        0
+      ],
+      "center": [
+        130.5,
+        81.0,
+        0.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            130,
+            80,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            130,
+            80,
+            0
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            130,
+            81,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            130,
+            81,
+            0
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            130,
+            79,
+            -1
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            130,
+            79,
+            0
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        132.5,
+        79.0,
+        4.5
+      ],
+      "source_room": "Library",
+      "source_ordinal": 1,
+      "region_candidate": "library",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_57",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              129.0,
+              78.0,
+              0.0
+            ],
+            "positive_side": [
+              132.0,
+              79.0,
+              0.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              128.0,
+              78.0,
+              0.0
+            ],
+            "positive_side": [
+              133.0,
+              79.0,
+              0.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_58",
+      "lo": [
+        131,
+        80,
+        -21
+      ],
+      "hi": [
+        132,
+        81,
+        -21
+      ],
+      "center": [
+        132.0,
+        81.0,
+        -20.5
+      ],
+      "normal_axis": 2,
+      "board_blocks": [
+        {
+          "position": [
+            131,
+            80,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            131,
+            81,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            132,
+            80,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            132,
+            81,
+            -21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            131,
+            79,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            132,
+            79,
+            -21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        131.5,
+        79.0,
+        -23.5
+      ],
+      "source_room": "Library",
+      "source_ordinal": 2,
+      "region_candidate": "library",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": -1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_58",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              132.0,
+              79.0,
+              -22.0
+            ],
+            "positive_side": [
+              132.0,
+              78.0,
+              -19.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              132.0,
+              79.0,
+              -23.0
+            ],
+            "positive_side": [
+              132.0,
+              78.0,
+              -18.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_59",
+      "lo": [
+        134,
+        73,
+        2
+      ],
+      "hi": [
+        134,
+        74,
+        3
+      ],
+      "center": [
+        134.5,
+        74.0,
+        3.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            134,
+            73,
+            2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            73,
+            3
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            74,
+            2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            74,
+            3
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            134,
+            72,
+            2
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            72,
+            3
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        136.5,
+        72.0,
+        6.5
+      ],
+      "source_room": "Visitor's Room",
+      "source_ordinal": 2,
+      "region_candidate": "visitors_room",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_59",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              133.0,
+              71.0,
+              3.0
+            ],
+            "positive_side": [
+              136.0,
+              72.0,
+              3.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              132.0,
+              72.0,
+              3.0
+            ],
+            "positive_side": [
+              137.0,
+              72.0,
+              3.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_60",
+      "lo": [
+        134,
+        73,
+        20
+      ],
+      "hi": [
+        134,
+        74,
+        21
+      ],
+      "center": [
+        134.5,
+        74.0,
+        21.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            134,
+            73,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            73,
+            21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            74,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            74,
+            21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            134,
+            72,
+            20
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            72,
+            21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        135.5,
+        72.0,
+        22.5
+      ],
+      "source_room": "Kitchen",
+      "source_ordinal": 2,
+      "region_candidate": "kitchen",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_60",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              133.0,
+              71.0,
+              21.0
+            ],
+            "positive_side": [
+              136.0,
+              72.0,
+              21.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              132.0,
+              71.0,
+              21.0
+            ],
+            "positive_side": [
+              137.0,
+              72.0,
+              21.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_61",
+      "lo": [
+        134,
+        80,
+        20
+      ],
+      "hi": [
+        134,
+        81,
+        21
+      ],
+      "center": [
+        134.5,
+        81.0,
+        21.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            134,
+            80,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            80,
+            21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            81,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            81,
+            21
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            134,
+            79,
+            20
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            134,
+            79,
+            21
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        136.5,
+        79.0,
+        25.5
+      ],
+      "source_room": "Corridors",
+      "source_ordinal": 7,
+      "region_candidate": "corridors",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_61",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              133.0,
+              78.0,
+              21.0
+            ],
+            "positive_side": [
+              136.0,
+              79.0,
+              21.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              132.0,
+              78.0,
+              21.0
+            ],
+            "positive_side": [
+              137.0,
+              79.0,
+              21.0
+            ],
+            "crossing_y": 79.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    },
+    {
+      "id": "window_62",
+      "lo": [
+        136,
+        73,
+        40
+      ],
+      "hi": [
+        136,
+        74,
+        41
+      ],
+      "center": [
+        136.5,
+        74.0,
+        41.0
+      ],
+      "normal_axis": 0,
+      "board_blocks": [
+        {
+          "position": [
+            136,
+            73,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            136,
+            73,
+            41
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            136,
+            74,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            136,
+            74,
+            41
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "sill_blocks": [
+        {
+          "position": [
+            136,
+            72,
+            40
+          ],
+          "id": 44,
+          "data": 0
+        },
+        {
+          "position": [
+            136,
+            72,
+            41
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_anchor": [
+        142.5,
+        72.0,
+        40.5
+      ],
+      "source_room": "The Courts",
+      "source_ordinal": 1,
+      "region_candidate": "the_courts",
+      "assignment": "community_anchor_and_measured_rectangle",
+      "outside_sign": 1,
+      "source_anchor_native_safe": true,
+      "native_opening_observations": {
+        "id": "window_62",
+        "supported_side_pairs": [
+          {
+            "negative_side": [
+              135.0,
+              71.0,
+              41.0
+            ],
+            "positive_side": [
+              138.0,
+              72.0,
+              41.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          },
+          {
+            "negative_side": [
+              134.0,
+              71.0,
+              41.0
+            ],
+            "positive_side": [
+              139.0,
+              72.0,
+              41.0
+            ],
+            "crossing_y": 72.5,
+            "player_crossing_clear": true,
+            "adult_crossing_clear": true,
+            "tall_crossing_clear": true,
+            "player_throat_clear": true,
+            "adult_throat_clear": true,
+            "tall_throat_clear": true,
+            "negative_tall_safe": true,
+            "positive_tall_safe": true
+          }
+        ],
+        "original_boards_restored": true
+      }
+    }
+  ],
+  "rejected_references": [
+    {
+      "room": "Boiler Room",
+      "ordinal": 3,
+      "anchor": [
+        81.5,
+        65.0,
+        -22.5
+      ],
+      "reason": "No native supported/clear standing surface at this exact coordinate; not auto-assigned."
+    }
+  ],
+  "window_count": 62,
+  "source_matched_windows": 61,
+  "board_count_per_window": 4,
+  "board_total": 248,
+  "native_traversal_tested": true,
+  "source_archive_sha256": "43bbf131933d77096cf1ba624d75455d3248c5df03d0298be1187c74e2b0eb50",
+  "native_opening_geometry_tested": true,
+  "native_traversal_scope": "Adult production Zombie, boards removed beforehand; no breaking, repairs or other-body certification.",
+  "native_traversal_report": "native-window-motion-result.json"
+}

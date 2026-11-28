@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "normal_source_rules_with_explicit_native_binding_candidates",
+  "region_id": "head_managers_office",
+  "duration_ticks": 2400,
+  "wave_interval_ticks": 300,
+  "wave_count": 8,
+  "warden_tick": 1200,
+  "prices": {
+    "normal": 3250,
+    "hard": 5000,
+    "rip": 7500
+  },
+  "windows": [
+    "window_11",
+    "window_12",
+    "window_28",
+    "window_29"
+  ],
+  "equipment_variants": {
+    "Prisoner Zombie": "prison_prisoner_zombie_escape_diamond"
+  },
+  "groups": [
+    {
+      "Prisoner Zombie": 1,
+      "Baby Prisoner Pigman": 1,
+      "Bomb": 1,
+      "Human Zombie": 1,
+      "Inferno Pigman": 1
+    },
+    {
+      "Prisoner Zombie": 1,
+      "Baby Prisoner Pigman": 1,
+      "Bomb": 1,
+      "Scuba Zombie": 1,
+      "Knight Drowned": 1
+    }
+  ],
+  "stand": [
+    64.5,
+    78,
+    93.5
+  ],
+  "selection": [
+    64.5,
+    78.75,
+    95.05
+  ],
+  "interaction_reach": 4.5,
+  "terminal_blocks": [
+    {
+      "position": [
+        62,
+        78,
+        95
+      ],
+      "id": 5,
+      "data": 5
+    },
+    {
+      "position": [
+        63,
+        78,
+        95
+      ],
+      "id": 126,
+      "data": 13
+    },
+    {
+      "position": [
+        64,
+        78,
+        95
+      ],
+      "id": 126,
+      "data": 13
+    },
+    {
+      "position": [
+        65,
+        78,
+        95
+      ],
+      "id": 126,
+      "data": 13
+    },
+    {
+      "position": [
+        66,
+        78,
+        95
+      ],
+      "id": 5,
+      "data": 5
+    }
+  ],
+  "seal_cells": [
+    [
+      63,
+      78,
+      79
+    ],
+    [
+      63,
+      79,
+      79
+    ],
+    [
+      63,
+      80,
+      79
+    ],
+    [
+      63,
+      81,
+      79
+    ],
+    [
+      64,
+      78,
+      79
+    ],
+    [
+      64,
+      79,
+      79
+    ],
+    [
+      64,
+      80,
+      79
+    ],
+    [
+      64,
+      81,
+      79
+    ],
+    [
+      65,
+      78,
+      79
+    ],
+    [
+      65,
+      79,
+      79
+    ],
+    [
+      65,
+      80,
+      79
+    ],
+    [
+      65,
+      81,
+      79
+    ]
+  ],
+  "warden_site": [
+    64.5,
+    78.0625,
+    85.5
+  ],
+  "source_urls": [
+    "https://w.atwiki.jp/hypixeljp/pages/225.html",
+    "https://www.speedrun.com/hypixel_zombies/runs/yl2rpg3z"
+  ],
+  "scope": "Normal wave schedule/pools and all three prices. Hard/RIP escape wave composition is not certified; no complete profile is enabled by this file.",
+  "adopted_choices": [
+    "Choose one of the two five-enemy groups independently per window per wave; source choice granularity unspecified.",
+    "Keep living enemies and freeze ordinary wave dispatch/round advancement during escape; source recording keeps Round 2 until timer victory.",
+    "Connected ALIVE/DOWNED members must be in the room; DEAD or disconnected members are excluded.",
+    "KR explicitly describes escape Prisoner Zombie with diamond sword/boots and iron leggings; bind a separate encounter appearance even in early rounds.",
+    "Terminal selection, exact 12-cell iron-bar seal and central Warden site are working geometry candidates; exact source coordinates are unconfirmed."
+  ],
+  "conflicts": [
+    "KR source includes Murder Pigman in escape pool; JP groups retained for the current Normal implementation candidate."
+  ],
+  "inputs": [
+    {
+      "path": "docs/implementation-kit/prison/data/spatial-survey.json",
+      "sha256": "2e28f8cc72bf29808bb07286b1552f67a10d0fd3ed89df185095a316dcd1faf6"
+    },
+    {
+      "path": "docs/research/prison/extracted/region-floor-samples.json",
+      "sha256": "8c5488f1e555876f653677f43fd21bfaad0adc54f16f2bcb99df76a294a10789"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/mob-visuals-candidate.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "docs/research/prison/extracted/escape-source-20260331.json",
+      "sha256": "fd5132b136fd34a531db55ff3e9becc5a337ac1bf9ee904bcc881ecfc923111a"
+    },
+    {
+      "path": "build/prison/escape-activation-and-finish/manifest.json",
+      "sha256": "ae08cb6124d23e2104077e679190c3258dd8bd26dd5cf52740e0adc2d4aa2037"
+    }
+  ],
+  "original_terminal_and_seal_certified": false,
+  "native_access_and_seal_validated": false,
+  "native_complete_arena_validated": false,
+  "full_profile_compiled": false,
+  "client_full_match_validated": false,
+  "released": false
+}

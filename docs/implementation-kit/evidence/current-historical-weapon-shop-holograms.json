@@ -1,0 +1,87 @@
+{
+  "thread": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+  "source_dom": "sources/forum-1218161-guns-visible.txt",
+  "entries": [
+    {
+      "weapon": "Shotgun",
+      "source_url": "https://hypixel.net/attachments/2017-07-07_20-27-35-png.633582/",
+      "screenshot": "sources/forum-shotgun-633582.png",
+      "filename_date_claim": "2017-07-07",
+      "visible_lines": [
+        "Shotgun",
+        "500 Gold"
+      ],
+      "colors": [
+        "green",
+        "gold-orange"
+      ],
+      "icon_observed": "floating hoe-shaped item",
+      "world_coordinates": null,
+      "item_id": null,
+      "full_lore": false,
+      "server_version": null
+    },
+    {
+      "weapon": "Rifle",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_07-58-16-png.633580/",
+      "screenshot": "sources/forum-rifle-633580.png",
+      "filename_date_claim": "2017-07-08",
+      "visible_lines": [
+        "Rifle",
+        "500 Gold"
+      ],
+      "colors": [
+        "green",
+        "gold-orange"
+      ],
+      "icon_observed": "floating hoe-shaped item",
+      "world_coordinates": null,
+      "item_id": null,
+      "full_lore": false,
+      "server_version": null
+    },
+    {
+      "weapon": "Sniper",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_14-28-53-png.633578/",
+      "screenshot": "sources/forum-sniper-633578.png",
+      "filename_date_claim": "2017-07-08",
+      "visible_lines": [
+        "Sniper",
+        "900 Gold"
+      ],
+      "colors": [
+        "green",
+        "gold-orange"
+      ],
+      "icon_observed": "floating shovel-shaped item",
+      "world_coordinates": null,
+      "item_id": null,
+      "full_lore": false,
+      "server_version": null
+    },
+    {
+      "weapon": "Rocket Launcher",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_09-02-58-png.633579/",
+      "screenshot": "sources/forum-rocket-633579.png",
+      "filename_date_claim": "2017-07-08",
+      "visible_lines": [
+        "Rocket Launcher",
+        "900 Gold"
+      ],
+      "colors": [
+        "green",
+        "gold-orange"
+      ],
+      "icon_observed": "floating shovel-shaped item",
+      "world_coordinates": null,
+      "item_id": null,
+      "full_lore": false,
+      "server_version": null
+    }
+  ],
+  "currency_correction": "Same early guide has machine Coins and weapon Gold labels. Their coexistence in this source means the wording difference alone cannot establish a chronological version change. Images are not proven same server build.",
+  "pistol_image_checked": {
+    "url": "https://hypixel.net/attachments/2017-07-08_11-06-56-png.631254/",
+    "result": "Only cropped player holding a hoe; no tooltip or purchase label. Not indexed as missing pistol lore."
+  }
+}

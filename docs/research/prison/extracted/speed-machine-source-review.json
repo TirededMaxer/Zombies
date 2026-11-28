@@ -1,0 +1,36 @@
+{
+  "source_url": "https://www.bilibili.com/video/BV1U4421S71a/",
+  "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "source_seconds": 2466,
+  "source_frame": "build/prison/source-speed-room-review/frame-0183.png",
+  "frame_sha256": "5c345fe72ddc02dc206d58dbd1b0fcf247fc52f1fec91ad90a3614a0fc6a7488",
+  "visible_text": [
+    "迅捷",
+    "500金币"
+  ],
+  "identity": "White wool body, anvil on its right, slab cap, left stone button, brown closet partition and iron gate along Corridors match the retained native machine.",
+  "button": [
+    117,
+    72,
+    1
+  ],
+  "machine": [
+    118,
+    72,
+    1
+  ],
+  "original_shop_identity_certified": true,
+  "effect": "Speed I, +20percent movement from vanilla; JP general perk table.",
+  "native_purchase_validated": true,
+  "correction": "The previous turn excluded this body as a printer because a Yellow Ink label was visible through the wall. That label belongs to the Visitors Room part13blocks behind the machine and does not identify the machine.",
+  "native_input": "Native Mac1.8.9 real right clicks and W movement",
+  "native_evidence": "build/prison/playtest-prison-20261105/actual-speed-purchase-check.json",
+  "observed": "Power off rejects without charge. Powered purchase deducts500. Repeated click rejects without charge. NativeSpeedI movement is active.",
+  "shared_logic": "Existing ShopService,perk projection,SpeedI attribute and HUD paths. No new Speed purchase or movement implementation.",
+  "movement_observation": {
+    "speed_distance": 5.1723629655150205,
+    "baseline_distance": 4.310302798959043,
+    "ratio": 1.1999999087683977,
+    "scope": "Same native Mac client, same corridor line, real W held1000ms. Baseline perk replacement used private inventory setup. Bukkit ability speed stays0.2 because nativeSpeedI owns the1.2 multiplier."
+  }
+}

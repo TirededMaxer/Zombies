@@ -1,0 +1,44 @@
+{
+  "source_video": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+  "scoreboard_date_visible": "04/25/22",
+  "client_version": "1.16.5 (window title)",
+  "locale": "Simplified Chinese forms visible, settings not observed",
+  "evidence_class": "paused_video_visual_transcription",
+  "menu_title": "团队机器",
+  "menu_rows": 3,
+  "menu_columns": 9,
+  "complete_menu_lore": false,
+  "entries": [
+    {
+      "slot_zero_based": 11,
+      "name_visible": "Ammo Supply",
+      "visible_lines": [
+        "Ammo Supply",
+        "填满你和队友所有武器的弹药。",
+        "",
+        "花费:1000金钱",
+        "",
+        "点击购买!"
+      ],
+      "exact_whitespace_verified": false,
+      "item_id": null,
+      "format_codes": null,
+      "evidence": "images/BV1LR4y1P7cm-2294.133.png",
+      "video_time_seconds": 2294.133284,
+      "visible_colors": {
+        "name": "green bold",
+        "description": "gray",
+        "cost_label": "gray",
+        "price": "gold",
+        "buy_prompt": "yellow"
+      }
+    }
+  ],
+  "still_missing": [
+    "Full Revive item name/lore in the same client language and version",
+    "Dragon's Wrath item name/lore and repeated-use pricing states",
+    "Close item tooltip",
+    "Insufficient-gold, no-target, no-power and cooldown states",
+    "Original item IDs, formatting codes, exact NBT and 1.8.9 rendering"
+  ]
+}

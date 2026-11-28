@@ -1,0 +1,50 @@
+{
+  "result": {
+    "status": "native_map_survey_passed",
+    "server": "git-Spigot-3c60ece-741a1bd (MC: 1.8.8)",
+    "player_width": 0.6,
+    "player_height": 1.8,
+    "tall_width": 0.7,
+    "tall_height": 2.4,
+    "floors": 49257,
+    "tall_floors": 47757,
+    "nonair_blocks_y58_plus": 325260,
+    "loaded_armor_stands": 122,
+    "elapsed_ms": 9823,
+    "client_launched": false,
+    "gameplay_validated": false
+  },
+  "input_world_hashes": [
+    {
+      "path": "level.dat",
+      "sha256": "25e061af9a695e8eb2682153650a426efa3704b09b35e2d42748976ba42ff8dc"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "sha256": "bb3a8fd214cc81579aafe05aa8b31ea5cc03222b15000731c43fdba99d6fbb52"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "sha256": "4393d2bafebb8789d04213d271288134ffa96dacfe9072c0fce91ac14e5f32ab"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "sha256": "1b4296ffd69c76a46c1a46e901790700d5517868bbfe4b4e985dcaad880e8dec"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "sha256": "5373cd8f3bd967f5e534932ebf8e89e45079c2e80253dcc03d4caf3876155a71"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "native-floor.csv.gz",
+      "uncompressed_sha256": "5a1dcdbd9eb0146465c64917b65eca8c3a4b9805467e1429ccd676273f049984"
+    },
+    {
+      "file": "native-blocks.csv.gz",
+      "uncompressed_sha256": "aa8812f761a86c360540d873abaa5a473f34e867210c085d19602fc512028483"
+    }
+  ],
+  "scope": "Real native block shapes and supported surfaces, including roofs and exterior terrain; not yet a player-area partition, mob route test or client acceptance."
+}

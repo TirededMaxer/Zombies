@@ -1,0 +1,30 @@
+{
+  "status": "original_video_observations_not_complete_weapon_or_spatial_profile",
+  "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "source_video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "source_url": "https://www.bilibili.com/video/BV1U4421S71a/",
+  "version_note": "2024-06-21 before the 2024-06-26 patch; retain dates for cross-checking.",
+  "observations": [
+    {
+      "id": "corridors_shotgun_purchase",
+      "source_frame": {
+        "ordinal": 6,
+        "source_frame": 4500,
+        "seconds": 150.0,
+        "file": "build/prison/shop-survey/exact-early-v2/frame-0006.png",
+        "sha256": "9aa0cb92e0a1b85164ecf69d101dac010d7768abba1a76e038e30cbd531edc72"
+      },
+      "visible_purchase": "Shotgun",
+      "visible_tooltip": {
+        "damage_hp": 4.5,
+        "ammo": 65,
+        "clip": 5,
+        "fire_interval_seconds": 1.4,
+        "reload_seconds": 1.5
+      },
+      "visible_area": "Corridors",
+      "physical_coordinates_certified": false,
+      "scope": "Purchase and displayed base values only. Pellet count, spread, range and gold are not shown by this frame."
+    }
+  ]
+}

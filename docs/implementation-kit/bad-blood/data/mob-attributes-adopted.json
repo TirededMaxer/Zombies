@@ -1,0 +1,2490 @@
+{
+  "status": "compiled recorded snapshots; parent-specific deltas and source conflicts preserved",
+  "source_set": {
+    "normal": "https://pastebin.com/QvfhgZuT",
+    "hard": "https://pastebin.com/Vbe040pF",
+    "rip": "https://pastebin.com/2zkTRprC"
+  },
+  "movement_policy": "Use recorded per-difficulty movement_attribute with multiplier1; do not additionally apply Dead End 1/1.1/1.2.",
+  "attack_policy": "Source attack_attribute and Strength labels remain evidence; effective server melee values are defined separately in mob-combat-adopted.",
+  "families": [
+    {
+      "name": "Adam",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 80.0,
+            "movement_attribute": 0.31,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 80.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 350,
+            "strength_as_recorded": 0
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 105.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 366,
+            "strength_as_recorded": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 105.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 378,
+            "strength_as_recorded": 32
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Cave Spider",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.33,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 354,
+            "strength_as_recorded": 22
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 370,
+            "strength_as_recorded": 22
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 382,
+            "strength_as_recorded": 22
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Charged Creeper",
+      "changes": [
+        {
+          "round_as_stated": 22,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 22,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.3,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 247,
+            "strength_as_recorded": 60
+          }
+        ],
+        "hard": [
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 260,
+            "strength_as_recorded": 60
+          }
+        ],
+        "rip": [
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 267,
+            "strength_as_recorded": 60
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Clarence",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 250.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 250.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 352,
+            "strength_as_recorded": 30
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 355.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 368,
+            "strength_as_recorded": 40
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 505.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 380,
+            "strength_as_recorded": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Creeper",
+      "changes": [
+        {
+          "round_as_stated": 22,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 22,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.3,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 246
+          }
+        ],
+        "hard": [
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 259
+          }
+        ],
+        "rip": [
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 266
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Ellie",
+      "changes": [
+        {
+          "round_as_stated": 5,
+          "wave_as_stated": 3,
+          "source_default_wave": 3,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 30.0,
+            "movement_attribute": 0.38,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 5,
+            "wave": 3,
+            "hp": 30.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.38,
+            "follow_range": 64,
+            "source_line": 51,
+            "strength_as_recorded": 35
+          }
+        ],
+        "hard": [
+          {
+            "round": 5,
+            "wave": 3,
+            "hp": 53.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 55,
+            "strength_as_recorded": 35
+          }
+        ],
+        "rip": [
+          {
+            "round": 5,
+            "wave": 3,
+            "hp": 65.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 57,
+            "strength_as_recorded": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Empowered Zombie",
+      "changes": [
+        {
+          "round_as_stated": 8,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 8,
+          "changed_fields_only": {
+            "health": 25.0,
+            "movement_attribute": 0.31,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 18,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 8,
+          "changed_fields_only": {
+            "health": 28.0
+          }
+        },
+        {
+          "round_as_stated": 28,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 8,
+          "changed_fields_only": {
+            "health": 30.0
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 87,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 210,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 324,
+            "strength_as_recorded": 22
+          }
+        ],
+        "hard": [
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 87,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 210,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 324,
+            "strength_as_recorded": 22
+          }
+        ],
+        "rip": [
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 91,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 216,
+            "strength_as_recorded": 22
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 333,
+            "strength_as_recorded": 22
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": [
+        "No Normal Empowered Zombie quotas. Normal family baseline copied from Hard solely to define the shared family."
+      ]
+    },
+    {
+      "name": "Gertrude",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 200,
+            "movement_attribute": 0.3,
+            "armor_points": 8,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 200,
+            "armor_points": 8,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 353,
+            "strength_as_recorded": 30
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 305.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 369,
+            "strength_as_recorded": 40
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 405.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 381,
+            "strength_as_recorded": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": [
+        "Normal Gertrude: Wiki HP200; movement/armor/attack/model adopted from paired Clarence row. Raw paste is blank."
+      ]
+    },
+    {
+      "name": "Herobrine",
+      "changes": [
+        {
+          "round_as_stated": 30,
+          "wave_as_stated": 2,
+          "source_default_wave": 2,
+          "available_from_round": 30,
+          "changed_fields_only": {
+            "health": 1900.0,
+            "movement_attribute": 0.35,
+            "armor_points": 2.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 30,
+            "wave": 2,
+            "hp": 1900.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.35,
+            "follow_range": 64,
+            "source_line": 341
+          }
+        ],
+        "hard": [
+          {
+            "round": 30,
+            "wave": 2,
+            "hp": 1910.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.37,
+            "follow_range": 64,
+            "source_line": 357,
+            "strength_as_recorded": 18
+          }
+        ],
+        "rip": [
+          {
+            "round": 30,
+            "wave": 1,
+            "hp": 1910.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.38,
+            "follow_range": 64,
+            "source_line": 362,
+            "strength_as_recorded": 18
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Herobrine's Minion",
+      "changes": [
+        {
+          "round_as_stated": 24,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 24,
+          "changed_fields_only": {
+            "health": 50.0,
+            "movement_attribute": 0.33,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 24,
+            "wave": 1,
+            "hp": 50.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 269,
+            "strength_as_recorded": 10
+          }
+        ],
+        "hard": [
+          {
+            "round": 24,
+            "wave": 1,
+            "hp": 60.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 282,
+            "strength_as_recorded": 10
+          }
+        ],
+        "rip": [
+          {
+            "round": 24,
+            "wave": 1,
+            "hp": 60.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 289,
+            "strength_as_recorded": 10
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Invisible Zombie",
+      "changes": [
+        {
+          "round_as_stated": 21,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 21,
+          "changed_fields_only": {
+            "health": 30.0,
+            "movement_attribute": 0.33,
+            "armor_points": 2.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 236
+          }
+        ],
+        "hard": [
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 40.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 249
+          }
+        ],
+        "rip": [
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 40.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 256
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "King Slime",
+      "changes": [
+        {
+          "round_as_stated": 10,
+          "wave_as_stated": 3,
+          "source_default_wave": 3,
+          "available_from_round": 10,
+          "changed_fields_only": {
+            "health": 400.0,
+            "movement_attribute": 0.29,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 10,
+            "wave": 3,
+            "hp": 400.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.29,
+            "follow_range": 64,
+            "source_line": 107,
+            "strength_as_recorded": 18
+          }
+        ],
+        "hard": [
+          {
+            "round": 10,
+            "wave": 3,
+            "hp": 405.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 117,
+            "strength_as_recorded": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 10,
+            "wave": 3,
+            "hp": 405.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 122,
+            "strength_as_recorded": 30
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 408.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 175,
+            "strength_as_recorded": 30
+          },
+          {
+            "round": 25,
+            "wave": 3,
+            "hp": 410.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 307,
+            "strength_as_recorded": 30
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Lily",
+      "changes": [
+        {
+          "round_as_stated": 5,
+          "wave_as_stated": 3,
+          "source_default_wave": 3,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 55.0,
+            "movement_attribute": 0.3,
+            "armor_points": 12.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 5,
+            "wave": 3,
+            "hp": 55.0,
+            "armor_points": 12.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 50,
+            "strength_as_recorded": 0
+          }
+        ],
+        "hard": [
+          {
+            "round": 5,
+            "wave": 3,
+            "hp": 105.0,
+            "armor_points": 12.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 54,
+            "strength_as_recorded": 0
+          }
+        ],
+        "rip": [
+          {
+            "round": 5,
+            "wave": 3,
+            "hp": 145.0,
+            "armor_points": 12.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 56,
+            "strength_as_recorded": 0
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Pig Zombie",
+      "changes": [
+        {
+          "round_as_stated": 8,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 8,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.33,
+            "armor_points": 11.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 18,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 8,
+          "changed_fields_only": {
+            "movement_attribute": 0.34
+          }
+        },
+        {
+          "round_as_stated": 28,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 8,
+          "changed_fields_only": {
+            "health": 22.0,
+            "movement_attribute": 0.36
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 78
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 199,
+            "strength_as_recorded": 5
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 22.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.36,
+            "follow_range": 64,
+            "source_line": 310,
+            "strength_as_recorded": 9
+          }
+        ],
+        "hard": [
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 86
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.35,
+            "follow_range": 64,
+            "source_line": 209,
+            "strength_as_recorded": 5
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 32.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.37,
+            "follow_range": 64,
+            "source_line": 323,
+            "strength_as_recorded": 9
+          }
+        ],
+        "rip": [
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.36,
+            "follow_range": 64,
+            "source_line": 90,
+            "strength_as_recorded": 7
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.35,
+            "follow_range": 64,
+            "source_line": 215,
+            "strength_as_recorded": 9
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 32.0,
+            "armor_points": 11.0,
+            "movement_attribute": 0.37,
+            "follow_range": 64,
+            "source_line": 332,
+            "strength_as_recorded": 9
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Slime",
+      "changes": [
+        {
+          "round_as_stated": 3,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 4.0,
+            "movement_attribute": 0.36,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 2,
+            "wave": 1,
+            "hp": 4.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.36,
+            "follow_range": 64,
+            "source_line": 21,
+            "origin": "Initial Slime attributes also apply to earlier Slime Zombie death children; recorded first field appearance remains unchanged"
+          },
+          {
+            "round": 3,
+            "wave": 1,
+            "hp": 4.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.36,
+            "follow_range": 64,
+            "source_line": 21
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 9.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 15,
+            "origin": "Initial Slime attributes also apply to earlier Slime Zombie death children; recorded first field appearance remains unchanged"
+          },
+          {
+            "round": 2,
+            "wave": 1,
+            "hp": 9.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 15
+          },
+          {
+            "round": 6,
+            "wave": 2,
+            "hp": 9.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 63,
+            "strength_as_recorded": 2
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 9.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 7
+          }
+        ]
+      },
+      "child_attribute_deltas": {
+        "King Slime": {
+          "normal": [
+            {
+              "round": 10,
+              "wave": 3,
+              "fields": {
+                "movement_attribute": 0.37
+              },
+              "source_line": 108
+            }
+          ],
+          "rip": [
+            {
+              "round": 25,
+              "wave": 3,
+              "fields": {
+                "health": 14.0
+              },
+              "source_line": 308
+            }
+          ]
+        }
+      },
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Slime Zombie",
+      "changes": [
+        {
+          "round_as_stated": 2,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 22.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 7,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 2,
+          "changed_fields_only": {}
+        },
+        {
+          "round_as_stated": 9,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 2,
+          "changed_fields_only": {}
+        },
+        {
+          "round_as_stated": 10,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 2,
+          "changed_fields_only": {
+            "movement_attribute": 0.31
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 2,
+            "wave": 1,
+            "hp": 22.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 12,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 7,
+            "wave": 1,
+            "hp": 22.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 66,
+            "strength_as_recorded": 9
+          },
+          {
+            "round": 9,
+            "wave": 1,
+            "hp": 22.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 88,
+            "strength_as_recorded": 25
+          },
+          {
+            "round": 10,
+            "wave": 1,
+            "hp": 22.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 100,
+            "strength_as_recorded": 25
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 27.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 6,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 4,
+            "wave": 1,
+            "hp": 27.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 34,
+            "strength_as_recorded": 25
+          },
+          {
+            "round": 10,
+            "wave": 1,
+            "hp": 27.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 110,
+            "strength_as_recorded": 32
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 27.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 6,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 4,
+            "wave": 1,
+            "hp": 27.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 35,
+            "strength_as_recorded": 25
+          },
+          {
+            "round": 7,
+            "wave": 1,
+            "hp": 27.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 75,
+            "strength_as_recorded": 32
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Steve",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 80.0,
+            "movement_attribute": 0.31,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 80.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 351,
+            "strength_as_recorded": 0
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 105.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 367,
+            "strength_as_recorded": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 105.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 379,
+            "strength_as_recorded": 32
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Werewolf",
+      "changes": [
+        {
+          "round_as_stated": 5,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 32.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 15,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 45.0,
+            "movement_attribute": 0.31
+          }
+        },
+        {
+          "round_as_stated": 25,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 60.0,
+            "movement_attribute": 0.32
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 32.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 43,
+            "strength_as_recorded": 5
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 45.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 160,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 60.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 280,
+            "strength_as_recorded": 16
+          }
+        ],
+        "hard": [
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 50.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 47,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 53.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 170,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 70.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 293,
+            "strength_as_recorded": 16
+          }
+        ],
+        "rip": [
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 50.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 49,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 53.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 174,
+            "strength_as_recorded": 10
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 70.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 300,
+            "strength_as_recorded": 16
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Witch",
+      "changes": [
+        {
+          "round_as_stated": 4,
+          "wave_as_stated": 2,
+          "source_default_wave": 2,
+          "available_from_round": 3,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.25,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 6,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 4,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.25,
+            "armor_points": 0.0
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 4,
+            "wave": 2,
+            "hp": 20.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.25,
+            "follow_range": 64,
+            "source_line": 34
+          },
+          {
+            "round": 6,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.25,
+            "follow_range": 64,
+            "source_line": 56
+          }
+        ],
+        "hard": [
+          {
+            "round": 3,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 25
+          },
+          {
+            "round": 14,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 156
+          }
+        ],
+        "rip": [
+          {
+            "round": 3,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 26
+          },
+          {
+            "round": 14,
+            "wave": 2,
+            "hp": 28.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 164
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Wither",
+      "changes": [
+        {
+          "round_as_stated": 20,
+          "wave_as_stated": 2,
+          "source_default_wave": 2,
+          "available_from_round": 20,
+          "changed_fields_only": {
+            "health": 1900.0,
+            "movement_attribute": 0.6,
+            "armor_points": 4.0,
+            "follow_range": 64
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 20,
+            "wave": 2,
+            "hp": 1900.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.6,
+            "follow_range": 64,
+            "source_line": 227
+          }
+        ],
+        "hard": [
+          {
+            "round": 20,
+            "wave": 2,
+            "hp": 1908.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.62,
+            "follow_range": 64,
+            "source_line": 240
+          }
+        ],
+        "rip": [
+          {
+            "round": 20,
+            "wave": 1,
+            "hp": 1908.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.63,
+            "follow_range": 64,
+            "source_line": 242
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Wither Skeleton",
+      "changes": [
+        {
+          "round_as_stated": 12,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 12,
+          "changed_fields_only": {
+            "health": 30.0,
+            "movement_attribute": 0.31,
+            "armor_points": 13.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 16,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 12,
+          "changed_fields_only": {
+            "health": 40.0,
+            "movement_attribute": 0.32
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 12,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 124,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 40.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 172,
+            "strength_as_recorded": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 12,
+            "wave": 1,
+            "hp": 38.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 134,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 48.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 182,
+            "strength_as_recorded": 20
+          }
+        ],
+        "rip": [
+          {
+            "round": 12,
+            "wave": 1,
+            "hp": 48.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 139,
+            "strength_as_recorded": 20
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Wither Zombie",
+      "changes": [
+        {
+          "round_as_stated": 11,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 11,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.31,
+            "armor_points": 8.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 16,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 11,
+          "changed_fields_only": {
+            "movement_attribute": 0.33
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 113,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 171,
+            "strength_as_recorded": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 123,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 181,
+            "strength_as_recorded": 20
+          }
+        ],
+        "rip": [
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.35,
+            "follow_range": 64,
+            "source_line": 128,
+            "strength_as_recorded": 20
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.35,
+            "follow_range": 64,
+            "source_line": 187,
+            "strength_as_recorded": 20
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.25,
+            "armor_points": 2.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 2,
+          "wave_as_stated": 2,
+          "source_default_wave": 2,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "armor_points": 4.0
+          }
+        },
+        {
+          "round_as_stated": 6,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "armor_points": 7.0
+          }
+        },
+        {
+          "round_as_stated": 8,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "armor_points": 8.0
+          }
+        },
+        {
+          "round_as_stated": 10,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.26
+          }
+        },
+        {
+          "round_as_stated": 11,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.27,
+            "armor_points": 10.0
+          }
+        },
+        {
+          "round_as_stated": 12,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {}
+        },
+        {
+          "round_as_stated": 16,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.28,
+            "armor_points": 12.0
+          }
+        },
+        {
+          "round_as_stated": 18,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.29,
+            "armor_points": 13.0
+          }
+        },
+        {
+          "round_as_stated": 20,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.3,
+            "armor_points": 15.0
+          }
+        },
+        {
+          "round_as_stated": 24,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.31
+          }
+        },
+        {
+          "round_as_stated": 28,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.32
+          }
+        },
+        {
+          "round_as_stated": 30,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.33
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.25,
+            "follow_range": 64,
+            "source_line": 5,
+            "strength_as_recorded": 11
+          },
+          {
+            "round": 2,
+            "wave": 2,
+            "hp": 20.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.25,
+            "follow_range": 64,
+            "source_line": 14,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 6,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 7.0,
+            "movement_attribute": 0.25,
+            "follow_range": 64,
+            "source_line": 55,
+            "strength_as_recorded": 9
+          },
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.25,
+            "follow_range": 64,
+            "source_line": 77,
+            "strength_as_recorded": 11
+          },
+          {
+            "round": 10,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 99,
+            "strength_as_recorded": 12
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 10.0,
+            "movement_attribute": 0.27,
+            "follow_range": 64,
+            "source_line": 112,
+            "strength_as_recorded": 12
+          },
+          {
+            "round": 12,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 10.0,
+            "movement_attribute": 0.27,
+            "follow_range": 64,
+            "source_line": 123,
+            "strength_as_recorded": 13
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 12.0,
+            "movement_attribute": 0.28,
+            "follow_range": 64,
+            "source_line": 170,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.29,
+            "follow_range": 64,
+            "source_line": 198,
+            "strength_as_recorded": 16
+          },
+          {
+            "round": 20,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 220,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 24,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 268,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 309,
+            "strength_as_recorded": 19
+          },
+          {
+            "round": 30,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 334,
+            "strength_as_recorded": 21
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 5,
+            "strength_as_recorded": 11
+          },
+          {
+            "round": 2,
+            "wave": 2,
+            "hp": 25.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 17,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 4,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 33,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 6,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 7.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 59,
+            "strength_as_recorded": 9
+          },
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 85,
+            "strength_as_recorded": 11
+          },
+          {
+            "round": 10,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.27,
+            "follow_range": 64,
+            "source_line": 109,
+            "strength_as_recorded": 12
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 10.0,
+            "movement_attribute": 0.28,
+            "follow_range": 64,
+            "source_line": 122,
+            "strength_as_recorded": 12
+          },
+          {
+            "round": 12,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 10.0,
+            "movement_attribute": 0.28,
+            "follow_range": 64,
+            "source_line": 133,
+            "strength_as_recorded": 13
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 12.0,
+            "movement_attribute": 0.29,
+            "follow_range": 64,
+            "source_line": 180,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 208,
+            "strength_as_recorded": 16
+          },
+          {
+            "round": 20,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 233,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 248,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 24,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 281,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 322,
+            "strength_as_recorded": 19
+          },
+          {
+            "round": 30,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 350,
+            "strength_as_recorded": 21
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 2.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 5,
+            "strength_as_recorded": 11
+          },
+          {
+            "round": 2,
+            "wave": 2,
+            "hp": 25.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 18,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 4,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 4.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 34,
+            "strength_as_recorded": 8
+          },
+          {
+            "round": 6,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 7.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 61,
+            "strength_as_recorded": 9
+          },
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.26,
+            "follow_range": 64,
+            "source_line": 89,
+            "strength_as_recorded": 11
+          },
+          {
+            "round": 10,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 8.0,
+            "movement_attribute": 0.27,
+            "follow_range": 64,
+            "source_line": 114,
+            "strength_as_recorded": 12
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 10.0,
+            "movement_attribute": 0.28,
+            "follow_range": 64,
+            "source_line": 127,
+            "strength_as_recorded": 12
+          },
+          {
+            "round": 12,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 10.0,
+            "movement_attribute": 0.28,
+            "follow_range": 64,
+            "source_line": 138,
+            "strength_as_recorded": 13
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 12.0,
+            "movement_attribute": 0.29,
+            "follow_range": 64,
+            "source_line": 186,
+            "strength_as_recorded": 15
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 13.0,
+            "movement_attribute": 0.3,
+            "follow_range": 64,
+            "source_line": 214,
+            "strength_as_recorded": 16
+          },
+          {
+            "round": 20,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 239,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.31,
+            "follow_range": 64,
+            "source_line": 255,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 24,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.32,
+            "follow_range": 64,
+            "source_line": 288,
+            "strength_as_recorded": 17
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.33,
+            "follow_range": 64,
+            "source_line": 331,
+            "strength_as_recorded": 19
+          },
+          {
+            "round": 30,
+            "wave": 1,
+            "hp": 30.0,
+            "armor_points": 15.0,
+            "movement_attribute": 0.34,
+            "follow_range": 64,
+            "source_line": 359,
+            "strength_as_recorded": 21
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    },
+    {
+      "name": "Zombie Wolf",
+      "changes": [
+        {
+          "round_as_stated": 5,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 16.0,
+            "movement_attribute": 0.36,
+            "armor_points": 0.0,
+            "follow_range": 64
+          }
+        },
+        {
+          "round_as_stated": 15,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.38
+          }
+        },
+        {
+          "round_as_stated": 25,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "available_from_round": 5,
+          "changed_fields_only": {
+            "health": 25.0,
+            "movement_attribute": 0.44
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 16.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.36,
+            "follow_range": 64,
+            "source_line": 42,
+            "strength_as_recorded": 5
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 20.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.38,
+            "follow_range": 64,
+            "source_line": 159,
+            "strength_as_recorded": 35
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 25.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.44,
+            "follow_range": 64,
+            "source_line": 279,
+            "strength_as_recorded": 33
+          }
+        ],
+        "hard": [
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 21.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.37,
+            "follow_range": 64,
+            "source_line": 46,
+            "strength_as_recorded": 5
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 169,
+            "strength_as_recorded": 35
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 38.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.47,
+            "follow_range": 64,
+            "source_line": 292,
+            "strength_as_recorded": 44
+          }
+        ],
+        "rip": [
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 21.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.37,
+            "follow_range": 64,
+            "source_line": 48,
+            "strength_as_recorded": 5
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 28.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.39,
+            "follow_range": 64,
+            "source_line": 173,
+            "strength_as_recorded": 35
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 38.0,
+            "armor_points": 0.0,
+            "movement_attribute": 0.47,
+            "follow_range": 64,
+            "source_line": 299,
+            "strength_as_recorded": 44
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "origin": "edcr1 per-difficulty snapshots and ordered deltas; no global HP/speed factor",
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,1220 @@
+{
+  "status": "user_rules_and_project_authored_mix",
+  "runtime_integrated": false,
+  "events": [
+    {
+      "id": "weapon.pistol.attack",
+      "bukkit_sound_1_8": "IRONGOLEM_HIT",
+      "volume": 0.6,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "bullet",
+      "original_verified": false,
+      "provenance": "sound: Phloxz Weapon/Pistol; geometry, pitch, volume: project design",
+      "color_binding": {
+        "particle_profiles": [
+          "bullet"
+        ],
+        "colors": [
+          "米灰到棕橙"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.rifle.attack",
+      "bukkit_sound_1_8": "FIREWORK_LARGE_BLAST",
+      "volume": 0.6,
+      "pitch": 2.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "rifle",
+      "original_verified": false,
+      "provenance": "2026-10-20 user approved after audition: large firework blast, effective pitch2.0; video teammate rifle bursts matched official1.8.9 source. Volume remains project design.",
+      "color_binding": {
+        "particle_profiles": [
+          "rifle"
+        ],
+        "colors": [
+          "白色闪光"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.shotgun.attack",
+      "bukkit_sound_1_8": "EXPLODE",
+      "volume": 0.6,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "shotgun",
+      "original_verified": false,
+      "provenance": "sound: Phloxz Weapon/Shotgun; geometry, pitch, volume: project design",
+      "color_binding": {
+        "particle_profiles": [
+          "shotgun"
+        ],
+        "colors": [
+          "黑灰烟雾"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.flamethrower.attack",
+      "bukkit_sound_1_8": "FIRE",
+      "volume": 0.6,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "fire",
+      "original_verified": false,
+      "provenance": "sound: Phloxz Weapon/Flamethrower; geometry, pitch, volume: project design",
+      "color_binding": {
+        "particle_profiles": [
+          "fire"
+        ],
+        "colors": [
+          "橙黄火焰"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.zombie_soaker.attack",
+      "bukkit_sound_1_8": "SLIME_ATTACK",
+      "volume": 0.6,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "water",
+      "original_verified": false,
+      "provenance": "sound: Phloxz Weapon/ZombieSoaker; geometry, pitch, volume: project design",
+      "color_binding": {
+        "particle_profiles": [
+          "water"
+        ],
+        "colors": [
+          "蓝色水滴"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.rocket_launcher.attack",
+      "bukkit_sound_1_8": "SHOOT_ARROW",
+      "volume": 0.7,
+      "pitch": 0.65,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "rocket_trail",
+      "original_verified": false,
+      "provenance": "2026-10-19 user-authorized project sound tuning; distinguish weapon families, identical across upgrade levels; not certified original Hypixel audio",
+      "color_binding": {
+        "particle_profiles": [
+          "rocket_trail"
+        ],
+        "colors": [
+          "黑灰烟雾"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.elder_gun.attack",
+      "bukkit_sound_1_8": "GHAST_FIREBALL",
+      "volume": 0.55,
+      "pitch": 1.65,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "elder",
+      "original_verified": false,
+      "provenance": "sound: Phloxz Weapon/ElderGun; geometry, pitch, volume: project design",
+      "color_binding": {
+        "particle_profiles": [
+          "elder"
+        ],
+        "colors": [
+          "青蓝到青绿"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.blow_dart.attack",
+      "bukkit_sound_1_8": "SHOOT_ARROW",
+      "volume": 0.45,
+      "pitch": 1.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "dart",
+      "original_verified": false,
+      "provenance": "2026-10-19 user-authorized project sound tuning; distinguish weapon families, identical across upgrade levels; not certified original Hypixel audio",
+      "color_binding": {
+        "particle_profiles": [
+          "dart"
+        ],
+        "colors": [
+          "绿色黏液碎片"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.sniper.attack",
+      "bukkit_sound_1_8": "FIREWORK_LARGE_BLAST",
+      "volume": 0.8,
+      "pitch": 0.65,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "sniper",
+      "original_verified": false,
+      "provenance": "2026-10-19 user-authorized project sound tuning; distinguish weapon families, identical across upgrade levels; not certified original Hypixel audio",
+      "color_binding": {
+        "particle_profiles": [
+          "sniper"
+        ],
+        "colors": [
+          "白色闪光"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.the_puncher.attack",
+      "bukkit_sound_1_8": "IRONGOLEM_THROW",
+      "volume": 0.65,
+      "pitch": 0.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "punch",
+      "original_verified": false,
+      "provenance": "2026-10-19 user-authorized project sound tuning; distinguish weapon families, identical across upgrade levels; not certified original Hypixel audio",
+      "color_binding": {
+        "particle_profiles": [
+          "punch"
+        ],
+        "colors": [
+          "白灰云雾"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.zombie_zapper.attack",
+      "bukkit_sound_1_8": "FIZZ",
+      "volume": 0.65,
+      "pitch": 1.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "zapper",
+      "original_verified": false,
+      "provenance": "2026-10-19 user-authorized project sound tuning; distinguish weapon families, identical across upgrade levels; not certified original Hypixel audio",
+      "color_binding": {
+        "particle_profiles": [
+          "zapper"
+        ],
+        "colors": [
+          "青蓝到青绿"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.knife.attack",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "knife",
+      "original_verified": false,
+      "trigger": "successful melee hit",
+      "color_binding": {
+        "particle_profiles": [
+          "knife"
+        ],
+        "colors": [
+          "米灰到棕橙"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.gold_digger.attack",
+      "bukkit_sound_1_8": "DIG_STONE",
+      "volume": 0.55,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "gold",
+      "original_verified": false,
+      "provenance": "historical sound clue + authored mix",
+      "color_binding": {
+        "particle_profiles": [
+          "gold"
+        ],
+        "colors": [
+          "米灰到棕橙"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.reload_start",
+      "bukkit_sound_1_8": "HORSE_GALLOP",
+      "volume": 0.6,
+      "pitch": 0.5,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      },
+      "provenance": "2026-10-20 user-approved: one gallop cue at successful reload start, same for manual/empty/automatic/burst; official1.8.9 audio matched video at pitch0.5; volume designed."
+    },
+    {
+      "id": "weapon.reload_end",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.empty",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.headshot",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "rescue.start",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "rescue.progress",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": "rescue_progress",
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [
+          "rescue_progress"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "rescue.cancel",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "rescue.success",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": "interaction",
+      "original_verified": false,
+      "reason": "user explicitly requires silence",
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "round.start",
+      "bukkit_sound_1_8": "WITHER_SPAWN",
+      "volume": 0.8,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "round.clear",
+      "bukkit_sound_1_8": "LEVEL_UP",
+      "volume": 0.8,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "skip_if_match_terminal": true,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "match.win",
+      "bukkit_sound_1_8": "ENDERDRAGON_DEATH",
+      "volume": 0.8,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "dedupe_key": "match_id/terminal_result",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "match.lose",
+      "bukkit_sound_1_8": "ENDERDRAGON_DEATH",
+      "volume": 0.8,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "dedupe_key": "match_id/terminal_result",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "player.downed",
+      "bukkit_sound_1_8": "ENDERDRAGON_GROWL",
+      "volume": 0.9,
+      "pitch": 0.5,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      },
+      "provenance": "2026-10-20 user accepted low growl identified in BV1WgivBFEv3 10-14 seconds; original growl3 at pitch0.5 waveform correlation about0.99; native registry randomly chooses growl1-4"
+    },
+    {
+      "id": "player.fully_dead",
+      "bukkit_sound_1_8": "HURT_FLESH",
+      "volume": 0.9,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "dedupe": "do not replay if vanilla hurt sound was emitted for same event in same tick",
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "player.round_respawn",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "player.machine_revive",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "player.reconnect",
+      "bukkit_sound_1_8": null,
+      "volume": 0,
+      "pitch": 1.0,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.open",
+      "bukkit_sound_1_8": "CHEST_OPEN",
+      "volume": 0.45,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.close",
+      "bukkit_sound_1_8": "CHEST_CLOSE",
+      "volume": 0.45,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.roll",
+      "bukkit_sound_1_8": "ORB_PICKUP",
+      "volume": 0.45,
+      "pitch": 1.3,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.award",
+      "bukkit_sound_1_8": "NOTE_PLING",
+      "volume": 0.45,
+      "pitch": 1.5,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.claim",
+      "bukkit_sound_1_8": "ORB_PICKUP",
+      "volume": 0.45,
+      "pitch": 1.1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.expire",
+      "bukkit_sound_1_8": "CHEST_CLOSE",
+      "volume": 0.45,
+      "pitch": 0.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "chest.migrate",
+      "bukkit_sound_1_8": null,
+      "volume": 0.45,
+      "pitch": 0.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": "chest_migrate",
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "chest_migrate"
+        ],
+        "colors": [
+          "微蓝白色符文"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "shop.success",
+      "bukkit_sound_1_8": "ORB_PICKUP",
+      "volume": 0.45,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "shop.no_money",
+      "bukkit_sound_1_8": "NOTE_BASS",
+      "volume": 0.45,
+      "pitch": 0.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "shop.invalid",
+      "bukkit_sound_1_8": "NOTE_BASS",
+      "volume": 0.45,
+      "pitch": 0.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "shop.cooldown",
+      "bukkit_sound_1_8": "NOTE_STICKS",
+      "volume": 0.45,
+      "pitch": 0.8,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "door.open",
+      "bukkit_sound_1_8": "DOOR_OPEN",
+      "volume": 0.45,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "power.on",
+      "bukkit_sound_1_8": "BLAZE_DEATH",
+      "volume": 0.45,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "team_machine.purchase",
+      "bukkit_sound_1_8": "ORB_PICKUP",
+      "volume": 0.45,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "ultimate.purchase",
+      "bukkit_sound_1_8": "ORB_PICKUP",
+      "volume": 0.45,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "powerup.pickup",
+      "bukkit_sound_1_8": "ORB_PICKUP",
+      "volume": 0.45,
+      "pitch": 1.3,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "window.break",
+      "bukkit_sound_1_8": "ZOMBIE_WOODBREAK",
+      "volume": 0.45,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      },
+      "provenance": "User entity.wither.break_block uses mob/zombie/woodbreak in modern sounds.json; 1.8.9 same file is mob.zombie.woodbreak (Bukkit ZOMBIE_WOODBREAK)."
+    },
+    {
+      "id": "window.repair",
+      "bukkit_sound_1_8": "ZOMBIE_WOOD",
+      "volume": 0.45,
+      "pitch": 1.2,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "window.repaired",
+      "bukkit_sound_1_8": "ANVIL_USE",
+      "volume": 0.45,
+      "pitch": 1.5,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      },
+      "provenance": "User correction: completed window uses anvil use instead of anvil landing."
+    },
+    {
+      "id": "mob.skill",
+      "bukkit_sound_1_8": "FIZZ",
+      "volume": 0.3,
+      "pitch": 0.9,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "minimum_interval_per_emitter_ticks": 10,
+      "particle_binding": "particle-presets mob_event_bindings; emit once",
+      "color_binding": {
+        "particle_profiles": [
+          "fire_charge",
+          "guardian_charge"
+        ],
+        "colors": [
+          "橙黄火焰",
+          "青蓝到青绿"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "mob.split",
+      "bukkit_sound_1_8": "FIZZ",
+      "volume": 0.3,
+      "pitch": 1.3,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": null,
+      "original_verified": false,
+      "particle_binding": "particle-presets mob_event_bindings child_spawn; emit once",
+      "color_binding": {
+        "particle_profiles": [
+          "ender_split",
+          "magma_split",
+          "silverfish_spawn"
+        ],
+        "colors": [
+          "紫色末影粒子",
+          "橙黄火焰",
+          "紫红法术"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "weapon.rocket.impact",
+      "bukkit_sound_1_8": "EXPLODE",
+      "volume": 0.5,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "event_position",
+      "listeners": "arena_nearby_24",
+      "particle_profile": "rocket_impact",
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "rocket_impact"
+        ],
+        "colors": [
+          "白灰爆炸"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "team_machine.wrath",
+      "bukkit_sound_1_8": "ENDERDRAGON_GROWL",
+      "volume": 0.85,
+      "pitch": 1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [],
+        "colors": [],
+        "when_empty": "sound only"
+      },
+      "provenance": "2026-10-20 user: entity.ender_dragon.ambient mapped to 1.8 mob.enderdragon.growl at WrathResolved, arena listener cue"
+    },
+    {
+      "id": "shop.perk_purchase",
+      "bukkit_sound_1_8": "FIREWORK_TWINKLE",
+      "volume": 0.6,
+      "pitch": 1.1,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": false,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      }
+    },
+    {
+      "id": "powerup.pickup.insta_kill",
+      "bukkit_sound_1_8": "HORSE_ZOMBIE_DEATH",
+      "volume": 0.45,
+      "pitch": 0.5,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": true,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      },
+      "provenance": "User-approved BV1LR4y1P7cm pickup audio; native audio asset and clamped pitch0.5 comparison. Existing listener mix volume retained."
+    },
+    {
+      "id": "powerup.pickup.double_gold",
+      "bukkit_sound_1_8": "HORSE_ARMOR",
+      "volume": 0.45,
+      "pitch": 0.5,
+      "delay_ticks": 0,
+      "repeats": 1,
+      "position": "listener",
+      "listeners": "arena_all",
+      "particle_profile": null,
+      "original_verified": true,
+      "color_binding": {
+        "particle_profiles": [
+          "interaction"
+        ],
+        "colors": [
+          "绿色星形"
+        ],
+        "when_empty": "no extra particle color; sound-only or native entity/UI effect",
+        "dispatch": "resolve registry and interaction/mob bindings together; deduplicate same preset/event/tick"
+      },
+      "provenance": "User-approved BV1LR4y1P7cm pickup audio; native audio asset and clamped pitch0.5 comparison. Existing listener mix volume retained."
+    }
+  ],
+  "weapon_profiles": {
+    "knife": "weapon.knife.attack",
+    "the_puncher": "weapon.the_puncher.attack",
+    "the_baller": "weapon.the_puncher.attack",
+    "pistol": "weapon.pistol.attack",
+    "shotgun": "weapon.shotgun.attack",
+    "rifle": "weapon.rifle.attack",
+    "sniper": "weapon.sniper.attack",
+    "rocket_launcher": "weapon.rocket_launcher.attack",
+    "nail_gun": "weapon.shotgun.attack",
+    "rail_gun": "weapon.sniper.attack",
+    "black_hole_gun": "weapon.elder_gun.attack",
+    "flamethrower": "weapon.flamethrower.attack",
+    "zombie_zapper": "weapon.zombie_zapper.attack",
+    "gold_digger": "weapon.gold_digger.attack",
+    "double_barrel_shotgun": "weapon.shotgun.attack"
+  },
+  "all_weapon_levels": "base and every Ultimate level share exactly the same sound and particle profile, including Gold Digger; never scale effect counts with upgrade",
+  "silent_events": [
+    "weapon.reload_end",
+    "weapon.empty",
+    "weapon.headshot",
+    "rescue.start",
+    "rescue.progress",
+    "rescue.cancel",
+    "rescue.success"
+  ],
+  "listener_contract": "Zombies-owned recipients only. Designed round/result/powerup/shop cues use a listener mix. The shooter hears their own firing/hit feedback at the listener; teammates hear gunfire at the source within range. Window/entity/player hurt/door/chest mechanism/monster skill and impact sounds remain spatial. Native entity idle/hurt/death sounds are unchanged. PVP audio is untouched.",
+  "event_overrides": {
+    "shop.no_money": "buyer_only",
+    "shop.invalid": "buyer_only",
+    "shop.cooldown": "buyer_only",
+    "chest.roll": "at roll_presentation.update_at_ticks only",
+    "chest.award": "at award_at_ticks only",
+    "chest.migrate": "silent; old/destination migration particles only",
+    "rescue.success": "silent even when same revival triggers other sound dispatcher",
+    "shop.perk_purchase": "User: perk purchase uses former zapper FIREWORK_TWINKLE at pitch 1.1; zapper attack uses designed FIZZ at pitch 1.8."
+  },
+  "mix_limits": {
+    "per_listener_sounds_per_tick": 6,
+    "per_emitter_same_event_min_ticks": 2,
+    "priority": [
+      "match",
+      "round",
+      "player",
+      "weapon",
+      "shop",
+      "chest",
+      "mob",
+      "window"
+    ],
+    "deduplicate_by": "match/event/transaction/emitter/tick; per shot sound once, not once per pellet"
+  },
+  "mob_defaults": "vanilla entity idle/hurt/death sounds unless explicitly overridden; mob.skill and mob.split are single generic bindings replaced by specific presets when appropriate; do not stack generic and specific sounds",
+  "api_references": [
+    "https://raw.githubusercontent.com/SpigotMC/Spigot-API/master/src/main/java/org/bukkit/Sound.java",
+    "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/master/src/main/java/net/minecraft/util/EnumParticleTypes.java"
+  ],
+  "boundary": "Adopted runtime event registry. Plugin sounds are listener-relative; no reload/empty/headshot sounds. Native entity idle/hurt/death sounds remain native."
+}

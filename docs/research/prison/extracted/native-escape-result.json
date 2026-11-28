@@ -1,0 +1,188 @@
+{
+  "status": "native_escape_candidate_access_and_seal_passed",
+  "native_candidate_terminal_access_validated": true,
+  "native_safe_window_sites": 4,
+  "native_safe_warden_site": true,
+  "native_iron_bar_seal_cells": 12,
+  "native_stable_ticks": 20,
+  "all_original_states_restored": true,
+  "native_equipment_definitions": 46,
+  "native_equipment_items": 124,
+  "native_equipment_materials": 31,
+  "native_equipment_registry_and_nbt_validated": true,
+  "native_enemy_bodies_combat_or_visuals_validated": false,
+  "original_enemy_heads_certified": false,
+  "native_bukkit_input_or_complete_arena_validated": false,
+  "original_terminal_seal_and_warden_site_certified": false,
+  "full_profile_compiled": false,
+  "client_validated": false,
+  "released": false,
+  "evidence_inputs": {
+    "folder": "build/prison/native-escape-equipment-bindings",
+    "probe_source_hashes": [
+      {
+        "path": "tools/prison/native-survey/prepare.py",
+        "sha256": "72b2301c68ed2a87fbc118cd29b504e683900d7a3779a0a2921e36d24a94a8dd"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonWorkbenchSurvey.java",
+        "sha256": "e79f234a472aea1a5b9807c7bc5947a33706f4a45e8b1e94a665cd3136ebc7ba"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+        "sha256": "653f6f273d95cc9b0ce50289b51d1d0db6500ae3a72a4182e06e0d037b314ca1"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonWindowMotionSurvey.java",
+        "sha256": "eea966d0dfd61bf8ba3c8a4f0a98f2f2e6fbc099495a53868156bcd18ddff445"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonPartsSurvey.java",
+        "sha256": "13ce494d1bf72d279cbaa2cb72662f07c2f39d3bc38f749c0de739b2f280ab20"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+        "sha256": "f628135a1b729c5a99ea20337c8024b20d0eae9310cc46ae5e1021778cc46d47"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+        "sha256": "8b4c571dabee0502a6bd6fa4950bab44513312a9d814f1fc0fb71c2bf19b0d86"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+        "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+        "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+        "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+        "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+        "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+        "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+        "sha256": "93d1c6c7b62f6e5488783b0766519badf10621c65f056fe39bae509eee5ede60"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+        "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+        "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+      },
+      {
+        "path": "tools/prison/native-escape/prepare.py",
+        "sha256": "231ef743e49108c804f31b55197aae07af93ac949b1b3f6eee7eb662b583f476"
+      },
+      {
+        "path": "tools/prison/native-escape/PrisonEscapeSurvey.java",
+        "sha256": "87bdac3e95102563b677d7fa29ea63b7748ab45669a1007b6de842061b383a34"
+      },
+      {
+        "path": "docs/implementation-kit/prison/data/prison-escape-candidate.json",
+        "sha256": "76b9f9774798aaeb2932c915a072a08c5a008d21c8bf7ea1cf109e394b4f89cc"
+      },
+      {
+        "path": "docs/implementation-kit/prison/data/mob-visuals-candidate.json",
+        "sha256": "14a0ead1eb5c48e656da7001170e9594e8225e8fe31d63ab49f6719ce915d84e"
+      },
+      {
+        "path": "docs/implementation-kit/prison/data/mob-head-textures-candidate.json",
+        "sha256": "d9ed1938d8a531a98182576d8973a0f59b3fdf4f5515560325fde68f02a7cea5"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonEscapeContent.java",
+        "sha256": "5e541ad542cf9fd9188f34098b39d8897a1756e97ad5880fdd66b3bb8579bd22"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonEscapeAccess.java",
+        "sha256": "3a24ebd6a975196ecb8d98261afca1d87c2e31867483df2deb76a0f733ea8c96"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonEscapeSeal.java",
+        "sha256": "34abe10111578decb9ac0f172bdd65571f6c10010e7da17c9956ef0199b4e19f"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonEscape.java",
+        "sha256": "793fc7d1e9623e840bf428f0a8f8344e30935baa0819bc7e203f7bf51663911e"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaInput.java",
+        "sha256": "7a85f47c45a7f59e5498034729b42114f79170257c087c301ca2dd584c14a264"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitEconomyPort.java",
+        "sha256": "b41df6400d048599862b81c09fd06553ad27ac35ff49bc618f2fb5f0f52a9049"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonEscape.java",
+        "sha256": "5b56104dfbaf835bd91c19f9328d0c24fd7b27f906f9220512117ba6d50c543e"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/mob/MobSpawnPlacement.java",
+        "sha256": "543d51cd5e73939025dc3ab3b89f9a1ca77b723e20b284d375431046cf25d387"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/mob/MobLifecycleService.java",
+        "sha256": "0fd6d56b9127ebf9008a4d434a7de9f045ee5caf1744a5b7160990186bd9127e"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCombatPort.java",
+        "sha256": "7fc50729b4d3f234fb78c23db4a91c43e9dfff8455f81f7d67c375e35589cb54"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/definition/MobAppearance.java",
+        "sha256": "00d7f4e03f266bcea3c0ada523ac61d4fa9524bc356b5e10bdd147214b2465b1"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobEquipment.java",
+        "sha256": "0d8aaba1e55a4c2445e6ab34b0ea5bc070b0ca5b28d6407088f16142cb91a6a7"
+      }
+    ],
+    "probe_jar_sha256": "41a487ea9c8e1fad22d145db1c6bb43604fe97db3797322d55649be08f5e79f3",
+    "log_sha256": "5b6caa17b80ccd883d0ab7630037438771cfa23c66f9098d9ff761aad8b54ed2",
+    "result_sha256": "616746b1657d41240e791f8822f9dca4aec9d24aebd1b33c80219c27d4635174",
+    "world_hashes": [
+      {
+        "path": "level.dat",
+        "bytes": 414,
+        "sha256": "512fdfb24eafd45fbe11f7bc59194e8fefb602aa5d58fb62d4edaf56c53b6220"
+      },
+      {
+        "path": "region/r.-1.-1.mca",
+        "bytes": 323584,
+        "sha256": "ed27b7ba11c4a0953eb36243f20f9b8efa2ee75033f11289deb86e2a2ccae50d"
+      },
+      {
+        "path": "region/r.-1.0.mca",
+        "bytes": 323584,
+        "sha256": "4a7f9937b540c1dc494d1fa478568745dddca7597d398f699e9bdcfa9ffd1168"
+      },
+      {
+        "path": "region/r.0.-1.mca",
+        "bytes": 778240,
+        "sha256": "ad95fd11459f478a2d2ee400772c44db0a050c8001108fc331a1fe14f0618adf"
+      },
+      {
+        "path": "region/r.0.0.mca",
+        "bytes": 802816,
+        "sha256": "c436f17fbd81c5f331d812d1cb1fd5f62a18209a0915c06bd5585eb83f1029bd"
+      }
+    ],
+    "candidate_sha256": "76b9f9774798aaeb2932c915a072a08c5a008d21c8bf7ea1cf109e394b4f89cc"
+  }
+}

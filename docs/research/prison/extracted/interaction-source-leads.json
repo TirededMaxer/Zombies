@@ -1,0 +1,37 @@
+{
+  "status": "source_leads_not_adopted_as_coordinate_evidence",
+  "leads": [
+    {
+      "url": "https://hypixel.net/threads/zombies-prison-map-all-diamond-armor-locations.6089833/",
+      "posted": "2026-04-23",
+      "author": "uranus_42",
+      "attachments": [
+        "https://hypixel.net/attachments/1776922261547-png.3565287/",
+        "https://hypixel.net/attachments/1776922683376-png.3565290/"
+      ],
+      "body_read": true,
+      "images_downloaded": false,
+      "images_visually_reviewed": false,
+      "reason": "Public page body is readable through web search, but direct attachment reads failed with TLS timeout/EOF. Images cannot certify coordinates until actually inspected."
+    },
+    {
+      "url": "https://github.com/GongSunFangYun/NoMoreZombies",
+      "commit": "4b50290a8ce176f81d7424a35d79b0fe96653999",
+      "tree": "build/prison/nomorezombies-tree.json",
+      "reason": "Reviewed public repository inventory: HUD/ESP and timing tables; no named Prison shop/part coordinate file identified. Not used as shop-location evidence."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oR9m-SOEez4",
+      "author": "Lemoil",
+      "status": "downloaded_and_sampled",
+      "retained_source": "key-part-guide-source.json",
+      "adoption": "Yard adjacent piston identified as a support candidate; guide guesses remain unadopted."
+    },
+    {
+      "url": "https://namu.moe/w/Prison(하이픽셀/Zombies)",
+      "status": "part_images_not_retrieved",
+      "manifest": "../sources/kr-part-images/manifest.json",
+      "reason": "Twelve public image attempts failed with HTTP 503, timeout or TLS EOF. No image was viewed or adopted."
+    }
+  ]
+}

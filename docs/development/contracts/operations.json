@@ -1,0 +1,1797 @@
+{
+  "schema_version": 1,
+  "status": "design_only",
+  "common_guard_order": [
+    "runtime",
+    "identity",
+    "arena_and_life_state",
+    "item_object",
+    "space",
+    "ownership_cooldown_revision",
+    "resources"
+  ],
+  "operations": [
+    {
+      "action": "JOIN",
+      "owner": "ArenaManager",
+      "allowed_arena_states": [
+        "WAITING"
+      ],
+      "inputs": [
+        "arenaId"
+      ],
+      "guards": [
+        "not bound elsewhere",
+        "durable original snapshot",
+        "free seat"
+      ],
+      "atomic_changes": [
+        "reserve seat",
+        "bind arena",
+        "project waiting inventory"
+      ],
+      "events": [
+        "PlayerJoined"
+      ],
+      "failures": [
+        "NOT_READY",
+        "WRONG_STATE",
+        "IO_FAILURE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "REJOIN",
+      "owner": "LifeStateMachine",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "playerUuid"
+      ],
+      "guards": [
+        "original seat",
+        "rejoinEligible",
+        "restore locked"
+      ],
+      "atomic_changes": [
+        "increment connection generation",
+        "clear perks and slot3",
+        "DEAD connected"
+      ],
+      "events": [
+        "PlayerRejoined"
+      ],
+      "failures": [
+        "STALE_SESSION",
+        "WRONG_STATE",
+        "IO_FAILURE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "LEAVE",
+      "owner": "ArenaManager",
+      "allowed_arena_states": [
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE",
+        "WON",
+        "LOST",
+        "ABORTED"
+      ],
+      "inputs": [
+        "reason"
+      ],
+      "guards": [
+        "bound UUID"
+      ],
+      "atomic_changes": [
+        "cancel actions",
+        "DEAD if active",
+        "mark not rejoinEligible",
+        "restore original"
+      ],
+      "events": [
+        "PlayerLeft",
+        "RestoreRequested"
+      ],
+      "failures": [
+        "STALE_SESSION",
+        "IO_FAILURE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "restoreId plus leave episode",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "DISCONNECT",
+      "owner": "LifeStateMachine",
+      "allowed_arena_states": [
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE",
+        "WON",
+        "LOST",
+        "ABORTED"
+      ],
+      "inputs": [
+        "connectionGeneration"
+      ],
+      "guards": [
+        "current generation",
+        "terminal disconnect only unbinds connection and preserves frozen result; no new Deaths"
+      ],
+      "atomic_changes": [
+        "DEAD if active",
+        "cancel rescue",
+        "retain reservation",
+        "freeze corpse appearance"
+      ],
+      "events": [
+        "PlayerDisconnected",
+        "PlayerFullyDead"
+      ],
+      "failures": [
+        "STALE_SESSION"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "connectionGeneration",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "START",
+      "owner": "MatchStateMachine",
+      "allowed_arena_states": [
+        "WAITING"
+      ],
+      "inputs": [
+        "manual"
+      ],
+      "guards": [
+        "leader",
+        "at least1",
+        "world ready"
+      ],
+      "atomic_changes": [
+        "lock difficulty",
+        "countdown400"
+      ],
+      "events": [
+        "CountdownStarted"
+      ],
+      "failures": [
+        "NOT_LEADER",
+        "WRONG_STATE",
+        "NOT_READY"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "SELECT_DIFFICULTY",
+      "owner": "MatchStateMachine",
+      "allowed_arena_states": [
+        "WAITING",
+        "COUNTDOWN"
+      ],
+      "inputs": [
+        "difficulty"
+      ],
+      "guards": [
+        "leader",
+        "normal hard rip"
+      ],
+      "atomic_changes": [
+        "set difficulty; P3 round start reads this committed value",
+        "P10 refreshes selected button from committed difficulty"
+      ],
+      "events": [
+        "DifficultySelected"
+      ],
+      "failures": [
+        "NOT_LEADER",
+        "WRONG_STATE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "SET_LOCALE",
+      "owner": "LocaleService",
+      "allowed_arena_states": [
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "WON",
+        "LOST"
+      ],
+      "inputs": [
+        "locale"
+      ],
+      "guards": [
+        "known locale"
+      ],
+      "atomic_changes": [
+        "set preference",
+        "invalidate own UI"
+      ],
+      "events": [
+        "LocaleChanged"
+      ],
+      "failures": [
+        "STALE_SESSION",
+        "CONFIG_ERROR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "SELECT_SLOT",
+      "owner": "WeaponService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "slot"
+      ],
+      "guards": [
+        "0..8",
+        "legal role"
+      ],
+      "atomic_changes": [
+        "cancel previous reload/burst",
+        "set selected"
+      ],
+      "events": [
+        "SlotChanged"
+      ],
+      "failures": [
+        "INVALID_ITEM"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "FIRE",
+      "owner": "WeaponService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "weaponInstanceId"
+      ],
+      "guards": [
+        "ALIVE",
+        "held instance",
+        "ready tick",
+        "clip positive"
+      ],
+      "atomic_changes": [
+        "cancel rescue",
+        "clip--",
+        "nextAttack",
+        "resolve shots"
+      ],
+      "events": [
+        "ShotFired",
+        "DamageApplied"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "COOLDOWN",
+        "INVALID_ITEM"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "MELEE",
+      "owner": "WeaponService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "weaponInstanceId",
+        "targetHint"
+      ],
+      "guards": [
+        "ALIVE",
+        "held melee",
+        "cooldown",
+        "server geometry"
+      ],
+      "atomic_changes": [
+        "cancel rescue",
+        "nextAttack",
+        "resolve one hit and Puncher skill"
+      ],
+      "events": [
+        "ShotFired",
+        "DamageApplied"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "COOLDOWN",
+        "INVALID_ITEM",
+        "INVALID_TARGET"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "RELOAD",
+      "owner": "ReloadService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "weaponInstanceId"
+      ],
+      "guards": [
+        "ALIVE",
+        "reserve>0",
+        "clip not full"
+      ],
+      "atomic_changes": [
+        "cancel rescue",
+        "set reload generation/end"
+      ],
+      "events": [
+        "ReloadStarted"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "NO_RESERVE",
+        "FULL_AMMO"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "RELOAD_COMPLETE",
+      "owner": "ReloadService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "instanceId",
+        "generation"
+      ],
+      "guards": [
+        "same instance",
+        "valid timer",
+        "held and ALIVE"
+      ],
+      "atomic_changes": [
+        "move min missing/reserve",
+        "clear timer"
+      ],
+      "events": [
+        "ReloadCompleted"
+      ],
+      "failures": [
+        "STALE_SESSION",
+        "INVALID_ITEM"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "DAMAGE",
+      "owner": "DamageService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "DamageIntent"
+      ],
+      "guards": [
+        "valid mode source",
+        "alive target",
+        "immunity and cooldown",
+        "INTERMISSION accepts already-applied player combat DoT only; no direct attacks, AI or new projectiles"
+      ],
+      "atomic_changes": [
+        "apply once",
+        "gold if allowed",
+        "down/death path"
+      ],
+      "events": [
+        "DamageApplied"
+      ],
+      "failures": [
+        "INVALID_TARGET",
+        "COOLDOWN"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "shot/pellet/target/part or skill instance",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BUY_DOOR",
+      "owner": "DoorService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "doorId",
+        "quotedRevision"
+      ],
+      "guards": [
+        "ALIVE",
+        "adjacent accessible",
+        "distance<=3",
+        "balance or free connector"
+      ],
+      "atomic_changes": [
+        "undo log blocks",
+        "debit if new region",
+        "open gate",
+        "unlock region"
+      ],
+      "events": [
+        "DoorOpened"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "TOO_FAR",
+        "INSUFFICIENT_GOLD",
+        "TECHNICAL_ERROR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BUY_WEAPON",
+      "owner": "ShopService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "shopId",
+        "selectedSlot"
+      ],
+      "guards": [
+        "ALIVE",
+        "open region",
+        "distance",
+        "valid slot",
+        "balance"
+      ],
+      "atomic_changes": [
+        "replace/new instance base level full ammo",
+        "debit"
+      ],
+      "events": [
+        "WeaponPurchased"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "TOO_FAR",
+        "NEED_WEAPON_SLOT",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "REFILL",
+      "owner": "ShopService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "shopId"
+      ],
+      "guards": [
+        "same weapon owned",
+        "not full",
+        "balance"
+      ],
+      "atomic_changes": [
+        "fill held matching weapon capacities",
+        "cancel reload",
+        "debit"
+      ],
+      "events": [
+        "AmmoRefilled"
+      ],
+      "failures": [
+        "FULL_AMMO",
+        "INVALID_ITEM",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BUY_ARMOR",
+      "owner": "ShopService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "shopId"
+      ],
+      "guards": [
+        "ALIVE",
+        "pair upgrade",
+        "balance"
+      ],
+      "atomic_changes": [
+        "replace corresponding pair",
+        "debit"
+      ],
+      "events": [
+        "ArmorPurchased"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "DOWNGRADE",
+        "ALREADY_OWNED",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {
+        "ALREADY_OWNED": "Shop/Armor/AlreadyWearing",
+        "DOWNGRADE": "Shop/Armor/Downgrade"
+      }
+    },
+    {
+      "action": "BUY_PERK",
+      "owner": "PerkService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "perkId",
+        "selectedSlot"
+      ],
+      "guards": [
+        "ALIVE",
+        "power",
+        "not duplicate",
+        "empty or selected perk slot",
+        "balance"
+      ],
+      "atomic_changes": [
+        "replace perk",
+        "derive maxHP speed slots",
+        "debit"
+      ],
+      "events": [
+        "PerkPurchased"
+      ],
+      "failures": [
+        "POWER_OFF",
+        "ALREADY_OWNED",
+        "NEED_PERK_SLOT",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "POWER_ON",
+      "owner": "ShopService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "interactionId"
+      ],
+      "guards": [
+        "ALIVE",
+        "open region",
+        "distance",
+        "not already on",
+        "balance"
+      ],
+      "atomic_changes": [
+        "powerOn=true",
+        "debit1000"
+      ],
+      "events": [
+        "PowerActivated"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "TOO_FAR",
+        "ALREADY_OWNED",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {
+        "ALREADY_OWNED": "PowerSwitch/AlreadyActivated"
+      }
+    },
+    {
+      "action": "UPGRADE",
+      "owner": "WeaponService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "instanceId"
+      ],
+      "guards": [
+        "ALIVE",
+        "power",
+        "held supported",
+        "not max",
+        "balance"
+      ],
+      "atomic_changes": [
+        "level++",
+        "refill",
+        "cancel reload/burst",
+        "debit1500"
+      ],
+      "events": [
+        "WeaponUpgraded"
+      ],
+      "failures": [
+        "POWER_OFF",
+        "INVALID_ITEM",
+        "MAX_LEVEL",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {
+        "POWER_OFF": "UltimateMachine/RequiresPower"
+      }
+    },
+    {
+      "action": "TEAM_AMMO",
+      "owner": "ShopService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "menuNonce",
+        "revision"
+      ],
+      "guards": [
+        "buyer ALIVE",
+        "power",
+        "cooldown",
+        "at least one nonfull connected",
+        "balance"
+      ],
+      "atomic_changes": [
+        "fill all connected loadouts",
+        "debit1000",
+        "cooldown20"
+      ],
+      "events": [
+        "TeamAmmoPurchased"
+      ],
+      "failures": [
+        "NO_TARGETS",
+        "COOLDOWN",
+        "POWER_OFF",
+        "INSUFFICIENT_GOLD"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {
+        "POWER_OFF": "TeamMachine/RequiresPower"
+      }
+    },
+    {
+      "action": "TEAM_REVIVE",
+      "owner": "ReviveService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "menuNonce",
+        "revision"
+      ],
+      "guards": [
+        "buyer ALIVE",
+        "power",
+        "cooldown",
+        "online DOWNED or DEAD targets",
+        "all destinations safe",
+        "balance"
+      ],
+      "atomic_changes": [
+        "revive entire planned set",
+        "retain owned perks",
+        "debit2000",
+        "cooldown20"
+      ],
+      "events": [
+        "TeamRevivePurchased"
+      ],
+      "failures": [
+        "NO_TARGETS",
+        "NO_SAFE_POSITION",
+        "COOLDOWN",
+        "INSUFFICIENT_GOLD",
+        "POWER_OFF"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {
+        "POWER_OFF": "TeamMachine/RequiresPower"
+      }
+    },
+    {
+      "action": "TEAM_WRATH",
+      "owner": "ShopService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "menuNonce",
+        "quotedRevision"
+      ],
+      "guards": [
+        "buyer ALIVE",
+        "power",
+        "cooldown",
+        "live enemies",
+        "price current",
+        "balance"
+      ],
+      "atomic_changes": [
+        "snapshot anchor",
+        "debit price",
+        "wrath count++",
+        "schedule40",
+        "cooldown20"
+      ],
+      "events": [
+        "WrathPurchased"
+      ],
+      "failures": [
+        "NO_TARGETS",
+        "STALE_VIEW",
+        "COOLDOWN",
+        "INSUFFICIENT_GOLD",
+        "POWER_OFF"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {
+        "POWER_OFF": "TeamMachine/RequiresPower"
+      }
+    },
+    {
+      "action": "WRATH_RESOLVE",
+      "owner": "DamageService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "effectId"
+      ],
+      "guards": [
+        "nonterminal",
+        "due tick"
+      ],
+      "atomic_changes": [
+        "kill valid radius15 targets through death lifecycle"
+      ],
+      "events": [
+        "WrathResolved"
+      ],
+      "failures": [
+        "WRONG_STATE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "effectId",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "CHEST_ROLL",
+      "owner": "ChestController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "siteId",
+        "selectedSlot"
+      ],
+      "guards": [
+        "ALIVE",
+        "active open site",
+        "range",
+        "not busy",
+        "no pending migration",
+        "eligible slot",
+        "balance"
+      ],
+      "atomic_changes": [
+        "debit1000",
+        "select prize once",
+        "store transaction"
+      ],
+      "events": [
+        "ChestOpened"
+      ],
+      "failures": [
+        "OCCUPIED",
+        "NEED_WEAPON_SLOT",
+        "INSUFFICIENT_GOLD",
+        "TOO_FAR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "CHEST_AWARD",
+      "owner": "ChestController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "receiptId"
+      ],
+      "guards": [
+        "ROLLING",
+        "now>=start+80"
+      ],
+      "atomic_changes": [
+        "stage CLAIMABLE",
+        "fixed deadline start+280"
+      ],
+      "events": [
+        "ChestAwarded"
+      ],
+      "failures": [
+        "WRONG_STATE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "receiptId plus award",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "CHEST_CLAIM",
+      "owner": "ChestController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "receiptId",
+        "selectedSlot"
+      ],
+      "guards": [
+        "settle due award inline once when now >= awardTick before checking CLAIMABLE; deadline remains exclusive",
+        "owner ALIVE",
+        "range",
+        "CLAIMABLE",
+        "now<deadline",
+        "valid slot"
+      ],
+      "atomic_changes": [
+        "apply prize or duplicate refill",
+        "stage CLAIMED"
+      ],
+      "events": [
+        "ChestClaimed"
+      ],
+      "failures": [
+        "NOT_OWNER",
+        "NOT_ALIVE",
+        "EXPIRED",
+        "NEED_WEAPON_SLOT",
+        "TOO_FAR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "receiptId finalization",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "CHEST_EXPIRE",
+      "owner": "ChestController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "receiptId"
+      ],
+      "guards": [
+        "CLAIMABLE",
+        "now>=deadline"
+      ],
+      "atomic_changes": [
+        "stage EXPIRED",
+        "clear visual",
+        "queue or send one private message"
+      ],
+      "events": [
+        "ChestExpired"
+      ],
+      "failures": [
+        "WRONG_STATE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "receiptId finalization",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "CHEST_MIGRATE",
+      "owner": "ChestController",
+      "allowed_arena_states": [
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "roundId"
+      ],
+      "guards": [
+        "pending round",
+        "transaction finalized"
+      ],
+      "atomic_changes": [
+        "pick other open region or stay",
+        "20tick migration",
+        "revision++"
+      ],
+      "events": [
+        "ChestMigrationStarted"
+      ],
+      "failures": [
+        "OCCUPIED"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "roundId migration",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "REPAIR_START",
+      "owner": "WindowService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "windowId"
+      ],
+      "guards": [
+        "ALIVE",
+        "sneaking",
+        "range2",
+        "missing board",
+        "no nearby hostile",
+        "free repair owner"
+      ],
+      "atomic_changes": [
+        "assign board and owner",
+        "progress0"
+      ],
+      "events": [
+        "RepairStarted"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "TOO_FAR",
+        "NO_MISSING_BOARD",
+        "REPAIR_BLOCKED",
+        "OCCUPIED"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "REPAIR_COMPLETE",
+      "owner": "WindowService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "windowId",
+        "revision"
+      ],
+      "guards": [
+        "owner valid",
+        "board still missing",
+        "progress30"
+      ],
+      "atomic_changes": [
+        "restore exact block",
+        "reward under cap",
+        "stats++"
+      ],
+      "events": [
+        "BoardRepaired"
+      ],
+      "failures": [
+        "REPAIR_BLOCKED",
+        "STALE_VIEW",
+        "TECHNICAL_ERROR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "window revision plus board transition",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BREAK_BOARD",
+      "owner": "WindowService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "windowId",
+        "mobId"
+      ],
+      "guards": [
+        "one owner",
+        "eye distanceSquared<9",
+        "20tick progress"
+      ],
+      "atomic_changes": [
+        "remove first existing block",
+        "revision++"
+      ],
+      "events": [
+        "BoardBroken"
+      ],
+      "failures": [
+        "INVALID_TARGET",
+        "TOO_FAR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "window revision plus board transition",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "RESCUE_START",
+      "owner": "ReviveService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "targetUuid"
+      ],
+      "guards": [
+        "rescuer ALIVE",
+        "sneak new attempt",
+        "feet sphere<=4",
+        "target DOWNED",
+        "not tookPositiveDamage",
+        "owner empty"
+      ],
+      "atomic_changes": [
+        "cancel repair/reload",
+        "assign owner",
+        "required30or6",
+        "progress starts this tick"
+      ],
+      "events": [
+        "RescueStarted"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "TOO_FAR",
+        "OCCUPIED",
+        "INVALID_TARGET"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "RESCUE_CANCEL",
+      "owner": "ReviveService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE"
+      ],
+      "inputs": [
+        "attemptId",
+        "reason"
+      ],
+      "guards": [
+        "same target generation"
+      ],
+      "atomic_changes": [
+        "release both mappings",
+        "progress0",
+        "resume bleed same tick if sim advances"
+      ],
+      "events": [
+        "RescueCancelled"
+      ],
+      "failures": [
+        "STALE_SESSION"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "attemptId cancellation",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "RESCUE_COMPLETE",
+      "owner": "ReviveService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "attemptId"
+      ],
+      "guards": [
+        "owner valid",
+        "target DOWNED",
+        "progress enough"
+      ],
+      "atomic_changes": [
+        "revive at down safe anchor",
+        "fullHP",
+        "60tick immunity",
+        "stats rescuer++",
+        "corpse destroy"
+      ],
+      "events": [
+        "PlayerRevived"
+      ],
+      "failures": [
+        "INVALID_TARGET",
+        "NO_SAFE_POSITION"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "target downGeneration revival",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BLEED_EXPIRE",
+      "owner": "LifeStateMachine",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "playerUuid",
+        "downGeneration"
+      ],
+      "guards": [
+        "DOWNED",
+        "no valid owner",
+        "remaining0"
+      ],
+      "atomic_changes": [
+        "DEAD",
+        "owned perks retained effects disabled",
+        "deaths++",
+        "spectator"
+      ],
+      "events": [
+        "PlayerFullyDead"
+      ],
+      "failures": [
+        "INVALID_TARGET"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "downGeneration full death",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "ROUND_START",
+      "owner": "RoundController",
+      "allowed_arena_states": [
+        "COUNTDOWN",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "nextRound"
+      ],
+      "guards": [
+        "eligible roster",
+        "world ready",
+        "intermission chest done"
+      ],
+      "atomic_changes": [
+        "clear DEAD perks",
+        "online revive",
+        "reset repair caps",
+        "roundTick0",
+        "load schedule"
+      ],
+      "events": [
+        "RoundStarted"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "NOT_READY"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "matchId round start",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "SPAWN",
+      "owner": "MobFactory",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "spawnToken"
+      ],
+      "guards": [
+        "due",
+        "capacity",
+        "valid window or boss site"
+      ],
+      "atomic_changes": [
+        "create configure register",
+        "move token PENDING to ALIVE"
+      ],
+      "events": [
+        "MobSpawned"
+      ],
+      "failures": [
+        "NO_SAFE_POSITION",
+        "TECHNICAL_ERROR"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "spawn token",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "POWERUP_PICKUP",
+      "owner": "PowerupController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "dropId"
+      ],
+      "guards": [
+        "ALIVE",
+        "distance<=1.5",
+        "available",
+        "not expired"
+      ],
+      "atomic_changes": [
+        "consume drop",
+        "apply team ammo or buff",
+        "cancel relevant reload"
+      ],
+      "events": [
+        "PowerupPickedUp"
+      ],
+      "failures": [
+        "NOT_ALIVE",
+        "TOO_FAR",
+        "EXPIRED"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "dropId",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "SPECTATOR_TELEPORT",
+      "owner": "UiService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "targetUuid",
+        "menuNonce"
+      ],
+      "guards": [
+        "viewer DEAD",
+        "target connected ALIVE",
+        "safe stand"
+      ],
+      "atomic_changes": [
+        "teleport spectator only"
+      ],
+      "events": [
+        "SpectatorMoved"
+      ],
+      "failures": [
+        "INVALID_TARGET",
+        "NO_SAFE_POSITION"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "SPECTATOR_SPEED",
+      "owner": "UiService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "speedOption"
+      ],
+      "guards": [
+        "DEAD",
+        "index1..4"
+      ],
+      "atomic_changes": [
+        "set flySpeed .1 .2 .3 .4"
+      ],
+      "events": [
+        "SpectatorSettingChanged"
+      ],
+      "failures": [
+        "WRONG_STATE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "commandId within match",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "TERMINATE",
+      "owner": "TerminalArbiter",
+      "allowed_arena_states": [
+        "PREPARING",
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE"
+      ],
+      "inputs": [
+        "reason"
+      ],
+      "guards": [
+        "terminal null",
+        "priority resolution",
+        "before active match only administrative/technical cancellation; never a ranked loss"
+      ],
+      "atomic_changes": [
+        "set terminal once",
+        "cancel tasks",
+        "cleanup",
+        "freeze result"
+      ],
+      "events": [
+        "MatchTerminated"
+      ],
+      "failures": [
+        "WRONG_STATE"
+      ],
+      "rollback": "restore before-state if precommit; postcommit presentation failure never refunds",
+      "idempotency": "matchId terminal",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "DO_DOWN",
+      "owner": "LifeStateMachine",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "legal lethal HP"
+      ],
+      "atomic_changes": [
+        "DOWNED HP1 bleed500 snapshot",
+        "cancel actions"
+      ],
+      "events": [
+        "PlayerDowned"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "MOB_DEATH",
+      "owner": "MobController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "live generation combat lethal"
+      ],
+      "atomic_changes": [
+        "reserve children before parent removal",
+        "record one kill"
+      ],
+      "events": [
+        "MobKilled"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "CHILD_EXPIRE",
+      "owner": "MobController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "child now>=end"
+      ],
+      "atomic_changes": [
+        "remove without reward or split"
+      ],
+      "events": [
+        "EntityRemoved"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "REPAIR_CANCEL",
+      "owner": "WindowService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "current owner"
+      ],
+      "atomic_changes": [
+        "progress0 owner null"
+      ],
+      "events": [
+        "RepairCancelled"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BREAK_CANCEL",
+      "owner": "WindowService",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "breaker dead or invalid reach"
+      ],
+      "atomic_changes": [
+        "breakProgress0 owner null"
+      ],
+      "events": [
+        "BreakCancelled"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "VAULT_BEGIN",
+      "owner": "MobController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "all boards absent and destination safe"
+      ],
+      "atomic_changes": [
+        "VAULT timed12 arc"
+      ],
+      "events": [
+        "VaultStarted"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "VAULT_END",
+      "owner": "MobController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "12tick complete and landing safe"
+      ],
+      "atomic_changes": [
+        "INSIDE and normal movement"
+      ],
+      "events": [
+        "VaultCompleted"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "BUFF_EXPIRE",
+      "owner": "PowerupController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "now>=endTick"
+      ],
+      "atomic_changes": [
+        "remove effect and update HUD"
+      ],
+      "events": [
+        "BuffExpired"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "DROP_EXPIRE",
+      "owner": "PowerupController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "now>=endTick or Boss boundary"
+      ],
+      "atomic_changes": [
+        "remove pickup visual no reward"
+      ],
+      "events": [
+        "DropExpired"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "ROUND_CLEAR",
+      "owner": "RoundController",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "full predicate and round<30"
+      ],
+      "atomic_changes": [
+        "stats once",
+        "INTERMISSION",
+        "request migration"
+      ],
+      "events": [
+        "RoundCleared"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "MIGRATION_COMPLETE",
+      "owner": "ChestController",
+      "allowed_arena_states": [
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "migration due20"
+      ],
+      "atomic_changes": [
+        "active site target",
+        "IDLE",
+        "clear round request"
+      ],
+      "events": [
+        "ChestMoved"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "TECH_PAUSE",
+      "owner": "ArenaEventLoop",
+      "allowed_arena_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "recoverable fault"
+      ],
+      "atomic_changes": [
+        "freeze sim preserve prior state"
+      ],
+      "events": [
+        "MatchPaused"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "TECH_RESUME",
+      "owner": "ArenaEventLoop",
+      "allowed_arena_states": [
+        "TECHNICAL_PAUSE"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "resources recovered"
+      ],
+      "atomic_changes": [
+        "restore exact previous clocks and input guards"
+      ],
+      "events": [
+        "MatchResumed"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    },
+    {
+      "action": "RESULT_RETURN",
+      "owner": "ArenaManager",
+      "allowed_arena_states": [
+        "WON",
+        "LOST",
+        "ABORTED"
+      ],
+      "inputs": [
+        "ownerId",
+        "generation"
+      ],
+      "guards": [
+        "result due or abort"
+      ],
+      "atomic_changes": [
+        "restore players then dispose"
+      ],
+      "events": [
+        "RestoreRequested"
+      ],
+      "failures": [
+        "WRONG_STATE",
+        "STALE_SESSION"
+      ],
+      "rollback": "No repeated state transition; fault during world update escalates technical recovery",
+      "idempotency": "ownerId generation plus action",
+      "reason_text_overrides": {}
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "weapons": 41,
+  "weapon_groups": 13,
+  "rules": 29,
+  "rounds": 90,
+  "waves": {
+    "normal": 88,
+    "hard": 88,
+    "rip": 90
+  },
+  "window_candidates": 30,
+  "mob_families": 17,
+  "mob_visual_variants": 22,
+  "menu_snapshots": 3,
+  "text_fixtures": 52,
+  "visual_cases": 131,
+  "copied_assets": 291,
+  "source_snapshots": 69,
+  "complete_original_spec": false
+}

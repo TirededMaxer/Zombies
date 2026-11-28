@@ -1,0 +1,767 @@
+{
+  "source_map": "downloads/Zombies-2017-09-26.zip",
+  "source_coordinate_file": "/Users/mac/Documents/Codex/2026-10-02/zai/work/zombies-research/addon-DE-windows.json",
+  "transform": "Addon fixed-point values divided by 2, floored for block-cell comparison; this follows previously inspected addon parser, not a fitted transform.",
+  "red_carpet_count": 109,
+  "windows": 30,
+  "exact_matches": 25,
+  "entries": [
+    {
+      "room": "Alley",
+      "window": 1,
+      "addon_raw": [
+        9,
+        138,
+        87
+      ],
+      "addon_halved": [
+        4.5,
+        69.0,
+        43.5
+      ],
+      "floored_position": [
+        4,
+        69,
+        43
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        4,
+        69,
+        43
+      ]
+    },
+    {
+      "room": "Alley",
+      "window": 2,
+      "addon_raw": [
+        13,
+        138,
+        63
+      ],
+      "addon_halved": [
+        6.5,
+        69.0,
+        31.5
+      ],
+      "floored_position": [
+        6,
+        69,
+        31
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        6,
+        69,
+        31
+      ]
+    },
+    {
+      "room": "Alley",
+      "window": 3,
+      "addon_raw": [
+        85,
+        140,
+        59
+      ],
+      "addon_halved": [
+        42.5,
+        70.0,
+        29.5
+      ],
+      "floored_position": [
+        42,
+        70,
+        29
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        42,
+        70,
+        29
+      ]
+    },
+    {
+      "room": "Alley",
+      "window": 4,
+      "addon_raw": [
+        79,
+        140,
+        17
+      ],
+      "addon_halved": [
+        39.5,
+        70.0,
+        8.5
+      ],
+      "floored_position": [
+        39,
+        70,
+        8
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        39,
+        70,
+        8
+      ]
+    },
+    {
+      "room": "Office",
+      "window": 1,
+      "addon_raw": [
+        85,
+        152,
+        53
+      ],
+      "addon_halved": [
+        42.5,
+        76.0,
+        26.5
+      ],
+      "floored_position": [
+        42,
+        76,
+        26
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        42,
+        76,
+        26
+      ]
+    },
+    {
+      "room": "Office",
+      "window": 2,
+      "addon_raw": [
+        105,
+        152,
+        63
+      ],
+      "addon_halved": [
+        52.5,
+        76.0,
+        31.5
+      ],
+      "floored_position": [
+        52,
+        76,
+        31
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        52,
+        76,
+        31
+      ]
+    },
+    {
+      "room": "Office",
+      "window": 3,
+      "addon_raw": [
+        115,
+        152,
+        129
+      ],
+      "addon_halved": [
+        57.5,
+        76.0,
+        64.5
+      ],
+      "floored_position": [
+        57,
+        76,
+        64
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        57,
+        76,
+        64
+      ]
+    },
+    {
+      "room": "Hotel",
+      "window": 1,
+      "addon_raw": [
+        1,
+        136,
+        93
+      ],
+      "addon_halved": [
+        0.5,
+        68.0,
+        46.5
+      ],
+      "floored_position": [
+        0,
+        68,
+        46
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        0,
+        68,
+        46
+      ]
+    },
+    {
+      "room": "Hotel",
+      "window": 2,
+      "addon_raw": [
+        -19,
+        136,
+        29
+      ],
+      "addon_halved": [
+        -9.5,
+        68.0,
+        14.5
+      ],
+      "floored_position": [
+        -10,
+        68,
+        14
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -10,
+        68,
+        14
+      ]
+    },
+    {
+      "room": "Hotel",
+      "window": 3,
+      "addon_raw": [
+        53,
+        138,
+        7
+      ],
+      "addon_halved": [
+        26.5,
+        69.0,
+        3.5
+      ],
+      "floored_position": [
+        26,
+        69,
+        3
+      ],
+      "red_carpet_at_floor": false,
+      "nearest_red_carpet": [
+        24,
+        69,
+        3
+      ]
+    },
+    {
+      "room": "Hotel",
+      "window": 4,
+      "addon_raw": [
+        51,
+        138,
+        -7
+      ],
+      "addon_halved": [
+        25.5,
+        69.0,
+        -3.5
+      ],
+      "floored_position": [
+        25,
+        69,
+        -4
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        25,
+        69,
+        -4
+      ]
+    },
+    {
+      "room": "Hotel",
+      "window": 5,
+      "addon_raw": [
+        -7,
+        152,
+        -43
+      ],
+      "addon_halved": [
+        -3.5,
+        76.0,
+        -21.5
+      ],
+      "floored_position": [
+        -4,
+        76,
+        -22
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -4,
+        76,
+        -22
+      ]
+    },
+    {
+      "room": "Hotel",
+      "window": 6,
+      "addon_raw": [
+        51,
+        152,
+        -11
+      ],
+      "addon_halved": [
+        25.5,
+        76.0,
+        -5.5
+      ],
+      "floored_position": [
+        25,
+        76,
+        -6
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        25,
+        76,
+        -6
+      ]
+    },
+    {
+      "room": "Apartments",
+      "window": 1,
+      "addon_raw": [
+        39,
+        152,
+        19
+      ],
+      "addon_halved": [
+        19.5,
+        76.0,
+        9.5
+      ],
+      "floored_position": [
+        19,
+        76,
+        9
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        19,
+        76,
+        9
+      ]
+    },
+    {
+      "room": "Apartments",
+      "window": 2,
+      "addon_raw": [
+        -31,
+        152,
+        31
+      ],
+      "addon_halved": [
+        -15.5,
+        76.0,
+        15.5
+      ],
+      "floored_position": [
+        -16,
+        76,
+        15
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -16,
+        76,
+        15
+      ]
+    },
+    {
+      "room": "Apartments",
+      "window": 3,
+      "addon_raw": [
+        -27,
+        152,
+        103
+      ],
+      "addon_halved": [
+        -13.5,
+        76.0,
+        51.5
+      ],
+      "floored_position": [
+        -14,
+        76,
+        51
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -14,
+        76,
+        51
+      ]
+    },
+    {
+      "room": "Apartments",
+      "window": 4,
+      "addon_raw": [
+        -9,
+        152,
+        125
+      ],
+      "addon_halved": [
+        -4.5,
+        76.0,
+        62.5
+      ],
+      "floored_position": [
+        -5,
+        76,
+        62
+      ],
+      "red_carpet_at_floor": false,
+      "nearest_red_carpet": [
+        -6,
+        83,
+        66
+      ]
+    },
+    {
+      "room": "Power Station",
+      "window": 1,
+      "addon_raw": [
+        -5,
+        166,
+        65
+      ],
+      "addon_halved": [
+        -2.5,
+        83.0,
+        32.5
+      ],
+      "floored_position": [
+        -3,
+        83,
+        32
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -3,
+        83,
+        32
+      ]
+    },
+    {
+      "room": "Power Station",
+      "window": 2,
+      "addon_raw": [
+        7,
+        166,
+        125
+      ],
+      "addon_halved": [
+        3.5,
+        83.0,
+        62.5
+      ],
+      "floored_position": [
+        3,
+        83,
+        62
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        3,
+        83,
+        62
+      ]
+    },
+    {
+      "room": "Power Station",
+      "window": 3,
+      "addon_raw": [
+        -11,
+        136,
+        133
+      ],
+      "addon_halved": [
+        -5.5,
+        68.0,
+        66.5
+      ],
+      "floored_position": [
+        -6,
+        68,
+        66
+      ],
+      "red_carpet_at_floor": false,
+      "nearest_red_carpet": [
+        -6,
+        83,
+        66
+      ]
+    },
+    {
+      "room": "Rooftop",
+      "window": 1,
+      "addon_raw": [
+        -31,
+        166,
+        129
+      ],
+      "addon_halved": [
+        -15.5,
+        83.0,
+        64.5
+      ],
+      "floored_position": [
+        -16,
+        83,
+        64
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -16,
+        83,
+        64
+      ]
+    },
+    {
+      "room": "Rooftop",
+      "window": 2,
+      "addon_raw": [
+        -27,
+        166,
+        61
+      ],
+      "addon_halved": [
+        -13.5,
+        83.0,
+        30.5
+      ],
+      "floored_position": [
+        -14,
+        83,
+        30
+      ],
+      "red_carpet_at_floor": false,
+      "nearest_red_carpet": [
+        -13,
+        83,
+        33
+      ]
+    },
+    {
+      "room": "Rooftop",
+      "window": 3,
+      "addon_raw": [
+        -75,
+        166,
+        51
+      ],
+      "addon_halved": [
+        -37.5,
+        83.0,
+        25.5
+      ],
+      "floored_position": [
+        -38,
+        83,
+        25
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -38,
+        83,
+        25
+      ]
+    },
+    {
+      "room": "Rooftop",
+      "window": 4,
+      "addon_raw": [
+        -99,
+        166,
+        77
+      ],
+      "addon_halved": [
+        -49.5,
+        83.0,
+        38.5
+      ],
+      "floored_position": [
+        -50,
+        83,
+        38
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        -50,
+        83,
+        38
+      ]
+    },
+    {
+      "room": "Garden",
+      "window": 1,
+      "addon_raw": [
+        1,
+        136,
+        -33
+      ],
+      "addon_halved": [
+        0.5,
+        68.0,
+        -16.5
+      ],
+      "floored_position": [
+        0,
+        68,
+        -17
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        0,
+        68,
+        -17
+      ]
+    },
+    {
+      "room": "Garden",
+      "window": 2,
+      "addon_raw": [
+        49,
+        136,
+        -67
+      ],
+      "addon_halved": [
+        24.5,
+        68.0,
+        -33.5
+      ],
+      "floored_position": [
+        24,
+        68,
+        -34
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        24,
+        68,
+        -34
+      ]
+    },
+    {
+      "room": "Garden",
+      "window": 3,
+      "addon_raw": [
+        69,
+        136,
+        -33
+      ],
+      "addon_halved": [
+        34.5,
+        68.0,
+        -16.5
+      ],
+      "floored_position": [
+        34,
+        68,
+        -17
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        34,
+        68,
+        -17
+      ]
+    },
+    {
+      "room": "Gallery",
+      "window": 1,
+      "addon_raw": [
+        45,
+        152,
+        155
+      ],
+      "addon_halved": [
+        22.5,
+        76.0,
+        77.5
+      ],
+      "floored_position": [
+        22,
+        76,
+        77
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        22,
+        76,
+        77
+      ]
+    },
+    {
+      "room": "Gallery",
+      "window": 2,
+      "addon_raw": [
+        61,
+        152,
+        109
+      ],
+      "addon_halved": [
+        30.5,
+        76.0,
+        54.5
+      ],
+      "floored_position": [
+        30,
+        76,
+        54
+      ],
+      "red_carpet_at_floor": true,
+      "nearest_red_carpet": [
+        30,
+        76,
+        54
+      ]
+    },
+    {
+      "room": "Gallery",
+      "window": 3,
+      "addon_raw": [
+        31,
+        152,
+        131
+      ],
+      "addon_halved": [
+        15.5,
+        76.0,
+        65.5
+      ],
+      "floored_position": [
+        15,
+        76,
+        65
+      ],
+      "red_carpet_at_floor": false,
+      "nearest_red_carpet": [
+        14,
+        76,
+        64
+      ]
+    }
+  ],
+  "limitations": [
+    "Red carpet presence confirms a matching map block, not the live server spawn algorithm, spawn box, weights, activation rules or window numbering.",
+    "Matching addon points and map markers do not establish independent provenance.",
+    "109 red carpet blocks include ordinary decoration; no blanket classification as spawn markers. Five unmatched window points remain unresolved."
+  ],
+  "coordinate_provenance": "https://github.com/hahaha98757/zombies-addon/tree/9f49321aecc9d7ee389c20319595927143f1cb6c",
+  "previous_parser_audit": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/window-coordinate-interpretation.json"
+}

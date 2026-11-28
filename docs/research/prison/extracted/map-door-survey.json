@@ -1,0 +1,572 @@
+{
+  "doors": [
+    {
+      "id": "door_guards_gunroom_guards_quarters",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "guards_gunroom",
+          "feet": [
+            25.5,
+            73.0,
+            37.5
+          ]
+        },
+        {
+          "region_id": "guards_quarters",
+          "feet": [
+            27.5,
+            73.0,
+            37.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_guards_quarters_yard",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "guards_quarters",
+          "feet": [
+            41.5,
+            73.0,
+            22.5
+          ]
+        },
+        {
+          "region_id": "yard",
+          "feet": [
+            43.5,
+            73.0,
+            22.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_yard_isolation",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "yard",
+          "feet": [
+            47.5,
+            71.0,
+            39.5
+          ]
+        },
+        {
+          "region_id": "isolation",
+          "feet": [
+            47.5,
+            71.0,
+            41.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_shower_room_cell_block",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "shower_room",
+          "feet": [
+            51.5,
+            71.0,
+            -3.5
+          ]
+        },
+        {
+          "region_id": "cell_block",
+          "feet": [
+            53.5,
+            71.0,
+            -3.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_guards_gunroom_boiler_room",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "guards_gunroom",
+          "feet": [
+            52.5,
+            62.0,
+            7.5
+          ]
+        },
+        {
+          "region_id": "boiler_room",
+          "feet": [
+            54.5,
+            62.0,
+            7.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_offices_head_managers_office",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "offices",
+          "feet": [
+            64.5,
+            78.0,
+            78.5
+          ]
+        },
+        {
+          "region_id": "head_managers_office",
+          "feet": [
+            64.5,
+            78.0,
+            80.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_boiler_room_the_deep",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "boiler_room",
+          "feet": [
+            69.5,
+            62.0,
+            1.5
+          ]
+        },
+        {
+          "region_id": "the_deep",
+          "feet": [
+            71.5,
+            62.0,
+            1.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_offices_the_courts",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "offices",
+          "feet": [
+            90.5,
+            72.0,
+            87.5
+          ]
+        },
+        {
+          "region_id": "the_courts",
+          "feet": [
+            92.5,
+            72.0,
+            87.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_the_deep_basement_corridor",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "the_deep",
+          "feet": [
+            95.5,
+            64.0,
+            -11.5
+          ]
+        },
+        {
+          "region_id": "basement_corridor",
+          "feet": [
+            97.5,
+            64.0,
+            -11.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_yard_cafeteria",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "yard",
+          "feet": [
+            95.5,
+            71.0,
+            32.5
+          ]
+        },
+        {
+          "region_id": "cafeteria",
+          "feet": [
+            97.5,
+            71.0,
+            32.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_cell_block_corridors",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "cell_block",
+          "feet": [
+            101.5,
+            71.0,
+            0.5
+          ]
+        },
+        {
+          "region_id": "corridors",
+          "feet": [
+            103.5,
+            71.0,
+            0.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_monitor_room_corridors",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "monitor_room",
+          "feet": [
+            111.5,
+            78.0,
+            8.5
+          ]
+        },
+        {
+          "region_id": "corridors",
+          "feet": [
+            113.5,
+            78.0,
+            8.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_stockage_basement_corridor",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "stockage",
+          "feet": [
+            114.5,
+            64.0,
+            4.5
+          ]
+        },
+        {
+          "region_id": "basement_corridor",
+          "feet": [
+            114.5,
+            64.0,
+            6.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_corridors_cafeteria",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "corridors",
+          "feet": [
+            116.5,
+            71.0,
+            12.5
+          ]
+        },
+        {
+          "region_id": "cafeteria",
+          "feet": [
+            116.5,
+            71.0,
+            14.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_corridors_visitors_room",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "corridors",
+          "feet": [
+            119.5,
+            71.0,
+            -4.5
+          ]
+        },
+        {
+          "region_id": "visitors_room",
+          "feet": [
+            121.5,
+            71.0,
+            -4.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_corridors_library",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "corridors",
+          "feet": [
+            119.5,
+            78.0,
+            -3.5
+          ]
+        },
+        {
+          "region_id": "library",
+          "feet": [
+            121.5,
+            78.0,
+            -3.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_basement_corridor_corridors",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "basement_corridor",
+          "feet": [
+            121.5,
+            64.0,
+            11.5
+          ]
+        },
+        {
+          "region_id": "corridors",
+          "feet": [
+            123.5,
+            64.0,
+            11.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_cafeteria_kitchen",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "cafeteria",
+          "feet": [
+            121.5,
+            71.0,
+            32.5
+          ]
+        },
+        {
+          "region_id": "kitchen",
+          "feet": [
+            123.5,
+            71.0,
+            32.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_medical_bay_corridors",
+      "kind": "measured_key_gate",
+      "sides": [
+        {
+          "region_id": "medical_bay",
+          "feet": [
+            125.5,
+            78.0,
+            30.5
+          ]
+        },
+        {
+          "region_id": "corridors",
+          "feet": [
+            127.5,
+            78.0,
+            30.5
+          ]
+        }
+      ],
+      "key_color_matches_wiki": true,
+      "opening_bounds_verified_by_source_video": false
+    },
+    {
+      "id": "door_medical_yard_north",
+      "kind": "measured_wall_opening_candidate",
+      "bounds": [
+        [
+          96,
+          79,
+          19
+        ],
+        [
+          97,
+          81,
+          21
+        ]
+      ],
+      "opening_bounds_verified_by_source_video": false,
+      "note": "Only these source blocks are removed on activation; physical extents require native checks."
+    },
+    {
+      "id": "door_medical_yard_south",
+      "kind": "measured_wall_opening_candidate",
+      "bounds": [
+        [
+          96,
+          79,
+          30
+        ],
+        [
+          97,
+          81,
+          32
+        ]
+      ],
+      "opening_bounds_verified_by_source_video": false,
+      "note": "Only these source blocks are removed on activation; physical extents require native checks."
+    },
+    {
+      "id": "door_medical_courts",
+      "kind": "measured_wall_opening_candidate",
+      "bounds": [
+        [
+          120,
+          79,
+          37
+        ],
+        [
+          121,
+          81,
+          38
+        ]
+      ],
+      "opening_bounds_verified_by_source_video": false,
+      "note": "Only these source blocks are removed on activation; physical extents require native checks."
+    },
+    {
+      "id": "door_yard_courts",
+      "kind": "measured_wall_opening_candidate",
+      "bounds": [
+        [
+          92,
+          72,
+          48
+        ],
+        [
+          93,
+          75,
+          51
+        ]
+      ],
+      "opening_bounds_verified_by_source_video": false,
+      "note": "Only these source blocks are removed on activation; physical extents require native checks."
+    },
+    {
+      "id": "door_alley_courts",
+      "kind": "measured_wall_opening_candidate",
+      "bounds": [
+        [
+          90,
+          72,
+          65
+        ],
+        [
+          91,
+          74,
+          67
+        ]
+      ],
+      "opening_bounds_verified_by_source_video": false,
+      "note": "Only these source blocks are removed on activation; physical extents require native checks."
+    },
+    {
+      "id": "door_stockage_secret",
+      "kind": "measured_wall_opening_candidate",
+      "bounds": [
+        [
+          98,
+          64,
+          -21
+        ],
+        [
+          100,
+          67,
+          -21
+        ]
+      ],
+      "opening_bounds_verified_by_source_video": false,
+      "note": "Only these source blocks are removed on activation; physical extents require native checks."
+    }
+  ],
+  "source_input_sha256": "5e9dd50a417ac1da432350d1f41f8823d569cb15a61658b513f75efeabbcdf05",
+  "source_rules": "Retained jp-prison.txt Map(Prison), cross-checked with actual gate colors and named native components.",
+  "native_connection_tested": true,
+  "native_evidence": "native-spatial-verification.json"
+}

@@ -1,0 +1,1120 @@
+{
+  "status": "user_authorized_visual_reconstruction_from_source_deltas_and_images",
+  "variants": [
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 5848363
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_01",
+      "from_round": 1,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 5848363
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 5848363
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_02",
+      "from_round": 2,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 5848363
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 5848363
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 5848363
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_03",
+      "from_round": 4,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 5848363
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 5848363
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 5848363
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_04",
+      "from_round": 6,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 5848363
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 5848363
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_05",
+      "from_round": 8,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_06",
+      "from_round": 11,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_07",
+      "from_round": 13,
+      "from_wave": 1
+    },
+    {
+      "mob": "Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie",
+      "appearance_refs": [
+        "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+        "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+        "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+        "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+        "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+        "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+        "assets/reference/ba1898351144-mob-guide-978820.jpg",
+        "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+        "assets/reference/910dd798bb97-mob-guide-978826.jpg"
+      ],
+      "id": "mob_visual_08",
+      "from_round": 16,
+      "from_wave": 1
+    },
+    {
+      "mob": "Pig Zombie",
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Pig Zombie",
+      "appearance_refs": [
+        "assets/reference/f1ac14f0acb5-mob-guide-953058.jpg"
+      ],
+      "id": "mob_visual_09",
+      "from_round": 2,
+      "from_wave": 1,
+      "available_from_round": 1
+    },
+    {
+      "mob": "Zombie Wolf",
+      "entity_type_1_8": "WOLF",
+      "baby": false,
+      "angry": true,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Zombie Wolf",
+      "appearance_refs": [
+        "assets/reference/2774f68c699a-mob-guide-953262.jpg"
+      ],
+      "id": "mob_visual_10",
+      "from_round": 4,
+      "from_wave": 1
+    },
+    {
+      "mob": "Lil Bombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": true,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 1447446
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 1447446
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 1447446
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "TNT"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Lil Bombie",
+      "appearance_refs": [
+        "assets/reference/3527528053b3-mob-guide-953089.jpg"
+      ],
+      "id": "mob_visual_11",
+      "from_round": 5,
+      "from_wave": 1
+    },
+    {
+      "mob": "Empowered Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Empowered Zombie",
+      "appearance_refs": [
+        "assets/reference/312ec0efe278-mob-guide-954194.jpg"
+      ],
+      "id": "mob_visual_12",
+      "from_round": 7,
+      "from_wave": 1,
+      "available_from_round": 1
+    },
+    {
+      "mob": "Fire Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 16351261
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 16351261
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 16351261
+        }
+      },
+      "main_hand": "BLAZE_ROD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Fire Zombie",
+      "appearance_refs": [
+        "assets/reference/c6f7dd5fce91-mob-guide-954271.jpg"
+      ],
+      "id": "mob_visual_13",
+      "from_round": 11,
+      "from_wave": 1
+    },
+    {
+      "mob": "Magma Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14460466
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14460466
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 14460466
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_LavaSlime"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Magma Zombie",
+      "appearance_refs": [
+        "assets/reference/ea4d71e24c6c-mob-guide-954276.jpg"
+      ],
+      "id": "mob_visual_14",
+      "from_round": 12,
+      "from_wave": 1
+    },
+    {
+      "mob": "Magma Cube",
+      "entity_type_1_8": "MAGMA_CUBE",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Magma Cube",
+      "appearance_refs": [],
+      "id": "mob_visual_15",
+      "from_round": 12,
+      "from_wave": 1
+    },
+    {
+      "mob": "Blaze",
+      "entity_type_1_8": "BLAZE",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Blaze",
+      "appearance_refs": [
+        "assets/reference/6abad06f21e8-mob-guide-954270.jpg"
+      ],
+      "id": "mob_visual_16",
+      "from_round": 15,
+      "from_wave": 1
+    },
+    {
+      "mob": "Skelefish",
+      "entity_type_1_8": "SKELETON",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 9276813
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 9276813
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 9276813
+        }
+      },
+      "main_hand": "BOW",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Skelefish",
+      "appearance_refs": [
+        "assets/reference/3e63aa0d67ec-mob-guide-954280.jpg"
+      ],
+      "id": "mob_visual_17",
+      "from_round": 21,
+      "from_wave": 1
+    },
+    {
+      "mob": "Silverfish",
+      "entity_type_1_8": "SILVERFISH",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Silverfish",
+      "appearance_refs": [],
+      "id": "mob_visual_18",
+      "from_round": 21,
+      "from_wave": 1
+    },
+    {
+      "mob": "Guardian Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 1481884
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 1481884
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 1481884
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Guardian"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Guardian Zombie",
+      "appearance_refs": [
+        "assets/reference/e56d26601485-mob-guide-954283.jpg"
+      ],
+      "id": "mob_visual_19",
+      "from_round": 22,
+      "from_wave": 1
+    },
+    {
+      "mob": "Enderman Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 4726879
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 4726879
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 4726879
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Enderman"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Enderman Zombie",
+      "appearance_refs": [
+        "assets/reference/4f496a5da2d4-mob-guide-954284.jpg"
+      ],
+      "id": "mob_visual_20",
+      "from_round": 23,
+      "from_wave": 1
+    },
+    {
+      "mob": "Endermite",
+      "entity_type_1_8": "ENDERMITE",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Endermite",
+      "appearance_refs": [],
+      "id": "mob_visual_21",
+      "from_round": 23,
+      "from_wave": 1
+    },
+    {
+      "mob": "Bombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 1447446
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 1447446
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 1447446
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "TNT"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Bombie",
+      "appearance_refs": [
+        "assets/reference/8a8f7999a19e-mob-guide-954200.jpg"
+      ],
+      "id": "mob_visual_22",
+      "from_round": 10,
+      "from_wave": 1,
+      "available_from_round": 5
+    },
+    {
+      "mob": "Inferno",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 10820636
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 10820636
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 10820636
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Blaze"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#Inferno",
+      "appearance_refs": [
+        "assets/reference/f57cac0f1cdc-mob-guide-954278.jpg"
+      ],
+      "id": "mob_visual_23",
+      "from_round": 20,
+      "from_wave": 1,
+      "available_from_round": 15
+    },
+    {
+      "mob": "The Broodmother",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Guardian"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "data/mobs.json#The Broodmother",
+      "appearance_refs": [
+        "assets/reference/b216c2aa2c24-mob-guide-954288.jpg"
+      ],
+      "id": "mob_visual_24",
+      "from_round": 30,
+      "from_wave": 1,
+      "available_from_round": 25
+    },
+    {
+      "mob": "Empowered Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "mob-attributes-adopted.health_source; Wiki mob descriptions and footnote44",
+      "appearance_refs": [
+        "assets/reference/312ec0efe278-mob-guide-954194.jpg"
+      ],
+      "id": "mob_visual_25",
+      "from_round": 13,
+      "from_wave": 1,
+      "difficulties": [
+        "hard",
+        "rip"
+      ]
+    },
+    {
+      "mob": "Magma Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14460466
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14460466
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 14460466
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_LavaSlime"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "mob-attributes-adopted.health_source; Wiki mob descriptions and footnote44",
+      "appearance_refs": [
+        "assets/reference/ea4d71e24c6c-mob-guide-954276.jpg"
+      ],
+      "id": "mob_visual_26",
+      "from_round": 14,
+      "from_wave": 1,
+      "difficulties": [
+        "hard",
+        "rip"
+      ]
+    },
+    {
+      "mob": "Guardian Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "DIAMOND_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "DIAMOND_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "DIAMOND_BOOTS"
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Guardian"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "mob-attributes-adopted.health_source; Wiki mob descriptions and footnote44",
+      "appearance_refs": [
+        "assets/reference/e56d26601485-mob-guide-954283.jpg"
+      ],
+      "id": "mob_visual_27",
+      "from_round": 22,
+      "from_wave": 2,
+      "difficulties": [
+        "hard"
+      ]
+    },
+    {
+      "mob": "Guardian Zombie",
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "DIAMOND_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "DIAMOND_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "DIAMOND_BOOTS"
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Guardian"
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "leather_color_origin": "source visible color family -> authored RGB; not sampled exact original dye",
+      "source_pointer": "mob-attributes-adopted.health_source; Wiki mob descriptions and footnote44",
+      "appearance_refs": [
+        "assets/reference/e56d26601485-mob-guide-954283.jpg"
+      ],
+      "id": "mob_visual_28",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ]
+    }
+  ],
+  "selection_by_mob": {
+    "Zombie": [
+      {
+        "from_round": 1,
+        "from_wave": 1,
+        "variant_id": "mob_visual_01"
+      },
+      {
+        "from_round": 2,
+        "from_wave": 1,
+        "variant_id": "mob_visual_02"
+      },
+      {
+        "from_round": 4,
+        "from_wave": 1,
+        "variant_id": "mob_visual_03"
+      },
+      {
+        "from_round": 6,
+        "from_wave": 1,
+        "variant_id": "mob_visual_04"
+      },
+      {
+        "from_round": 8,
+        "from_wave": 1,
+        "variant_id": "mob_visual_05"
+      },
+      {
+        "from_round": 11,
+        "from_wave": 1,
+        "variant_id": "mob_visual_06"
+      },
+      {
+        "from_round": 13,
+        "from_wave": 1,
+        "variant_id": "mob_visual_07"
+      },
+      {
+        "from_round": 16,
+        "from_wave": 1,
+        "variant_id": "mob_visual_08"
+      }
+    ],
+    "Pig Zombie": [
+      {
+        "from_round": 2,
+        "from_wave": 1,
+        "variant_id": "mob_visual_09",
+        "available_from_round": 1
+      }
+    ],
+    "Zombie Wolf": [
+      {
+        "from_round": 4,
+        "from_wave": 1,
+        "variant_id": "mob_visual_10"
+      }
+    ],
+    "Lil Bombie": [
+      {
+        "from_round": 5,
+        "from_wave": 1,
+        "variant_id": "mob_visual_11"
+      }
+    ],
+    "Empowered Zombie": [
+      {
+        "from_round": 7,
+        "from_wave": 1,
+        "variant_id": "mob_visual_12",
+        "available_from_round": 1
+      },
+      {
+        "from_round": 13,
+        "from_wave": 1,
+        "variant_id": "mob_visual_25",
+        "difficulties": [
+          "hard",
+          "rip"
+        ]
+      }
+    ],
+    "Fire Zombie": [
+      {
+        "from_round": 11,
+        "from_wave": 1,
+        "variant_id": "mob_visual_13"
+      }
+    ],
+    "Magma Zombie": [
+      {
+        "from_round": 12,
+        "from_wave": 1,
+        "variant_id": "mob_visual_14"
+      },
+      {
+        "from_round": 14,
+        "from_wave": 1,
+        "variant_id": "mob_visual_26",
+        "difficulties": [
+          "hard",
+          "rip"
+        ]
+      }
+    ],
+    "Magma Cube": [
+      {
+        "from_round": 12,
+        "from_wave": 1,
+        "variant_id": "mob_visual_15"
+      }
+    ],
+    "Blaze": [
+      {
+        "from_round": 15,
+        "from_wave": 1,
+        "variant_id": "mob_visual_16"
+      }
+    ],
+    "Skelefish": [
+      {
+        "from_round": 21,
+        "from_wave": 1,
+        "variant_id": "mob_visual_17"
+      }
+    ],
+    "Silverfish": [
+      {
+        "from_round": 21,
+        "from_wave": 1,
+        "variant_id": "mob_visual_18"
+      }
+    ],
+    "Guardian Zombie": [
+      {
+        "from_round": 22,
+        "from_wave": 1,
+        "variant_id": "mob_visual_19"
+      },
+      {
+        "from_round": 22,
+        "from_wave": 2,
+        "variant_id": "mob_visual_27",
+        "difficulties": [
+          "hard"
+        ]
+      },
+      {
+        "from_round": 22,
+        "from_wave": 1,
+        "variant_id": "mob_visual_28",
+        "difficulties": [
+          "rip"
+        ]
+      }
+    ],
+    "Enderman Zombie": [
+      {
+        "from_round": 23,
+        "from_wave": 1,
+        "variant_id": "mob_visual_20"
+      }
+    ],
+    "Endermite": [
+      {
+        "from_round": 23,
+        "from_wave": 1,
+        "variant_id": "mob_visual_21"
+      }
+    ],
+    "Bombie": [
+      {
+        "from_round": 10,
+        "from_wave": 1,
+        "variant_id": "mob_visual_22",
+        "available_from_round": 5
+      }
+    ],
+    "Inferno": [
+      {
+        "from_round": 20,
+        "from_wave": 1,
+        "variant_id": "mob_visual_23",
+        "available_from_round": 15
+      }
+    ],
+    "The Broodmother": [
+      {
+        "from_round": 30,
+        "from_wave": 1,
+        "variant_id": "mob_visual_24",
+        "available_from_round": 25
+      }
+    ]
+  },
+  "selection": "latest eligible difficulty/round/wave variant; available_from_round permits documented earlier difficulty appearances",
+  "head_textures": "mob-head-textures.json",
+  "rendering_boundary": "guardian overlay and sleeping player are packet adapter requirements, not game-tested models",
+  "equipment_damage": "visual equipment must not reapply damage/armor twice if custom combat calculation already resolved those attributes",
+  "conflicts": [
+    "R8 iron vs stone axe: use numeric source delta iron; retain photo-label conflict",
+    "MagmaZombie source leather dyed gold vs replica golden armor: use numeric source dyed leather",
+    "full armor labels do not imply helmet; bare zombie heads retained except explicit special heads"
+  ],
+  "difficulty_equipment_note": "Hard/RIP Empowered R13+ and Magma R14+ carry diamond swords; Guardian Hard R22 wave2+ and RIP R22+ wear diamond torso/legs/boots. Hard R22 partition is authored; guardian heads/beam skills unchanged. Native item AttributeModifiers stay empty."
+}

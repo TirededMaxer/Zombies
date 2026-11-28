@@ -1,0 +1,66 @@
+{
+  "status": "downloaded_video_and_auto_captions_source_frames_sampled",
+  "url": "https://www.youtube.com/watch?v=oR9m-SOEez4",
+  "title": "All the Key Part Locations in the New Hypixel Zombies Map (Prison)",
+  "uploader": "Lemoil",
+  "metadata_upload_date": "20240623",
+  "visible_replay_dates": [
+    "2024-06-21",
+    "2024-06-22"
+  ],
+  "width": 1920,
+  "height": 1080,
+  "cfr_fps": 50,
+  "video_duration_seconds": 506.74,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Introduction to the map",
+      "end_time": 9
+    },
+    {
+      "start_time": 9,
+      "title": "Green and yellow keys",
+      "end_time": 85
+    },
+    {
+      "start_time": 85,
+      "title": "Red key spawns",
+      "end_time": 177
+    },
+    {
+      "start_time": 177,
+      "title": "Black key locations",
+      "end_time": 260
+    },
+    {
+      "start_time": 260,
+      "title": "Baller weapon spots",
+      "end_time": 294
+    },
+    {
+      "start_time": 294,
+      "title": "Turret part locations",
+      "end_time": 507
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/research/prison/video/key-part-guide-original.mp4",
+      "sha256": "80df78dacbafff8ef45c1ad6551cf4fdf4c9570185fb01009cae8364548f83c3",
+      "bytes": 216897708
+    },
+    {
+      "path": "docs/research/prison/sources/key-part-guide.info.json",
+      "sha256": "076a3a8a94f883f982b9be7c691fa5a9bd9a65ea2d944a45087432fdceb879ff",
+      "bytes": 698090
+    },
+    {
+      "path": "docs/research/prison/sources/key-part-guide.en.vtt",
+      "sha256": "28998a68163fe978b24c12fd1deeb2ff052c644e823d0e4f0bb10c71efa0b3b1",
+      "bytes": 67054
+    }
+  ],
+  "frames_manifest": "build/prison/key-guide-exact-overview/manifest.json",
+  "scope": "Replay guide with author annotations and auto captions; visible placements and explicitly demonstrated surfaces are evidence. Guessed sites, edited counters, spectator CPS/attacks and rounded camera HUD are not pickup or original entity-coordinate certification."
+}

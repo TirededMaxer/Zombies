@@ -1,0 +1,132 @@
+{
+  "status": "targeted_native_display_diagnosis_and_source_scope_correction",
+  "source_video": {
+    "path": "docs/research/prison/video/key-part-guide-original.mp4",
+    "sha256": "80df78dacbafff8ef45c1ad6551cf4fdf4c9570185fb01009cae8364548f83c3"
+  },
+  "source_url": "https://www.youtube.com/watch?v=oR9m-SOEez4",
+  "source_frames": [
+    {
+      "ordinal": 1,
+      "source_frame": 18150,
+      "seconds": 363.0,
+      "requested_seconds": [
+        363.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v1/frame-0001.png",
+      "sha256": "c450e4f753ff10623fa3fc8dced1fd2a210c52cefd9ea2da0a06bed5efdb1de0",
+      "visually_inspected": true,
+      "observation": "Isolation shelf is visible, without a rendered part at this replay timestamp."
+    },
+    {
+      "ordinal": 2,
+      "source_frame": 18250,
+      "seconds": 365.0,
+      "requested_seconds": [
+        365.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v1/frame-0002.png",
+      "sha256": "5819deb2c943b004b769f8f155e1a8764d9de8e6f7f93e79f962be3c024d666b",
+      "visually_inspected": true,
+      "observation": "Isolation cell context and workbench."
+    },
+    {
+      "ordinal": 3,
+      "source_frame": 20500,
+      "seconds": 410.0,
+      "requested_seconds": [
+        410.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v1/frame-0003.png",
+      "sha256": "f63fb839daf544079becde7ec20eda322a3da47f28d2397300223a5b94c44fd7",
+      "visually_inspected": true,
+      "observation": "Room approach. This frame does not show the adopted muzzle shelf or an iron-bar item."
+    },
+    {
+      "ordinal": 4,
+      "source_frame": 23850,
+      "seconds": 477.0,
+      "requested_seconds": [
+        477.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v1/frame-0004.png",
+      "sha256": "b95bf4c3cdb1ba943b4b2e9344ba508953eb0e649b570fad2f88c21882fd456e",
+      "visually_inspected": true,
+      "observation": "Approach during the author's item-description clarification."
+    },
+    {
+      "ordinal": 5,
+      "source_frame": 24000,
+      "seconds": 480.0,
+      "requested_seconds": [
+        480.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v1/frame-0005.png",
+      "sha256": "f1227d153c6587f8653b2cf90438ed710b4a98beec6710c6a9463218070381d0",
+      "visually_inspected": true,
+      "observation": "Guard room overview, with shelf at left edge. No close item confirmation."
+    },
+    {
+      "ordinal": 6,
+      "source_frame": 24150,
+      "seconds": 483.0,
+      "requested_seconds": [
+        483.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v1/frame-0006.png",
+      "sha256": "ce7ef37af2c084ee5b38f8182d623b1a5591f66d4c5477b1cf49aa421bc5a2ea",
+      "visually_inspected": true,
+      "observation": "Gunroom-side doorway and courtyard context."
+    },
+    {
+      "ordinal": 1,
+      "source_frame": 21150,
+      "seconds": 423.0,
+      "requested_seconds": [
+        423.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v2/frame-0001.png",
+      "sha256": "da49a61d70ebf744b66e64160e3b94aa52f0b32b0eafe23ec667d48a29ee8229",
+      "visually_inspected": true,
+      "observation": "Gunroom dark shelf/corner candidate described by the author."
+    },
+    {
+      "ordinal": 2,
+      "source_frame": 21300,
+      "seconds": 426.0,
+      "requested_seconds": [
+        426.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v2/frame-0002.png",
+      "sha256": "7802b1bab26e307a0362fea5b7d882a023e595db721e18f4db5a66a79a1e24f8",
+      "visually_inspected": true,
+      "observation": "Closer dark shelf surface, with no rendered part."
+    },
+    {
+      "ordinal": 3,
+      "source_frame": 21450,
+      "seconds": 429.0,
+      "requested_seconds": [
+        429.0
+      ],
+      "file": "build/prison/part-visibility-source-followup-v2/frame-0003.png",
+      "sha256": "3b039e769ec886a8156ac963e05b1537886be121b4908f1ed48f6dd26e094691",
+      "visually_inspected": true,
+      "observation": "Turret purchase machine and room context."
+    }
+  ],
+  "observations": [
+    "The cited410s frame does not support the earlier claim of a visible iron-bar item on the adopted shelf. That exact shelf remains a wiki-indicated measured candidate.",
+    "Native model-height comparison0,-.5,+.5 shows the muzzle and head visible only at-.5Y from the recorded pickup stand. Native block CSV has upper slab layers at40,74,38 and40,72,50. The visible hand items had overlapped these layers.",
+    "Production correction lowers only these two entity origins by.5Y and compensates selection offsets by+.5Y. World-space selection targets remain equal; all19 real Mac pickups repeat successfully.",
+    "Red Ink is obscured by the trapdoor from its recorded bed-side camera. Striped Basketball remains obscured from current adopted/source-approach cameras. Their production positions are unchanged and further comparison remains pending."
+  ],
+  "correction_report": {
+    "path": "build/prison/native-part-display-verification.json",
+    "sha256": "e30662d34ca8287aac4e69db1eedd775457595c09ed7d66086aa8946e605f253"
+  },
+  "source_coordinate_certification": false,
+  "all_part_visuals_accepted": false,
+  "whole_gameplay_validated": false,
+  "released": false
+}

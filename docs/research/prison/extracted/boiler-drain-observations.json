@@ -1,0 +1,81 @@
+{
+  "status": "boiler15_second_source_candidate_supported_by_direct_visible_transition_boundaries",
+  "source_video": "docs/research/prison/video/escape-boiler-keanu-20260331.mp4",
+  "source_video_sha256": "2888cbb37a4460c2d39c703d2d71e59edc317a141aa161a76e3ee55b05a44fbf",
+  "url": "https://www.youtube.com/watch?v=n6Vd-bv_5E0",
+  "visible_date": "2026-03-31",
+  "observations": [
+    {
+      "frame": {
+        "ordinal": 9,
+        "source_frame": 5328,
+        "seconds": 88.8,
+        "requested_seconds": [
+          88.8
+        ],
+        "file": "build/prison/boiler-drain-boundaries/frame-0009.png",
+        "sha256": "6700e9da9313afd3db9acfa5df12f202837ece30b1762e8f1bd48f7ca97d209c"
+      },
+      "fact": "The Boiler label still says Needs to be activated."
+    },
+    {
+      "frame": {
+        "ordinal": 10,
+        "source_frame": 5334,
+        "seconds": 88.9,
+        "requested_seconds": [
+          88.9
+        ],
+        "file": "build/prison/boiler-drain-boundaries/frame-0010.png",
+        "sha256": "2e991ffe35d73fc13868fba207568532ffcdc5303ff5ced7adf144b40acf71de"
+      },
+      "fact": "The Boiler label changes to Warming up...; activation has been accepted by this frame."
+    },
+    {
+      "frame": {
+        "ordinal": 21,
+        "source_frame": 6234,
+        "seconds": 103.9,
+        "requested_seconds": [
+          103.9
+        ],
+        "file": "build/prison/boiler-drain-boundaries/frame-0021.png",
+        "sha256": "d1f6a7b57ab206b9322d0c3ef2d76d3e15d427277cdcc3500daaa5aa91e30c4a"
+      },
+      "fact": "Electrified water remains visible in The Deep."
+    },
+    {
+      "frame": {
+        "ordinal": 22,
+        "source_frame": 6240,
+        "seconds": 104.0,
+        "requested_seconds": [
+          104.0
+        ],
+        "file": "build/prison/boiler-drain-boundaries/frame-0022.png",
+        "sha256": "cbad8e959bcfd797aad1b3e6174cc987a8f7f110ef8ed85e4055ac6540917fb6"
+      },
+      "fact": "Visible water disappears, exposing the floor; chat confirms Boiler activated and drained all water in The Deep."
+    }
+  ],
+  "inferred_elapsed_bounds_seconds": [
+    15.0,
+    15.2
+  ],
+  "inference": "Boundary difference from sampled client presentation times, including server/client latency. Consistent with KR15 seconds, not a direct server tick measurement.",
+  "adoptable_source_candidate_drain_ticks": 300,
+  "provenance": "KR explicit15 seconds corroborated by this direct sequence; approximate20s forum prose is not used as a second exact duration.",
+  "additional_observations": [
+    "Nine Blazes are stated by JP/KR; visible group appears after activation, but these samples do not certify all nine simultaneous entities.",
+    "The Deep source water exists despite downloaded template having none in that room. Flood volume and water surface must be measured against building landmarks.",
+    "Warning text: You are being electrocuted! Get out of the water!",
+    "Parts yield+200 Gold (Buildable Part) while Double Gold is visibly active in this2026 footage. Existing flat100 payout needs a scoped Double Gold audit before changing the2024 version anchor."
+  ],
+  "unverified": [
+    "Original boiler button coordinates versus downloaded machine frame",
+    "Complete flood cell/level set, damage amount, warning cooldown and drain animation",
+    "2024/2026 version equality"
+  ],
+  "native_environment_validated": false,
+  "released": false
+}

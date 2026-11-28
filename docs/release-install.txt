@@ -1,0 +1,16 @@
+Zombies 三图安装包
+
+运行环境为 Java 8、Spigot 1.8.8 和 ProtocolLib 4.8.0，客户端使用 Minecraft 1.8.9。
+
+首次安装
+1. 将插件 JAR 和 plugins/Zombies/templates 目录复制到服务端。
+2. 复制所附 plugins/Zombies/config.yml 后启动服务端。
+3. 在大厅位置执行 /zombies admin setlobby，随后可用 /zombies join 选择地图。
+
+更新已有服务端
+1. 停服并备份 plugins/Zombies.jar 和 plugins/Zombies 目录。
+2. 替换插件 JAR 和三张地图模板。保留原有配置和存档目录。
+3. 如需添加房间，将包内 arenas 中缺少的房间合并到原配置，并把 maxConcurrentArenas 设为至少 3。
+4. 启动服务端，使用 /zombies admin status 检查房间。
+
+包内地图为穷途末路、坏血之宫和监狱风云。

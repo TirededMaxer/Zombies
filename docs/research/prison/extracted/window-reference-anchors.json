@@ -1,0 +1,954 @@
+{
+  "status": "community_reference_anchors_not_runtime_geometry",
+  "source_url": "https://github.com/Stachelbeere1248/zombies-utils/blob/485607b3245c7889cc897fd232c2098a05476eac/src/main/java/com/github/stachelbeere1248/zombiesutils/game/windows/Room.java",
+  "source_sha256": "95fce30af0c45e78632c39e9b4beb5cd50ebed8dd5ab691531b5b7e9635a7b13",
+  "coordinate_convention": {
+    "raw_units_per_block": 2,
+    "proof_source": "docs/research/prison/sources/zu-SLA.java.txt",
+    "proof_sha256": "f140a38282f7fc00079a0a684e9563f32056c38e553ef18350626df319ffde21",
+    "normalization": "source_anchor_blocks = reference_anchor / 2",
+    "origin_rotation_mirror": "Not independently verified against the original Prison world.",
+    "runtime_limit": "At this pinned revision SLA selects an empty room array for PRISON. getP() is dormant reference data, not proof of live Prison window coverage."
+  },
+  "rooms": [
+    {
+      "name_as_stated": "Cell Blocks",
+      "alias_as_stated": "cb",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            109,
+            144,
+            21
+          ],
+          "source_anchor_blocks": [
+            54.5,
+            72.0,
+            10.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            109,
+            144,
+            -19
+          ],
+          "source_anchor_blocks": [
+            54.5,
+            72.0,
+            -9.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            193,
+            158,
+            -17
+          ],
+          "source_anchor_blocks": [
+            96.5,
+            79.0,
+            -8.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 4,
+          "reference_anchor": [
+            193,
+            158,
+            19
+          ],
+          "source_anchor_blocks": [
+            96.5,
+            79.0,
+            9.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Corridors",
+      "alias_as_stated": "co",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            189,
+            144,
+            21
+          ],
+          "source_anchor_blocks": [
+            94.5,
+            72.0,
+            10.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            251,
+            144,
+            31
+          ],
+          "source_anchor_blocks": [
+            125.5,
+            72.0,
+            15.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            219,
+            144,
+            -21
+          ],
+          "source_anchor_blocks": [
+            109.5,
+            72.0,
+            -10.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 4,
+          "reference_anchor": [
+            233,
+            144,
+            -49
+          ],
+          "source_anchor_blocks": [
+            116.5,
+            72.0,
+            -24.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 5,
+          "reference_anchor": [
+            221,
+            158,
+            -21
+          ],
+          "source_anchor_blocks": [
+            110.5,
+            79.0,
+            -10.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 6,
+          "reference_anchor": [
+            255,
+            158,
+            9
+          ],
+          "source_anchor_blocks": [
+            127.5,
+            79.0,
+            4.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 7,
+          "reference_anchor": [
+            273,
+            158,
+            51
+          ],
+          "source_anchor_blocks": [
+            136.5,
+            79.0,
+            25.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Cafeteria",
+      "alias_as_stated": "ca",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            249,
+            144,
+            73
+          ],
+          "source_anchor_blocks": [
+            124.5,
+            72.0,
+            36.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            189,
+            144,
+            25
+          ],
+          "source_anchor_blocks": [
+            94.5,
+            72.0,
+            12.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Visitor's Room",
+      "alias_as_stated": "v",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            261,
+            144,
+            -45
+          ],
+          "source_anchor_blocks": [
+            130.5,
+            72.0,
+            -22.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            273,
+            144,
+            13
+          ],
+          "source_anchor_blocks": [
+            136.5,
+            72.0,
+            6.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Library",
+      "alias_as_stated": "l",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            265,
+            158,
+            9
+          ],
+          "source_anchor_blocks": [
+            132.5,
+            79.0,
+            4.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            263,
+            158,
+            -47
+          ],
+          "source_anchor_blocks": [
+            131.5,
+            79.0,
+            -23.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Monitor Room",
+      "alias_as_stated": "mt",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            201,
+            158,
+            25
+          ],
+          "source_anchor_blocks": [
+            100.5,
+            79.0,
+            12.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            197,
+            158,
+            3
+          ],
+          "source_anchor_blocks": [
+            98.5,
+            79.0,
+            1.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Medical Bay",
+      "alias_as_stated": "mt",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            249,
+            158,
+            31
+          ],
+          "source_anchor_blocks": [
+            124.5,
+            79.0,
+            15.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            223,
+            158,
+            53
+          ],
+          "source_anchor_blocks": [
+            111.5,
+            79.0,
+            26.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "The Courts",
+      "alias_as_stated": "cs",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            285,
+            144,
+            81
+          ],
+          "source_anchor_blocks": [
+            142.5,
+            72.0,
+            40.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            247,
+            144,
+            157
+          ],
+          "source_anchor_blocks": [
+            123.5,
+            72.0,
+            78.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            211,
+            144,
+            157
+          ],
+          "source_anchor_blocks": [
+            105.5,
+            72.0,
+            78.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Offices",
+      "alias_as_stated": "o",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            153,
+            144,
+            161
+          ],
+          "source_anchor_blocks": [
+            76.5,
+            72.0,
+            80.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            151,
+            144,
+            191
+          ],
+          "source_anchor_blocks": [
+            75.5,
+            72.0,
+            95.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            99,
+            144,
+            181
+          ],
+          "source_anchor_blocks": [
+            49.5,
+            72.0,
+            90.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 4,
+          "reference_anchor": [
+            123,
+            144,
+            163
+          ],
+          "source_anchor_blocks": [
+            61.5,
+            72.0,
+            81.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 5,
+          "reference_anchor": [
+            71,
+            144,
+            163
+          ],
+          "source_anchor_blocks": [
+            35.5,
+            72.0,
+            81.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Head Manager's Office",
+      "alias_as_stated": "h",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            179,
+            158,
+            169
+          ],
+          "source_anchor_blocks": [
+            89.5,
+            79.0,
+            84.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            179,
+            158,
+            177
+          ],
+          "source_anchor_blocks": [
+            89.5,
+            79.0,
+            88.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            79,
+            158,
+            177
+          ],
+          "source_anchor_blocks": [
+            39.5,
+            79.0,
+            88.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 4,
+          "reference_anchor": [
+            79,
+            158,
+            169
+          ],
+          "source_anchor_blocks": [
+            39.5,
+            79.0,
+            84.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Basement Corridor",
+      "alias_as_stated": "bc",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            231,
+            130,
+            29
+          ],
+          "source_anchor_blocks": [
+            115.5,
+            65.0,
+            14.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            193,
+            130,
+            31
+          ],
+          "source_anchor_blocks": [
+            96.5,
+            65.0,
+            15.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "The Deep",
+      "alias_as_stated": "d",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            167,
+            126,
+            -45
+          ],
+          "source_anchor_blocks": [
+            83.5,
+            63.0,
+            -22.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            163,
+            122,
+            13
+          ],
+          "source_anchor_blocks": [
+            81.5,
+            61.0,
+            6.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            193,
+            122,
+            13
+          ],
+          "source_anchor_blocks": [
+            96.5,
+            61.0,
+            6.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Boiler Room",
+      "alias_as_stated": "b",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            107,
+            126,
+            -11
+          ],
+          "source_anchor_blocks": [
+            53.5,
+            63.0,
+            -5.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            125,
+            126,
+            25
+          ],
+          "source_anchor_blocks": [
+            62.5,
+            63.0,
+            12.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            163,
+            130,
+            -45
+          ],
+          "source_anchor_blocks": [
+            81.5,
+            65.0,
+            -22.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 4,
+          "reference_anchor": [
+            107,
+            130,
+            -45
+          ],
+          "source_anchor_blocks": [
+            53.5,
+            65.0,
+            -22.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Yard",
+      "alias_as_stated": "y",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            185,
+            144,
+            79
+          ],
+          "source_anchor_blocks": [
+            92.5,
+            72.0,
+            39.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            189,
+            144,
+            119
+          ],
+          "source_anchor_blocks": [
+            94.5,
+            72.0,
+            59.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            107,
+            144,
+            121
+          ],
+          "source_anchor_blocks": [
+            53.5,
+            72.0,
+            60.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Alleyway",
+      "alias_as_stated": "a",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            101,
+            144,
+            133
+          ],
+          "source_anchor_blocks": [
+            50.5,
+            72.0,
+            66.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            147,
+            144,
+            117
+          ],
+          "source_anchor_blocks": [
+            73.5,
+            72.0,
+            58.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Guard's Gunroom",
+      "alias_as_stated": "gr",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            29,
+            148,
+            75
+          ],
+          "source_anchor_blocks": [
+            14.5,
+            74.0,
+            37.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            29,
+            144,
+            43
+          ],
+          "source_anchor_blocks": [
+            14.5,
+            72.0,
+            21.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 3,
+          "reference_anchor": [
+            65,
+            126,
+            5
+          ],
+          "source_anchor_blocks": [
+            32.5,
+            63.0,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Guard's Quarters",
+      "alias_as_stated": "q",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            83,
+            148,
+            83
+          ],
+          "source_anchor_blocks": [
+            41.5,
+            74.0,
+            41.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            57,
+            148,
+            35
+          ],
+          "source_anchor_blocks": [
+            28.5,
+            74.0,
+            17.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Stockage",
+      "alias_as_stated": "st",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            241,
+            130,
+            -25
+          ],
+          "source_anchor_blocks": [
+            120.5,
+            65.0,
+            -12.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            227,
+            130,
+            -45
+          ],
+          "source_anchor_blocks": [
+            113.5,
+            65.0,
+            -22.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Kitchen",
+      "alias_as_stated": "k",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            261,
+            144,
+            33
+          ],
+          "source_anchor_blocks": [
+            130.5,
+            72.0,
+            16.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            271,
+            144,
+            45
+          ],
+          "source_anchor_blocks": [
+            135.5,
+            72.0,
+            22.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Isolation",
+      "alias_as_stated": "i",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            75,
+            144,
+            91
+          ],
+          "source_anchor_blocks": [
+            37.5,
+            72.0,
+            45.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            29,
+            144,
+            87
+          ],
+          "source_anchor_blocks": [
+            14.5,
+            72.0,
+            43.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "Showers",
+      "alias_as_stated": "sh",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            37,
+            144,
+            15
+          ],
+          "source_anchor_blocks": [
+            18.5,
+            72.0,
+            7.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            37,
+            144,
+            -11
+          ],
+          "source_anchor_blocks": [
+            18.5,
+            72.0,
+            -5.5
+          ]
+        }
+      ]
+    },
+    {
+      "name_as_stated": "???",
+      "alias_as_stated": "?",
+      "windows": [
+        {
+          "ordinal_as_stated": 1,
+          "reference_anchor": [
+            191,
+            126,
+            -67
+          ],
+          "source_anchor_blocks": [
+            95.5,
+            63.0,
+            -33.5
+          ]
+        },
+        {
+          "ordinal_as_stated": 2,
+          "reference_anchor": [
+            207,
+            126,
+            -67
+          ],
+          "source_anchor_blocks": [
+            103.5,
+            63.0,
+            -33.5
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Prison getP() only. Raw integers are half-block units, not block coordinates. Source aliases are not unique IDs. No assumptions about current window coverage, board states, spawn feet or landing clearance."
+}

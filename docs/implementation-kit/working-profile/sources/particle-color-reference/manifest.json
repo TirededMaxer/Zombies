@@ -1,0 +1,87 @@
+{
+  "repository": "Marcelektro/MavenMCP-1.8.9",
+  "commit": "6bc307e9f937728886d3859987c0d3b441d14557",
+  "classification": "third-party MCP1.8.9 source mirror; read-only inspection, not official Hypixel implementation",
+  "files": [
+    {
+      "file": "FontRenderer.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/gui/FontRenderer.java",
+      "sha256": "7536feec89f3b052c7c062512465284d7770d317cb8c2cefd450a7cb28a9f24e"
+    },
+    {
+      "file": "GuiIngame.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/gui/GuiIngame.java",
+      "sha256": "8a41294956d7497615d5a219fda683122b5a75b97288264e1f650d3bcc46dab6"
+    },
+    {
+      "file": "EntityAuraFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityAuraFX.java",
+      "sha256": "8e567bd425f98bc9af7967711c4abd6920ee3aac5e4b24509102cc56cf7c64e1"
+    },
+    {
+      "file": "EntityBreakingFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityBreakingFX.java",
+      "sha256": "ae8133bd3607316aad1f349327916f1c496c856074338ac9bcb8ab014c1961db"
+    },
+    {
+      "file": "EntityCloudFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityCloudFX.java",
+      "sha256": "8c70f681c142ca38da1d98fa9733b58da6fdc8c1094aae8d8e75d7c5a12af33e"
+    },
+    {
+      "file": "EntityCrit2FX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityCrit2FX.java",
+      "sha256": "5c9ae3ae6ad459389be57b023d562bc3286ec317053636e0121fd10cabb314c6"
+    },
+    {
+      "file": "EntityEnchantmentTableParticleFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityEnchantmentTableParticleFX.java",
+      "sha256": "415492f5d88ade0b4c101a11be6302a3071fc9c9226a3ffc5e92b58a7d5314b2"
+    },
+    {
+      "file": "EntityFirework.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityFirework.java",
+      "sha256": "b70d2d20deef38e9eb57c0edc03e7ce62f49fcf8a431df1238b8ced13cdff46d"
+    },
+    {
+      "file": "EntityFlameFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityFlameFX.java",
+      "sha256": "d7401c41491d4b6cd2e6c8e66497f5c39a0536875d631ef6f6bb85011ed72c01"
+    },
+    {
+      "file": "EntityLargeExplodeFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityLargeExplodeFX.java",
+      "sha256": "d69083b9e13a0fce567f54467afed9f1b99e0d5318eaab69916bf433c5fec91b"
+    },
+    {
+      "file": "EntityPortalFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityPortalFX.java",
+      "sha256": "559658f9e50374b6592514f47113f4a1edc05e1b00fca4cd5711a56887867254"
+    },
+    {
+      "file": "EntityRainFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntityRainFX.java",
+      "sha256": "b5d0b5283527f2d8a415840ed75df7b8aad562e50eb6b9163c4e306dca025573"
+    },
+    {
+      "file": "EntitySmokeFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntitySmokeFX.java",
+      "sha256": "167f2b1169637e018d35e141583baf89551539c0cb09b78b2df72cf3ccea0814"
+    },
+    {
+      "file": "EntitySpellParticleFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntitySpellParticleFX.java",
+      "sha256": "852f0edcb554d33af22e9b2ed5461d140b74f85a0511835528a5ceee39dec56f"
+    },
+    {
+      "file": "EntitySplashFX.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/particle/EntitySplashFX.java",
+      "sha256": "88c73f1796b21aea04893e96ead704c362f74a19b6fdb6e0de0ad6cfb7c57e33"
+    },
+    {
+      "file": "RenderDragon.java",
+      "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/6bc307e9f937728886d3859987c0d3b441d14557/src/main/java/net/minecraft/client/renderer/entity/RenderDragon.java",
+      "sha256": "15a546da48e780aa032436c43ef89c7a701382b790736877560d9c908cc69550"
+    }
+  ]
+}

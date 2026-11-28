@@ -1,0 +1,97 @@
+{
+  "status": "original_video_feedback_and_automatic_baller_unlock_observed",
+  "video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "url": "https://www.bilibili.com/video/BV1U4421S71a/",
+  "visible_date": "2024-06-21",
+  "version_scope": "Footage before June 26 patch. Part reward remains 100/team member from patch; no Baller crafting change listed in that patch. Do not infer current original-server acceptance.",
+  "observations": [
+    {
+      "frame": {
+        "ordinal": 1,
+        "source_frame": 1710,
+        "seconds": 57.0,
+        "file": "build/prison/part-feedback-exact/frame-0001.png",
+        "sha256": "7e3c42136f8e1e9c8a25971254ddc79e830c890dc34efd68293b3079da9d5761"
+      },
+      "visible": "_RaindrOp_ collected a Green Key Pass for the team!",
+      "use": "Automatic completed-item announcement; green item name."
+    },
+    {
+      "frame": {
+        "ordinal": 2,
+        "source_frame": 4140,
+        "seconds": 138.0,
+        "file": "build/prison/part-feedback-exact/frame-0002.png",
+        "sha256": "a8f1197a6c500c282dce8fbe63266daf62ad6f2ddf2fa6134c3475d11a1ac2f3"
+      },
+      "visible": "_RaindrOp_ collected Faded Yellow Key Pass! (1/3)",
+      "use": "Partial pickup counter for the owning recipe, not all 19 parts."
+    },
+    {
+      "frame": {
+        "ordinal": 4,
+        "source_frame": 13320,
+        "seconds": 444.0,
+        "file": "build/prison/part-feedback-exact/frame-0004.png",
+        "sha256": "e3654bbde8e2130dfcc1ed3b0614f0b8f0f8af56520c3ebd93005b54b20d7812"
+      },
+      "visible": "joreid_dreemurr has collected all the pieces for the Yellow Key Pass!",
+      "use": "Final manual-recipe part has completion announcement."
+    },
+    {
+      "frame": {
+        "ordinal": 5,
+        "source_frame": 13680,
+        "seconds": 456.0,
+        "file": "build/prison/part-feedback-exact/frame-0005.png",
+        "sha256": "0804b4a9b299f5e7666bd1003d971b71619764ae7da37bf7d40817c64dc4ea47"
+      },
+      "visible": "The Yellow Key Pass is ready to craft! Find a workbench somewhere in the world to craft it!",
+      "use": "Periodic reminder exists; exact initial delay/interval not measured, not yet implemented."
+    },
+    {
+      "frame": {
+        "ordinal": 6,
+        "source_frame": 13950,
+        "seconds": 465.0,
+        "file": "build/prison/part-feedback-exact/frame-0006.png",
+        "sha256": "dcdf5eb764a6972b49f976f48cd364d5085070e2027fd671b7fe21d928b9db25"
+      },
+      "visible": "joreid_dreemurr built a Yellow Key Pass for the team!",
+      "use": "Manual crafting announcement."
+    },
+    {
+      "frame": {
+        "ordinal": 13,
+        "source_frame": 22770,
+        "seconds": 759.0,
+        "file": "build/prison/part-feedback-exact/frame-0013.png",
+        "sha256": "b836721203f8db51203687f1c2c1e9c6deef06534157e9806dd2693713497b2b"
+      },
+      "visible": "Basketball model in anvil corner, with nearby-part actionbar.",
+      "use": "Last basketball before pickup."
+    },
+    {
+      "frame": {
+        "ordinal": 14,
+        "source_frame": 22860,
+        "seconds": 762.0,
+        "file": "build/prison/part-feedback-exact/frame-0014.png",
+        "sha256": "174db3aa9a158dec6d5ea755087be44c979e5a4ad2b8ca2ba10ff8464f5c0b31"
+      },
+      "visible": "Louiuy collected a Baller for the team!",
+      "use": "Automatic Baller unlock after fourth basketball; not a workbench recipe. Source continuity 759-762 sampled at 0.5 seconds in retained manifest."
+    }
+  ],
+  "continuity_manifest": "build/prison/baller-unlock-continuity/manifest.json",
+  "ocr_search_manifest": "build/prison/part-feedback-search/manifest.json",
+  "ocr_scope": "1059 chat crops at exact source frames every 3 seconds, 0 OCR errors. Search aid; adopted wording checked visually on full source frames.",
+  "remaining": [
+    "Exact input protocol, full model pose and texture identity",
+    "Original colors not all fully certified; Chinese text is translated candidate",
+    "Nearby prompt radius increased June 26; no exact number measured",
+    "Ready reminder delay and repeat interval",
+    "Actual GUI/client acceptance"
+  ]
+}

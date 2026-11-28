@@ -1,0 +1,323 @@
+{
+  "source": {
+    "url": "https://docs.google.com/document/d/1VOjviHN--nUlvELdyI1VwgyksKdQ_EmzgVCmN39K7f4/edit",
+    "title": "A Guide to Zombies, by Kaisheng21",
+    "author": "Kaisheng21",
+    "discovery_url": "https://hypixel.net/threads/zombies-guide.1717933/",
+    "forum_thread_started": "2018-06-25",
+    "author_as_of_literal": "12.6.18",
+    "author_scope": "Normal; author explicitly says only played Dead End. Strategies may be wrong or not transfer to harder difficulties.",
+    "access": "Public read-only Google document; no permission request, edit, sharing change or message sent.",
+    "reading": "Browser-rendered document inspected through end of main guide and second-page equipment progression appendix; relevant 12 viewport captures saved. Body is canvas-rendered and was not available as plain DOM text.",
+    "download_attempt": "File > Download > plain text was clicked. No resulting file was confirmed; do not list a downloaded text artifact.",
+    "browser_security_boundary": "Browser blocked chrome://downloads/ under URL policy. No workaround to inspect browser download history was attempted. Continued reading the public HTTPS document itself.",
+    "capture_limit": "Browser viewports contain scaled document images and prose; original embedded image bytes/resolution were not obtained. Zoom levels are document presentation only.",
+    "screenshots": {
+      "win-bottom-200pct": "images/kaisheng21-win-bottom-200pct.jpg",
+      "win-context-150pct": "images/kaisheng21-win-context-150pct.jpg",
+      "author-scope-150pct": "images/kaisheng21-author-scope-150pct.jpg",
+      "death-map-table": "images/kaisheng21-death-map-table.jpg",
+      "repair-windows": "images/kaisheng21-repair-windows.jpg",
+      "shotgun": "images/kaisheng21-shotgun.jpg",
+      "armor": "images/kaisheng21-armor.jpg",
+      "rifle-sniper-prices": "images/kaisheng21-rifle-sniper-prices.jpg",
+      "gallery-price": "images/kaisheng21-gallery-price.jpg",
+      "fast-revive-locked": "images/kaisheng21-fast-revive-locked.jpg",
+      "easter-egg-notes": "images/kaisheng21-easter-egg-notes.jpg",
+      "late-mob-notes": "images/kaisheng21-late-mob-notes.jpg"
+    },
+    "client_version": null,
+    "server_build": null,
+    "document_revision_id": null,
+    "date_boundary": "12.6.18 is author prose date, 06/07/18 is in one game image. Neither proves all embedded images belong to that date, build or client."
+  },
+  "win_observation": {
+    "frames": [
+      "images/kaisheng21-win-context-150pct.jpg",
+      "images/kaisheng21-win-bottom-200pct.jpg"
+    ],
+    "scoreboard_date_literal": "06/07/18",
+    "mode_visible": "Story (Normal)",
+    "map": "Dead End",
+    "map_evidence": "Author says only played Dead End; screenshot does not show a Map row.",
+    "phase": "post-win result image",
+    "title": {
+      "text": "You Win!",
+      "color": "green",
+      "format_code": null
+    },
+    "subtitle": {
+      "readable_text": "You made it to Round 30",
+      "color": "gray",
+      "boundary": "Overlaid by statistics/sidebar; final punctuation not certified."
+    },
+    "stats_heading": {
+      "text": "*** NEW PERSONAL BEST! ***",
+      "color": "yellow/gold"
+    },
+    "stats": [
+      {
+        "label": "Times Knocked Down",
+        "value": 2,
+        "label_color": "white",
+        "value_color": "green"
+      },
+      {
+        "label": "Deaths",
+        "value": 0,
+        "label_color": "white",
+        "value_color": "green"
+      },
+      {
+        "label": "Zombie Kills",
+        "value": 606,
+        "label_color": "white",
+        "value_color": "green"
+      },
+      {
+        "label": "Players Revived",
+        "value": null,
+        "label_color": "white",
+        "value_color": "green"
+      },
+      {
+        "label": "Doors Opened",
+        "value": 2,
+        "label_color": "white",
+        "value_color": "green"
+      },
+      {
+        "label": "Gun Accuracy",
+        "value": "72%",
+        "label_color": "white",
+        "value_color": "green"
+      },
+      {
+        "label": "Headshot Accuracy",
+        "value": "42%",
+        "label_color": "white",
+        "value_color": "green"
+      }
+    ],
+    "stats_boundary": "Players Revived appears to show 4 but overlaps the green title; leave numeric field null. Hyphens, exact whitespace, bold flags and codes unverified. These are this player's result, not fixed gameplay constants.",
+    "chat": [
+      {
+        "text": "You completed Round 30 in 46:50!",
+        "colors": {
+          "main": "yellow",
+          "Round 30": "red",
+          "46:50": "green"
+        }
+      },
+      {
+        "text": "*** NEW PERSONAL BEST! ***",
+        "colors": {
+          "main": "yellow/gold"
+        }
+      },
+      {
+        "text": "+5 Karma!",
+        "colors": {
+          "main": "purple"
+        },
+        "boundary": "Appears with post-game gg chat; no causal timing proof or Zombies economy mapping."
+      }
+    ],
+    "chat_separator": "Green horizontal separator lines visible; exact characters/count and line allocation unverified.",
+    "sidebar": {
+      "heading": "ZOMBIES",
+      "heading_color": "yellow",
+      "state": "Game Over!",
+      "state_color": "red",
+      "Zombies Left": 0,
+      "Zombie Kills": 606,
+      "Time": "46:50",
+      "Mode": "Story (Normal)"
+    },
+    "sidebar_boundary": "Red Game Over! coexists with green You Win!; it cannot alone be used to identify defeat. Four player-name rows have gold numbers; no inferred currency semantics or lifecycle.",
+    "hotbar": {
+      "zero_based_selected_slot": 1,
+      "slots": [
+        {
+          "slot": 0,
+          "appearance": "enchanted sword-like icon"
+        },
+        {
+          "slot": 1,
+          "appearance": "shovel-like icon",
+          "visible_stack": 5
+        },
+        {
+          "slot": 2,
+          "appearance": "enchanted hoe-like icon",
+          "visible_stack": 5
+        },
+        {
+          "slot": 3,
+          "appearance": "visibly empty"
+        },
+        {
+          "slot": 4,
+          "appearance": "visibly empty"
+        },
+        {
+          "slot": 5,
+          "appearance": "visibly empty"
+        },
+        {
+          "slot": 6,
+          "appearance": "cookie-like icon"
+        },
+        {
+          "slot": 7,
+          "appearance": "small yellow/green icon, unresolved"
+        },
+        {
+          "slot": 8,
+          "appearance": "golden rod-like icon"
+        }
+      ],
+      "xp_level_visible": 58,
+      "boundary": "No hover names, lore, click behavior, item IDs or NBT; result snapshot does not prove ordinary gameplay slots, spectator inventory or reset timing."
+    },
+    "unresolved": [
+      "result-display duration",
+      "ordering/animation of title/chat/stat updates",
+      "reward calculation",
+      "accuracy denominators and rounding",
+      "completion trigger with remaining child mobs",
+      "post-win inventory interaction",
+      "client resource pack/font identity",
+      "format codes and exact pixel positions"
+    ]
+  },
+  "shop_image_observations": [
+    {
+      "name": "Shotgun",
+      "value": 500,
+      "currency": "Gold",
+      "frame": "images/kaisheng21-shotgun.jpg",
+      "name_color": "green",
+      "price_color": "gold",
+      "item_appearance": "gray-headed hoe-like icon"
+    },
+    {
+      "name": "Rifle",
+      "value": 500,
+      "currency": "Gold",
+      "frame": "images/kaisheng21-rifle-sniper-prices.jpg",
+      "name_color": "green",
+      "price_color": "gold",
+      "item_appearance": "dark wooden hoe-like icon"
+    },
+    {
+      "name": "Sniper",
+      "value": 700,
+      "currency": "Gold",
+      "frame": "images/kaisheng21-rifle-sniper-prices.jpg",
+      "name_color": "green",
+      "price_color": "gold",
+      "item_appearance": "wooden shovel-like icon"
+    },
+    {
+      "name": "Gallery",
+      "value": 750,
+      "currency": "Gold",
+      "frame": "images/kaisheng21-gallery-price.jpg",
+      "name_color": "green",
+      "price_color": "gold",
+      "boundary": "Red face drawn over door is author annotation, not game UI. Door side and world coordinates unresolved."
+    },
+    {
+      "name": null,
+      "value": 800,
+      "currency": "Gold",
+      "frame": "images/kaisheng21-armor.jpg",
+      "name_color": "green",
+      "price_color": "gold",
+      "item_appearance": "gray chestplate icon",
+      "boundary": "Source crop clips name on both sides; surrounding prose associates iron helmet/chestplate. Do not reconstruct full exact label from prose."
+    },
+    {
+      "name": "Fast Revive",
+      "locked_text": "Requires Power!",
+      "frame": "images/kaisheng21-fast-revive-locked.jpg",
+      "name_color": "cyan/dark aqua",
+      "locked_text_color": "gray",
+      "locked_text_style": "italic appearance",
+      "boundary": "Dark small crop; no price visible and no exact color code or location."
+    }
+  ],
+  "within_source_conflicts": [
+    {
+      "field": "Rifle price",
+      "table": 400,
+      "embedded_image": 500,
+      "decision": "Separate author table and image evidence; no silent correction of original prose."
+    },
+    {
+      "field": "Apartments adjacency",
+      "table": "Office, Power Station",
+      "boundary": "Does not establish complete map connections; not imported as geometry."
+    }
+  ],
+  "cross_source_price_boundary": {
+    "sniper_image": 700,
+    "earlier_2017_image": 900,
+    "prior_evidence": "data/historical-weapon-shop-holograms.json",
+    "decision": "Document-image date/build unknown; price difference is not enough to date a patch or select one complete version."
+  },
+  "author_claims_only": [
+    {
+      "topic": "death",
+      "claim": "Stay in game and return after all zombies are dead.",
+      "frame": "images/kaisheng21-death-map-table.jpg",
+      "boundary": "No retention/reset matrix or exact respawn trigger demonstrated."
+    },
+    {
+      "topic": "window repair",
+      "claim": "10 gold per replaced slab.",
+      "frame": "images/kaisheng21-repair-windows.jpg",
+      "boundary": "No measured transaction sequence or cap/double-gold test."
+    },
+    {
+      "topic": "Office bookshelf",
+      "claim": "Click yields blue Knowledge! notification; author does not know function.",
+      "frame": "images/kaisheng21-easter-egg-notes.jpg",
+      "boundary": "No actual message screenshot; click button, coordinates, cooldown and effects unresolved."
+    },
+    {
+      "topic": "Alley mushroom",
+      "claim": "Author edit says found one-use absorption in Alley.",
+      "frame": "images/kaisheng21-easter-egg-notes.jpg",
+      "boundary": "No item/entity ID, health amount, duration or scope of once."
+    },
+    {
+      "topic": "Apartments buttons",
+      "claim": "May yield gold.",
+      "frame": "images/kaisheng21-easter-egg-notes.jpg",
+      "boundary": "Amount, locations, repeatability and scope unknown."
+    },
+    {
+      "topic": "child mobs",
+      "claim": "Skeleton drops small allies and dead Ender leaves a couple friends.",
+      "frame": "images/kaisheng21-late-mob-notes.jpg",
+      "boundary": "Loose wording, no spawn counting or trigger timing. Does not resolve 5-second versus arrow-hit conflict."
+    }
+  ],
+  "excluded_from_original_ui": [
+    "author red Gallery face",
+    "chapter headings and nicknames Vex/Guard/Ender",
+    "author illustrations/memes",
+    "Google Docs controls",
+    "player-written gg messages"
+  ],
+  "not_proven": [
+    "coherent target build",
+    "full English locale",
+    "official Simplified Chinese",
+    "complete end-state transition sequence",
+    "all map purchases",
+    "precise child-mob logic"
+  ]
+}

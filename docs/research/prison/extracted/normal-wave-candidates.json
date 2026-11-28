@@ -1,0 +1,3495 @@
+{
+  "status": "source_candidates_not_runtime_profile",
+  "difficulty": "normal",
+  "source_url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "rounds": [
+    {
+      "round": 1,
+      "total_as_stated": "8",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round1",
+            "1",
+            "0:10",
+            "Prisoner Zombie×4",
+            "4",
+            "8",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 400,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round1",
+            "2",
+            "0:20",
+            "Prisoner Zombie×2、Prisoner Pigman×2",
+            "4",
+            "8",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "total_as_stated": "10",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round2",
+            "1",
+            "0:10",
+            "Prisoner Zombie×2、Prisoner Pigman×2",
+            "4",
+            "10",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 400,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 2,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round2",
+            "2",
+            "0:20",
+            "Celled Prisoner Zombie×2",
+            "2",
+            "10",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round2",
+            "3",
+            "0:30",
+            "Prisoner Zombie×2、Prisoner Pigman×2",
+            "4",
+            "10",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "total_as_stated": "14",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 3,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round3",
+            "1",
+            "0:10",
+            "Celled Prisoner Zombie×2、Celled Prisoner Pigman",
+            "3",
+            "14",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 340,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 3,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round3",
+            "2",
+            "0:17",
+            "Celled Prisoner Zombie×2、Celled Prisoner Pigman",
+            "3",
+            "14",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 480,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round3",
+            "3",
+            "0:24",
+            "Celled Prisoner Zombie×2、Celled Prisoner Pigman×2",
+            "4",
+            "14",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 4,
+          "ticks_as_stated": 620,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round3",
+            "4",
+            "0:31",
+            "Celled Prisoner Zombie×2、Celled Prisoner Pigman、Guard Zombie",
+            "4",
+            "14",
+            ""
+          ],
+          "timer_categories": [
+            "CELL",
+            "POLICE"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "total_as_stated": "15",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:木剣",
+          "raw": [
+            "Round4",
+            "1",
+            "0:10",
+            "Prisoner Zombie×2、Guard Zombie、Baby Prisoner Pigman",
+            "4",
+            "15",
+            "PZ:木剣"
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 340,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 2,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round4",
+            "2",
+            "0:17",
+            "Celled Prisoner Zombie、Celled Prisoner Pigman",
+            "2",
+            "15",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 480,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:素手",
+          "raw": [
+            "Round4",
+            "3",
+            "0:24",
+            "Prisoner Zombie×3、Baby Prisoner Pigman",
+            "4",
+            "15",
+            "PZ:素手"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 4,
+          "ticks_as_stated": 620,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 5,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round4",
+            "4",
+            "0:31",
+            "Celled Prisoner Zombie×2、Celled Prisoner Pigman、Guard Zombie×2",
+            "5",
+            "15",
+            ""
+          ],
+          "timer_categories": [
+            "CELL",
+            "POLICE"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "total_as_stated": "16",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 4,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round5",
+            "1",
+            "0:10",
+            "Guard Zombie×2、Zombie Wolf×2",
+            "4",
+            "16",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 400,
+          "mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 5,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round5",
+            "2",
+            "0:20",
+            "Guard Zombie×2、Zombie Wolf×3",
+            "5",
+            "16",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 7,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round5",
+            "3",
+            "0:30",
+            "Guard Zombie×3、Zombie Wolf×4",
+            "7",
+            "16",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "total_as_stated": "16",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 5,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ,CZ:木剣",
+          "raw": [
+            "Round6",
+            "1",
+            "0:10",
+            "Prisoner Zombie×2、Celled Prisoner Zombie、Guard Zombie×2",
+            "5",
+            "16",
+            "PZ,CZ:木剣"
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "CELL",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 400,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 3
+            }
+          ],
+          "total_as_stated": 5,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "(PZ:素手)",
+          "raw": [
+            "Round6",
+            "2",
+            "0:20",
+            "Prisoner Zombie×5(3)",
+            "5",
+            "16",
+            "(PZ:素手)"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman Follower",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 6,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round6",
+            "3",
+            "0:30",
+            "Celled Prisoner Zombie×3、Celled Prisoner Pigman Follower×3",
+            "6",
+            "16",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "total_as_stated": "20",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 9,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round7",
+            "1",
+            "0:10",
+            "Prisoner Zombie×3、Prisoner Pigman×3、Guard Zombie×3",
+            "9",
+            "20",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 400,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 5,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round7",
+            "2",
+            "0:20",
+            "Prisoner Zombie×3、Prisoner Pigman×2",
+            "5",
+            "20",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "CELL"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 6,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "CZ:素手",
+          "raw": [
+            "Round7",
+            "3",
+            "0:30",
+            "Celled Prisoner Zombie×3、Celled Prisoner Pigman×2、Zombie Wolf",
+            "6",
+            "20",
+            "CZ:素手"
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "CELL"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "total_as_stated": "23",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 7,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round8",
+            "1",
+            "0:10",
+            "Celled Prisoner Zombie×2、Celled Prisoner Pigman×2、Guard Zombie×3",
+            "7",
+            "23",
+            ""
+          ],
+          "timer_categories": [
+            "CELL",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 10,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "(PZ:石剣,鎖靴)",
+          "raw": [
+            "Round8",
+            "2",
+            "0:25",
+            "Prisoner Zombie×5(2)、Prisoner Pigman×3、Baby Prisoner Pigman×2",
+            "10",
+            "23",
+            "(PZ:石剣,鎖靴)"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 800,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": 1
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 6,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round8",
+            "3",
+            "0:40",
+            "Prisoner Zombie×4(1)、Prisoner Pigman×2",
+            "6",
+            "23",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "total_as_stated": "24",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 11,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round9",
+            "1",
+            "0:10",
+            "Prisoner Zombie×5(2)、Prisoner Pigman×2、Guard Zombie×4",
+            "11",
+            "24",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 6,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round9",
+            "2",
+            "0:25",
+            "Celled Prisoner Zombie×3、Celled Prisoner Pigman×3",
+            "6",
+            "24",
+            ""
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 700,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 7,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round9",
+            "3",
+            "0:35",
+            "Prisoner Zombie×5(2)、Prisoner Pigman×2",
+            "7",
+            "24",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "total_as_stated": "17(41)",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 11,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round10",
+            "1",
+            "0:10",
+            "Prisoner Zombie×5(2)、Prisoner Pigman×2、Guard Zombie×4",
+            "11",
+            "17(41)",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 5,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "(CZ:木剣)",
+          "raw": [
+            "Round10",
+            "2",
+            "0:25",
+            "Celled Prisoner Zombie×3(2)、Celled Prisoner Pigman×2",
+            "5",
+            "17(41)",
+            "(CZ:木剣)"
+          ],
+          "timer_categories": [
+            "CELL"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 900,
+          "mobs": [
+            {
+              "name_as_stated": "Angry Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 1,
+          "total_parenthesis_as_stated": "25",
+          "notes_as_stated": "(分裂、召喚)",
+          "raw": [
+            "Round10",
+            "3",
+            "0:45",
+            "Angry Prisoner Zombie(Angry Prisoner Zombie Minion×3、Angry Prisoner Zombie Follower×9、Guard Zombie×12)",
+            "1(25)",
+            "17(41)",
+            "(分裂、召喚)"
+          ],
+          "timer_categories": [
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "total_as_stated": "29",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 12,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:石剣,鎖靴",
+          "raw": [
+            "Round11",
+            "1",
+            "0:10",
+            "Prisoner Zombie×3、Guard Zombie×5、Baby Prisoner Pigman×2、Tank Zombie×2",
+            "12",
+            "29",
+            "PZ:石剣,鎖靴"
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 8,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round11",
+            "2",
+            "0:25",
+            "Prisoner Zombie×3、Guard Zombie、Baby Prisoner Pigman×2、Tank Zombie×2",
+            "8",
+            "29",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 800,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 9,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round11",
+            "3",
+            "0:40",
+            "Prisoner Zombie×3、Guard Zombie、Baby Prisoner Pigman×2、Tank Zombie×3",
+            "9",
+            "29",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "total_as_stated": "33",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 14,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round12",
+            "1",
+            "0:10",
+            "Prisoner Zombie×2、Guard Zombie×5、Tank Zombie×5、Prisoner Skeleton×2",
+            "14",
+            "33",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW",
+            "POLICE"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 11,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round12",
+            "2",
+            "0:25",
+            "Prisoner Zombie×3、Guard Zombie×2、Tank Zombie×3、Prisoner Skeleton×3",
+            "11",
+            "33",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 740,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 8,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round12",
+            "3",
+            "0:37",
+            "Prisoner Zombie×3、Guard Zombie、Tank Zombie×2、Prisoner Skeleton×2",
+            "8",
+            "33",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "total_as_stated": "31",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 10,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round13",
+            "1",
+            "0:10",
+            "Tank Zombie×2、Shady Skeleton×4、Human Zombie×4",
+            "10",
+            "31",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 440,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round13",
+            "2",
+            "0:22",
+            "Tank Zombie×2、Shady Skeleton×4、Human Zombie×3、Bomb×4",
+            "13",
+            "31",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 680,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 8,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round13",
+            "3",
+            "0:34",
+            "Tank Zombie×2、Shady Skeleton×3、Human Zombie×3",
+            "8",
+            "31",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "total_as_stated": "34",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 12,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round14",
+            "1",
+            "0:10",
+            "Tank Zombie×2、Shady Skeleton×3、Human Zombie×3、Bomb×4",
+            "12",
+            "34",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 11,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round14",
+            "2",
+            "0:25",
+            "Shady Skeleton×3、Human Zombie×4、Bomb×4",
+            "11",
+            "34",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 740,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 11,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "HZ:石鍬,鎖胴",
+          "raw": [
+            "Round14",
+            "3",
+            "0:37",
+            "Tank Zombie×2、Shady Skeleton×3、Human Zombie×2、Bomb×4",
+            "11",
+            "34",
+            "HZ:石鍬,鎖胴"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "total_as_stated": "39",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round15",
+            "1",
+            "0:10",
+            "Bomb×3、Murder Zombie×5、Murder Pigman×5",
+            "13",
+            "39",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round15",
+            "2",
+            "0:25",
+            "Bomb×3、Murder Zombie×5、Murder Pigman×5",
+            "13",
+            "39",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 800,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round15",
+            "3",
+            "0:40",
+            "Bomb×3、Murder Zombie×5、Murder Pigman×5",
+            "13",
+            "39",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "total_as_stated": "40",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 12,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:木剣",
+          "raw": [
+            "Round16",
+            "1",
+            "0:10",
+            "Prisoner Zombie×5、Baby Prisoner Pigman×4、Tank Zombie×3",
+            "12",
+            "40",
+            "PZ:木剣"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 440,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 16,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "BP:石剣",
+          "raw": [
+            "Round16",
+            "2",
+            "0:22",
+            "Prisoner Pigman×6、Baby Prisoner Pigman×5、Prisoner Skeleton×5",
+            "16",
+            "40",
+            "BP:石剣"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 740,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 12,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:鉄剣,鎖靴",
+          "raw": [
+            "Round16",
+            "3",
+            "0:37",
+            "Prisoner Zombie×6、Tank Zombie×2、Prisoner Skeleton×4",
+            "12",
+            "40",
+            "PZ:鉄剣,鎖靴"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "total_as_stated": "44",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 8,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "(PZ:石剣,鎖靴)",
+          "raw": [
+            "Round17",
+            "1",
+            "0:10",
+            "Prisoner Zombie×8(2)、Prisoner Pigman×2、Tank Zombie×3",
+            "13",
+            "44",
+            "(PZ:石剣,鎖靴)"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 440,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 15,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round17",
+            "2",
+            "0:22",
+            "Prisoner Skeleton×8、Murder Pigman×4、Inferno Pigman×3",
+            "15",
+            "44",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 840,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 16,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round17",
+            "3",
+            "0:42",
+            "Tank Zombie×2、Shady Skeleton×5、Human Zombie×7、Bomb×2",
+            "16",
+            "44",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 18,
+      "total_as_stated": "42",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 14,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round18",
+            "1",
+            "0:10",
+            "Prisoner Zombie×7、Prisoner Pigman×3、Tank Zombie×4",
+            "14",
+            "42",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 14,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round18",
+            "2",
+            "0:25",
+            "Prisoner Skeleton×6、Murder Pigman×4、Inferno Pigman×4",
+            "14",
+            "42",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 900,
+          "mobs": [
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 14,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "HZ:木鍬",
+          "raw": [
+            "Round18",
+            "3",
+            "0:45",
+            "Shady Skeleton×6、Human Zombie×5、Bomb×3",
+            "14",
+            "42",
+            "HZ:木鍬"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 19,
+      "total_as_stated": "53",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 15,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round19",
+            "1",
+            "0:10",
+            "Tank Zombie×5、Murder Pigman×6、King Drowned×4",
+            "15",
+            "53",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 21,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round19",
+            "2",
+            "0:25",
+            "Prisoner Zombie×6、Shady Skeleton×6、Bomb×4、Inferno Pigman×5",
+            "21",
+            "53",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 900,
+          "mobs": [
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Basketball Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 17,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round19",
+            "3",
+            "0:45",
+            "Human Zombie×5、Basketball Zombie×6、Tank Drowned×6",
+            "17",
+            "53",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 20,
+      "total_as_stated": "38(+3x)",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 16,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round20",
+            "1",
+            "0:10",
+            "Tank Zombie×6、Murder Pigman×6、King Drowned×4",
+            "16",
+            "38(+3x)",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 21,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round20",
+            "2",
+            "0:25",
+            "Prisoner Zombie×6、Shady Skeleton×6、Bomb×4、Inferno Pigman×5",
+            "21",
+            "38(+3x)",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 800,
+          "mobs": [
+            {
+              "name_as_stated": "Corrupeted Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 1,
+          "total_parenthesis_as_stated": "+3x",
+          "notes_as_stated": "(召喚)",
+          "raw": [
+            "Round20",
+            "3",
+            "0:40",
+            "Corrupeted Pigman(Headless Pigman×3x)",
+            "1(+3x)",
+            "38(+3x)",
+            "(召喚)"
+          ],
+          "timer_categories": [
+            "BOSS",
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 21,
+      "total_as_stated": "61",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 8,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round21",
+            "1",
+            "0:10",
+            "Frost Zombie×8",
+            "8",
+            "61",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 400,
+          "mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 10,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round21",
+            "2",
+            "0:20",
+            "Frost Zombie×10",
+            "10",
+            "61",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 700,
+          "mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round21",
+            "3",
+            "0:35",
+            "Frost Zombie×13",
+            "13",
+            "61",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 4,
+          "ticks_as_stated": 1100,
+          "mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round21",
+            "4",
+            "0:55",
+            "Frost Zombie×13",
+            "13",
+            "61",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 5,
+          "ticks_as_stated": 1500,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 17,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round21",
+            "5",
+            "1:15",
+            "Bomb×4、Frost Zombie×13",
+            "17",
+            "61",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 22,
+      "total_as_stated": "69",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "King Drowned",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round22",
+            "1",
+            "0:10",
+            "King Drowned、Drowned×6、Scuba Zombie×6",
+            "13",
+            "69",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 26,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:鉄剣,鉄靴",
+          "raw": [
+            "Round22",
+            "2",
+            "0:25",
+            "Prisoner Zombie×8、King Drowned×2、Drowned×8、Scuba Zombie×8",
+            "26",
+            "69",
+            "PZ:鉄剣,鉄靴"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 800,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 30,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round22",
+            "3",
+            "0:40",
+            "Prisoner Zombie×12、King Drowned×2、Drowned×8、Scuba Zombie×8",
+            "30",
+            "69",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 23,
+      "total_as_stated": "64",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 13,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round23",
+            "1",
+            "0:10",
+            "Tank Drowned、Scuba Zombie×6、Drowned Wolf×6",
+            "13",
+            "64",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 24,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round23",
+            "2",
+            "0:30",
+            "Prisoner Zombie×6、Tank Drowned×2、Scuba Zombie×8、Drowned Wolf×8",
+            "24",
+            "64",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 1000,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 9,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 27,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round23",
+            "3",
+            "0:50",
+            "Prisoner Zombie×9、Tank Drowned×2、Scuba Zombie×8、Drowned Wolf×8",
+            "27",
+            "64",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 24,
+      "total_as_stated": "70",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 20,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "FRZ:石剣",
+          "raw": [
+            "Round24",
+            "1",
+            "0:10",
+            "Tank Drowned×6、Frost Zombie×4、Scuba Zombie×8、Knight Drowned×2",
+            "20",
+            "70",
+            "FRZ:石剣"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 26,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round24",
+            "2",
+            "0:30",
+            "Tank Drowned×8、Scuba Zombie×8、Drowned Wolf×8、Knight Drowned×2",
+            "26",
+            "70",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 1000,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 24,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round24",
+            "3",
+            "0:50",
+            "Tank Drowned×2、Scuba Zombie×8、Drowned Wolf×8、Knight Drowned×6",
+            "24",
+            "70",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 25,
+      "total_as_stated": "74",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 24,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round25",
+            "1",
+            "0:10",
+            "Bomb×4、Tank Drowned×7、Knight Drowned×5、Fly Zombie×8",
+            "24",
+            "74",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 24,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round25",
+            "2",
+            "0:25",
+            "Tank Zombie×2、Bomb×8、Scuba Zombie×6、Drowned Wolf×8",
+            "24",
+            "74",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 900,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Pigman",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Nurse Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 26,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round25",
+            "3",
+            "0:45",
+            "Tank Drowned×8、Knight Drowned×7、Fly Pigman×7、Nurse Zombie×4",
+            "26",
+            "74",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 26,
+      "total_as_stated": "77",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Basketball Zombie",
+              "count": 9,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 29,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:鉄剣,D靴HZ:石鍬,鎖胴",
+          "raw": [
+            "Round26",
+            "1",
+            "0:10",
+            "Prisoner Zombie×4、Human Zombie×3、Basketball Zombie×9、Knight Drowned×5、Fly Zombie×8",
+            "29",
+            "77",
+            "PZ:鉄剣,D靴HZ:石鍬,鎖胴"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 14,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 24,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "PZ:鉄剣,D靴HZ:石鍬,鎖胴",
+          "raw": [
+            "Round26",
+            "2",
+            "0:30",
+            "Bomb×4、Tank Drowned×14、Drowned Wolf×2、Knight Drowned×4",
+            "24",
+            "77",
+            "PZ:鉄剣,D靴HZ:石鍬,鎖胴"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 1000,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Pigman",
+              "count": 14,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Nurse Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 24,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round26",
+            "3",
+            "0:50",
+            "Tank Drowned×4、Drowned Wolf×4、Fly Pigman×14、Nurse Zombie×2",
+            "24",
+            "77",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 27,
+      "total_as_stated": "80",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 19,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round27",
+            "1",
+            "0:10",
+            "Prisoner Zombie×6、Frost Zombie×7、Fly Zombie×6",
+            "19",
+            "80",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 500,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 23,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round27",
+            "2",
+            "0:25",
+            "Bomb×6、Frost Zombie×7、Knight Drowned×2、Fly Zombie×8",
+            "23",
+            "80",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 900,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 38,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round27",
+            "3",
+            "0:45",
+            "Tank Zombie×6、Scuba Zombie×12、Drowned Wolf×12、Knight Drowned×8",
+            "38",
+            "80",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 28,
+      "total_as_stated": "83",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 19,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round28",
+            "1",
+            "0:10",
+            "Bomb×4、Frost Zombie×7、Fly Zombie×8",
+            "19",
+            "83",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 16,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round28",
+            "2",
+            "0:30",
+            "Frost Zombie×7、Knight Drowned×2、Fly Zombie×7",
+            "16",
+            "83",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 1000,
+          "mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 48,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round28",
+            "3",
+            "0:50",
+            "Prisoner Zombie×12、Tank Zombie×10、Scuba Zombie×10、Drowned Wolf×8、Knight Drowned×8",
+            "48",
+            "83",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 29,
+      "total_as_stated": "95",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 21,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "FRZ:D剣",
+          "raw": [
+            "Round29",
+            "1",
+            "0:10",
+            "Bomb×8、Frost Zombie×13",
+            "21",
+            "95",
+            "FRZ:D剣"
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks_as_stated": 600,
+          "mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 28,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round29",
+            "2",
+            "0:30",
+            "Bomb×8、Frost Zombie×10、Knight Drowned×2、Fly Zombie×8",
+            "28",
+            "95",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks_as_stated": 1100,
+          "mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 46,
+          "total_parenthesis_as_stated": null,
+          "notes_as_stated": "",
+          "raw": [
+            "Round29",
+            "3",
+            "0:55",
+            "Tank Zombie×8、Shady Skeleton×2、Bomb×4、Scuba Zombie×12、Drowned Wolf×12、Knight Drowned×8",
+            "46",
+            "95",
+            ""
+          ],
+          "timer_categories": [
+            "WINDOW"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 30,
+      "total_as_stated": "1(+12x)",
+      "waves": [
+        {
+          "wave": 1,
+          "ticks_as_stated": 200,
+          "mobs": [
+            {
+              "name_as_stated": "Warden",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "total_as_stated": 1,
+          "total_parenthesis_as_stated": "+12x",
+          "notes_as_stated": "(召喚)",
+          "raw": [
+            "Round30",
+            "1",
+            "0:10",
+            "Warden(Guard Zombie×6x、Drowned Wolf×6x)",
+            "1(+12x)",
+            "1(+12x)",
+            "(召喚)"
+          ],
+          "timer_categories": [
+            "BOSS"
+          ]
+        }
+      ]
+    }
+  ],
+  "other_events_as_stated": [
+    {
+      "label_as_stated": "The Boiler",
+      "raw": [
+        "The Boiler",
+        "The Boiler",
+        "即時",
+        "Blaze×9",
+        "(+9)",
+        "(+9)",
+        ""
+      ]
+    },
+    {
+      "label_as_stated": "Escape",
+      "raw": [
+        "Escape",
+        "1~8",
+        "0:00~15秒間隔",
+        "Prisoner Zombie、Baby Prisoner Pigman、Bomb、(Human Zombie、Inferno Pigman) or (Scuba Zombie、Knight Drowned)上記の組み合わせのうちどちらかランダムな5体×4つの窓×8wave",
+        "160",
+        "161(+12x)",
+        "PZ:D剣,D靴,鉄脚"
+      ]
+    },
+    {
+      "label_as_stated": "Escape",
+      "raw": [
+        "Escape",
+        "5",
+        "1:00",
+        "Warden(Guard Zombie×6x、Drowned Wolf×6x)",
+        "1(+12x)",
+        "161(+12x)",
+        "(召喚)"
+      ]
+    }
+  ],
+  "issues": [],
+  "scope": "Only explicitly labelled Prison Normal rows; never copied into Hard/RIP."
+}

@@ -1,0 +1,403 @@
+{
+  "status": "Prison_source_prize_pool_shared_transactions",
+  "original_verified": false,
+  "runtime_integrated": false,
+  "trigger": "each nonterminal round_clear",
+  "exclude_current_region": true,
+  "destination_region_must_be_open": true,
+  "selection": "uniform among eligible other open regions with configured chest sites, then uniform among valid sites in that region",
+  "no_candidate": "keep current site",
+  "initial_site": "chest_shower_room",
+  "candidate_sites": [
+    {
+      "site_id": "chest_cell_block",
+      "region_id": "cell_block",
+      "position": {
+        "x": 93,
+        "y": 71,
+        "z": 5
+      },
+      "interaction_stand": [
+        91.5,
+        71,
+        6
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            93,
+            71,
+            5
+          ],
+          "id": 54,
+          "data": 4
+        },
+        {
+          "position": [
+            93,
+            71,
+            6
+          ],
+          "id": 54,
+          "data": 4
+        }
+      ],
+      "gold": 1000,
+      "camera_block": [
+        93,
+        75,
+        5
+      ],
+      "camera_lever_block": [
+        93,
+        74,
+        5
+      ],
+      "wall_pane_block": [
+        94,
+        72,
+        5
+      ],
+      "source_position_exact_original_proven": false,
+      "origin": "Cell Block source-video landmark alignment to downloaded camera/lever/glass-pane geometry beside Corridors. Two chest blocks face west under that camera. Measured block candidate; exact original coordinates remain unverified."
+    },
+    {
+      "site_id": "chest_shower_room",
+      "region_id": "shower_room",
+      "position": {
+        "x": 33,
+        "y": 71,
+        "z": -10
+      },
+      "interaction_stand": [
+        34,
+        71,
+        -11.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            33,
+            71,
+            -10
+          ],
+          "id": 54,
+          "data": 2
+        },
+        {
+          "position": [
+            34,
+            71,
+            -10
+          ],
+          "id": 54,
+          "data": 2
+        }
+      ],
+      "gold": 1000,
+      "origin": "Explicit working chest placement on measured open native floor. Original count/location is unverified; no source building block is overwritten."
+    },
+    {
+      "site_id": "chest_library",
+      "region_id": "library",
+      "position": {
+        "x": 123,
+        "y": 78,
+        "z": -9
+      },
+      "interaction_stand": [
+        124,
+        78,
+        -10.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            123,
+            78,
+            -9
+          ],
+          "id": 54,
+          "data": 2
+        },
+        {
+          "position": [
+            124,
+            78,
+            -9
+          ],
+          "id": 54,
+          "data": 2
+        }
+      ],
+      "gold": 1000,
+      "origin": "Explicit working chest placement on measured open native floor. Original count/location is unverified; no source building block is overwritten."
+    },
+    {
+      "site_id": "chest_yard",
+      "region_id": "yard",
+      "position": {
+        "x": 45,
+        "y": 71,
+        "z": 30
+      },
+      "interaction_stand": [
+        46,
+        71,
+        28.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            45,
+            71,
+            30
+          ],
+          "id": 54,
+          "data": 2
+        },
+        {
+          "position": [
+            46,
+            71,
+            30
+          ],
+          "id": 54,
+          "data": 2
+        }
+      ],
+      "gold": 1000,
+      "origin": "Explicit working chest placement on measured open native floor. Original count/location is unverified; no source building block is overwritten."
+    },
+    {
+      "site_id": "chest_offices",
+      "region_id": "offices",
+      "position": {
+        "x": 46,
+        "y": 71,
+        "z": 76
+      },
+      "interaction_stand": [
+        47,
+        71,
+        74.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            46,
+            71,
+            76
+          ],
+          "id": 54,
+          "data": 2
+        },
+        {
+          "position": [
+            47,
+            71,
+            76
+          ],
+          "id": 54,
+          "data": 2
+        }
+      ],
+      "gold": 1000,
+      "origin": "Explicit working chest placement on measured open native floor. Original count/location is unverified; no source building block is overwritten."
+    },
+    {
+      "site_id": "chest_stockage",
+      "region_id": "stockage",
+      "position": {
+        "x": 98,
+        "y": 64,
+        "z": -19
+      },
+      "interaction_stand": [
+        100.5,
+        64,
+        -18.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            98,
+            64,
+            -19
+          ],
+          "id": 54,
+          "data": 5
+        },
+        {
+          "position": [
+            98,
+            64,
+            -18
+          ],
+          "id": 54,
+          "data": 5
+        }
+      ],
+      "gold": 1000,
+      "source_url": "https://www.bilibili.com/video/BV1Vr421F7dg/",
+      "source_video": "docs/research/prison/video/black-hole-original.mp4",
+      "source_video_sha256": "9fbf44fddbcb04678005969bfa84fb41deab64a7b0de25e754c4ad411190f581",
+      "source_game_date": "2024-06-28",
+      "source_frames": [
+        {
+          "ordinal": 5,
+          "source_frame": 2550,
+          "seconds": 85.0,
+          "requested_seconds": [
+            85.0
+          ],
+          "file": "build/prison/chest-reference-stockage/frame-0005.png",
+          "sha256": "45009d77e469004b01944a263802e31031e35af9cdab9a0c81cc540c0016c5ac"
+        }
+      ],
+      "secret_wall_reference": [
+        99,
+        65,
+        -21
+      ],
+      "source_position_exact_original_proven": false,
+      "origin": "Stockage source-video85s shows a double chest along the left wall beside the secret cracked wall. Aligned to downloaded secret wall z=-21 and west wall x=97. Measured block candidate; exact original coordinates remain unverified."
+    },
+    {
+      "site_id": "chest_the_deep",
+      "region_id": "the_deep",
+      "position": {
+        "x": 73,
+        "y": 62,
+        "z": -15
+      },
+      "interaction_stand": [
+        74,
+        62,
+        -16.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            73,
+            62,
+            -15
+          ],
+          "id": 54,
+          "data": 2
+        },
+        {
+          "position": [
+            74,
+            62,
+            -15
+          ],
+          "id": 54,
+          "data": 2
+        }
+      ],
+      "gold": 1000,
+      "origin": "Explicit working chest placement on measured open native floor. Original count/location is unverified; no source building block is overwritten."
+    }
+  ],
+  "region_binding": "bound to spatial-adopted region IDs; all selected locations contain an actual pair of chests",
+  "transaction": {
+    "round_clear": "set pending migration keyed by match_id/round_id; stop accepting new rolls",
+    "in_flight": "finish already-paid roll and existing claim window; never delete awarded item during migration",
+    "after_transaction_closed": "select destination using current unlocks, remove old display/click target, atomically set location, recreate display, reopen rolls",
+    "duration_ticks": 20,
+    "cooldown_begins": "after transaction closed",
+    "claim_window_ticks": 200,
+    "claim_expiry": "remove prize and display; send chest.expired privately to owner, then close transaction",
+    "duplicate_event": "idempotent by match_id/round_id",
+    "match_terminal": "cancel pending migration; final round goes directly to match cleanup",
+    "claim_window_origin": "user_confirmed",
+    "claim_start": "award is displayed at roll tick80; interval [award_tick,award_tick+200)",
+    "offline_notification": "queue one expiry message per transaction for next rejoin to this match; never send externally; discard at match teardown"
+  },
+  "roll_presentation": {
+    "update_at_ticks": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      46,
+      52,
+      60,
+      70
+    ],
+    "award_at_ticks": 80,
+    "visual_items": "presentation only; actual prize chosen once by pool rules; sounds do not reroll prize"
+  },
+  "remaining": [
+    "Original chest count/locations and exact model/labels require source comparison."
+  ],
+  "prize_pool": {
+    "weapons": [
+      "flamethrower",
+      "the_puncher",
+      "gold_digger",
+      "zombie_zapper"
+    ],
+    "weights": {
+      "flamethrower": 1,
+      "the_puncher": 1,
+      "gold_digger": 1,
+      "zombie_zapper": 1,
+      "heal": 1,
+      "lightning_rod": 1
+    },
+    "direct_purchase_weapons": [
+      "black_hole_gun",
+      "double_barrel_shotgun",
+      "nail_gun",
+      "rail_gun",
+      "rifle",
+      "rocket_launcher",
+      "shotgun",
+      "sniper",
+      "the_baller"
+    ],
+    "selection": "uniform integer index in sorted eligible list; choose once after debit; no pity/duplicate filtering/forced reroll",
+    "explicit_starter_exclusions": [
+      "pistol",
+      "knife",
+      "practice_gun"
+    ],
+    "starter_interpretation": "用户最新明确排除初始手枪、小刀、练习枪；其余无法直接购买的正式武器等概率入池。",
+    "upgrade_level_on_award": 0,
+    "skills": [
+      "heal",
+      "lightning_rod"
+    ]
+  },
+  "transaction_rules": {
+    "price_gold": 1000,
+    "eligible": "connected ALIVE arena member in current chest open region, <=3blocks 3D from box center, right-click",
+    "lock": "one transaction per active box; first accepted server event owns it",
+    "dedupe": "player_id/chest_id/interaction_sequence; rate limit same player4ticks",
+    "debit": "validate state, selected slot, ownership and balance, then debit once and store roll seed/prize before animation",
+    "owner_downed": "roll continues and expiry continues; cannot claim until revived",
+    "owner_dead_or_offline": "roll/prize continues until fixed expiry; reconnect never bypasses DEAD state; no reroll/refund",
+    "claim": "only original owner, ALIVE, in range before deadline; apply item and clear award atomically",
+    "duplicate_weapon": "keep existing upgrade level; fill magazine/reserve to its existing capacities, consume award; no duplicate inventory weapon",
+    "knife_or_puncher": "replace melee slot0; preserve gun slots",
+    "gun": "use selected valid gun slot, or first empty unlocked gun slot; otherwise require selecting slot1/2/3 and clicking again",
+    "refund": "only internal failure before committing a valid prize; player leaving/dying/expiry gives no refund"
+  },
+  "initial_sites": [
+    "chest_shower_room",
+    "chest_library",
+    "chest_yard",
+    "chest_offices",
+    "chest_stockage",
+    "chest_the_deep"
+  ]
+}

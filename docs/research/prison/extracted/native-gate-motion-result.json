@@ -1,0 +1,3286 @@
+{
+  "status": "native_gate_motion_observations_completed",
+  "cases": 48,
+  "teleports_after_spawn": 0,
+  "controller": "Production NativeMobPlatform.Zombie / SurfaceNavigation, native tick movement, probe speed .25",
+  "full_gameplay_validated": false,
+  "observations": [
+    {
+      "from_region": "alleyway",
+      "to_region": "the_courts",
+      "from": [
+        89.5,
+        71.0,
+        66.5
+      ],
+      "to": [
+        92.5,
+        71.0,
+        66.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        92.5,
+        71.0,
+        66.5
+      ],
+      "reaches_target": true,
+      "door": "door_alley_courts",
+      "reached_with_native_motion": true,
+      "ticks": 55,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        93.5,
+        71.0,
+        66.5
+      ],
+      "final_feet": [
+        92.78957145325845,
+        71.0,
+        65.53806722794522
+      ],
+      "final_region": "the_courts",
+      "trace": [
+        [
+          89.5,
+          71.0,
+          66.5
+        ],
+        [
+          89.71437355119743,
+          72.00133597911214,
+          66.66160389069624
+        ],
+        [
+          89.95826517143212,
+          72.0155550727022,
+          66.70898375340624
+        ],
+        [
+          90.48581289303196,
+          72.0,
+          66.67142863810881
+        ],
+        [
+          91.14621221910541,
+          72.0,
+          66.57628001935629
+        ],
+        [
+          91.35050782697787,
+          72.0,
+          66.15766567656226
+        ],
+        [
+          90.8447197615914,
+          72.0,
+          66.28112113666147
+        ],
+        [
+          91.05381935964687,
+          72.0,
+          66.62030793465257
+        ],
+        [
+          91.34197287602754,
+          72.0,
+          66.13135385188271
+        ],
+        [
+          91.76003414606846,
+          72.0,
+          65.69275253800652
+        ],
+        [
+          92.4017762829199,
+          72.0,
+          65.51591969111576
+        ],
+        [
+          92.78957145325845,
+          71.0,
+          65.53806722794522
+        ]
+      ]
+    },
+    {
+      "from_region": "the_courts",
+      "to_region": "alleyway",
+      "from": [
+        92.5,
+        71.0,
+        66.5
+      ],
+      "to": [
+        89.5,
+        71.0,
+        66.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        89.5,
+        71.0,
+        66.5
+      ],
+      "reaches_target": true,
+      "door": "door_alley_courts",
+      "reached_with_native_motion": true,
+      "ticks": 34,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        88.5,
+        71.0,
+        66.5
+      ],
+      "final_feet": [
+        89.18025004814592,
+        71.0,
+        66.49829049612222
+      ],
+      "final_region": "alleyway",
+      "trace": [
+        [
+          92.5,
+          71.0,
+          66.5
+        ],
+        [
+          92.26986481723854,
+          72.00133597911214,
+          66.64039708992736
+        ],
+        [
+          92.01914295495762,
+          72.0155550727022,
+          66.67033143546064
+        ],
+        [
+          91.48694323318917,
+          72.0,
+          66.63903565827854
+        ],
+        [
+          90.82443743803415,
+          72.0,
+          66.57292139188162
+        ],
+        [
+          90.15208069362092,
+          72.0,
+          66.5383989074054
+        ],
+        [
+          89.48003065348111,
+          71.92159999847412,
+          66.50914405647393
+        ]
+      ]
+    },
+    {
+      "from_region": "basement_corridor",
+      "to_region": "corridors",
+      "from": [
+        121.5,
+        64.0,
+        11.5
+      ],
+      "to": [
+        123.5,
+        64.0,
+        11.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        123.5,
+        64.0,
+        11.5
+      ],
+      "reaches_target": true,
+      "door": "door_basement_corridor_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        125.0,
+        64.0,
+        11.5
+      ],
+      "final_feet": [
+        123.85170342864296,
+        64.0,
+        11.597742597761933
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          121.5,
+          64.0,
+          11.5
+        ],
+        [
+          121.85000682681257,
+          64.0,
+          11.639884148448143
+        ],
+        [
+          122.50506798193173,
+          64.0,
+          11.627661339662406
+        ],
+        [
+          123.17806057788724,
+          64.0,
+          11.613883796104599
+        ],
+        [
+          123.85170342864296,
+          64.0,
+          11.597742597761933
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "basement_corridor",
+      "from": [
+        123.5,
+        64.0,
+        11.5
+      ],
+      "to": [
+        121.5,
+        64.0,
+        11.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        121.5,
+        64.0,
+        11.5
+      ],
+      "reaches_target": true,
+      "door": "door_basement_corridor_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        120.0,
+        64.0,
+        11.5
+      ],
+      "final_feet": [
+        121.13926017662938,
+        64.0,
+        11.566620181337685
+      ],
+      "final_region": "basement_corridor",
+      "trace": [
+        [
+          123.5,
+          64.0,
+          11.5
+        ],
+        [
+          123.13995607802958,
+          64.0,
+          11.624752189055771
+        ],
+        [
+          122.48443442213244,
+          64.0,
+          11.60945545721309
+        ],
+        [
+          121.81187576170943,
+          64.0,
+          11.591098138154239
+        ],
+        [
+          121.13926017662938,
+          64.0,
+          11.566620181337685
+        ]
+      ]
+    },
+    {
+      "from_region": "boiler_room",
+      "to_region": "the_deep",
+      "from": [
+        69.5,
+        62.0,
+        1.5
+      ],
+      "to": [
+        71.5,
+        62.0,
+        1.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        71.5,
+        62.0,
+        1.5
+      ],
+      "reaches_target": true,
+      "door": "door_boiler_room_the_deep",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        73.0,
+        62.0,
+        1.5
+      ],
+      "final_feet": [
+        71.84447470104709,
+        62.0,
+        1.6034926094654904
+      ],
+      "final_region": "the_deep",
+      "trace": [
+        [
+          69.5,
+          62.0,
+          1.5
+        ],
+        [
+          69.84352158940399,
+          62.0,
+          1.6479392831753896
+        ],
+        [
+          70.49803440897082,
+          62.0,
+          1.6350417330469893
+        ],
+        [
+          71.1709307292767,
+          62.0,
+          1.6205133462864862
+        ],
+        [
+          71.84447470104709,
+          62.0,
+          1.6034926094654904
+        ]
+      ]
+    },
+    {
+      "from_region": "the_deep",
+      "to_region": "boiler_room",
+      "from": [
+        71.5,
+        62.0,
+        1.5
+      ],
+      "to": [
+        69.5,
+        62.0,
+        1.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        69.5,
+        62.0,
+        1.5
+      ],
+      "reaches_target": true,
+      "door": "door_boiler_room_the_deep",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        68.0,
+        62.0,
+        1.5
+      ],
+      "final_feet": [
+        69.13386935340606,
+        62.0,
+        1.5647358243540253
+      ],
+      "final_region": "boiler_room",
+      "trace": [
+        [
+          71.5,
+          62.0,
+          1.5
+        ],
+        [
+          71.13509576686518,
+          62.0,
+          1.6215494956076468
+        ],
+        [
+          70.47919484954397,
+          62.0,
+          1.6066163988970543
+        ],
+        [
+          69.80656901857198,
+          62.0,
+          1.5886752709001626
+        ],
+        [
+          69.13386935340606,
+          62.0,
+          1.5647358243540253
+        ]
+      ]
+    },
+    {
+      "from_region": "cafeteria",
+      "to_region": "kitchen",
+      "from": [
+        121.5,
+        71.0,
+        32.5
+      ],
+      "to": [
+        123.5,
+        71.0,
+        32.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        123.5,
+        71.0,
+        32.5
+      ],
+      "reaches_target": true,
+      "door": "door_cafeteria_kitchen",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        125.0,
+        71.0,
+        32.5
+      ],
+      "final_feet": [
+        123.85578257834489,
+        71.0,
+        32.594278520416836
+      ],
+      "final_region": "kitchen",
+      "trace": [
+        [
+          121.5,
+          71.0,
+          32.5
+        ],
+        [
+          121.85367168497216,
+          71.0,
+          32.63500049545094
+        ],
+        [
+          122.50903299343916,
+          71.0,
+          32.623188427860285
+        ],
+        [
+          123.18208102596815,
+          71.0,
+          32.60987433719113
+        ],
+        [
+          123.85578257834489,
+          71.0,
+          32.594278520416836
+        ]
+      ]
+    },
+    {
+      "from_region": "kitchen",
+      "to_region": "cafeteria",
+      "from": [
+        123.5,
+        71.0,
+        32.5
+      ],
+      "to": [
+        121.5,
+        71.0,
+        32.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        121.5,
+        71.0,
+        32.5
+      ],
+      "reaches_target": true,
+      "door": "door_cafeteria_kitchen",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        120.0,
+        71.0,
+        32.5
+      ],
+      "final_feet": [
+        121.14255955116592,
+        71.0,
+        32.56866722458523
+      ],
+      "final_region": "cafeteria",
+      "trace": [
+        [
+          123.5,
+          71.0,
+          32.5
+        ],
+        [
+          123.14284166560302,
+          71.0,
+          32.62835761669572
+        ],
+        [
+          122.48756111979944,
+          71.0,
+          32.61263862599168
+        ],
+        [
+          121.81507396089029,
+          71.0,
+          32.59377723650556
+        ],
+        [
+          121.14255955116592,
+          71.0,
+          32.56866722458523
+        ]
+      ]
+    },
+    {
+      "from_region": "cell_block",
+      "to_region": "corridors",
+      "from": [
+        101.5,
+        71.0,
+        0.5
+      ],
+      "to": [
+        103.5,
+        71.0,
+        0.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        103.5,
+        71.0,
+        0.5
+      ],
+      "reaches_target": true,
+      "door": "door_cell_block_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        105.0,
+        71.0,
+        0.5
+      ],
+      "final_feet": [
+        103.84811701910623,
+        71.0,
+        0.6006631209195974
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          101.5,
+          71.0,
+          0.5
+        ],
+        [
+          101.84678738683259,
+          71.0,
+          0.6439719373041215
+        ],
+        [
+          102.50157877037348,
+          71.0,
+          0.631402949630973
+        ],
+        [
+          103.17452267452845,
+          71.0,
+          0.6172382422403815
+        ],
+        [
+          103.84811701910623,
+          71.0,
+          0.6006631209195974
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "cell_block",
+      "from": [
+        103.5,
+        71.0,
+        0.5
+      ],
+      "to": [
+        101.5,
+        71.0,
+        0.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        101.5,
+        71.0,
+        0.5
+      ],
+      "reaches_target": true,
+      "door": "door_cell_block_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        100.0,
+        71.0,
+        0.5
+      ],
+      "final_feet": [
+        101.13711253771369,
+        71.0,
+        0.5658908375712337
+      ],
+      "final_region": "cell_block",
+      "trace": [
+        [
+          103.5,
+          71.0,
+          0.5
+        ],
+        [
+          103.13801925150507,
+          71.0,
+          0.6235072530048194
+        ],
+        [
+          102.48234668209196,
+          71.0,
+          0.6083512807904037
+        ],
+        [
+          101.80976213234797,
+          71.0,
+          0.5901522264989318
+        ],
+        [
+          101.13711253771369,
+          71.0,
+          0.5658908375712337
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "cafeteria",
+      "from": [
+        116.5,
+        71.0,
+        12.5
+      ],
+      "to": [
+        116.5,
+        71.0,
+        14.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        116.5,
+        71.0,
+        14.5
+      ],
+      "reaches_target": true,
+      "door": "door_corridors_cafeteria",
+      "reached_with_native_motion": true,
+      "ticks": 19,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        116.5,
+        71.0,
+        16.0
+      ],
+      "final_feet": [
+        116.5,
+        71.0,
+        14.80770055996537
+      ],
+      "final_region": "cafeteria",
+      "trace": [
+        [
+          116.5,
+          71.0,
+          12.5
+        ],
+        [
+          116.5,
+          71.0,
+          12.932831361774598
+        ],
+        [
+          116.5,
+          71.0,
+          13.594165134299734
+        ],
+        [
+          116.5,
+          71.0,
+          14.268082816739193
+        ]
+      ]
+    },
+    {
+      "from_region": "cafeteria",
+      "to_region": "corridors",
+      "from": [
+        116.5,
+        71.0,
+        14.5
+      ],
+      "to": [
+        116.5,
+        71.0,
+        12.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        116.5,
+        71.0,
+        12.5
+      ],
+      "reaches_target": true,
+      "door": "door_corridors_cafeteria",
+      "reached_with_native_motion": true,
+      "ticks": 24,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        116.5,
+        71.0,
+        11.0
+      ],
+      "final_feet": [
+        116.40086438229852,
+        71.0,
+        12.080515155827884
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          116.5,
+          71.0,
+          14.5
+        ],
+        [
+          116.18691126467469,
+          71.0,
+          14.529857453508182
+        ],
+        [
+          116.1431482812173,
+          71.0,
+          13.940901316628157
+        ],
+        [
+          116.20350522010123,
+          71.0,
+          13.277736808457544
+        ],
+        [
+          116.31058126825381,
+          71.0,
+          12.61251895672797
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "library",
+      "from": [
+        119.5,
+        78.0,
+        -3.5
+      ],
+      "to": [
+        121.5,
+        78.0,
+        -3.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        121.5,
+        78.0,
+        -3.5
+      ],
+      "reaches_target": true,
+      "door": "door_corridors_library",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        123.0,
+        78.0,
+        -3.5
+      ],
+      "final_feet": [
+        121.84373256846293,
+        78.0,
+        -3.3959379079531535
+      ],
+      "final_region": "library",
+      "trace": [
+        [
+          119.5,
+          78.0,
+          -3.5
+        ],
+        [
+          119.8428570337094,
+          78.0,
+          -3.3512624930370256
+        ],
+        [
+          120.49731266266217,
+          78.0,
+          -3.364224580327387
+        ],
+        [
+          121.17019786919823,
+          78.0,
+          -3.378840951925482
+        ],
+        [
+          121.84373256846293,
+          78.0,
+          -3.3959379079531535
+        ]
+      ]
+    },
+    {
+      "from_region": "library",
+      "to_region": "corridors",
+      "from": [
+        121.5,
+        78.0,
+        -3.5
+      ],
+      "to": [
+        119.5,
+        78.0,
+        -3.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        119.5,
+        78.0,
+        -3.5
+      ],
+      "reaches_target": true,
+      "door": "door_corridors_library",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        118.0,
+        78.0,
+        -3.5
+      ],
+      "final_feet": [
+        119.13968699791094,
+        78.0,
+        -3.433232490888088
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          121.5,
+          78.0,
+          -3.5
+        ],
+        [
+          121.14034270426565,
+          78.0,
+          -3.3750125856439013
+        ],
+        [
+          120.48485135782995,
+          78.0,
+          -3.3903386418076593
+        ],
+        [
+          119.81229772288835,
+          78.0,
+          -3.4087252686566103
+        ],
+        [
+          119.13968699791094,
+          78.0,
+          -3.433232490888088
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "visitors_room",
+      "from": [
+        119.5,
+        71.0,
+        -4.5
+      ],
+      "to": [
+        121.5,
+        71.0,
+        -4.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        121.5,
+        71.0,
+        -4.5
+      ],
+      "reaches_target": true,
+      "door": "door_corridors_visitors_room",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        123.0,
+        71.0,
+        -4.5
+      ],
+      "final_feet": [
+        121.8570742317719,
+        71.0,
+        -4.406862099534658
+      ],
+      "final_region": "visitors_room",
+      "trace": [
+        [
+          119.5,
+          71.0,
+          -4.5
+        ],
+        [
+          119.85483323364693,
+          71.0,
+          -4.366609429587436
+        ],
+        [
+          120.5102877843388,
+          71.0,
+          -4.3782865341015285
+        ],
+        [
+          121.1833536785606,
+          71.0,
+          -4.391448088335631
+        ],
+        [
+          121.8570742317719,
+          71.0,
+          -4.406862099534658
+        ]
+      ]
+    },
+    {
+      "from_region": "visitors_room",
+      "to_region": "corridors",
+      "from": [
+        121.5,
+        71.0,
+        -4.5
+      ],
+      "to": [
+        119.5,
+        71.0,
+        -4.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        119.5,
+        71.0,
+        -4.5
+      ],
+      "reaches_target": true,
+      "door": "door_corridors_visitors_room",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        118.0,
+        71.0,
+        -4.5
+      ],
+      "final_feet": [
+        119.14211206431013,
+        71.0,
+        -4.431648264133811
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          121.5,
+          71.0,
+          -4.5
+        ],
+        [
+          121.14245361025198,
+          71.0,
+          -4.37219219371441
+        ],
+        [
+          120.48713955893672,
+          71.0,
+          -4.387846674730509
+        ],
+        [
+          119.81464242110683,
+          71.0,
+          -4.406637733296931
+        ],
+        [
+          119.14211206431013,
+          71.0,
+          -4.431648264133811
+        ]
+      ]
+    },
+    {
+      "from_region": "guards_gunroom",
+      "to_region": "boiler_room",
+      "from": [
+        52.5,
+        62.0,
+        7.5
+      ],
+      "to": [
+        54.5,
+        62.0,
+        7.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        54.5,
+        62.0,
+        7.5
+      ],
+      "reaches_target": true,
+      "door": "door_guards_gunroom_boiler_room",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        56.0,
+        62.0,
+        7.5
+      ],
+      "final_feet": [
+        54.85126851582739,
+        62.0,
+        7.598108605583689
+      ],
+      "final_region": "boiler_room",
+      "trace": [
+        [
+          52.5,
+          62.0,
+          7.5
+        ],
+        [
+          52.84961584769552,
+          62.0,
+          7.640390934291786
+        ],
+        [
+          53.50464472448241,
+          62.0,
+          7.628127052550695
+        ],
+        [
+          54.17763147726701,
+          62.0,
+          7.61430257894986
+        ],
+        [
+          54.85126851582739,
+          62.0,
+          7.598108605583689
+        ]
+      ]
+    },
+    {
+      "from_region": "boiler_room",
+      "to_region": "guards_gunroom",
+      "from": [
+        54.5,
+        62.0,
+        7.5
+      ],
+      "to": [
+        52.5,
+        62.0,
+        7.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        52.5,
+        62.0,
+        7.5
+      ],
+      "reaches_target": true,
+      "door": "door_guards_gunroom_boiler_room",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        51.0,
+        62.0,
+        7.5
+      ],
+      "final_feet": [
+        52.14019050718472,
+        62.0,
+        7.566979515085239
+      ],
+      "final_region": "guards_gunroom",
+      "trace": [
+        [
+          54.5,
+          62.0,
+          7.5
+        ],
+        [
+          54.14079257193894,
+          62.0,
+          7.625363455804307
+        ],
+        [
+          53.485336326431465,
+          62.0,
+          7.610002210082729
+        ],
+        [
+          52.81279099498639,
+          62.0,
+          7.591556966955085
+        ],
+        [
+          52.14019050718472,
+          62.0,
+          7.566979515085239
+        ]
+      ]
+    },
+    {
+      "from_region": "guards_gunroom",
+      "to_region": "guards_quarters",
+      "from": [
+        25.5,
+        73.0,
+        37.5
+      ],
+      "to": [
+        27.5,
+        73.0,
+        37.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        27.5,
+        73.0,
+        37.5
+      ],
+      "reaches_target": true,
+      "door": "door_guards_gunroom_guards_quarters",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        29.0,
+        73.0,
+        37.5
+      ],
+      "final_feet": [
+        27.85745658111967,
+        73.0,
+        37.59279136972402
+      ],
+      "final_region": "guards_quarters",
+      "trace": [
+        [
+          25.5,
+          73.0,
+          37.5
+        ],
+        [
+          25.855177929052388,
+          73.0,
+          37.63291497652319
+        ],
+        [
+          26.51066010525383,
+          73.0,
+          37.62127894705993
+        ],
+        [
+          27.183731555266395,
+          73.0,
+          37.608164327292634
+        ],
+        [
+          27.85745658111967,
+          73.0,
+          37.59279136972402
+        ]
+      ]
+    },
+    {
+      "from_region": "guards_quarters",
+      "to_region": "guards_gunroom",
+      "from": [
+        27.5,
+        73.0,
+        37.5
+      ],
+      "to": [
+        25.5,
+        73.0,
+        37.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        25.5,
+        73.0,
+        37.5
+      ],
+      "reaches_target": true,
+      "door": "door_guards_gunroom_guards_quarters",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        24.0,
+        73.0,
+        37.5
+      ],
+      "final_feet": [
+        25.13575987618442,
+        73.0,
+        37.56540274345446
+      ],
+      "final_region": "guards_gunroom",
+      "trace": [
+        [
+          27.5,
+          73.0,
+          37.5
+        ],
+        [
+          27.136799308889128,
+          73.0,
+          37.622691026703826
+        ],
+        [
+          26.481031269377254,
+          73.0,
+          37.60762889594901
+        ],
+        [
+          25.808429779596114,
+          73.0,
+          37.58953535515014
+        ],
+        [
+          25.13575987618442,
+          73.0,
+          37.56540274345446
+        ]
+      ]
+    },
+    {
+      "from_region": "guards_quarters",
+      "to_region": "yard",
+      "from": [
+        41.5,
+        73.0,
+        22.5
+      ],
+      "to": [
+        43.5,
+        73.0,
+        22.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        43.5,
+        73.0,
+        22.5
+      ],
+      "reaches_target": true,
+      "door": "door_guards_quarters_yard",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        45.0,
+        73.0,
+        22.5
+      ],
+      "final_feet": [
+        43.84195485026433,
+        73.0,
+        22.605382078231845
+      ],
+      "final_region": "yard",
+      "trace": [
+        [
+          41.5,
+          73.0,
+          22.5
+        ],
+        [
+          41.841264760351514,
+          73.0,
+          22.650591200587872
+        ],
+        [
+          42.495581762555204,
+          73.0,
+          22.637470705804947
+        ],
+        [
+          43.16844385267641,
+          73.0,
+          22.62268423605484
+        ],
+        [
+          43.84195485026433,
+          73.0,
+          22.605382078231845
+        ]
+      ]
+    },
+    {
+      "from_region": "yard",
+      "to_region": "guards_quarters",
+      "from": [
+        43.5,
+        73.0,
+        22.5
+      ],
+      "to": [
+        41.5,
+        73.0,
+        22.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        41.5,
+        73.0,
+        22.5
+      ],
+      "reaches_target": true,
+      "door": "door_guards_quarters_yard",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        40.0,
+        73.0,
+        22.5
+      ],
+      "final_feet": [
+        41.132229718909834,
+        73.0,
+        22.564132546151196
+      ],
+      "final_region": "guards_quarters",
+      "trace": [
+        [
+          43.5,
+          73.0,
+          22.5
+        ],
+        [
+          43.13361985736979,
+          73.0,
+          22.620518463041773
+        ],
+        [
+          42.47760348644417,
+          73.0,
+          22.60570267246305
+        ],
+        [
+          41.804956656229045,
+          73.0,
+          22.587896372733777
+        ],
+        [
+          41.132229718909834,
+          73.0,
+          22.564132546151196
+        ]
+      ]
+    },
+    {
+      "from_region": "medical_bay",
+      "to_region": "corridors",
+      "from": [
+        125.5,
+        78.0,
+        30.5
+      ],
+      "to": [
+        127.5,
+        78.0,
+        30.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        127.5,
+        78.0,
+        30.5
+      ],
+      "reaches_target": true,
+      "door": "door_medical_bay_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        129.0,
+        78.0,
+        30.5
+      ],
+      "final_feet": [
+        127.85017604228992,
+        78.0,
+        30.599011020986264
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          125.5,
+          78.0,
+          30.5
+        ],
+        [
+          125.84863469399717,
+          78.0,
+          30.64165116406036
+        ],
+        [
+          126.5035814416047,
+          78.0,
+          30.629275799514627
+        ],
+        [
+          127.17655332914595,
+          78.0,
+          30.615334001621132
+        ],
+        [
+          127.85017604228992,
+          78.0,
+          30.599011020986264
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "medical_bay",
+      "from": [
+        127.5,
+        78.0,
+        30.5
+      ],
+      "to": [
+        125.5,
+        78.0,
+        30.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        125.5,
+        78.0,
+        30.5
+      ],
+      "reaches_target": true,
+      "door": "door_medical_bay_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        124.0,
+        78.0,
+        30.5
+      ],
+      "final_feet": [
+        125.14014845492098,
+        78.0,
+        30.566959581622683
+      ],
+      "final_region": "medical_bay",
+      "trace": [
+        [
+          127.5,
+          78.0,
+          30.5
+        ],
+        [
+          127.14075466206242,
+          78.0,
+          30.625325962487437
+        ],
+        [
+          126.4852957033127,
+          78.0,
+          30.60996471676586
+        ],
+        [
+          125.81274955987044,
+          78.0,
+          30.59152533608099
+        ],
+        [
+          125.14014845492098,
+          78.0,
+          30.566959581622683
+        ]
+      ]
+    },
+    {
+      "from_region": "medical_bay",
+      "to_region": "the_courts",
+      "from": [
+        120.5,
+        78.5,
+        36.5
+      ],
+      "to": [
+        120.5,
+        78.0,
+        39.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        120.5,
+        78.0,
+        39.5
+      ],
+      "reaches_target": true,
+      "door": "door_medical_courts",
+      "reached_with_native_motion": true,
+      "ticks": 21,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        120.5,
+        78.0,
+        39.5
+      ],
+      "final_feet": [
+        120.5,
+        79.0,
+        39.077522300560986
+      ],
+      "final_region": "the_courts",
+      "trace": [
+        [
+          120.5,
+          78.5,
+          36.5
+        ],
+        [
+          120.5,
+          79.0,
+          36.932831361774596
+        ],
+        [
+          120.5,
+          79.0,
+          37.59416513429973
+        ],
+        [
+          120.5,
+          79.0,
+          38.268082816739195
+        ],
+        [
+          120.5,
+          79.0,
+          38.94261113048507
+        ]
+      ]
+    },
+    {
+      "from_region": "the_courts",
+      "to_region": "medical_bay",
+      "from": [
+        120.5,
+        78.0,
+        39.5
+      ],
+      "to": [
+        120.5,
+        78.5,
+        36.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        120.5,
+        79.0,
+        36.5
+      ],
+      "reaches_target": true,
+      "door": "door_medical_courts",
+      "reached_with_native_motion": true,
+      "ticks": 65,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        121.5,
+        78.0,
+        35.5
+      ],
+      "final_feet": [
+        121.09962291974567,
+        78.53584062504456,
+        36.380005062821034
+      ],
+      "final_region": "medical_bay",
+      "trace": [
+        [
+          120.5,
+          78.0,
+          39.5
+        ],
+        [
+          120.18617613783385,
+          78.0,
+          39.520750992813156
+        ],
+        [
+          120.15109131938215,
+          79.16610926093821,
+          39.30000001192093
+        ],
+        [
+          120.16079242142285,
+          78.78502770378924,
+          39.30000001192093
+        ],
+        [
+          120.20470251458099,
+          78.7531999805212,
+          39.30000001192093
+        ],
+        [
+          120.28146433348265,
+          79.1707870772188,
+          39.30000001192093
+        ],
+        [
+          120.35597098313676,
+          78.0,
+          39.30000001192093
+        ],
+        [
+          120.43117680318196,
+          79.24918707874468,
+          39.285401473753154
+        ],
+        [
+          120.48297387780882,
+          79.0,
+          39.204637973569334
+        ],
+        [
+          120.49236387702764,
+          79.0,
+          38.61447213568329
+        ],
+        [
+          120.52533883655339,
+          79.0,
+          37.952501351622935
+        ],
+        [
+          120.57325086910136,
+          79.0,
+          37.2949853100769
+        ],
+        [
+          121.01656327003715,
+          79.0,
+          36.83073199131249
+        ],
+        [
+          121.09962291974567,
+          78.53584062504456,
+          36.380005062821034
+        ]
+      ]
+    },
+    {
+      "from_region": "medical_bay",
+      "to_region": "yard",
+      "from": [
+        98.5,
+        80.0,
+        20.5
+      ],
+      "to": [
+        95.5,
+        71.0,
+        20.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        95.5,
+        78.0,
+        20.5
+      ],
+      "reaches_target": false,
+      "door": "door_medical_yard_north",
+      "reached_with_native_motion": true,
+      "ticks": 49,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        94.5,
+        71.0,
+        20.5
+      ],
+      "final_feet": [
+        94.10904456016654,
+        71.0,
+        20.345046872412308
+      ],
+      "final_region": "yard",
+      "trace": [
+        [
+          98.5,
+          80.0,
+          20.5
+        ],
+        [
+          98.14380952398662,
+          80.0,
+          20.63149166158949
+        ],
+        [
+          97.66583607758389,
+          79.23152379758702,
+          20.62647387083528
+        ],
+        [
+          97.07487858882841,
+          79.0,
+          20.61595223792504
+        ],
+        [
+          96.40279094813246,
+          79.0,
+          20.60128308781098
+        ],
+        [
+          95.72936109145877,
+          79.0,
+          20.583476802517207
+        ],
+        [
+          95.23131844880994,
+          78.23152379758702,
+          20.573662441319566
+        ],
+        [
+          94.63845425197769,
+          78.0,
+          20.538845345357213
+        ],
+        [
+          94.24821125415255,
+          76.85489329934836,
+          20.435439089904886
+        ],
+        [
+          94.1099857854463,
+          73.936654946153,
+          20.35412460526985
+        ]
+      ]
+    },
+    {
+      "from_region": "medical_bay",
+      "to_region": "yard",
+      "from": [
+        98.5,
+        79.5,
+        32.5
+      ],
+      "to": [
+        95.5,
+        71.0,
+        31.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 5,
+      "end": [
+        95.5,
+        78.0,
+        31.5
+      ],
+      "reaches_target": false,
+      "door": "door_medical_yard_south",
+      "reached_with_native_motion": true,
+      "ticks": 50,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        94.5,
+        71.0,
+        31.5
+      ],
+      "final_feet": [
+        94.06012818907446,
+        71.0,
+        31.253371039232277
+      ],
+      "final_region": "yard",
+      "trace": [
+        [
+          98.5,
+          79.5,
+          32.5
+        ],
+        [
+          98.14136878312982,
+          79.5,
+          32.582044970630626
+        ],
+        [
+          97.51108254272059,
+          79.42159999847412,
+          32.41277925999011
+        ],
+        [
+          97.04350204547038,
+          79.0,
+          32.27310672370944
+        ],
+        [
+          96.40179898855062,
+          79.0,
+          32.078360833329505
+        ],
+        [
+          95.75659529948354,
+          79.0,
+          31.88218815139946
+        ],
+        [
+          95.2790043369275,
+          78.23152379758702,
+          31.73696355564614
+        ],
+        [
+          94.70778715828949,
+          78.0,
+          31.56322904829515
+        ],
+        [
+          94.24836021746218,
+          77.23152379758702,
+          31.40282690552079
+        ],
+        [
+          94.07546436903486,
+          74.6537296175886,
+          31.282178705674973
+        ],
+        [
+          94.06012818907446,
+          71.0,
+          31.253371039232277
+        ]
+      ]
+    },
+    {
+      "from_region": "monitor_room",
+      "to_region": "corridors",
+      "from": [
+        111.5,
+        78.0,
+        8.5
+      ],
+      "to": [
+        113.5,
+        78.0,
+        8.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        113.5,
+        78.0,
+        8.5
+      ],
+      "reaches_target": true,
+      "door": "door_monitor_room_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        115.0,
+        78.0,
+        8.5
+      ],
+      "final_feet": [
+        113.85222757487091,
+        78.0,
+        8.597311775561577
+      ],
+      "final_region": "corridors",
+      "trace": [
+        [
+          111.5,
+          78.0,
+          8.5
+        ],
+        [
+          111.85047772217146,
+          78.0,
+          8.639277352381653
+        ],
+        [
+          112.50557745595883,
+          78.0,
+          8.627101484814814
+        ],
+        [
+          113.17857703532532,
+          78.0,
+          8.61338260503315
+        ],
+        [
+          113.85222757487091,
+          78.0,
+          8.597311775561577
+        ]
+      ]
+    },
+    {
+      "from_region": "corridors",
+      "to_region": "monitor_room",
+      "from": [
+        113.5,
+        78.0,
+        8.5
+      ],
+      "to": [
+        111.5,
+        78.0,
+        8.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        111.5,
+        78.0,
+        8.5
+      ],
+      "reaches_target": true,
+      "door": "door_monitor_room_corridors",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        110.0,
+        78.0,
+        8.5
+      ],
+      "final_feet": [
+        111.14370301476936,
+        78.0,
+        8.569453033194929
+      ],
+      "final_region": "monitor_room",
+      "trace": [
+        [
+          113.5,
+          78.0,
+          8.5
+        ],
+        [
+          113.1438308729855,
+          78.0,
+          8.629752666032925
+        ],
+        [
+          112.48863514946835,
+          78.0,
+          8.613875336288526
+        ],
+        [
+          111.81617635905405,
+          78.0,
+          8.594814675436407
+        ],
+        [
+          111.14370301476936,
+          78.0,
+          8.569453033194929
+        ]
+      ]
+    },
+    {
+      "from_region": "offices",
+      "to_region": "head_managers_office",
+      "from": [
+        64.5,
+        78.0,
+        78.5
+      ],
+      "to": [
+        64.5,
+        78.0,
+        80.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        64.5,
+        78.0,
+        80.5
+      ],
+      "reaches_target": true,
+      "door": "door_offices_head_managers_office",
+      "reached_with_native_motion": true,
+      "ticks": 19,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        64.5,
+        78.0,
+        82.0
+      ],
+      "final_feet": [
+        64.5,
+        78.0,
+        80.80770055996534
+      ],
+      "final_region": "head_managers_office",
+      "trace": [
+        [
+          64.5,
+          78.0,
+          78.5
+        ],
+        [
+          64.5,
+          78.0,
+          78.93283136177459
+        ],
+        [
+          64.5,
+          78.0,
+          79.59416513429971
+        ],
+        [
+          64.5,
+          78.0,
+          80.26808281673917
+        ]
+      ]
+    },
+    {
+      "from_region": "head_managers_office",
+      "to_region": "offices",
+      "from": [
+        64.5,
+        78.0,
+        80.5
+      ],
+      "to": [
+        64.5,
+        78.0,
+        78.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        64.5,
+        78.0,
+        78.5
+      ],
+      "reaches_target": true,
+      "door": "door_offices_head_managers_office",
+      "reached_with_native_motion": true,
+      "ticks": 23,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        64.5,
+        78.0,
+        77.0
+      ],
+      "final_feet": [
+        64.38383627835552,
+        78.0,
+        78.18947383779619
+      ],
+      "final_region": "offices",
+      "trace": [
+        [
+          64.5,
+          78.0,
+          80.5
+        ],
+        [
+          64.18570805074366,
+          78.0,
+          80.51168727707865
+        ],
+        [
+          64.15187875369816,
+          78.0,
+          79.9177132036831
+        ],
+        [
+          64.21140249522571,
+          78.0,
+          79.25410180947547
+        ],
+        [
+          64.31707143760889,
+          78.0,
+          78.58863116015158
+        ]
+      ]
+    },
+    {
+      "from_region": "offices",
+      "to_region": "the_courts",
+      "from": [
+        90.5,
+        72.0,
+        87.5
+      ],
+      "to": [
+        92.5,
+        72.0,
+        87.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        92.5,
+        72.0,
+        87.5
+      ],
+      "reaches_target": true,
+      "door": "door_offices_the_courts",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        94.0,
+        72.0,
+        87.5
+      ],
+      "final_feet": [
+        92.84940231226952,
+        72.0,
+        87.5996421367669
+      ],
+      "final_region": "the_courts",
+      "trace": [
+        [
+          90.5,
+          72.0,
+          87.5
+        ],
+        [
+          90.84794088595946,
+          72.0,
+          87.64254036096796
+        ],
+        [
+          91.50282978129843,
+          72.0,
+          87.63010045483648
+        ],
+        [
+          92.17579108851365,
+          72.0,
+          87.61607066488764
+        ],
+        [
+          92.84940231226952,
+          72.0,
+          87.5996421367669
+        ]
+      ]
+    },
+    {
+      "from_region": "the_courts",
+      "to_region": "offices",
+      "from": [
+        92.5,
+        72.0,
+        87.5
+      ],
+      "to": [
+        90.5,
+        72.0,
+        87.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        90.5,
+        72.0,
+        87.5
+      ],
+      "reaches_target": true,
+      "door": "door_offices_the_courts",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        89.0,
+        72.0,
+        87.5
+      ],
+      "final_feet": [
+        90.13654879040627,
+        72.0,
+        87.56568305483633
+      ],
+      "final_region": "offices",
+      "trace": [
+        [
+          92.5,
+          72.0,
+          87.5
+        ],
+        [
+          92.13751044150389,
+          72.0,
+          87.62316470230543
+        ],
+        [
+          91.48179797546221,
+          72.0,
+          87.60804978558407
+        ],
+        [
+          90.8092064287309,
+          72.0,
+          87.58989176489958
+        ],
+        [
+          90.13654879040627,
+          72.0,
+          87.56568305483633
+        ]
+      ]
+    },
+    {
+      "from_region": "shower_room",
+      "to_region": "cell_block",
+      "from": [
+        51.5,
+        71.0,
+        -3.5
+      ],
+      "to": [
+        53.5,
+        71.0,
+        -3.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        53.5,
+        71.0,
+        -3.5
+      ],
+      "reaches_target": true,
+      "door": "door_shower_room_cell_block",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        55.0,
+        71.0,
+        -3.5
+      ],
+      "final_feet": [
+        53.844179758589604,
+        71.0,
+        -3.3962717300436496
+      ],
+      "final_region": "cell_block",
+      "trace": [
+        [
+          51.5,
+          71.0,
+          -3.5
+        ],
+        [
+          51.84325663906093,
+          71.0,
+          -3.351742943950653
+        ],
+        [
+          52.497746860449695,
+          71.0,
+          -3.364663962476611
+        ],
+        [
+          53.17063929997271,
+          71.0,
+          -3.3792216775163113
+        ],
+        [
+          53.844179758589604,
+          71.0,
+          -3.3962717300436496
+        ]
+      ]
+    },
+    {
+      "from_region": "cell_block",
+      "to_region": "shower_room",
+      "from": [
+        53.5,
+        71.0,
+        -3.5
+      ],
+      "to": [
+        51.5,
+        71.0,
+        -3.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        51.5,
+        71.0,
+        -3.5
+      ],
+      "reaches_target": true,
+      "door": "door_shower_room_cell_block",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        50.0,
+        71.0,
+        -3.5
+      ],
+      "final_feet": [
+        51.14046948497186,
+        71.0,
+        -3.432802334939003
+      ],
+      "final_region": "shower_room",
+      "trace": [
+        [
+          53.5,
+          71.0,
+          -3.5
+        ],
+        [
+          53.14103358722833,
+          71.0,
+          -3.374266055225268
+        ],
+        [
+          52.48559822037982,
+          71.0,
+          -3.3896742191155105
+        ],
+        [
+          51.813059583613914,
+          71.0,
+          -3.4081663522393106
+        ],
+        [
+          51.14046948497186,
+          71.0,
+          -3.432802334939003
+        ]
+      ]
+    },
+    {
+      "from_region": "stockage",
+      "to_region": "basement_corridor",
+      "from": [
+        114.5,
+        64.0,
+        4.5
+      ],
+      "to": [
+        114.5,
+        64.0,
+        6.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        114.5,
+        64.0,
+        6.5
+      ],
+      "reaches_target": true,
+      "door": "door_stockage_basement_corridor",
+      "reached_with_native_motion": true,
+      "ticks": 19,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        114.5,
+        64.0,
+        8.0
+      ],
+      "final_feet": [
+        114.5,
+        64.0,
+        6.807700559965371
+      ],
+      "final_region": "basement_corridor",
+      "trace": [
+        [
+          114.5,
+          64.0,
+          4.5
+        ],
+        [
+          114.5,
+          64.0,
+          4.932831361774598
+        ],
+        [
+          114.5,
+          64.0,
+          5.594165134299733
+        ],
+        [
+          114.5,
+          64.0,
+          6.268082816739192
+        ]
+      ]
+    },
+    {
+      "from_region": "basement_corridor",
+      "to_region": "stockage",
+      "from": [
+        114.5,
+        64.0,
+        6.5
+      ],
+      "to": [
+        114.5,
+        64.0,
+        4.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        114.5,
+        64.0,
+        4.5
+      ],
+      "reaches_target": true,
+      "door": "door_stockage_basement_corridor",
+      "reached_with_native_motion": true,
+      "ticks": 24,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        114.5,
+        64.0,
+        3.0
+      ],
+      "final_feet": [
+        114.40122003016022,
+        64.0,
+        4.078865706936566
+      ],
+      "final_region": "stockage",
+      "trace": [
+        [
+          114.5,
+          64.0,
+          6.5
+        ],
+        [
+          114.18679631506548,
+          64.0,
+          6.5286265384022935
+        ],
+        [
+          114.14371004099371,
+          64.0,
+          5.939310095508665
+        ],
+        [
+          114.20401828875588,
+          64.0,
+          5.27611543361714
+        ],
+        [
+          114.31101818755495,
+          64.0,
+          4.610883386809185
+        ]
+      ]
+    },
+    {
+      "from_region": "stockage",
+      "to_region": "secret_room",
+      "from": [
+        99.5,
+        64.0,
+        -19.5
+      ],
+      "to": [
+        99.5,
+        64.0,
+        -21.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        99.5,
+        64.0,
+        -21.5
+      ],
+      "reaches_target": true,
+      "door": "door_stockage_secret",
+      "reached_with_native_motion": true,
+      "ticks": 24,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        99.5,
+        64.0,
+        -23.0
+      ],
+      "final_feet": [
+        99.4032034748879,
+        64.0,
+        -21.91240465824634
+      ],
+      "final_region": "secret_room",
+      "trace": [
+        [
+          99.5,
+          64.0,
+          -19.5
+        ],
+        [
+          99.1875550720122,
+          64.0,
+          -19.46402516695436
+        ],
+        [
+          99.14047637592408,
+          64.0,
+          -20.051136937346925
+        ],
+        [
+          99.20984406167118,
+          64.0,
+          -20.714226483930116
+        ],
+        [
+          99.3158319020343,
+          64.0,
+          -21.379900946033484
+        ]
+      ]
+    },
+    {
+      "from_region": "secret_room",
+      "to_region": "stockage",
+      "from": [
+        99.5,
+        64.0,
+        -21.5
+      ],
+      "to": [
+        99.5,
+        64.0,
+        -19.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        99.5,
+        64.0,
+        -19.5
+      ],
+      "reaches_target": true,
+      "door": "door_stockage_secret",
+      "reached_with_native_motion": true,
+      "ticks": 19,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        99.5,
+        64.0,
+        -18.0
+      ],
+      "final_feet": [
+        99.5,
+        64.0,
+        -19.192299440034635
+      ],
+      "final_region": "stockage",
+      "trace": [
+        [
+          99.5,
+          64.0,
+          -21.5
+        ],
+        [
+          99.5,
+          64.0,
+          -21.067168638225404
+        ],
+        [
+          99.5,
+          64.0,
+          -20.405834865700267
+        ],
+        [
+          99.5,
+          64.0,
+          -19.731917183260812
+        ]
+      ]
+    },
+    {
+      "from_region": "the_deep",
+      "to_region": "basement_corridor",
+      "from": [
+        95.5,
+        64.0,
+        -11.5
+      ],
+      "to": [
+        97.5,
+        64.0,
+        -11.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        97.5,
+        64.0,
+        -11.5
+      ],
+      "reaches_target": true,
+      "door": "door_the_deep_basement_corridor",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        99.0,
+        64.0,
+        -11.5
+      ],
+      "final_feet": [
+        97.84739703139381,
+        64.0,
+        -11.398771009333231
+      ],
+      "final_region": "basement_corridor",
+      "trace": [
+        [
+          95.5,
+          64.0,
+          -11.5
+        ],
+        [
+          95.84614207060311,
+          64.0,
+          -11.35522757416571
+        ],
+        [
+          96.50087842880002,
+          64.0,
+          -11.36786697005833
+        ],
+        [
+          97.17381277026654,
+          64.0,
+          -11.382107934374162
+        ],
+        [
+          97.84739703139381,
+          64.0,
+          -11.398771009333231
+        ]
+      ]
+    },
+    {
+      "from_region": "basement_corridor",
+      "to_region": "the_deep",
+      "from": [
+        97.5,
+        64.0,
+        -11.5
+      ],
+      "to": [
+        95.5,
+        64.0,
+        -11.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        95.5,
+        64.0,
+        -11.5
+      ],
+      "reaches_target": true,
+      "door": "door_the_deep_basement_corridor",
+      "reached_with_native_motion": true,
+      "ticks": 16,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        94.5,
+        64.0,
+        -11.5
+      ],
+      "final_feet": [
+        95.67920490361749,
+        64.0,
+        -11.411764878689157
+      ],
+      "final_region": "the_deep",
+      "trace": [
+        [
+          97.5,
+          64.0,
+          -11.5
+        ],
+        [
+          97.14169585286005,
+          64.0,
+          -11.37331164642501
+        ],
+        [
+          96.48631663701525,
+          64.0,
+          -11.388831240500169
+        ],
+        [
+          95.8137974224036,
+          64.0,
+          -11.407464047803389
+        ]
+      ]
+    },
+    {
+      "from_region": "yard",
+      "to_region": "cafeteria",
+      "from": [
+        95.5,
+        71.0,
+        32.5
+      ],
+      "to": [
+        97.5,
+        71.0,
+        32.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        97.5,
+        71.0,
+        32.5
+      ],
+      "reaches_target": true,
+      "door": "door_yard_cafeteria",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        99.0,
+        71.0,
+        32.5
+      ],
+      "final_feet": [
+        97.85288947444135,
+        71.0,
+        32.596766883521084
+      ],
+      "final_region": "cafeteria",
+      "trace": [
+        [
+          95.5,
+          71.0,
+          32.5
+        ],
+        [
+          95.85107204870354,
+          71.0,
+          32.638503691660915
+        ],
+        [
+          96.5062211549875,
+          71.0,
+          32.626398235340346
+        ],
+        [
+          97.17922947705033,
+          71.0,
+          32.61274975097247
+        ],
+        [
+          97.85288947444135,
+          71.0,
+          32.596766883521084
+        ]
+      ]
+    },
+    {
+      "from_region": "cafeteria",
+      "to_region": "yard",
+      "from": [
+        97.5,
+        71.0,
+        32.5
+      ],
+      "to": [
+        95.5,
+        71.0,
+        32.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        95.5,
+        71.0,
+        32.5
+      ],
+      "reaches_target": true,
+      "door": "door_yard_cafeteria",
+      "reached_with_native_motion": true,
+      "ticks": 20,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        94.0,
+        71.0,
+        32.5
+      ],
+      "final_feet": [
+        95.1322585487004,
+        71.0,
+        32.56413369589933
+      ],
+      "final_region": "yard",
+      "trace": [
+        [
+          97.5,
+          71.0,
+          32.5
+        ],
+        [
+          97.13364471958464,
+          71.0,
+          32.620537192900485
+        ],
+        [
+          96.47763067293654,
+          71.0,
+          32.605715536153696
+        ],
+        [
+          95.80498450839916,
+          71.0,
+          32.58790337491297
+        ],
+        [
+          95.1322585487004,
+          71.0,
+          32.56413369589933
+        ]
+      ]
+    },
+    {
+      "from_region": "yard",
+      "to_region": "the_courts",
+      "from": [
+        91.5,
+        72.0,
+        49.5
+      ],
+      "to": [
+        94.5,
+        72.0,
+        49.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        94.5,
+        72.0,
+        49.5
+      ],
+      "reaches_target": true,
+      "door": "door_yard_courts",
+      "reached_with_native_motion": true,
+      "ticks": 24,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        95.5,
+        72.0,
+        50.0
+      ],
+      "final_feet": [
+        94.32790369345874,
+        72.0,
+        50.24744162439631
+      ],
+      "final_region": "the_courts",
+      "trace": [
+        [
+          91.5,
+          72.0,
+          49.5
+        ],
+        [
+          91.84197829200932,
+          72.0,
+          49.70072699497268
+        ],
+        [
+          92.48248002074865,
+          72.0,
+          49.84925862546894
+        ],
+        [
+          93.14097165628691,
+          72.0,
+          49.99172984738878
+        ],
+        [
+          93.80035903429922,
+          72.0,
+          50.13380134011409
+        ]
+      ]
+    },
+    {
+      "from_region": "the_courts",
+      "to_region": "yard",
+      "from": [
+        94.5,
+        72.0,
+        49.5
+      ],
+      "to": [
+        91.5,
+        72.0,
+        49.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 4,
+      "end": [
+        91.5,
+        72.0,
+        49.5
+      ],
+      "reaches_target": true,
+      "door": "door_yard_courts",
+      "reached_with_native_motion": true,
+      "ticks": 24,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        90.5,
+        72.0,
+        50.0
+      ],
+      "final_feet": [
+        91.65438629816829,
+        72.0,
+        50.2459036862864
+      ],
+      "final_region": "yard",
+      "trace": [
+        [
+          94.5,
+          72.0,
+          49.5
+        ],
+        [
+          94.13930271731088,
+          72.0,
+          49.68908932399539
+        ],
+        [
+          93.49804913625411,
+          72.0,
+          49.839373319284064
+        ],
+        [
+          92.8401464645092,
+          72.0,
+          49.98479874123024
+        ],
+        [
+          92.18141278680682,
+          72.0,
+          50.129883516084206
+        ]
+      ]
+    },
+    {
+      "from_region": "yard",
+      "to_region": "isolation",
+      "from": [
+        47.5,
+        71.0,
+        39.5
+      ],
+      "to": [
+        47.5,
+        71.0,
+        41.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        47.5,
+        71.0,
+        41.5
+      ],
+      "reaches_target": true,
+      "door": "door_yard_isolation",
+      "reached_with_native_motion": true,
+      "ticks": 19,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        47.5,
+        71.0,
+        43.0
+      ],
+      "final_feet": [
+        47.5,
+        71.0,
+        41.807700559965376
+      ],
+      "final_region": "isolation",
+      "trace": [
+        [
+          47.5,
+          71.0,
+          39.5
+        ],
+        [
+          47.5,
+          71.0,
+          39.932831361774596
+        ],
+        [
+          47.5,
+          71.0,
+          40.59416513429973
+        ],
+        [
+          47.5,
+          71.0,
+          41.268082816739195
+        ]
+      ]
+    },
+    {
+      "from_region": "isolation",
+      "to_region": "yard",
+      "from": [
+        47.5,
+        71.0,
+        41.5
+      ],
+      "to": [
+        47.5,
+        71.0,
+        39.5
+      ],
+      "declared_direction_allowed": true,
+      "path_nodes": 3,
+      "end": [
+        47.5,
+        71.0,
+        39.5
+      ],
+      "reaches_target": true,
+      "door": "door_yard_isolation",
+      "reached_with_native_motion": true,
+      "ticks": 24,
+      "native_width": 0.6,
+      "native_height": 1.95,
+      "effective_navigation_target": [
+        47.5,
+        71.0,
+        38.0
+      ],
+      "final_feet": [
+        47.39962001057407,
+        71.0,
+        39.08634372680115
+      ],
+      "final_region": "yard",
+      "trace": [
+        [
+          47.5,
+          71.0,
+          41.5
+        ],
+        [
+          47.18734871308115,
+          71.0,
+          41.53419174280147
+        ],
+        [
+          47.141232113569906,
+          71.0,
+          40.94653613154942
+        ],
+        [
+          47.20176280364741,
+          71.0,
+          40.28347681842476
+        ],
+        [
+          47.30912048230989,
+          71.0,
+          39.618310476962975
+        ]
+      ]
+    }
+  ],
+  "evidence_inputs": {
+    "world_hashes": [
+      {
+        "path": "level.dat",
+        "sha256": "512fdfb24eafd45fbe11f7bc59194e8fefb602aa5d58fb62d4edaf56c53b6220"
+      },
+      {
+        "path": "region/r.-1.-1.mca",
+        "sha256": "ed27b7ba11c4a0953eb36243f20f9b8efa2ee75033f11289deb86e2a2ccae50d"
+      },
+      {
+        "path": "region/r.-1.0.mca",
+        "sha256": "4a7f9937b540c1dc494d1fa478568745dddca7597d398f699e9bdcfa9ffd1168"
+      },
+      {
+        "path": "region/r.0.-1.mca",
+        "sha256": "ad95fd11459f478a2d2ee400772c44db0a050c8001108fc331a1fe14f0618adf"
+      },
+      {
+        "path": "region/r.0.0.mca",
+        "sha256": "c436f17fbd81c5f331d812d1cb1fd5f62a18209a0915c06bd5585eb83f1029bd"
+      }
+    ],
+    "spatial_sha256": "b11e55c2d82a593dd394c8a103563172cf0f48e572f4e707c438987a904dca47",
+    "probe_source_hashes": [
+      {
+        "path": "tools/prison/native-survey/prepare.py",
+        "sha256": "b695b3fa82778e684c574cddde3c75817910daa7d1995b6c2a87b64d742f7ed5"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+        "sha256": "3cfaa97fa1a20c1fb847e6adcc60f95ef5798bdde71f0107738e60ab9b899caa"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+        "sha256": "f628135a1b729c5a99ea20337c8024b20d0eae9310cc46ae5e1021778cc46d47"
+      }
+    ],
+    "probe_jar_sha256": "4f435d50cb23b2465d54f16e3a9dd8791d7a392dfac8ed8447908653e3090593",
+    "log_sha256": "b85d14b5e861a3680a442218ce12222a390c87ccc1a08b361aba0b0090246d93",
+    "folder": "build/prison/native-gate-motion-drop"
+  }
+}

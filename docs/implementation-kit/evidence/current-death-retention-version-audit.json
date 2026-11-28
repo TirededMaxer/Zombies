@@ -1,0 +1,139 @@
+{
+  "accessed": "2026-10-04",
+  "complete": false,
+  "local_minecraft_used": false,
+  "new_video_frames": 0,
+  "sources": [
+    {
+      "id": "2017-machine",
+      "file": "sources/death-retention-2017-machine-source.json",
+      "url": "https://hypixel.net/threads/reviving-takes-away-perks.1218234/"
+    },
+    {
+      "id": "2017-extra-slot",
+      "file": "sources/death-retention-2017-extra-slot-source.json",
+      "url": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/"
+    },
+    {
+      "id": "2021-retention",
+      "file": "sources/death-retention-2021-retention-source.json",
+      "url": "https://hypixel.net/threads/top-5-reasons-zombies-deserves-its-own-lobby-and-some-updates-too.3732410/page-2/"
+    },
+    {
+      "id": "2022-qol",
+      "file": "sources/death-retention-2022-qol-source.json",
+      "url": "https://hypixel.net/threads/zombies-qol-bug-fixes-balancing-megathread-update-suggestion.5177363/page-2/"
+    },
+    {
+      "id": "2021-official",
+      "file": "sources/death-retention-2021-official-source.json",
+      "url": "https://hypixel.net/threads/arcade-update-cosmetics-achievements-and-more.4520048/"
+    },
+    {
+      "id": "2023-official",
+      "file": "sources/death-retention-2023-official-source.json",
+      "url": "https://hypixel.net/threads/bug-fixes-march-2023.5285394/"
+    },
+    {
+      "id": "2025-official",
+      "file": "sources/death-retention-2025-official-source.json",
+      "url": "https://hypixel.net/threads/arcade-bug-fixes-september-2025.5986071/"
+    }
+  ],
+  "candidate_transitions": [
+    {
+      "event": "倒地→队友救援或回合结束",
+      "claims": "技能保留；回合结束自动救起",
+      "evidence": [
+        "2021-retention",
+        "2022-qol"
+      ],
+      "level": "community claim; complete before/after sequence missing"
+    },
+    {
+      "event": "完全死亡→下一回合重生",
+      "claims": "丢技能，保留普通枪械、护甲、金币和升级状态",
+      "evidence": [
+        "2021-retention",
+        "2022-qol"
+      ],
+      "level": "community claim; no numeric balance/ammo/armor comparison"
+    },
+    {
+      "event": "完全死亡且装备Extra Weapon",
+      "claims": "早期资料称丢额外槽位和对应枪",
+      "evidence": [
+        "2017-extra-slot",
+        "2017-machine"
+      ],
+      "level": "historical claim; restoration on rebuy and later versions unknown"
+    },
+    {
+      "event": "Team Machine Full Revive",
+      "claims": "2017报告复活后无技能；不能定位丢失时刻",
+      "evidence": [
+        "2017-machine"
+      ],
+      "level": "do not infer extra machine penalty"
+    },
+    {
+      "event": "倒地离开→重连→重生",
+      "claims": "历史丢护甲故障；2023/2025官方有修复记录",
+      "evidence": [
+        "2022-qol",
+        "2023-official",
+        "2025-official"
+      ],
+      "level": "official acknowledgement of fix scope; no build-specific packet verification"
+    }
+  ],
+  "official_timeline": [
+    {
+      "date": "2021-10-21",
+      "source": "2021-official",
+      "confirmed": "官方曾宣布修复旁观者救援；空弹枪耐久修复明确不彻底"
+    },
+    {
+      "date": "2023-03-02",
+      "source": "2023-official",
+      "confirmed": "过去数月修复汇总再次列旁观者救援，并列重连保甲、浮空字射击、计数结算和难度锁定"
+    },
+    {
+      "date": "2025-09-30",
+      "source": "2025-official",
+      "confirmed": "倒地离开重连保甲再次出现；另有1.8本地耐久及Extra Weapon占位染料修复"
+    }
+  ],
+  "inference_limits": [
+    "相似修复出现多次不足以证明同一bug连续存在、首次彻底修复或回归日期。",
+    "普通死亡、倒地获救、机器复活、断线重连不可合并成单一装备恢复规则。",
+    "2022文章致谢gladius22；与2021同作者说法可能有关，不能当两次独立实测。",
+    "社区所说保留所有枪不能抹掉早期额外槽位例外；也不能据差异直接宣告版本改动。",
+    "官方版本边界不提供完整参数。出生坐标、生命、弹匣/备用弹、冷却、第三枪重购恢复、颜色/声音仍缺。"
+  ],
+  "executed_routes": [
+    "公开检索death/respawn/lose perks/armor/gold/extra weapon rebuy；取得社区与官方文字。",
+    "YouTube域限定 died / spectating 两查询无结果；未找到新连续死亡重生录像。",
+    "2025官方页面web超时；Chrome同页导航超时，之后两次读取仍空document；未取得截图。",
+    "2017机器帖web直读429，搜索索引可读；证据明确标索引来源。"
+  ],
+  "next_candidates": [
+    {
+      "url": "https://hypixel.net/threads/stuck-in-the-wall.5987105/",
+      "reason": "2025作者帖子含嵌入媒体和Hypixel replay id；视频URL未解析，回放可用性未知；不使用本机MC"
+    },
+    {
+      "url": "https://hypixel.net/threads/small-hypixel-zombie-tips.5235914/",
+      "reason": "检索片段复述保甲保升级，需核对作者与日期，避免同作者重复计为独立证据"
+    }
+  ],
+  "remaining_required": [
+    "同局完整倒地→计时耗尽→旁观→下一回合重生录像",
+    "死亡前后金币、护甲、枪械升级、弹药/弹匣、技能槽对照",
+    "Extra Weapon丢失及重购恢复过程",
+    "原服死亡/旁观菜单与悬停的英文及官方简体文字、颜色、槽位",
+    "同一历史服务端基准及Java1.8.9显示确认"
+  ],
+  "visual_followup": "data/cast-death-spectator-observations.json",
+  "same_match_respawn_visual_followup": "data/gaara-round-respawn-observations.json"
+}

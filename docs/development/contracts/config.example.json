@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "languageDefault": "zh_cn",
+  "maxConcurrentArenas": 1,
+  "lobbyLocation": null,
+  "templatePath": "templates/dead_end",
+  "logRetentionDays": 30,
+  "diagnosticsEnabled": false,
+  "profileId": "dead_end_v1",
+  "arenas": [
+    {
+      "id": "dead_end_1",
+      "profileId": "dead_end_v1",
+      "enabled": true
+    }
+  ]
+}

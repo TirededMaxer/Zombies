@@ -1,0 +1,240 @@
+{
+  "prices": [
+    {
+      "id": "historical-machine-holograms:1",
+      "item": "Power Switch",
+      "display_price": 1000,
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/1",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-machine-holograms:2",
+      "item": "Quick Fire",
+      "display_price": 1000,
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/2",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-machine-holograms:6",
+      "item": "Speed",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/6",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-machine-holograms:7",
+      "item": "Fast Revive",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/7",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-weapon-shop-holograms:0",
+      "item": "Shotgun",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/0",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-weapon-shop-holograms:1",
+      "item": "Rifle",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/1",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-weapon-shop-holograms:2",
+      "item": "Sniper",
+      "display_price": 900,
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/2",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-weapon-shop-holograms:3",
+      "item": "Rocket Launcher",
+      "display_price": 900,
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/3",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "kaisheng-public-guide-observations:0",
+      "item": "Shotgun",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-kaisheng-public-guide-observations.json",
+      "source_pointer": "/shop_image_observations/0",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "kaisheng-public-guide-observations:1",
+      "item": "Rifle",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-kaisheng-public-guide-observations.json",
+      "source_pointer": "/shop_image_observations/1",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "kaisheng-public-guide-observations:2",
+      "item": "Sniper",
+      "display_price": 700,
+      "source_snapshot": "evidence/current-kaisheng-public-guide-observations.json",
+      "source_pointer": "/shop_image_observations/2",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "kaisheng-public-guide-observations:3",
+      "item": "Gallery",
+      "display_price": 750,
+      "source_snapshot": "evidence/current-kaisheng-public-guide-observations.json",
+      "source_pointer": "/shop_image_observations/3",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "kaisheng-public-guide-observations:4",
+      "item": null,
+      "display_price": 800,
+      "source_snapshot": "evidence/current-kaisheng-public-guide-observations.json",
+      "source_pointer": "/shop_image_observations/4",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:0",
+      "item": "Fast Revive",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/0",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:1",
+      "item": "Quick Fire",
+      "display_price": 1000,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/1",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:2",
+      "item": "Extra Weapon",
+      "display_price": 1500,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/2",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:3",
+      "item": "Speed",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/3",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:4",
+      "item": "Frozen Bullets",
+      "display_price": 1000,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/4",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:5",
+      "item": "Flame Bullets",
+      "display_price": 750,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/5",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:6",
+      "item": "Extra Health",
+      "display_price": 1000,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/6",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:10",
+      "item": "Leather Helmet & Chestplate",
+      "display_price": 150,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/10",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:11",
+      "item": "Rifle",
+      "display_price": 500,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/11",
+      "use": "historical_price_fixture"
+    },
+    {
+      "id": "historical-visible-text:16",
+      "item": "Gallery",
+      "display_price": 750,
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/16",
+      "use": "historical_price_fixture"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "full_revive_2018",
+      "balances": [
+        16997,
+        14997,
+        12997
+      ],
+      "cost_each": 2000,
+      "source": "evidence/current-percy-team-machine-observations.json",
+      "scope": "两笔观察；计分板更新延迟，不要求同帧同步"
+    },
+    {
+      "id": "lucky_chest_2024",
+      "balances": [
+        2773,
+        1773
+      ],
+      "cost_each": 1000,
+      "source": "evidence/current-lucky-chest-2024-observations.json",
+      "scope": "一次录像消费"
+    },
+    {
+      "id": "ammo_supply_2022",
+      "balances": [
+        9563,
+        8563
+      ],
+      "cost_each": 1000,
+      "source": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "source_observation": 13,
+      "scope": "一次录像消费"
+    },
+    {
+      "id": "sniper_ultimate_2022",
+      "balances": [
+        3074,
+        1574
+      ],
+      "cost_each": 1500,
+      "source": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "source_observation": 17,
+      "scope": "单次狙击枪强化"
+    }
+  ],
+  "hit_formula": null,
+  "source_for_hit_candidates": "evidence/current-hit-economy-source-audit.json",
+  "currency_domains": [
+    "match_gold",
+    "arcade_reward_coins"
+  ],
+  "target_prices_complete": false
+}

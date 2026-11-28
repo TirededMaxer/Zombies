@@ -1,0 +1,1808 @@
+{
+  "difficulty": "normal",
+  "status": "recorded community quotas, unchanged",
+  "source": "https://pastebin.com/QvfhgZuT",
+  "rounds": [
+    {
+      "round": 1,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 4,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_1_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 5,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_1_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 9
+    },
+    {
+      "round": 2,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 5,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_1_1",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_2_2",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 11
+    },
+    {
+      "round": 3,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 3,
+            "Slime": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_2_2",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1",
+            "Slime": "bb_slime_normal_3_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 2,
+            "Slime": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 7,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_2_2",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1",
+            "Slime": "bb_slime_normal_3_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 16
+    },
+    {
+      "round": 4,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_2_2",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 1,
+            "Witch": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_2_2",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1",
+            "Witch": "bb_witch_normal_4_2"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 1,
+            "Slime": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_2_2",
+            "Slime Zombie": "bb_slime_zombie_normal_2_1",
+            "Slime": "bb_slime_normal_3_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 18
+    },
+    {
+      "round": 5,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 3,
+            "Werewolf": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 4,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_5_1",
+            "Werewolf": "bb_werewolf_normal_5_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 3,
+            "Werewolf": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 4,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_5_1",
+            "Werewolf": "bb_werewolf_normal_5_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 2,
+            "Werewolf": 1,
+            "Lily": 1
+          },
+          "spawn_children": [
+            {
+              "parent": "Lily",
+              "mob": "Ellie",
+              "count_per_parent": 1,
+              "source_line": 51,
+              "attributes": {
+                "attack_attribute": 4.0,
+                "health": 30.0,
+                "movement_attribute": 0.38,
+                "armor_points": 0.0,
+                "strength_as_recorded": 35
+              }
+            }
+          ],
+          "scheduled_count": 4,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_5_1",
+            "Werewolf": "bb_werewolf_normal_5_1",
+            "Lily": "bb_lily_normal_5_3"
+          }
+        }
+      ],
+      "scheduled_count_sum": 12
+    },
+    {
+      "round": 6,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Witch": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 7,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_6_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Witch": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 5,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_6_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Witch": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 5,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_6_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 17
+    },
+    {
+      "round": 7,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Witch": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_7_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Witch": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_7_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Witch": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_7_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 18
+    },
+    {
+      "round": 8,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_8_1",
+            "Pig Zombie": "bb_pig_zombie_normal_8_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_8_1",
+            "Pig Zombie": "bb_pig_zombie_normal_8_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 5,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_8_1",
+            "Pig Zombie": "bb_pig_zombie_normal_8_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 17
+    },
+    {
+      "round": 9,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Slime": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 8,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_9_1",
+            "Slime": "bb_slime_normal_3_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Slime": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 7,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_9_1",
+            "Slime": "bb_slime_normal_3_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Slime": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 7,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_9_1",
+            "Slime": "bb_slime_normal_3_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 22
+    },
+    {
+      "round": 10,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Slime Zombie": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 8,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_10_1",
+            "Slime Zombie": "bb_slime_zombie_normal_10_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 8,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_10_1",
+            "Witch": "bb_witch_normal_6_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 4,
+            "Witch": 4,
+            "King Slime": 1
+          },
+          "spawn_children": [
+            {
+              "parent": "King Slime",
+              "mob": "Slime",
+              "count_per_parent": 1,
+              "source_line": 108,
+              "attributes": {
+                "attack_attribute": 0.0,
+                "health": 4.0,
+                "movement_attribute": 0.37,
+                "armor_points": 0.0
+              }
+            }
+          ],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Slime Zombie": "bb_slime_zombie_normal_10_1",
+            "Witch": "bb_witch_normal_6_1",
+            "King Slime": "bb_king_slime_normal_10_3"
+          }
+        }
+      ],
+      "scheduled_count_sum": 25
+    },
+    {
+      "round": 11,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_11_1",
+            "Wither Zombie": "bb_wither_zombie_normal_11_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_11_1",
+            "Wither Zombie": "bb_wither_zombie_normal_11_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_11_1",
+            "Wither Zombie": "bb_wither_zombie_normal_11_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 27
+    },
+    {
+      "round": 12,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_12_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_12_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_12_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 29
+    },
+    {
+      "round": 13,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 4,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 9,
+          "equipment_variants": {
+            "Wither Zombie": "bb_wither_zombie_normal_11_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Wither Zombie": "bb_wither_zombie_normal_11_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Wither Zombie": "bb_wither_zombie_normal_11_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 29
+    },
+    {
+      "round": 14,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Witch": 3,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_12_1",
+            "Witch": "bb_witch_normal_6_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Witch": 3,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_12_1",
+            "Witch": "bb_witch_normal_6_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Witch": 3,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_12_1",
+            "Witch": "bb_witch_normal_6_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_12_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 33
+    },
+    {
+      "round": 15,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 9,
+            "Werewolf": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_15_1",
+            "Werewolf": "bb_werewolf_normal_15_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 9,
+            "Werewolf": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_15_1",
+            "Werewolf": "bb_werewolf_normal_15_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 9,
+            "Werewolf": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_15_1",
+            "Werewolf": "bb_werewolf_normal_15_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 33
+    },
+    {
+      "round": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 3,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_16_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 2,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_16_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 2,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_16_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 31
+    },
+    {
+      "round": 17,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Witch": 5,
+            "Wither Zombie": 3,
+            "Wither Skeleton": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Witch": "bb_witch_normal_6_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Witch": 4,
+            "Wither Zombie": 3,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Witch": "bb_witch_normal_6_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Witch": 4,
+            "Wither Zombie": 3,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 11,
+          "equipment_variants": {
+            "Witch": "bb_witch_normal_6_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 33
+    },
+    {
+      "round": 18,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_18_1",
+            "Pig Zombie": "bb_pig_zombie_normal_18_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_18_1",
+            "Pig Zombie": "bb_pig_zombie_normal_18_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 10,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_18_1",
+            "Pig Zombie": "bb_pig_zombie_normal_18_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 30
+    },
+    {
+      "round": 19,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 6,
+            "Wither Skeleton": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 6,
+            "Wither Skeleton": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 6,
+            "Wither Skeleton": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 36
+    },
+    {
+      "round": 20,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_20_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 4,
+            "Wither": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_20_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1",
+            "Wither": "bb_wither_normal_20_2"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_20_1",
+            "Wither Zombie": "bb_wither_zombie_normal_16_1",
+            "Wither Skeleton": "bb_wither_skeleton_normal_16_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 37
+    },
+    {
+      "round": 21,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_20_1",
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 6,
+            "Invisible Zombie": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_20_1",
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 6,
+            "Invisible Zombie": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_20_1",
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 39
+    },
+    {
+      "round": 22,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Creeper": 8,
+            "Charged Creeper": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Creeper": "bb_creeper_normal_22_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Creeper": 8,
+            "Charged Creeper": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Creeper": "bb_creeper_normal_22_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Creeper": 8,
+            "Charged Creeper": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 13,
+          "equipment_variants": {
+            "Creeper": "bb_creeper_normal_22_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 39
+    },
+    {
+      "round": 23,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Charged Creeper": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Charged Creeper": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Charged Creeper": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 42
+    },
+    {
+      "round": 24,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_24_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_24_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_24_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 42
+    },
+    {
+      "round": 25,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 12,
+            "Werewolf": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 16,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_25_1",
+            "Werewolf": "bb_werewolf_normal_25_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 12,
+            "Werewolf": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 16,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_25_1",
+            "Werewolf": "bb_werewolf_normal_25_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 12,
+            "Werewolf": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 16,
+          "equipment_variants": {
+            "Zombie Wolf": "bb_zombie_wolf_normal_25_1",
+            "Werewolf": "bb_werewolf_normal_25_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 48
+    },
+    {
+      "round": 26,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Herobrine's Minion": 12
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Herobrine's Minion": 12
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Herobrine's Minion": 12
+          },
+          "spawn_children": [],
+          "scheduled_count": 12,
+          "equipment_variants": {
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 36
+    },
+    {
+      "round": 27,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 42
+    },
+    {
+      "round": 28,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 10,
+            "Pig Zombie": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 18,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_28_1",
+            "Pig Zombie": "bb_pig_zombie_normal_28_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 10,
+            "Pig Zombie": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 18,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_28_1",
+            "Pig Zombie": "bb_pig_zombie_normal_28_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 10,
+            "Pig Zombie": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 18,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_28_1",
+            "Pig Zombie": "bb_pig_zombie_normal_28_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 54
+    },
+    {
+      "round": 29,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Charged Creeper": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 21,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Charged Creeper": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 21,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 7,
+            "Charged Creeper": 7,
+            "Herobrine's Minion": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 21,
+          "equipment_variants": {
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Charged Creeper": "bb_charged_creeper_normal_22_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 63
+    },
+    {
+      "round": 30,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 8,
+            "Herobrine's Minion": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 23,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_30_1",
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 8,
+            "Herobrine's Minion": 8,
+            "Herobrine": 1
+          },
+          "spawn_children": [
+            {
+              "parent": "Herobrine",
+              "mob": "Invisible Zombie",
+              "count_per_parent": 1,
+              "source_line": 342,
+              "attributes": {
+                "attack_attribute": 3.0,
+                "health": 30.0,
+                "movement_attribute": 0.33,
+                "armor_points": 2.0,
+                "invisibility_as_recorded": 0,
+                "equipment_as_recorded": "a player skull"
+              }
+            },
+            {
+              "parent": "Herobrine",
+              "mob": "Herobrine's Minion",
+              "count_per_parent": 1,
+              "source_line": 343,
+              "attributes": {
+                "attack_attribute": 3.0,
+                "health": 50.0,
+                "movement_attribute": 0.33,
+                "armor_points": 8.0,
+                "strength_as_recorded": 10,
+                "equipment_as_recorded": "a player skull + black leather armour",
+                "hand_as_recorded": "a diamond sword"
+              }
+            }
+          ],
+          "scheduled_count": 24,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_30_1",
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1",
+            "Herobrine": "bb_herobrine_normal_30_2"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 8,
+            "Herobrine's Minion": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 23,
+          "equipment_variants": {
+            "Zombie": "bb_zombie_normal_30_1",
+            "Invisible Zombie": "bb_invisible_zombie_normal_21_1",
+            "Herobrine's Minion": "bb_herobrine_s_minion_normal_24_1"
+          }
+        }
+      ],
+      "scheduled_count_sum": 70
+    }
+  ]
+}

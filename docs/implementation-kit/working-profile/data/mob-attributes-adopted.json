@@ -1,0 +1,1597 @@
+{
+  "status": "wiki_absolute_health_with_source_attribute_deltas_and_user_damage_speed",
+  "families": [
+    {
+      "name": "Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/0",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 20.0,
+            "movement_attribute": 0.25,
+            "armor_points": 4.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 바지",
+            "held_item_description_ko": "나무 도끼",
+            "status_effect_description_ko": "힘 8"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 1",
+            "공격력: 3.0, 체력: 20.0, 스피드: 0.25, 방어 포인트: 4.0, 인식 사거리: 35.0, 갑옷: 가죽 바지, 무기: 나무 도끼, 상태 효과: 힘 8"
+          ]
+        },
+        {
+          "round_as_stated": 2,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "armor_points": 7.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지",
+            "status_effect_description_ko": "힘 9"
+          },
+          "source_cells": [
+            "라운드 2",
+            "방어 포인트: 7.0, 갑옷: 가죽 조끼/가죽 바지, 상태 효과: 힘 9"
+          ]
+        },
+        {
+          "round_as_stated": 4,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "armor_points": 8.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "status_effect_description_ko": "힘 11"
+          },
+          "source_cells": [
+            "라운드 4",
+            "방어 포인트: 8.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 상태 효과: 힘 11"
+          ]
+        },
+        {
+          "round_as_stated": 6,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.26,
+            "held_item_description_ko": "돌 도끼",
+            "status_effect_description_ko": "힘 12"
+          },
+          "source_cells": [
+            "라운드 6",
+            "스피드: 0.26, 무기: 돌 도끼, 상태 효과: 힘 12"
+          ]
+        },
+        {
+          "round_as_stated": 8,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.27,
+            "armor_points": 10.0,
+            "armor_description_ko": "사슬 흉갑/가죽 바지/가죽 장화",
+            "held_item_description_ko": "철 도끼"
+          },
+          "source_cells": [
+            "라운드 8",
+            "스피드: 0.27, 방어 포인트: 10.0, 갑옷: 사슬 흉갑/가죽 바지/가죽 장화, 무기: 철 도끼"
+          ]
+        },
+        {
+          "round_as_stated": 9,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "status_effect_description_ko": "힘 13"
+          },
+          "source_cells": [
+            "라운드 9",
+            "상태 효과: 힘 13"
+          ]
+        },
+        {
+          "round_as_stated": 11,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.28,
+            "armor_points": 12.0,
+            "armor_description_ko": "사슬 흉갑/사슬 레깅스/사슬 부츠",
+            "status_effect_description_ko": "힘 15"
+          },
+          "source_cells": [
+            "라운드 11",
+            "스피드: 0.28, 방어 포인트: 12.0, 갑옷: 사슬 흉갑/사슬 레깅스/사슬 부츠, 상태 효과: 힘 15"
+          ]
+        },
+        {
+          "round_as_stated": 13,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.29,
+            "armor_points": 13.0,
+            "armor_description_ko": "철 흉갑/사슬 레깅스/사슬 부츠",
+            "status_effect_description_ko": "힘 16"
+          },
+          "source_cells": [
+            "라운드 13",
+            "스피드: 0.29, 방어 포인트: 13.0, 갑옷: 철 흉갑/사슬 레깅스/사슬 부츠, 상태 효과: 힘 16"
+          ]
+        },
+        {
+          "round_as_stated": 16,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.3,
+            "armor_points": 15.0,
+            "armor_description_ko": "철 흉갑/철 레깅스/철 부츠",
+            "status_effect_description_ko": "힘 17"
+          },
+          "source_cells": [
+            "라운드 16",
+            "스피드: 0.3, 방어 포인트: 15.0, 갑옷: 철 흉갑/철 레깅스/철 부츠, 상태 효과: 힘 17"
+          ]
+        },
+        {
+          "round_as_stated": 21,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.31
+          },
+          "source_cells": [
+            "라운드 21",
+            "스피드: 0.31"
+          ]
+        },
+        {
+          "round_as_stated": 24,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.32,
+            "status_effect_description_ko": "힘 19"
+          },
+          "source_cells": [
+            "라운드 24",
+            "스피드: 0.32, 상태 효과: 힘 19"
+          ]
+        },
+        {
+          "round_as_stated": 27,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.33,
+            "status_effect_description_ko": "힘 21"
+          },
+          "source_cells": [
+            "라운드 27",
+            "스피드: 0.33, 상태 효과: 힘 21"
+          ]
+        },
+        {
+          "round_as_stated": 30,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.34,
+            "status_effect_description_ko": "힘 22"
+          },
+          "source_cells": [
+            "라운드 30",
+            "스피드: 0.34, 상태 효과: 힘 22"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pig Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/1",
+      "changes": [
+        {
+          "round_as_stated": 2,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 5.0,
+            "health": 18.0,
+            "movement_attribute": 0.31,
+            "armor_points": 11.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "금 흉갑/금 레깅스/금 부츠",
+            "held_item_description_ko": "금 검"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 2",
+            "공격력: 5.0, 체력: 18.0, 스피드: 0.31, 방어 포인트: 11.0, 인식 사거리: 35.0, 갑옷: 금 흉갑/금 레깅스/금 부츠, 무기: 금 검"
+          ],
+          "available_from_round": 1
+        },
+        {
+          "round_as_stated": 13,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20.0,
+            "movement_attribute": 0.33
+          },
+          "source_cells": [
+            "라운드 13",
+            "체력: 20.0, 스피드: 0.33"
+          ]
+        },
+        {
+          "round_as_stated": 19,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 22.0,
+            "movement_attribute": 0.36,
+            "status_effect_description_ko": "힘 9"
+          },
+          "source_cells": [
+            "라운드 19",
+            "체력: 22.0, 스피드: 0.36, 상태 효과: 힘 9"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 18
+          },
+          {
+            "round": 13,
+            "wave": 1,
+            "hp": 20
+          },
+          {
+            "round": 19,
+            "wave": 1,
+            "hp": 22
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 13,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 19,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 13,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 19,
+            "wave": 1,
+            "hp": 37
+          }
+        ]
+      }
+    },
+    {
+      "name": "Zombie Wolf",
+      "source_pointer": "data/mobs.json#/attribute_changes/2",
+      "changes": [
+        {
+          "round_as_stated": 4,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 4.0,
+            "health": 16.0,
+            "movement_attribute": 0.36,
+            "armor_points": 0.0,
+            "follow_range": 16.0,
+            "status_effect_description_ko": "힘 5"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 4",
+            "공격력: 4.0, 체력: 16.0, 스피드: 0.36, 방어 포인트: 0.0, 인식 사거리: 16.0, 상태 효과: 힘 5"
+          ]
+        },
+        {
+          "round_as_stated": 21,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 25.0,
+            "movement_attribute": 0.44,
+            "status_effect_description_ko": "힘 33"
+          },
+          "source_cells": [
+            "라운드 21",
+            "체력: 25.0, 스피드: 0.44, 상태 효과: 힘 33"
+          ]
+        },
+        {
+          "round_as_stated": 26,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 30.0,
+            "movement_attribute": 0.47,
+            "status_effect_description_ko": "힘 52"
+          },
+          "source_cells": [
+            "라운드 26",
+            "체력: 30.0, 스피드: 0.47, 상태 효과: 힘 52"
+          ]
+        },
+        {
+          "round_as_stated": 29,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 28.0,
+            "movement_attribute": 0.46,
+            "status_effect_description_ko": "힘 44"
+          },
+          "source_cells": [
+            "라운드 29",
+            "체력: 28.0, 스피드: 0.46, 상태 효과: 힘 44"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 16
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 21
+          },
+          {
+            "round": 6,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 6,
+            "wave": 2,
+            "hp": 21
+          },
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 33
+          },
+          {
+            "round": 17,
+            "wave": 1,
+            "hp": 36
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 38
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 40
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 38
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 5,
+            "wave": 1,
+            "hp": 26
+          },
+          {
+            "round": 6,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 6,
+            "wave": 2,
+            "hp": 26
+          },
+          {
+            "round": 8,
+            "wave": 1,
+            "hp": 38
+          },
+          {
+            "round": 17,
+            "wave": 1,
+            "hp": 43
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 48
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 50
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 48
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lil Bombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/3",
+      "changes": [
+        {
+          "round_as_stated": 5,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 8.0,
+            "movement_attribute": 0.36,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 5",
+            "공격력: 3.0, 체력: 8.0, 스피드: 0.36, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화"
+          ]
+        },
+        {
+          "round_as_stated": 15,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 14.0,
+            "movement_attribute": 0.405,
+            "status_effect_description_ko": "힘 25"
+          },
+          "source_cells": [
+            "라운드 15",
+            "체력: 14.0, 스피드: 0.405, 상태 효과: 힘 25"
+          ]
+        },
+        {
+          "round_as_stated": 25,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 16.0,
+            "movement_attribute": 0.42,
+            "status_effect_description_ko": "힘 30"
+          },
+          "source_cells": [
+            "라운드 25",
+            "체력: 16.0, 스피드: 0.42, 상태 효과: 힘 30"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 8
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 14
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 15
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 13
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 22
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 26
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 18
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 29
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 36
+          }
+        ],
+        "bombie_summoned": {
+          "normal": [],
+          "hard": [
+            {
+              "round": 15,
+              "wave": 1,
+              "hp": 16
+            },
+            {
+              "round": 25,
+              "wave": 1,
+              "hp": 22
+            }
+          ],
+          "rip": [
+            {
+              "round": 15,
+              "wave": 1,
+              "hp": 23
+            },
+            {
+              "round": 25,
+              "wave": 1,
+              "hp": 28
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Empowered Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/4",
+      "changes": [
+        {
+          "round_as_stated": 7,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 18.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "held_item_description_ko": "다이아몬드 도끼"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 7",
+            "공격력: 3.0, 체력: 18.0, 스피드: 0.3, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 무기: 다이아몬드 도끼"
+          ],
+          "available_from_round": 1
+        },
+        {
+          "round_as_stated": 17,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20.0,
+            "status_effect_description_ko": "힘 15"
+          },
+          "source_cells": [
+            "라운드 17",
+            "체력: 20.0, 상태 효과: 힘 15"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 18
+          },
+          {
+            "round": 17,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fire Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/5",
+      "changes": [
+        {
+          "round_as_stated": 11,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 20.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화[1]",
+            "held_item_description_ko": "블레이즈 막대기[2]",
+            "status_effect_description_ko": "힘 17"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 11",
+            "공격력: 3.0, 체력: 20.0, 스피드: 0.3, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화[1], 무기: 블레이즈 막대기[2], 상태 효과: 힘 17"
+          ]
+        },
+        {
+          "round_as_stated": 15,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.31,
+            "status_effect_description_ko": "힘 22"
+          },
+          "source_cells": [
+            "라운드 15",
+            "스피드: 0.31, 상태 효과: 힘 22"
+          ]
+        },
+        {
+          "round_as_stated": 16,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 22.0,
+            "movement_attribute": 0.34,
+            "status_effect_description_ko": "힘 34"
+          },
+          "source_cells": [
+            "라운드 16",
+            "체력: 22.0, 스피드: 0.34, 상태 효과: 힘 34"
+          ]
+        },
+        {
+          "round_as_stated": 17,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "status_effect_description_ko": "힘 22"
+          },
+          "source_cells": [
+            "라운드 17",
+            "상태 효과: 힘 22"
+          ]
+        },
+        {
+          "round_as_stated": 19,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": "0.35/0.34",
+            "status_effect_description_ko": "힘 36/34"
+          },
+          "source_cells": [
+            "라운드 19",
+            "스피드: 0.35/0.34, 상태 효과: 힘 36/34"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 22
+          },
+          {
+            "round": 17,
+            "wave": 1,
+            "hp": 20
+          },
+          {
+            "round": 19,
+            "wave": 1,
+            "hp": 22
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 14,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 37
+          },
+          {
+            "round": 14,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 15,
+            "wave": 1,
+            "hp": 37
+          }
+        ]
+      }
+    },
+    {
+      "name": "Magma Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/6",
+      "changes": [
+        {
+          "round_as_stated": 12,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 20.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "held_item_description_ko": "금 검",
+            "status_effect_description_ko": "힘 6"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 12",
+            "공격력: 3.0, 체력: 20.0, 스피드: 0.3, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 무기: 금 검, 상태 효과: 힘 6"
+          ]
+        },
+        {
+          "round_as_stated": 16,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 22.0,
+            "movement_attribute": 0.31,
+            "status_effect_description_ko": "힘 14"
+          },
+          "source_cells": [
+            "라운드 16",
+            "체력: 22.0, 스피드: 0.31, 상태 효과: 힘 14"
+          ]
+        },
+        {
+          "round_as_stated": 18,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.32,
+            "status_effect_description_ko": "힘 16"
+          },
+          "source_cells": [
+            "라운드 18",
+            "스피드: 0.32, 상태 효과: 힘 16"
+          ]
+        },
+        {
+          "round_as_stated": 19,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.31,
+            "status_effect_description_ko": "힘 14"
+          },
+          "source_cells": [
+            "라운드 19",
+            "스피드: 0.31, 상태 효과: 힘 14"
+          ]
+        },
+        {
+          "round_as_stated": 20,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "movement_attribute": 0.32,
+            "status_effect_description_ko": "힘 16"
+          },
+          "source_cells": [
+            "라운드 20",
+            "스피드: 0.32, 상태 효과: 힘 16"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 22
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 37
+          },
+          {
+            "round": 18,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 19,
+            "wave": 1,
+            "hp": 37
+          }
+        ]
+      }
+    },
+    {
+      "name": "Magma Cube",
+      "source_pointer": "data/mobs.json#/attribute_changes/7",
+      "changes": [
+        {
+          "round_as_stated": 12,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 0.0,
+            "health": 4.0,
+            "movement_attribute": 0.44,
+            "armor_points": 6.0,
+            "follow_range": 16.0
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 12",
+            "공격력: 0.0, 체력: 4.0, 스피드: 0.44, 방어 포인트: 6.0, 인식 사거리: 16.0"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 4
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 12
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 19
+          }
+        ]
+      }
+    },
+    {
+      "name": "Blaze",
+      "source_pointer": "data/mobs.json#/attribute_changes/8",
+      "changes": [
+        {
+          "round_as_stated": 15,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 6.0,
+            "health": 40.0,
+            "movement_attribute": 0.7,
+            "armor_points": 0.0,
+            "follow_range": 48.0
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 15",
+            "공격력: 6.0, 체력: 40.0, 스피드: 0.7, 방어 포인트: 0.0, 인식 사거리: 48.0"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 48
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 55
+          }
+        ]
+      }
+    },
+    {
+      "name": "Skelefish",
+      "source_pointer": "data/mobs.json#/attribute_changes/9",
+      "changes": [
+        {
+          "round_as_stated": 21,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 2.0,
+            "health": 24.0,
+            "movement_attribute": 0.3,
+            "armor_points": 6.0,
+            "follow_range": 16.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "held_item_description_ko": "활[3]"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 21",
+            "공격력: 2.0, 체력: 24.0, 스피드: 0.3, 방어 포인트: 6.0, 인식 사거리: 16.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 무기: 활[3]"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 24
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 34
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 44
+          }
+        ]
+      }
+    },
+    {
+      "name": "Silverfish",
+      "source_pointer": "data/mobs.json#/attribute_changes/10",
+      "changes": [
+        {
+          "round_as_stated": 21,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 2.0,
+            "health": 5.0,
+            "movement_attribute": 0.25,
+            "armor_points": 0.0,
+            "follow_range": 16.0
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 21",
+            "공격력: 2.0, 체력: 5.0, 스피드: 0.25, 방어 포인트: 0.0, 인식 사거리: 16.0"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 5
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 15
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          }
+        ]
+      }
+    },
+    {
+      "name": "Guardian Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/11",
+      "changes": [
+        {
+          "round_as_stated": 22,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 24.0,
+            "movement_attribute": 0.3,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "status_effect_description_ko": "힘 50"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 22",
+            "공격력: 3.0, 체력: 24.0, 스피드: 0.3, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 상태 효과: 힘 50"
+          ]
+        },
+        {
+          "round_as_stated": 25,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 26.0,
+            "status_effect_description_ko": "힘 55"
+          },
+          "source_cells": [
+            "라운드 25",
+            "체력: 26.0, 상태 효과: 힘 55"
+          ]
+        },
+        {
+          "round_as_stated": 28,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 28.0,
+            "movement_attribute": 0.31,
+            "status_effect_description_ko": "힘 60"
+          },
+          "source_cells": [
+            "라운드 28",
+            "체력: 28.0, 스피드: 0.31, 상태 효과: 힘 60"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 24
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 26
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 34,
+            "armor_points": 8
+          },
+          {
+            "round": 22,
+            "wave": 2,
+            "hp": 38,
+            "armor_points": 19
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 38,
+            "armor_points": 19
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 48,
+            "armor_points": 19
+          }
+        ]
+      }
+    },
+    {
+      "name": "Enderman Zombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/12",
+      "changes": [
+        {
+          "round_as_stated": 23,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 25.0,
+            "movement_attribute": 0.32,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "status_effect_description_ko": "힘 50"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 23",
+            "공격력: 3.0, 체력: 25.0, 스피드: 0.32, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 상태 효과: 힘 50"
+          ]
+        },
+        {
+          "round_as_stated": 28,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 28.0,
+            "status_effect_description_ko": "힘 53"
+          },
+          "source_cells": [
+            "라운드 28",
+            "체력: 28.0, 상태 효과: 힘 53"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 28,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 38
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 48
+          }
+        ]
+      }
+    },
+    {
+      "name": "Endermite",
+      "source_pointer": "data/mobs.json#/attribute_changes/13",
+      "changes": [
+        {
+          "round_as_stated": 23,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 2.0,
+            "health": 10.0,
+            "movement_attribute": 0.25,
+            "armor_points": 0.0,
+            "follow_range": 16.0,
+            "status_effect_description_ko": "힘 12"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 23",
+            "공격력: 2.0, 체력: 10.0, 스피드: 0.25, 방어 포인트: 0.0, 인식 사거리: 16.0, 상태 효과: 힘 12"
+          ]
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 10
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bombie",
+      "source_pointer": "data/mobs.json#/attribute_changes/14",
+      "changes": [
+        {
+          "round_as_stated": 10,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 240.0,
+            "movement_attribute": 0.33,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "status_effect_description_ko": "힘 5"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 10",
+            "공격력: 3.0, 체력: 240.0, 스피드: 0.33, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 상태 효과: 힘 5"
+          ],
+          "available_from_round": 5
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 240
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      }
+    },
+    {
+      "name": "Inferno",
+      "source_pointer": "data/mobs.json#/attribute_changes/15",
+      "changes": [
+        {
+          "round_as_stated": 20,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 330.0,
+            "movement_attribute": 0.33,
+            "armor_points": 8.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "가죽 조끼/가죽 바지/가죽 장화",
+            "held_item_description_ko": "금 검",
+            "status_effect_description_ko": "힘 20"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 20",
+            "공격력: 3.0, 체력: 330.0, 스피드: 0.33, 방어 포인트: 8.0, 인식 사거리: 35.0, 갑옷: 가죽 조끼/가죽 바지/가죽 장화, 무기: 금 검, 상태 효과: 힘 20"
+          ],
+          "available_from_round": 15
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 330
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      }
+    },
+    {
+      "name": "The Broodmother",
+      "source_pointer": "data/mobs.json#/attribute_changes/16",
+      "changes": [
+        {
+          "round_as_stated": 30,
+          "wave_as_stated": null,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "attack_attribute": 3.0,
+            "health": 520.0,
+            "movement_attribute": 0.34,
+            "armor_points": 11.0,
+            "follow_range": 35.0,
+            "armor_description_ko": "금 흉갑/금 레깅스/금 부츠",
+            "status_effect_description_ko": "힘 60"
+          },
+          "source_cells": [
+            "{{{#!folding 정보 (펼치기 • 접기)",
+            "라운드 30",
+            "공격력: 3.0, 체력: 520.0, 스피드: 0.34, 방어 포인트: 11.0, 인식 사거리: 35.0, 갑옷: 금 흉갑/금 레깅스/금 부츠, 상태 효과: 힘 60"
+          ],
+          "available_from_round": 25
+        }
+      ],
+      "damage_warning": "attack_attribute not effective damage; preserve equipment and Strength description separately",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 520
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      }
+    }
+  ],
+  "difficulty_modifiers": {
+    "normal": {
+      "health": 1,
+      "final_attack_damage": 1,
+      "movement": 1
+    },
+    "hard": {
+      "health": 1,
+      "final_attack_damage": 1.15,
+      "movement": 1.1
+    },
+    "rip": {
+      "health": 1,
+      "final_attack_damage": 1.3,
+      "movement": 1.2
+    }
+  },
+  "project_attribute_overrides": [
+    {
+      "mob": "Fire Zombie",
+      "round": 19,
+      "field": "movement_attribute",
+      "source_value": "0.35/0.34",
+      "project_value": 0.34,
+      "reason": "select conservative candidate explicitly; not source correction"
+    }
+  ],
+  "early_boss_baseline": "Earliest verified difficulty appearance may reuse the first source attribute/model baseline: Pig/Empowered R1, Bombie R5, Inferno R15, Broodmother R25; absolute Wiki HP still applies.",
+  "merge_rule": "inherit all previous changed fields by (round,wave); no missing-field-to-zero conversion",
+  "all_original_special_skills_complete": false,
+  "health_source": {
+    "url": "https://namu.moe/w/Dead%20End(%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies)",
+    "checked": "2026-10-21",
+    "units": "HP, 2HP = one heart",
+    "application": "Absolute health by difficulty/round/wave; no health multiplier. Bombie-summoned Lil Bombie has a separate override.",
+    "project_resolution": [
+      "Wolf Hard/RIP round6 mixed HP: first wave uses high HP, later waves low HP; source does not identify wave assignment. Normal round17 mixed16/20 remains prior16 because allocation is unknown.",
+      "Guardian Hard round22 mixed34/38 and leather/diamond: first wave uses34/leather, later waves38/diamond. Variant partition is project design; source confirms both variants but not wave allocation.",
+      "Normal Lil Bombie round25 adopts Wiki15HP over older guide16HP.",
+      "Normal round6/12 quantity conflicts remain unchanged; no inference of exact per-species quotas."
+    ],
+    "priority": "User rules remain authoritative: two medium attacking Magma Cubes, no further splits; weapon damage and source Strength are not reapplied."
+  }
+}

@@ -1,0 +1,8375 @@
+{
+  "evidence_class": "downloaded_archive_snapshot_unverified_against_original_server",
+  "world_version": "1.12.1",
+  "objects": [
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -1.5,
+        65.09375,
+        28.5
+      ],
+      "Rotation": [
+        -80.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -2.5,
+        65.09375,
+        29.5
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -1.5,
+        65.09375,
+        30.5
+      ],
+      "Rotation": [
+        19.6875,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -1.5,
+        65.09375,
+        29.5
+      ],
+      "Rotation": [
+        9.84375,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -6.3125,
+        65.09375,
+        31.5
+      ],
+      "Rotation": [
+        -80.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -9.5,
+        65.09375,
+        31.5
+      ],
+      "Rotation": [
+        109.6875,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -7.5,
+        65.09375,
+        26.5
+      ],
+      "Rotation": [
+        -80.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -0.5,
+        66.09375,
+        29.5
+      ],
+      "Rotation": [
+        119.53125,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -0.5,
+        66.09375,
+        30.5
+      ],
+      "Rotation": [
+        49.21875,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -3.53125,
+        75.84375,
+        35.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -50.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -3.5,
+        65.09375,
+        35.5
+      ],
+      "Rotation": [
+        -80.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -4.5,
+        65.09375,
+        34.5
+      ],
+      "Rotation": [
+        -150.46875,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -7.5,
+        65.09375,
+        33.5
+      ],
+      "Rotation": [
+        39.375,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -8.5,
+        65.09375,
+        33.5
+      ],
+      "Rotation": [
+        14.0625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -8.5,
+        65.09375,
+        32.3125
+      ],
+      "Rotation": [
+        -111.09375,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 61,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -4.0,
+        75.03125,
+        35.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:iron_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -4.21875,
+        75.09375,
+        35.21875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:splash_potion",
+          "Count": 1,
+          "tag": {
+            "Potion": "minecraft:swiftness"
+          },
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -15.09375,
+        81.1875,
+        45.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 64,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -15.09375,
+        81.875,
+        45.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "dca9b474-c9cf-42cb-a64e-112c457fb54d",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFhNmE0MTFiODAyYjIyZTUzMjQ3OTVjZTM0ZTNjYWU0YTgzNzk2YTE4ZDkyMzMyNjY2Y2JmMjE0ODhjMCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9First-Aid Kit"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -15.09375,
+        81.4375,
+        45.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 32,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -40.0,
+        81.75,
+        51.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "283ed67e-b2f3-45ec-825f-8abbc3cd70be",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBiZmMyNTc3ZjZlMjZjNmM2ZjczNjVjMmM0MDc2YmNjZWU2NTMxMjQ5ODkzODJjZTkzYmNhNGZjOWUzOWIifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks"
+              ],
+              "Name": "§9Nether Portal"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -40.0,
+        81.0,
+        51.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -40.5,
+        81.5,
+        50.90625
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a938f1ac-cdfa-4500-9e80-3cdd460583ab",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEzZjQ3NmFiN2RmZjkyMjU0MjZkZjgxZTU0NDk4M2NlMTk4MTJjOGQ3ZWJiZTU2OTkwMDQ1ZmM5YTgzNjUifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Engine Part"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        -40.09375,
+        82.5,
+        51.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "8fa942a7-5593-434b-8c05-22e346fa25a6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTBiOGViMzMzNjIyYWU3ZGU5YjUzYjM2MDJmNDFmNjNkYjljMjUyOGI1YmUyMzFhYzk2NTE2NjExZmIxYSJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Diamond Steve"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        18.5,
+        67.875,
+        -32.0
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d8cf47f2-72e4-4e33-ba90-81bcfad2d196",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4NjdkMjY2ZTJlYjI1Y2U3NDVkNTcwMzcyZDEyZjJiNjhjNjAzOWJkZDEzODVkZGM5MzZkMDVkZDJlYTNlIn19fQ"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Clock 7"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        18.5,
+        67.875,
+        -32.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d8cf47f2-72e4-4e33-ba90-81bcfad2d196",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4NjdkMjY2ZTJlYjI1Y2U3NDVkNTcwMzcyZDEyZjJiNjhjNjAzOWJkZDEzODVkZGM5MzZkMDVkZDJlYTNlIn19fQ"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Clock 7"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        66.375,
+        -31.21875
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          40.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c4cda509-47af-4a2c-b944-a0468b891ae5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Cauldron"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        66.6875,
+        -31.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stick",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.3125,
+        81.0,
+        -22.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.09375,
+        80.875,
+        -22.53125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -115.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:splash_potion",
+          "Count": 1,
+          "tag": {
+            "Potion": "minecraft:strong_swiftness"
+          },
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.09375,
+        80.875,
+        -22.6875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -115.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:splash_potion",
+          "Count": 1,
+          "tag": {
+            "Potion": "minecraft:strong_swiftness"
+          },
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.0,
+        80.0,
+        -22.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:iron_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.3125,
+        81.0,
+        -22.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.09375,
+        80.875,
+        -22.53125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -115.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:splash_potion",
+          "Count": 1,
+          "tag": {
+            "Potion": "minecraft:strong_swiftness"
+          },
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.09375,
+        80.875,
+        -22.6875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -115.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:splash_potion",
+          "Count": 1,
+          "tag": {
+            "Potion": "minecraft:strong_swiftness"
+          },
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        47.09375,
+        80.28125,
+        -18.6875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -90.0,
+          90.0,
+          0.0
+        ],
+        "LeftLeg": [
+          -90.0,
+          -20.0,
+          0.0
+        ],
+        "Head": [
+          -5.0,
+          10.0,
+          10.0
+        ],
+        "LeftArm": [
+          10.0,
+          -10.0,
+          0.0
+        ],
+        "RightLeg": [
+          -90.0,
+          45.0,
+          0.0
+        ],
+        "Body": [
+          15.0,
+          -5.0,
+          0.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {
+          "id": "minecraft:leather_boots",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_leggings",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_chestplate",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Name": "zombie"
+            },
+            "display": {
+              "Name": "§fSkull of zombie"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        47.3125,
+        80.78125,
+        -22.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -40.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 1,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        47.59375,
+        80.0,
+        -22.59375
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -20.0,
+          0.0,
+          -20.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "17e20ce0-51d7-4fde-8c6f-496b9e48b2d6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Handbag (black)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.5,
+        80.0,
+        -17.0
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "48947421-d9ca-4b5a-ae8d-77b5118c67a2",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Desk Fan"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.5,
+        81.0,
+        -18.3125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "e66a6e1e-df04-45ad-8c85-eacfa94503df",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjFhZjQ2ZmViZDQ1YzBmNGQ4MWU4ZmExYjY2YjI3NWQ4OWUyNzJiMmFkNTVjOTc4NTUzYTk5YzczM2UxZmYifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Wool 3"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.3125,
+        81.78125,
+        -18.4375
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 62,
+          "tag": {
+            "SkullOwner": {
+              "Id": "5d57c7b2-8ab5-4238-b65e-1bc74931a398",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNhZjQ0NzMzNzIzNjQ0MjY0NDRlNDk2NzZmNmUzMzcyNDM4YWZhM2E2ZWIwNGEzOGFmOGU0MTI5NjVjMWI4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Display SPACE"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.0,
+        80.0,
+        -22.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:iron_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.5,
+        81.0,
+        -17.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        80.1875,
+        -22.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 1,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.59375,
+        80.1875,
+        -21.6875
+      ],
+      "Rotation": [
+        84.375,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 1,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        49.0,
+        80.1875,
+        -22.5
+      ],
+      "Rotation": [
+        9.84375,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        4.09375,
+        75.03125,
+        -5.6875
+      ],
+      "Rotation": [
+        -135.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "3195c4b0-0ff9-4175-a455-342dc1348429",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA1M2UyNjg2N2JiNTc1MzhlOTc4OTEzN2RiYmI1Mzc3NGUxOGVkYTZmZWY1MWNiMmVkZjQyNmIzNzI2NCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Glass of Beer"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        11.59375,
+        75.75,
+        -13.6875
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "55f1b3f2-f243-467e-8ab7-1ac8acc9ede6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiMDFmYjJmNmJhNDdjOWQ3NjM4NDkxZjM3Y2Q4NTgyYTkzNzczMTE4NmRmNGQxZWNjZDU5YjY1YmYzNyJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Can (Coca Cola)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        12.5,
+        75.9375,
+        -13.5
+      ],
+      "Rotation": [
+        164.53125,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d48187d4-c7b8-4206-846d-8a9f2cf96c57",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTExZjdkYTg0Y2NjMTY4OTM0MzJmZjkwZDIxYzI3ZDQ0YzZkOWE0NTUzNDVmNzE2ZmZkMGMxODI0OGExODc2YSJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Can (Coke Zero)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        12.78125,
+        74.5,
+        -12.78125
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "55f1b3f2-f243-467e-8ab7-1ac8acc9ede6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiMDFmYjJmNmJhNDdjOWQ3NjM4NDkxZjM3Y2Q4NTgyYTkzNzczMTE4NmRmNGQxZWNjZDU5YjY1YmYzNyJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Can (Coca Cola)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        15.59375,
+        75.09375,
+        -13.3125
+      ],
+      "Rotation": [
+        19.6875,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "8452f80e-4afa-4e9d-8be5-1f55d539685d",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTZiY2QxODBiMWM4ZmM0Y2EzOWNmNDY3YzM0NWFlODNjYzE2YjYzY2IyNTU3MDM0NjAxMDNhM2VlYmE0NTcifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Can (Blue)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        14.5,
+        75.09375,
+        -5.5
+      ],
+      "Rotation": [
+        135.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "3195c4b0-0ff9-4175-a455-342dc1348429",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA1M2UyNjg2N2JiNTc1MzhlOTc4OTEzN2RiYmI1Mzc3NGUxOGVkYTZmZWY1MWNiMmVkZjQyNmIzNzI2NCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Glass of Beer"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        74.0,
+        -12.09375
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "48947421-d9ca-4b5a-ae8d-77b5118c67a2",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Desk Fan"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        75.0,
+        -10.6875
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:wool",
+          "Count": 1,
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        75.78125,
+        -10.59375
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 16,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c4cda509-47af-4a2c-b944-a0468b891ae5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Cauldron"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        16.3125,
+        75.75,
+        -13.3125
+      ],
+      "Rotation": [
+        -45.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d0bc3212-e4aa-456a-9856-5e63dc8a281f",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdhYjYyZmI3NzE4OTM1MjU0MWRkOTVhOGVlN2UzNjMxZjdjMTY1OGY0NjNmNjYxNjgwYzI4MzQ5M2Q4YSJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Bucket of Milk"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        75.0,
+        -3.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "955bbd31-a2ea-4d3d-8f54-5204fca2c538",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU4MzNiNWE0NDg4NDNkZGUyNTZhMzIxMDYyZjMzODc5ZDU0YmVlODkxN2FhMTM4Njc0MzZkZjczM2EzZGI1In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Bookshelf"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        17.5,
+        75.5,
+        -3.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 63,
+          "tag": {
+            "SkullOwner": {
+              "Id": "955bbd31-a2ea-4d3d-8f54-5204fca2c538",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU4MzNiNWE0NDg4NDNkZGUyNTZhMzIxMDYyZjMzODc5ZDU0YmVlODkxN2FhMTM4Njc0MzZkZjczM2EzZGI1In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Bookshelf"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.0,
+        80.0,
+        -2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stick",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.3125,
+        80.78125,
+        -2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 63,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.5,
+        80.78125,
+        -3.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -20.0,
+          100.0,
+          50.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 1,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.09375,
+        80.1875,
+        -8.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          20.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "e040ad14-0829-4fcf-a599-ef72c5afd446",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZTE2MWQ1ZTM3YWRiMzFmODc1YzQzYTVkYmFmNzRhOTNlMWJjOTMwNTRiMzYxZjRjZTBiNTRhNjc0NCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Chimney 3"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.5,
+        80.5,
+        -7.0
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "48947421-d9ca-4b5a-ae8d-77b5118c67a2",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Desk Fan"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.59375,
+        80.875,
+        -11.78125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:netherrack",
+          "Count": 64,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.40625,
+        81.5,
+        -11.6875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "5d57c7b2-8ab5-4238-b65e-1bc74931a398",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNhZjQ0NzMzNzIzNjQ0MjY0NDRlNDk2NzZmNmUzMzcyNDM4YWZhM2E2ZWIwNGEzOGFmOGU0MTI5NjVjMWI4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Display SPACE"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.59375,
+        81.875,
+        -11.78125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          0.0,
+          54.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:netherrack",
+          "Count": 63,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.0,
+        80.0,
+        -12.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a4e64516-e43a-4d9b-8ccf-c77b5a0149b7",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQ3ZTJlNWQ1NWI2ZDA0OTQzNTE5YmVkMjU1N2M2MzI5ZTMzYjYwYjkwOWRlZTg5MjNjZDg4YjExNTIxMCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Mob Spawner"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        47.90625,
+        82.09375,
+        -7.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "845b4e7b-5da2-49fb-b06b-b08ea4c68565",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU2OTI0NTM3MWVkZmY2M2EyNjkxM2E5NzJmMmM0NGZiZTQxZjc1ZTQyNjY4YTcyNTk5NzU5Y2Y0NTJmM2EifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration",
+                ""
+              ],
+              "Name": "§9Old Sea Lantern"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        47.5,
+        80.6875,
+        -13.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -50.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        47.59375,
+        80.375,
+        -12.09375
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "2617f5e0-72e2-4805-87dd-24011aec4d39",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjYzYTM5NTljMjU5NjcxZjJkYjMzZTU1NDIyY2I5ZDM2NmZiYjRhMjQyOTFlNWZlZTVlYzUzZmRiMTVmNDNmZSJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Console Wii"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        79.71875,
+        -13.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "f3fc2006-d80a-4305-ba96-998d14c96978",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdjMWZhMzYxNjE1ZDhkYjM3MTgzYTUyNWFkOWJjZWY1NWUxMWU0NjVmNGRiZTE5YTcxOTYwYWQzNjY5NGUifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Lucky Block 2"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.5,
+        80.5,
+        -2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "7aad5045-a8fe-40de-a945-0330aadf09c5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2MmExNWIwNDY5MmEyZTRiM2ZiMzY2M2JkNGI3ODQzNGRjZTE3MzJiOGViMWM3YTlmN2MwZmJmNmYifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Enchanting Table"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.78125,
+        80.28125,
+        -2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          45.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "e040ad14-0829-4fcf-a599-ef72c5afd446",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZTE2MWQ1ZTM3YWRiMzFmODc1YzQzYTVkYmFmNzRhOTNlMWJjOTMwNTRiMzYxZjRjZTBiNTRhNjc0NCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Chimney 3"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.875,
+        -3.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d8cf47f2-72e4-4e33-ba90-81bcfad2d196",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4NjdkMjY2ZTJlYjI1Y2U3NDVkNTcwMzcyZDEyZjJiNjhjNjAzOWJkZDEzODVkZGM5MzZkMDVkZDJlYTNlIn19fQ"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Clock 7"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        -7.78125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "2727096b-b0ea-4e60-96d6-a7b653ae9452",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RiNTE4MmY3ZDE5YTAzMjg1NjEwYzQ2MDg4OTU5Y2EyZTA3NzU1ZWI3MmIwYWQ0ZGYyOWY4NmY5NTk4ODhlIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Microwave"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        80.59375,
+        -7.78125
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "5d57c7b2-8ab5-4238-b65e-1bc74931a398",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNhZjQ0NzMzNzIzNjQ0MjY0NDRlNDk2NzZmNmUzMzcyNDM4YWZhM2E2ZWIwNGEzOGFmOGU0MTI5NjVjMWI4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Display SPACE"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        8.6875,
+        68.78125,
+        4.59375
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          120.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "173476c0-ed28-4282-8813-837bc398b0a7",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTRhMWY4NzBmN2ZmNjQyNjEzZGI3MzVjOGNkNWUzYmRmOGZkZmEzMjgwODc0OGU0MzRiMWFkZWI2YTk2MjU2In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration",
+                "§3~ Elsweyr"
+              ],
+              "Name": "§9Chalice 3"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        8.6875,
+        67.875,
+        4.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:netherrack",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        8.90625,
+        68.875,
+        4.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          0.0,
+          50.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:netherrack",
+          "Count": 64,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        13.5,
+        74.4375,
+        2.3125
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d0bc3212-e4aa-456a-9856-5e63dc8a281f",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdhYjYyZmI3NzE4OTM1MjU0MWRkOTVhOGVlN2UzNjMxZjdjMTY1OGY0NjNmNjYxNjgwYzI4MzQ5M2Q4YSJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Bucket of Milk"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        2.6875,
+        74.4375,
+        10.3125
+      ],
+      "Rotation": [
+        135.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "55f1b3f2-f243-467e-8ab7-1ac8acc9ede6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiMDFmYjJmNmJhNDdjOWQ3NjM4NDkxZjM3Y2Q4NTgyYTkzNzczMTE4NmRmNGQxZWNjZDU5YjY1YmYzNyJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Can (Coca Cola)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        2.5,
+        74.25,
+        10.78125
+      ],
+      "Rotation": [
+        33.75,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "d48187d4-c7b8-4206-846d-8a9f2cf96c57",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTExZjdkYTg0Y2NjMTY4OTM0MzJmZjkwZDIxYzI3ZDQ0YzZkOWE0NTUzNDVmNzE2ZmZkMGMxODI0OGExODc2YSJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Food & Drinks"
+              ],
+              "Name": "§9Can (Coke Zero)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        11.5,
+        66.09375,
+        4.5
+      ],
+      "Rotation": [
+        -80.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        12.5,
+        66.09375,
+        5.5
+      ],
+      "Rotation": [
+        59.0625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        42.84375,
+        79.96875,
+        2.15625
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -90.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:potion",
+          "Count": 1,
+          "tag": {
+            "Potion": "minecraft:healing"
+          },
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.0,
+        80.0,
+        2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stick",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        43.25,
+        80.6875,
+        2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:stained_glass",
+          "Count": 64,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        2.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 63,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        1.59375
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        1.21875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 62,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        80.1875,
+        2.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "9b288e3a-115a-444b-9f56-305534264e02",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWVkNmZmNGQwZjJmZDkxODQ3YTgzNmU0NzZhY2Y4ZDRhZmJhZGY0ZDg0MWUwY2Q0ODc0NmY3MzQ3Y2Y0MiJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Toaster 2"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        2.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 63,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        1.59375
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        48.0,
+        81.0,
+        1.21875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 62,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:painting",
+      "Pos": [
+        7.0,
+        71.0,
+        24.96875
+      ],
+      "Rotation": [
+        180.0,
+        0.0
+      ],
+      "Motive": "Match",
+      "TileX": 7,
+      "TileY": 70,
+      "TileZ": 24,
+      "Facing": 2
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        11.78125,
+        66.09375,
+        31.09375
+      ],
+      "Rotation": [
+        -80.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 30,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        11.5,
+        66.09375,
+        30.78125
+      ],
+      "Rotation": [
+        97.03125,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 32,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        12.5,
+        66.09375,
+        31.5
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 1,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        10.78125,
+        66.0,
+        30.90625
+      ],
+      "Rotation": [
+        -135.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a76750b9-7c85-4bd3-a915-2f75e1d769b8",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRjMzA2MGNmNzUyNGFlM2ViNGRmZDJiNTg5ODAzOTVkMjNmN2UzNjk1NTE0MTU0YjFlNGE4MGQyOWM5ZjNmIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Blueprint"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        0.5,
+        65.1875,
+        25.5
+      ],
+      "Rotation": [
+        84.375,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        0.5,
+        66.09375,
+        30.5
+      ],
+      "Rotation": [
+        29.53125,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        14.59375,
+        66.09375,
+        30.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -20.0,
+          -3.0,
+          -3.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "Damage": 2
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        25.78125,
+        66.5,
+        17.40625
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "4b0647be-a33e-4db0-950e-b264e677be05",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjAxMDE4YzExZGY2YzNkZTczY2E5OWNkMTgxZmNiNWFlMDlhN2QwYWY3M2NiNWMxMGY5ZTY4MzE0MzM3NTFlIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Ammunition Bag"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        28.5,
+        67.6875,
+        17.3125
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 1,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        26.5,
+        67.6875,
+        17.3125
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 1,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        25.6875,
+        67.59375,
+        31.59375
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 63,
+          "tag": {
+            "SkullOwner": {
+              "Id": "efdb36f8-3a24-45cb-a24a-d20201ba9bd4",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ5YmZlNWYyYmM1YTY0MDI0Zjc1OTFiMjRmOTUxMTI1MDhkN2Q2NmFkYzk5OGJmZDNjZTVhZmRmMTQ5YWU0ZiJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Trash Bin"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        67.5,
+        30.6875
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          15.0,
+          42.0,
+          12.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "17e20ce0-51d7-4fde-8c6f-496b9e48b2d6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Handbag (black)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.0,
+        67.6875,
+        30.78125
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          45.0,
+          12.0,
+          -48.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "17e20ce0-51d7-4fde-8c6f-496b9e48b2d6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Handbag (black)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        25.78125,
+        67.59375,
+        31.0
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          60.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 57,
+          "tag": {
+            "SkullOwner": {
+              "Id": "17e20ce0-51d7-4fde-8c6f-496b9e48b2d6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Handbag (black)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.09375,
+        67.6875,
+        31.09375
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          60.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 56,
+          "tag": {
+            "SkullOwner": {
+              "Id": "17e20ce0-51d7-4fde-8c6f-496b9e48b2d6",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Handbag (black)"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        66.5,
+        28.78125
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          -20.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 63,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c4cda509-47af-4a2c-b944-a0468b891ae5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Cauldron"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        67.09375,
+        28.78125
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          -20.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 32,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c4cda509-47af-4a2c-b944-a0468b891ae5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Cauldron"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        66.78125,
+        28.3125
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          80.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 61,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        26.5,
+        68.375,
+        31.6875
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          10.0,
+          68.0,
+          1.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 64,
+          "tag": {
+            "SkullOwner": {
+              "Id": "4b0647be-a33e-4db0-950e-b264e677be05",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjAxMDE4YzExZGY2YzNkZTczY2E5OWNkMTgxZmNiNWFlMDlhN2QwYWY3M2NiNWMxMGY5ZTY4MzE0MzM3NTFlIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Ammunition Bag"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        25.5,
+        67.84375,
+        29.21875
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          0.0,
+          35.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 64,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.0,
+        67.6875,
+        17.3125
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 1,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        67.6875,
+        17.3125
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 1,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        28.0,
+        67.6875,
+        17.3125
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:carpet",
+          "Count": 1,
+          "Damage": 7
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        26.5,
+        67.0,
+        17.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:coal_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.0,
+        67.0,
+        17.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:coal_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        28.0,
+        67.0,
+        17.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:coal_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        67.0,
+        17.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:coal_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        28.5,
+        67.0,
+        17.5
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:coal_block",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        66.09375,
+        18.5
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:stick",
+          "Count": 62,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        24.5,
+        66.09375,
+        17.5
+      ],
+      "Rotation": [
+        -45.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 1,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        26.5,
+        66.09375,
+        19.5
+      ],
+      "Rotation": [
+        97.03125,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:paper",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        27.5,
+        66.09375,
+        19.90625
+      ],
+      "Rotation": [
+        11.25,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "LeftArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 62,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        25.5,
+        66.59375,
+        29.21875
+      ],
+      "Rotation": [
+        33.75,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 32,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c4cda509-47af-4a2c-b944-a0468b891ae5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Cauldron"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        25.5,
+        67.1875,
+        29.21875
+      ],
+      "Rotation": [
+        33.75,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 32,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c4cda509-47af-4a2c-b944-a0468b891ae5",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9Cauldron"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        26.5,
+        67.1875,
+        29.6875
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          -82.0,
+          -20.0,
+          20.0
+        ],
+        "Head": [
+          55.0,
+          10.0,
+          14.0
+        ],
+        "LeftArm": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          -82.0,
+          20.0,
+          -20.0
+        ],
+        "Body": [
+          20.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {
+          "id": "minecraft:leather_leggings",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_chestplate",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Name": "zombie"
+            },
+            "display": {
+              "Name": "§fSkull of zombie"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        26.5,
+        67.1875,
+        29.3125
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          12.0,
+          45.0,
+          12.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 32,
+          "tag": {
+            "SkullOwner": {
+              "Id": "dca9b474-c9cf-42cb-a64e-112c457fb54d",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFhNmE0MTFiODAyYjIyZTUzMjQ3OTVjZTM0ZTNjYWU0YTgzNzk2YTE4ZDkyMzMyNjY2Y2JmMjE0ODhjMCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration"
+              ],
+              "Name": "§9First-Aid Kit"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        23.5,
+        80.0,
+        18.0
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -55.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          -10.0,
+          -20.0,
+          0.0
+        ],
+        "Head": [
+          45.0,
+          10.0,
+          0.0
+        ],
+        "LeftArm": [
+          -55.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {
+          "id": "minecraft:iron_boots",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_leggings",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_chestplate",
+          "Count": 1,
+          "tag": {
+            "display": {
+              "color": 15636616
+            }
+          },
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Name": "winterslocke"
+            },
+            "display": {
+              "Name": "§fSkull of winterslocke"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        33.5,
+        69.5,
+        31.6875
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -100.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:iron_trapdoor",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        53.5,
+        70.1875,
+        19.40625
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -75.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          -20.0,
+          0.0,
+          0.0
+        ],
+        "Head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "LeftArm": [
+          -125.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          -65.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {
+          "id": "minecraft:leather_boots",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_leggings",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_chestplate",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "fb178c95-d152-459e-b8dc-efd127894e38",
+              "Properties": {
+                "textures": [
+                  {
+                    "Signature": "SJCPGtc/gU74Ss3yo9gnT8d12BUqiO5hYjMkwJKfigHLOCAOPLUGXgmZto5aogDlLV8tJxPY6ERn5fvxxTjRZxBs6qHFRJ2iC897TAvN8bbchqBOXHnw5TLoG6VisJZryRjDcIzXxiou6zLydU7KQzXQGNppB7OABetYsPIvmyWuNa4EDTo3WFZDaDjoijLaMN3gMN51PHHYVhGMiKTOjO6g0dVuhDnoluNfX7ljT3EGsRvz1gp6KarFrUdFmaBdq4Z5zXmU2bNfxkaduytIzK/y/u0kRR6nbKNHh4YeRR4ZL2MpCJ7+pHbRxyDsYhL4WwYk1T4eKMdaM8K45vE93Sr5U+5OlHm0iBxbIJQ6/5M9rxmXRHMOVLEj7wsofDSAikm55htd4rAC7OxnpfD12Q2xlQiLx53QWQukv2zdHOSE1OVVsMpMBFLuxDVyG0Q2oVkrOYEmp7C5Df96RnQVetaXELyz5iGi/RRthhOO5txPwoDO01ZFKO/Z0+S9MAIpb6H/Ry8os0K+TA0DvUJLE+Pz9pkLi3S54VIbYoHvkTzZ7GsX0c0robRiDO0Pnx53iiXnvlygtxllEgMycSjb+JDHUH3Y69QKtHWO2zrNb4tM2nrjiopxSQN0fTK9REBodnReO8MtHk8B6iiBdsuhoFnyZkIh6eZgXnaO0Qjlt9s=",
+                    "Value": "eyJ0aW1lc3RhbXAiOjE0OTczODgxODU2NzYsInByb2ZpbGVJZCI6ImZiMTc4Yzk1ZDE1MjQ1OWViOGRjZWZkMTI3ODk0ZTM4IiwicHJvZmlsZU5hbWUiOiJKYXlhdmFybWVuIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMjMyMzgzZDQ2YTU1YjNmYTM4YTMyMTRiZWE5ZTk2YjYzNzdmMzllZjA2NjEzYjBkODFhYjNhODZjNTBjODY5In19fQ=="
+                  }
+                ]
+              },
+              "Name": "Jayavarmen"
+            },
+            "display": {
+              "Name": "§fSkull of jayavarmen"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        53.5,
+        69.0,
+        18.5
+      ],
+      "Rotation": [
+        45.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          15.0,
+          0.0,
+          0.0
+        ],
+        "Head": [
+          -10.0,
+          45.0,
+          0.0
+        ],
+        "LeftArm": [
+          -35.0,
+          0.0,
+          0.0
+        ],
+        "Body": [
+          5.0,
+          12.0,
+          0.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {
+          "id": "minecraft:leather_boots",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_leggings",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_chestplate",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "77c0db17-0437-4b83-a419-8d4cd32f0b87",
+              "Properties": {
+                "textures": [
+                  {
+                    "Signature": "BGD4Nrx60Il42sBAMcgHA1CHdxgRxXxuFfX2AN5B1ig50NX5uihuPalTQTZq/ARUaaP1Hfp1+ftte4m2bOvan2sbhI9RFu+VosL+lMr1YjpVMitLxmGa8hQ15WbBTD/ppfOok3EcKs11oGXc4uT8ZZWR2RxOUpzg8yKk9wo6qAdTU7zvu/Do/a2nxq28uMH01bYFPpweO8ji3MYxTW3Az04sPePMCmkIqXJC1Fxq5IpTN+4fY4ZGuhnxDHSLQImxFYcRDe3jFk69QsQ7K4KEUBQVngOOmmTGdm92QPU2FEp/6PzXoEG+iGoY4o10A2cLIMpqnj4AcMLqwDhWCtqkLEbgVTvresRU0BIDCV9BLdw9+SrXq/yiUZNgHxGka1kuWjHuJo9kJEjVZ9mkyVsjEVwahTEa6I1/Ux2Yd1tW62lOhlNdfXeZwgW+ULCvq4VB4E/aoKLH6WmbM84ZYlikRwpPDeoyq904G3gektUQbo2MzMMYTbasl9qCFVh5/4pZTRr8Gf4yu12inh06Jp/BDVvVF26BA6p7vgQSiiUOsg9h0a54pbe58CMg0lZRwR3G5ytNkBVDgZCnBKT1TYYsLpVmYghmi2KsMJtfhzwDIVX0nP6j11iWs6PeuLFZpV58qfK4uPb0Mo0dtEpdJvHj6ILOH6QL9VwF+Aj41nAz9Qk=",
+                    "Value": "eyJ0aW1lc3RhbXAiOjE0OTczODgyODE3OTcsInByb2ZpbGVJZCI6Ijc3YzBkYjE3MDQzNzRiODNhNDE5OGQ0Y2QzMmYwYjg3IiwicHJvZmlsZU5hbWUiOiJhUHVuY2giLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5NjNiMWQ0MDI5N2ViYzQ2N2E0NGQ5YmI1YTkyMWExNmM3NGRjZTE1ZDVlYjgwOGY5NWIwOGFjOGE4NGQyOCJ9fX0="
+                  }
+                ]
+              },
+              "Name": "aPunch"
+            },
+            "display": {
+              "Name": "§fSkull of apunch"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        10.5,
+        67.5,
+        34.0
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "48947421-d9ca-4b5a-ae8d-77b5118c67a2",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Desk Fan"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        11.09375,
+        67.1875,
+        32.5
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          20.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "e040ad14-0829-4fcf-a599-ef72c5afd446",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZTE2MWQ1ZTM3YWRiMzFmODc1YzQzYTVkYmFmNzRhOTNlMWJjOTMwNTRiMzYxZjRjZTBiNTRhNjc0NCJ9fX0="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Blocks",
+                ""
+              ],
+              "Name": "§9Chimney 3"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        15.0,
+        75.0,
+        47.5625
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        15.0,
+        75.0,
+        47.5625
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 63,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        0.5,
+        66.09375,
+        34.5
+      ],
+      "Rotation": [
+        -35.15625,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {
+          "id": "minecraft:filled_map",
+          "Count": 64,
+          "Damage": 0
+        },
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        15.0,
+        75.0,
+        47.21875
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        7.09375,
+        83.09375,
+        43.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "845b4e7b-5da2-49fb-b06b-b08ea4c68565",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU2OTI0NTM3MWVkZmY2M2EyNjkxM2E5NzJmMmM0NGZiZTQxZjc1ZTQyNjY4YTcyNTk5NzU5Y2Y0NTJmM2EifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Decoration",
+                ""
+              ],
+              "Name": "§9Old Sea Lantern"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        6.90625,
+        82.0,
+        43.78125
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "2727096b-b0ea-4e60-96d6-a7b653ae9452",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RiNTE4MmY3ZDE5YTAzMjg1NjEwYzQ2MDg4OTU5Y2EyZTA3NzU1ZWI3MmIwYWQ0ZGYyOWY4NmY5NTk4ODhlIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Devices",
+                ""
+              ],
+              "Name": "§9Microwave"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        23.5,
+        67.28125,
+        46.5
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "Head": [
+          -20.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "597fb76c-65d5-46df-9ff8-cdf2c9a42791",
+              "Properties": {
+                "textures": [
+                  {
+                    "Signature": "ZkZ+DImfaGmHtpl56dHMK3l/jHsznfjfD3stS48yzyCzLMk9YFXNFxLl5tv4WuH7p8/YKB1/S+AE002w4C2H2CmKERlwUjQRACpmubM2l998EbLqLPqMhhy8lYakxaXCs3PpIr9144+m0DTNQj30L+OdOYhKI8I+j1vyOu/fsAl4gXC3xcCbFa5hdxpoInRADS2+6Fh9yi62l6+8jDPhk0geK34jbxerm1fdQH+599XLkMK36Yi/rjerawbqvqjJ39FrGcFqB9rRHACVIGEyiCXCOuQNkEr+ssOPodOTsWL7rC33bAnhELL+8MG11ym43ZnVYOtWnKgg5RGGX6fgCKE4fm1uDN8FVtclV+N0jnLs7S1ra3zt4IynISpg5foa0qZD95UMuP7kVjIcs0YyVSxV9QeCrrdU34gfbKJv3ZM/2EyD4AzoD8eVvceFeo2wV0SvwtUw0cyx5f0UsWQ8EHEUeBpNYLB8c0jU4Vh0ry7HqWf5GFPyy41Jwa2qoP1dgUIxHjpBcptapezJWicwWAX8EFSsmflVvtKhaEetPOnii8aAKfGCdfZRv8PBOVjPevoDRaR0ojv7jDn41VrjF2VVO1D9XzfwlFbbW8fMZCo+49BV3LqIguMEqMhcWOp9/5+Uq1ld+eJWoeo4wD+WopEqkca9rdHfFAkqVHCVnnA=",
+                    "Value": "eyJ0aW1lc3RhbXAiOjE0OTczODc4NzQ3NjEsInByb2ZpbGVJZCI6IjU5N2ZiNzZjNjVkNTQ2ZGY5ZmY4Y2RmMmM5YTQyNzkxIiwicHJvZmlsZU5hbWUiOiJQbHVtbWVsIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMTFiODY1ZTE4ZGYxNDZkMzQwZDlhZGI3NjM5ODU4ZTg5YjQxODE3OWRjY2EyM2E4NmY1NDQ5MDkyNzAifX19"
+                  }
+                ]
+              },
+              "Name": "Plummel"
+            },
+            "display": {
+              "Name": "§6Plummel's Head"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        21.69999998807907,
+        67.0,
+        33.78274475715227
+      ],
+      "Rotation": [
+        0.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "Small": 0,
+      "ShowArms": 0,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        33.5,
+        69.78125,
+        32.3125
+      ],
+      "Rotation": [
+        -180.0,
+        0.0
+      ],
+      "Pose": {
+        "RightArm": [
+          -75.0,
+          0.0,
+          0.0
+        ],
+        "LeftLeg": [
+          -80.0,
+          -10.0,
+          0.0
+        ],
+        "Head": [
+          0.0,
+          -10.0,
+          0.0
+        ],
+        "LeftArm": [
+          -75.0,
+          0.0,
+          0.0
+        ],
+        "RightLeg": [
+          -80.0,
+          10.0,
+          0.0
+        ]
+      },
+      "Invisible": 0,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 1,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {
+          "id": "minecraft:leather_boots",
+          "Count": 1,
+          "tag": {
+            "display": {
+              "color": 1644825
+            }
+          },
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_leggings",
+          "Count": 1,
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:leather_chestplate",
+          "Count": 1,
+          "tag": {
+            "display": {
+              "color": 1644825
+            }
+          },
+          "Damage": 0
+        },
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "c0cf7f58-61ae-41a8-b399-9f81a3b5b814",
+              "Properties": {
+                "textures": [
+                  {
+                    "Signature": "Qjr6k/lI/3opA6zG139J4qZ+b2ojYnOuB0r/eG2SKMJtEyeeBzFguJs/xtkrQKKVcJ8Ks3U0wZMH91nGl0KmSSob3oEysYRfPi1lr11SLagJiuvkdkZqMdfcub///LJ98HAm7RFbIZURrlT19PoxtQKD3SJ+VWe1DjCCbEHWCnvyBByb8aKqq8QBnWCXqhRPxZH2XAfzU+OqedG6GRnw35+qkwlgQq5RYXiGlSEzBIXhikRDfO2SsIKrwYBHEurPQM0yLtYxPp5PkJ9dYTcFK2DvPf0IeUpX+XxgTztDtzqRIbjuNzabTiu6p01AE5dVi0XCv4XS/+En7iNVY76WULNnL+OQUi8nSgrLdkg4GhJSphpJHbmyOZfX4z6sIAtZFPI/xV66jWsBL7UfHatI4JnawrIaWObbbIoplOfO2zh6jhTpf2OsgxVJWlMvPeJ4i+vBQjkEvXEzmYStgmBy16l/Q5awyKzTaEfc8pacb7JmbUzf9OO05fTPVxHRPS3FFRrZ3OqmbmehzfeQpX2woa6DKBK0SdO1TnxtnZ37eLpu3k4/FYIyln1xptUTkihrCmKs0K/Vz3nhd4hND+ySYfSUIqiMEO30TcE56vPs7XHXGTKp0SUjXeJbgFOP78b8U3S66YJl47kszXcR8UgWYkr5JujvZqFQWKcePNJwDLY=",
+                    "Value": "eyJ0aW1lc3RhbXAiOjE0OTczODg0OTQxOTUsInByb2ZpbGVJZCI6ImMwY2Y3ZjU4NjFhZTQxYThiMzk5OWY4MWEzYjViODE0IiwicHJvZmlsZU5hbWUiOiJUaGVHcmVhdGVyR29kIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80MTMxNGM1ZGQwZjNkNjRiMjdmNTRmYTRhZWY4M2EwMjk4MDUxMjUwMzdhZjIyYzQ1OWU1ZmJjZmFlNTAifX19"
+                  }
+                ]
+              },
+              "Name": "TheGreaterGod"
+            },
+            "display": {
+              "Name": "§fSkull of thegreatergod"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        41.90625,
+        74.0,
+        45.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 0,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:glass",
+          "Count": 1,
+          "Damage": 0
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        41.90625,
+        74.6875,
+        45.5
+      ],
+      "Rotation": [
+        90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "f4cccb8e-bbbd-4962-bd23-0a54cfc12ee0",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTcxZDg5NzljMTg3OGEwNTk4N2E3ZmFmMjFiNTZkMWI3NDRmOWQwNjhjNzRjZmZjZGUxZWExZWRhZDU4NTIifX19"
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet"
+              ],
+              "Name": "§9Action Plus"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "Pos": [
+        15.0,
+        75.0,
+        48.0
+      ],
+      "Rotation": [
+        -90.0,
+        0.0
+      ],
+      "Pose": {},
+      "Invisible": 1,
+      "NoGravity": 1,
+      "Small": 1,
+      "ShowArms": 1,
+      "NoBasePlate": 0,
+      "HandItems": [
+        {},
+        {}
+      ],
+      "ArmorItems": [
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:skull",
+          "Count": 1,
+          "tag": {
+            "SkullOwner": {
+              "Id": "a1af6f5e-0688-4f88-9953-4404c657f4bf",
+              "Properties": {
+                "textures": [
+                  {
+                    "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+                  }
+                ]
+              }
+            },
+            "display": {
+              "Lore": [
+                "§8Alphabet",
+                ""
+              ],
+              "Name": "§9Stone RIGHT"
+            }
+          },
+          "Damage": 3
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "position": [
+        -3,
+        77,
+        53
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\\"Dawn\\\"\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"provided by the\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"National Art\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Gallery\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        28,
+        68,
+        -20
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        27,
+        68,
+        -21
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        27,
+        68,
+        -22
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        28,
+        68,
+        -24
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        27,
+        68,
+        -23
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        45,
+        81,
+        -18
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"FrozenBullets\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        43,
+        83,
+        -18
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Frozen-Bullets\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        45,
+        81,
+        -23
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"QuickFire\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        43,
+        83,
+        -23
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Quick-Fire\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        45,
+        81,
+        -13
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"FlameBullets\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        43,
+        83,
+        -13
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Flame-Bullets\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        45,
+        81,
+        -3
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"ExtraWeapon\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        43,
+        83,
+        -3
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Extra-Weapon\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        45,
+        81,
+        -8
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"FastRevive\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        43,
+        82,
+        -8
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Fast-Revive\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        50,
+        81,
+        -3
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"Pack-a-Punch\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"machine\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Ultimate\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Weapon\\\"\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        48,
+        83,
+        -3
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"ULTIMATE WEAPON\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"MACHINE\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        50,
+        81,
+        -8
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"Power\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Switch\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        48,
+        83,
+        -8
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Power\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Switch\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        50,
+        81,
+        -13
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Random\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Box\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        43,
+        83,
+        2
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Extra-Health\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        45,
+        81,
+        2
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"ExtraHealth\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        50,
+        81,
+        2
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"Speed\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        48,
+        83,
+        2
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Speed\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        24,
+        68,
+        28
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        22,
+        68,
+        28
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        21,
+        68,
+        29
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        23,
+        68,
+        28
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        32,
+        69,
+        28
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        33,
+        69,
+        28
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        34,
+        69,
+        28
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        25,
+        70,
+        35
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Armoured\\\"\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Transport\\\"\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        25,
+        68,
+        35
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        25,
+        68,
+        36
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        50,
+        78,
+        38
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        1,
+        77,
+        48
+      ],
+      "raw_lines": [
+        "{\"extra\":[{\"text\":\"\\\"Frostbite\\\"\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"provided by the\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"National Art\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"Gallery\"}],\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        15,
+        76,
+        58
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Divide\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        22,
+        75,
+        54
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        22,
+        75,
+        55
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        22,
+        75,
+        56
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        25,
+        76,
+        56
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Anger\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        24,
+        76,
+        49
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Stripe\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        31,
+        76,
+        59
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Dark\"}],\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"surroundings\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        36,
+        75,
+        62
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        36,
+        75,
+        63
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        31,
+        75,
+        66
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Soulmates\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        29,
+        76,
+        73
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Brown\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        25,
+        76,
+        64
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Distance\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        39,
+        76,
+        70
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"extra\":[{\"text\":\"\\\"Rocky\\\"\"}],\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        36,
+        75,
+        64
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        36,
+        75,
+        68
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        36,
+        75,
+        67
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    },
+    {
+      "position": [
+        36,
+        75,
+        69
+      ],
+      "raw_lines": [
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}",
+        "{\"text\":\"\"}"
+      ]
+    }
+  ],
+  "skin_textures": [
+    {
+      "url": "http://textures.minecraft.net/texture/10b8eb333622ae7de9b53b3602f41f63db9c2528b5be231ac96516611fb1a",
+      "occurrences": [
+        {
+          "location": [
+            -40.09375,
+            82.5,
+            51.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/14422a82c899a9c1454384d32cc54c4ae7a1c4d72430e6e446d53b8b385e330",
+      "occurrences": [
+        {
+          "location": [
+            18,
+            78,
+            -3
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            12,
+            72,
+            6
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            16,
+            72,
+            0
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            0,
+            71,
+            31
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/15833b5a448843dde256a321062f33879d54bee8917aa13867436df733a3db5",
+      "occurrences": [
+        {
+          "location": [
+            17.5,
+            75.0,
+            -3.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17.5,
+            75.5,
+            -3.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17,
+            78,
+            -4
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            17,
+            76,
+            -4
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/16bcd180b1c8fc4ca39cf467c345ae83cc16b63cb255703460103a3eeba457",
+      "occurrences": [
+        {
+          "location": [
+            15.59375,
+            75.09375,
+            -13.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/171d8979c1878a05987a7faf21b56d1b744f9d068c74cffcde1ea1edad5852",
+      "occurrences": [
+        {
+          "location": [
+            41.90625,
+            74.6875,
+            45.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f",
+      "occurrences": [
+        {
+          "location": [
+            48.5,
+            80.5,
+            -2.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/1d9bfe5f2bc5a64024f7591b24f95112508d7d66adc998bfd3ce5afdf149ae4f",
+      "occurrences": [
+        {
+          "location": [
+            25.6875,
+            67.59375,
+            31.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/2232383d46a55b3fa38a3214bea9e96b6377f39ef06613b0d81ab3a86c50c869",
+      "occurrences": [
+        {
+          "location": [
+            53.5,
+            70.1875,
+            19.40625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/3beb4a5ebc0da6adc96cc3ecb273e6533ce6a6caae3e747eef9a8ac1e682eb5",
+      "occurrences": [
+        {
+          "location": [
+            -13,
+            70,
+            23
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            -13,
+            68,
+            24
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/3db5182f7d19a03285610c46088959ca2e07755eb72b0ad4df29f86f959888e",
+      "occurrences": [
+        {
+          "location": [
+            48.0,
+            81.0,
+            -7.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            6.90625,
+            82.0,
+            43.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/4053e26867bb57538e9789137dbbb53774e18eda6fef51cb2edf426b37264",
+      "occurrences": [
+        {
+          "location": [
+            4.09375,
+            75.03125,
+            -5.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            14.5,
+            75.09375,
+            -5.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/41314c5dd0f3d64b27f54fa4aef83a029805125037af22c459e5fbcfae50",
+      "occurrences": [
+        {
+          "location": [
+            33.5,
+            69.78125,
+            32.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/41a6a411b802b22e5324795ce34e3cae4a83796a18d92332666cbf21488c0",
+      "occurrences": [
+        {
+          "location": [
+            -15.09375,
+            81.875,
+            45.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            26.5,
+            67.1875,
+            29.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/422768db6573651626552bb26442609a7279c7843cb69b8e603d2c1db645d0",
+      "occurrences": [
+        {
+          "location": [
+            17.5,
+            66.375,
+            -31.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17.5,
+            75.78125,
+            -10.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.5,
+            66.5,
+            28.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.5,
+            67.09375,
+            28.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            25.5,
+            66.59375,
+            29.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            25.5,
+            67.1875,
+            29.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/47c1fa361615d8db37183a525ad9bcef55e11e465f4dbe19a71960ad36694e",
+      "occurrences": [
+        {
+          "location": [
+            48.0,
+            79.71875,
+            -13.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/56128e3ec440d0cfe5241a42f2761f3e5b8466b8f9138c4bdd2bd37a66883646",
+      "occurrences": [
+        {
+          "location": [
+            -13,
+            70,
+            25
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            -13,
+            70,
+            26
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/5f8e161d5e37adb31f875c43a5dbaf74a93e1bc93054b361f4ce0b54a6744",
+      "occurrences": [
+        {
+          "location": [
+            43.09375,
+            80.1875,
+            -8.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.78125,
+            80.28125,
+            -2.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            11.09375,
+            67.1875,
+            32.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/601018c11df6c3de73ca99cd181fcb5ae09a7d0af73cb5c10f9e6831433751e",
+      "occurrences": [
+        {
+          "location": [
+            25.78125,
+            66.5,
+            17.40625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            26.5,
+            68.375,
+            31.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210",
+      "occurrences": [
+        {
+          "location": [
+            43.0,
+            80.0,
+            -12.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/76c0d0459c67f2be82fbe5406ab8d1378da1f28f7a3f82f1dfc47615a955a7",
+      "occurrences": [
+        {
+          "location": [
+            13,
+            78,
+            -14
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            27,
+            70,
+            31
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/8569245371edff63a26913a972f2c44fbe41f75e42668a72599759cf452f3a",
+      "occurrences": [
+        {
+          "location": [
+            47.90625,
+            82.09375,
+            -7.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            7.09375,
+            83.09375,
+            43.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/8963b1d40297ebc467a44d9bb5a921a16c74dce15d5eb808f95b08ac8a84d28",
+      "occurrences": [
+        {
+          "location": [
+            53.5,
+            69.0,
+            18.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/911f7da84ccc16893432ff90d21c27d44c6d9a455345f716ffd0c18248a1876a",
+      "occurrences": [
+        {
+          "location": [
+            12.5,
+            75.9375,
+            -13.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            2.5,
+            74.25,
+            10.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/93b01fb2f6ba47c9d7638491f37cd8582a937731186df4d1eccd59b65bf37",
+      "occurrences": [
+        {
+          "location": [
+            11.59375,
+            75.75,
+            -13.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            12.78125,
+            74.5,
+            -12.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            2.6875,
+            74.4375,
+            10.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/9ed6ff4d0f2fd91847a836e476acf8d4afbadf4d841e0cd48746f7347cf42",
+      "occurrences": [
+        {
+          "location": [
+            48.0,
+            80.1875,
+            2.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/a4a1f870f7ff642613db735c8cd5e3bdf8fdfa32808748e434b1adeb6a96256",
+      "occurrences": [
+        {
+          "location": [
+            8.6875,
+            68.78125,
+            4.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/a930e656b4838ecedbd1d1d3931ead0f27f16798a592fefd1d1b6f11673417",
+      "occurrences": [
+        {
+          "location": [
+            3,
+            70,
+            12
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            13
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            14
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            15
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            16
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/b0bfc2577f6e26c6c6f7365c2c4076bccee653124989382ce93bca4fc9e39b",
+      "occurrences": [
+        {
+          "location": [
+            -40.0,
+            81.75,
+            51.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/b22e534b76fcd3a0cb7e359e2eee595a7d7c401020ac1331fb43afccb1d5563",
+      "occurrences": [
+        {
+          "location": [
+            47.59375,
+            80.0,
+            -22.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.5,
+            67.5,
+            30.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.0,
+            67.6875,
+            30.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            25.78125,
+            67.59375,
+            31.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.09375,
+            67.6875,
+            31.09375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/b63a3959c259671f2db33e55422cb9d366fbb4a24291e5fee5ec53fdb15f43fe",
+      "occurrences": [
+        {
+          "location": [
+            47.59375,
+            80.375,
+            -12.09375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/b7e38be28dfb3f703f90a4607119fcef94bf3e1c82621c29306f0538219d4e1",
+      "occurrences": [
+        {
+          "location": [
+            -13,
+            68,
+            23
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            -13,
+            68,
+            26
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/c11b865e18df146d340d9adb7639858e89b418179dcca23a86f544909270",
+      "occurrences": [
+        {
+          "location": [
+            23.5,
+            67.28125,
+            46.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/c51944b488e11cda65177d5911d651282b3012665e63b8929e1b6a4744b7ca8",
+      "occurrences": [
+        {
+          "location": [
+            42.5,
+            80.0,
+            -17.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17.5,
+            74.0,
+            -12.09375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            42.5,
+            80.5,
+            -7.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            10.5,
+            67.5,
+            34.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/d7ab62fb77189352541dd95a8ee7e3631f7c1658f463f661680c283493d8a",
+      "occurrences": [
+        {
+          "location": [
+            16.3125,
+            75.75,
+            -13.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            13.5,
+            74.4375,
+            2.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/da3f476ab7dff9225426df81e544983ce19812c8d7ebbe56990045fc9a8365",
+      "occurrences": [
+        {
+          "location": [
+            -40.5,
+            81.5,
+            50.90625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/edc3060cf7524ae3eb4dfd2b58980395d23f7e3695514154b1e4a80d29c9f3f",
+      "occurrences": [
+        {
+          "location": [
+            10.78125,
+            66.0,
+            30.90625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/f1af46febd45c0f4d81e8fa1b66b275d89e272b2ad55c978553a99c733e1ff",
+      "occurrences": [
+        {
+          "location": [
+            42.5,
+            81.0,
+            -18.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/f2f3a2dfce0c3dab7ee10db385e5229f1a39534a8ba2646178e37c4fa93b",
+      "occurrences": [
+        {
+          "location": [
+            48.0,
+            81.0,
+            2.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            2.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            47.5625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            47.5625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            47.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            48.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    },
+    {
+      "url": "http://textures.minecraft.net/texture/fcaf4473372364426444e49676f6e3372438afa3a6eb04a38af8e412965c1b8",
+      "occurrences": [
+        {
+          "location": [
+            42.3125,
+            81.78125,
+            -18.4375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            42.40625,
+            81.5,
+            -11.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            80.59375,
+            -7.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Decorative armor stands are not automatically purchase markers or mob models.",
+    "Signs include a cluster labelled PERK/MACHINE around x43..50; this may be a template area, not interactive placements.",
+    "No CustomName text was present on entities; no hologram text recovered.",
+    "Head URLs were decoded from public archive NBT; texture images have not been downloaded or compared."
+  ]
+}

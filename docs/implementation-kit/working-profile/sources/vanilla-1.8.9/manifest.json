@@ -1,0 +1,203 @@
+{
+  "source": "official Mojang1.8.9 client archive, never executed; selected textures only",
+  "version_url": "https://piston-meta.mojang.com/v1/packages/d546f1707a3f2b7d034eece5ea2e311eda875787/1.8.9.json",
+  "client_url": "https://launcher.mojang.com/v1/objects/3870888a6c3d349d3771a3e9d16c9bf5e076b908/client.jar",
+  "client_sha1": "3870888a6c3d349d3771a3e9d16c9bf5e076b908",
+  "files": [
+    {
+      "path": "assets/minecraft/textures/items/wood_hoe.png",
+      "file": "wood_hoe.png",
+      "sha256": "d088aa7202446ccf0eea35da5c2f4c6dfb4f57aef393e4f755829370fc763518"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stone_hoe.png",
+      "file": "stone_hoe.png",
+      "sha256": "086b5cd5f85a5c64c769aae6aeeb867ed0fb9c940c3e75b45659f031c883d982"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_hoe.png",
+      "file": "iron_hoe.png",
+      "sha256": "21df59ea17ac8ae66f037559854964f7a2c2f53b377f45a7778c93033a46f749"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_hoe.png",
+      "file": "gold_hoe.png",
+      "sha256": "fdaeb7752fd9acb8135e67757fd2dc40d6b416aaff869b3174cecfd6562be81c"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_hoe.png",
+      "file": "diamond_hoe.png",
+      "sha256": "27e0934be9b9f78652f80533f27806e01a5abcacc9593f52f865532258dba9e8"
+    },
+    {
+      "path": "assets/minecraft/textures/items/wood_shovel.png",
+      "file": "wood_shovel.png",
+      "sha256": "d0b418af7b10ac0e9b3e2dfa07fbc57dca382caa89e1d48bfcbc7681183703c8"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stone_shovel.png",
+      "file": "stone_shovel.png",
+      "sha256": "902c600159d76bd9f1e4520301fe27211f580fa3a8bf8199cb2149996ec7955f"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_shovel.png",
+      "file": "iron_shovel.png",
+      "sha256": "b78c9109fc26e86374ca76b12b77f46605e7109010364e2392e950a44eec4248"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_pickaxe.png",
+      "file": "gold_pickaxe.png",
+      "sha256": "f3fa5e2a5172e7bcf804bc391ea082ae58356c305212b6bb760433155a2c6fa7"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_pickaxe.png",
+      "file": "diamond_pickaxe.png",
+      "sha256": "3e18255d27875663c52f064d400e4b48ef8283d28e98426bc2a674f8f777b27d"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_axe.png",
+      "file": "diamond_axe.png",
+      "sha256": "0edf791f605e83c349f70914413b3cafafc76606d95d28c53ab49ac836fe285a"
+    },
+    {
+      "path": "assets/minecraft/textures/items/shears.png",
+      "file": "shears.png",
+      "sha256": "640e6297b40d50ea98328a3819e3aa967edfb7944741ee1ee90d749db8430bed"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_sword.png",
+      "file": "iron_sword.png",
+      "sha256": "5ee304c670d65d4c633f242bdb9f281a9cd4f6599add2e6923013498a706403d"
+    },
+    {
+      "path": "assets/minecraft/textures/items/dye_powder_silver.png",
+      "file": "dye_powder_silver.png",
+      "sha256": "d27efaee0c935b003d4c2d32dfa8d676f297516aebbf931efd8c9c5225346c98"
+    },
+    {
+      "path": "assets/minecraft/textures/items/dye_powder_gray.png",
+      "file": "dye_powder_gray.png",
+      "sha256": "f57fa5616d0c1002aa7a454e6b4a28c1676d7895b32a49b21cfc75bcd720ae0e"
+    },
+    {
+      "path": "assets/minecraft/textures/items/dye_powder_white.png",
+      "file": "dye_powder_white.png",
+      "sha256": "b4b3ed07a62ce6b40b8a40df3cf5cbeed7a1f5750ea6f3d564d62a12d0891cb8"
+    },
+    {
+      "path": "assets/minecraft/textures/items/clay_ball.png",
+      "file": "clay_ball.png",
+      "sha256": "957c11814c44dc1fb037554dd01776add8b2a9a9e9c4c93c9b05bb6d465f1db0"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gunpowder.png",
+      "file": "gunpowder.png",
+      "sha256": "abccc5e7b3acc6297a47add95a0d03dc0374e41309f857e41173b339c3bd3b84"
+    },
+    {
+      "path": "assets/minecraft/textures/items/sugar.png",
+      "file": "sugar.png",
+      "sha256": "ab511d34a4e8382d6c56a23e842941d951403bcc35768901a49f77c970884dfa"
+    },
+    {
+      "path": "assets/minecraft/textures/items/redstone_dust.png",
+      "file": "redstone_dust.png",
+      "sha256": "74b718b3b6046cc3d9805fdc8b065644f3a264fc6a9a8c8b964eed47467a31c6"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_nugget.png",
+      "file": "gold_nugget.png",
+      "sha256": "5a36c4a17ec7aef1487c4b9a4c9d4c9a804a1e5bea7231953aee327f13060153"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_ingot.png",
+      "file": "iron_ingot.png",
+      "sha256": "61760e4c18df3a0b2876b138eb2f3f94b79fec0ff5dda952ce232e93e4a71c3b"
+    },
+    {
+      "path": "assets/minecraft/textures/items/cookie.png",
+      "file": "cookie.png",
+      "sha256": "4f52a8429aec0ca25122aec2b2522369c0bafec48fcbb8fa07e75494616164b6"
+    },
+    {
+      "path": "assets/minecraft/textures/items/blaze_powder.png",
+      "file": "blaze_powder.png",
+      "sha256": "be1d8c93bbff955c94c194bb944b200d884d30fcc7e221fff739881d6ed5eca2"
+    },
+    {
+      "path": "assets/minecraft/textures/items/ghast_tear.png",
+      "file": "ghast_tear.png",
+      "sha256": "bba2c63384fdd8a010a42d52c642a85fe22be8fa0fe53f9e2f7dadd8b7067d19"
+    },
+    {
+      "path": "assets/minecraft/textures/items/arrow.png",
+      "file": "arrow.png",
+      "sha256": "9dfc345c4ae71a7bab003d3d15f420376910162a000a99832e9ca63a51bc85dd"
+    },
+    {
+      "path": "assets/minecraft/textures/items/apple_golden.png",
+      "file": "apple_golden.png",
+      "sha256": "d49291ebde3ac66a6e1c59a61c9c77d22b7e7a429b4820716af1284c85743c0e"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bed.png",
+      "file": "bed.png",
+      "sha256": "2ec513aed15dfbee8bbb6e6766ee6c9d17447cbc294931eb1b3446b543e0e2e2"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie/zombie.png",
+      "file": "entity__zombie__zombie.png",
+      "sha256": "5e1b60687d0f33cbc163d14fa028def967f3d79ee7f299dbc12a48e3db415321"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/zombie_pigman.png",
+      "file": "entity__zombie_pigman.png",
+      "sha256": "bbf2931aabf1f446e761d8a52f8f35d33ee4014517de44ecb4bbb474cef08812"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/blaze.png",
+      "file": "entity__blaze.png",
+      "sha256": "d5c1b3185f25064815634dad18314f8ec8802f456de5439ec46a0fc04c27ba6d"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/guardian.png",
+      "file": "entity__guardian.png",
+      "sha256": "9c1c033857ccc4b66b9332e3ebf3f8269f806c69468fa989e9b3ade425d80579"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/guardian_elder.png",
+      "file": "entity__guardian_elder.png",
+      "sha256": "6031ef0105404836f6e23a9451a2ed169b1f6010ee632e2c824a18856560cc17"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/enderman/enderman.png",
+      "file": "entity__enderman__enderman.png",
+      "sha256": "de809767be0117af2f872aec1e83ab5091c140d0925dd2e95f8d4327673aeb84"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/slime/magmacube.png",
+      "file": "entity__slime__magmacube.png",
+      "sha256": "6a8a6fb9fe8185c824311c7c353679eb0c21fe1ca1a5dc2530d01d2e32ef5145"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "file": "models__armor__leather_layer_1.png",
+      "sha256": "40fb51995d8aeaaf3a2d6e9bb6b693f5bf45c566edf4f31ab5d8a99c3f390f10"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "file": "models__armor__leather_layer_2.png",
+      "sha256": "0127f0c6de6a350d6d678474484b6544a68f4e757d6a7befee5c1b653a3f04fe"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+      "file": "models__armor__chainmail_layer_1.png",
+      "sha256": "3505da778efc161c6b9259671caf8e06440aba50efcc8f7443b700e516a94152"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/iron_layer_1.png",
+      "file": "models__armor__iron_layer_1.png",
+      "sha256": "411f8f674344768250ed7a0d359c42248489f13a51921822e1234caaaa170825"
+    }
+  ]
+}

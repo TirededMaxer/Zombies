@@ -1,0 +1,122 @@
+{
+  "status": "Bad Blood prices from map guides; shared transaction rules inherited",
+  "start_gold": 0,
+  "hit_gold_all_levels": {
+    "knife": 10,
+    "pistol": 10,
+    "rifle": 7,
+    "shotgun": 8,
+    "rocket_launcher": 20,
+    "sniper": 30,
+    "elder_gun": 20,
+    "flamethrower": 4,
+    "zombie_soaker": 5,
+    "gold_digger": 10,
+    "the_puncher": 10,
+    "zombie_zapper": 15,
+    "blow_dart": 20
+  },
+  "hit_source": "evidence/current-hit-economy-source-audit.json community_weapon_table; Rocket20 selected over recognizer10 conflict",
+  "rounding": "floor(base_gold * (1.5 if headshot and ranged else1) * (2 if DoubleGold active else1)) once at final step; Rifle headshot10 and DoubleGold headshot21",
+  "event_unit": "one positive-damage hit per projectile/pellet per target; same projectile cannot reward same target twice; no reward after target already dead; penetration/chain distinct targets can reward separately",
+  "kill_bonus": 0,
+  "assist_bonus": 0,
+  "dot_gold": 0,
+  "child_rewards": {
+    "Magma Cube": 0,
+    "Silverfish": "weapon hit table",
+    "Endermite": "weapon hit table"
+  },
+  "damage_overkill": "if target alive before valid hit and applied damage>0, use full event gold, not scaled by remainingHP",
+  "repair": {
+    "gold_per_board": 10,
+    "per_player_per_round_cap": null,
+    "cap_unit": "uncapped: each committed board pays10 base gold; DoubleGold pays20",
+    "multiple_players": "first owner of current board gets reward; committed once when board restored"
+  },
+  "round_clear_gold": 0,
+  "revive_gold": 0,
+  "win_match_gold": 0,
+  "shared_gold": false,
+  "player_count_scaling": false,
+  "prices": {
+    "rifle": 500,
+    "shotgun": 500,
+    "sniper": 700,
+    "ultimate_per_level": 1500,
+    "chest": 1000,
+    "power": 1000,
+    "ammo_supply": 1000,
+    "full_revive": 2000,
+    "dragons_wrath_initial": 3000,
+    "dragons_wrath_increment": 1000,
+    "rocket_launcher": 900
+  },
+  "perk_prices": {
+    "speed": 500,
+    "extra_health": 1000,
+    "fast_revive": 500,
+    "flame_bullets": 750,
+    "frozen_bullets": 1000,
+    "extra_weapon": 1500,
+    "quick_fire": 1000
+  },
+  "refill_prices": {
+    "rifle": 250,
+    "shotgun": 250,
+    "sniper": 200,
+    "rocket_launcher": 400
+  },
+  "refill_scope": "fills magazine and reserve to adopted capacities; no change to upgrades",
+  "price_sources": [
+    "data/economy.json",
+    "data/map-layout.json; selected Sniper700 from later visible guide, not template750 or early900"
+  ],
+  "transaction": {
+    "scope": "single-thread arena transaction + per-account ledger",
+    "order": [
+      "validate actor alive/region/power/item/state",
+      "compute price and exact expected state revision",
+      "check balance",
+      "commit debit and effect atomically",
+      "emit result UI",
+      "record idempotency key"
+    ],
+    "failure": "no charge for invalid/no change; rollback on exception before commit; retries reuse transaction ID",
+    "ledger": "integer Gold >=0; no client-authoritative amounts; append immutable transaction receipts",
+    "wrath_price_scope": "per arena successful activations, reset next match",
+    "ammo_machine_empty": "if every eligible target already full, reject without debit"
+  },
+  "arcade_rewards": "separate optional integration disabled by default; no fake Hypixel network currency",
+  "author_choices": [
+    "headshot rounding",
+    "per-pellet unit",
+    "kill/assist/DoT bonuses0",
+    "repair cap100",
+    "empty-effect transaction rejection",
+    "uniform arena-wide Wrath escalation"
+  ],
+  "team_machine": {
+    "shared_cooldown_ticks": 20,
+    "ammo_targets": "all connected arena members including DOWNED/DEAD snapshots; no gold transfer",
+    "wrath": {
+      "delay_ticks": 40,
+      "radius_blocks": 15,
+      "center": "buyer feet XYZ captured at successful transaction",
+      "distance": "3D squared<=225",
+      "line_of_sight": false,
+      "targets": "all live arena hostiles incl bosses and children in sphere at detonation",
+      "effect": "lethal custom damage, no headshot; killer=buyer; no per-hit gold because not weapon hit",
+      "buyer_dies_or_quits": "committed activation still resolves; match terminal cancels without retrospective refund"
+    }
+  },
+  "insta_kill_reward": {
+    "origin": "User2026-10-14 confirmed option1; project override of Wiki single-hit income",
+    "rule": "ceil(remainingHP / resolved normal per-hit damage after headshot/family/part/armor) times floor(base gold * headshot1.5 * DoubleGold2); min1; bosses not instant; MagmaCube earns0; already paid hits not duplicated"
+  },
+  "wall_weapons": [
+    "rifle",
+    "shotgun",
+    "sniper"
+  ]
+}

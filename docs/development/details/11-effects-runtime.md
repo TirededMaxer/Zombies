@@ -1,0 +1,84 @@
+# 效果调度与几何采样细则
+
+## 规范化事件
+
+EffectRequest含matchId、eventId、causationId、emitterId、sourcePosition、receiverPolicy、actualHitPaths、resolvedTargets、simulationTick。listener不能由输入payload任意指定玩家；EffectService从Arena成员和registry解析。事件允许图形而禁声音时只过滤sound部分，不直接吞整个event，例如rescue.progress仍有绿色环。
+
+先应用silent_events；再选择武器/怪物专属绑定；再补interaction_bindings；最后按(event,emitter,causation,tick,preset)去重。effects.events与color_binding里的相同preset只实例化一次；color_binding是颜色/候选预设信息而非额外增加第二条攻击。不存在可用binding的事件报开发诊断，不随机选择“看起来差不多”的粒子。
+
+声音plan中的delay/repeats以simulation时钟推进；终局win/lose本次同步发完首次，若定义有后续repeat则转为terminal generation持有的service时钟任务，不能因冻结simulation永远不播，也不能在下一场继续播。每一次重复都重新检查listener仍同场，不以最初缓存列表跨世界广播。
+
+## 空间基底
+
+射线D归一化；选helper=(0,1,0)，当abs(dot(D,helper))>.99改(1,0,0)。U=normalize(cross(D,helper))，V=cross(D,U)，给波束横向抖动提供稳定正交平面。segmented_chain每段单独从真实端点建基底，始末点抖动为0，中间jitter从visualSeed+shotId+segment+sample生成，不能消耗spread随机流。
+
+line/actual_hit_ray相同几何：start为本次眼位置/定义muzzle，end为实际停止点；长度L，若step>0原样本数floor(L/step)+1，至少1；需要端点时追加end但计入cap。有效max_points不足时等距挑索引，保持首尾；cap=1只首点。shotgun所有弹片共享总cap，先每条分1点，再按ray长度比例最大余数法分余量，余数并列按pelletIndex；一枪效果不能额外随机出第九条路径。
+
+发给射手本人时，武器粒子跳过距离当前脚点+(0,1.62,0)不足1格的点，避免原生粒子贴镜头遮住准星。只过滤该viewer的候选发射，不修改捕获路径、采样点、命中、伤害、其他viewer或声音；各强化等级一致。
+
+horizontal_ring等同主章ring别名，角度2πj/samples，Y=anchor.y+0.12。double_helix两股相差π，u在[0,1]，duration内随elapsed转动。projectile_position直接使用实际飞行位置，每次碰撞确定前不在墙后预绘下一点。hit_point使用实际命中表面，不画在怪物脚底。point在明确anchor，offset随机分布交给该粒子原生客户端参数，不能反用随机offset当真实爆炸范围。
+
+## 发射次数和预算
+
+duration明确的事件只在elapsed=0,interval,...<duration发射；max_points为整个事件总额，在计划时分配给所有发射时刻，最后一帧仅用剩余额。condition-dependent的ambient/progress每次触发可用该次cap，但每tick仍受listener预算限制。所有点的count_per_point也计入160粒子限制，不能只数packet忽略每包count。
+
+预算计算先构建每viewer候选效果列表，按priority、event tick、emitterId、presetId稳定排序。packet共用相同类型/参数/锚点可合并时才合并，合并不改变总粒子数。160粒子/96包耗尽后低优先等距抽稀；若一个高优先效果自身超预算，同样按比例抽稀，不能突破上限。销毁、床还原、状态同步包不计入装饰粒子预算且永不因它被丢弃。
+
+声音预算6/人/tick，min-event-gap2。枪trigger包含多个弹片只一声；Pistol二连发第二发若落在2tick窗口内按既定去重跳过其重叠声音，但不影响该发的伤害/粒子。怪物原生idle/hurt/death与自定义声音选择只保留一个同类来源；若保留原生路径，adapter必须识别同实体已由自定义发过的hurt以免双播。
+
+## 范围与优先级
+
+nearby半径按听众脚到音源/粒子anchor平方距离，声音24、粒子32；跨world首先拒绝，哪怕数值坐标相同。arena_all仅当前场成员与允许的观战者，终局在各人位置发送完整龙死亡音；shop错误仅actor。退出的人立即从recipient集合去掉，延迟声音不追到大厅。
+
+音量/音高范围按1.8引擎合法值验证且使用源registry，不用距离手动再衰减一遍叠客户端衰减。原生粒子颜色禁止自设RGB覆盖，尤其CRIT_MAGIC随寿命变化，不把采样截图一个像素当固定颜色要求。HURT_FLESH用于完全死亡既定事件，救援和headshot不得借成功音模板发声。
+
+## 清理与可测性
+
+ParticleEmitter带ownerGeneration，每次发射前验证；死亡停止未来ambient/windup，已发的客户端粒子自然消失。尸体本身不是粒子，不能按粒子cap隐藏。每个event统计requested/emitted/dropped粒子与sound次数，测试可用RecordingEffectPort逐tick断言，不需要截图才能检查预算和静音。
+
+客户端验收覆盖所有24预设和52事件、强化前后同profile、低预算抽样后的形状、四人同时火箭/喷火与Boss蓄力的可辨识度。艺术调整只改被授权预设参数并更新profileRevision，不能悄悄改碰撞射程或技能伤害。
+
+
+## 已实现的效果执行层（D71）
+
+EffectContent编译52事件、24预设、13武器效果映射和17怪族绑定；类型化对象不暴露原始可变JSON。静音名单优先，怪物技能/分裂按当前怪族选择一个绑定，color_binding中的候选颜色不能叠加生成。EffectGeometry读取真实已结算路径和命中表面，射线追加确切碰撞终点、八弹片共享额度并使用最大余数法，竖直链建立稳定正交基底。有限预设把总max_points预分配到0、interval…<duration各帧；不积压过期粒子。最多256条路径，单段最长4096格是输入防护上限，不改变武器射程。
+
+ArenaEffectScene只在所属ArenaEventLoop的P10发布，每service tick一次。提交必须是当前simulation/service tick的不可变已提交事件，发生在本tick发布之前。重复身份内容不变时幂等，内容变更拒绝。条件性火箭轨迹、救援进度通过业务的新状态快照刷新，每次按间隔检查；ambient单次只在脚+0.6发最多2点，不能把fire预设误画成射线。结束技能或移除实体时由emitterCurrent停止未来帧；该守卫必须绑定真实业务状态和代际。技术暂停拒绝新的效果，并保留已有普通声音/粒子计划的帧索引直至实际恢复，不在冻结tick上提前推进下一帧。
+
+生产呈现的候场练习枪、受伤声音及敌弹轨迹在正式ArenaEffectScene发布之后调用flushFeedback，共用当前viewer已消耗的160粒子/96粒子包/6声音上限，不建立独立预算。练习路径按当前可见点均匀抽样，并采用原声音事件的半径和听众。因为候场simulationTick不推进，这些即时反馈以创建时的serviceTick为提交期限：下一tick取消尚未编码的旧包，已经开始编码的包不重发，保留回执直到delivered/discarded；失败或未知写入继续保留清理责任。动画包不占粒子包计数，弹体对象模型继续由viewer实体资源表独立管理。
+
+所有声音repeat之间采用registry minimum gap（至少2tick），delay只用于首声；普通声音用simulation clock，终局声音用service clock。默认采用资料目前均repeats=1、delay=0，该补全不改变现有声音次数。声音按组、粒子按电报/射击/命中/分裂/交互/ambient优先；其后按事件tick、emitter、preset和causation稳定排序。每人每service tick最大6声、160个真实粒子及96粒子包；同tick重复publish不增加预算。budget抽稀保持分配效果首尾，无损伤害或状态提交。
+
+请求显式区分ALL、SOUND_ONLY和PARTICLES_ONLY，便于箱子旧点迁移音、新点仅粒子，以及实际位置的火箭轨迹更新。只有player.downed/fully_dead的同一伤害已有原版hurt证明才抑制重复hurt。终局音必须在实际WON/LOST状态提交，同场终局只认一次。native声音不生成龙、不修改纹理tint。
+
+LegacyEffectPort用固定CraftSound和EnumParticle构造原生数据包，与共享ProtocolPacketOutput绑定确切ticket。每个装饰只提交一次；未决回执不重放，下一service tick取消尚未编码的过期装饰，已经编码的包继续查询回执。未决旧世界阻止同连接新scope装饰，故障保留责任，只有确切回执或真实断线可释放。完整Factory必须调用validate与settle，并在清理shared输出前处理disconnected/fullyReleased。Scene统计emitted指已交给Port确认或pending，不能当作客户端验收；native confirmed/discarded计数另行记录。
+
+20项新增测试覆盖领域P10、所有采用声音/24预设的固定native writer数据、总量和预算、真实combat随机流不被visual消费、静音、身份、实际路径、暂停时钟边界、终局重复音和取消未来帧。真实Bukkit/ProtocolLib连接、vanilla怪物声音隔离、客户端颜色/听觉与效果可辨识度未运行。完整业务事件和trace捕获桥、Factory安装继续实施。
+
+
+## 武器业务记录与显示桥（D72）
+
+WeaponCombatService在实际结算时生成不可变EffectEvent，保存shotKey/shotId/parentId、owner/connection/lifeGeneration、等级、眼/脚坐标、全部主射线路径和随后真实选中的连锁路径、正命中表面。视觉不能重算spread、再次选怪或重新结算HP/金币。小刀miss不产生攻击效果；Puncher以本次脚位置为环锚点。火箭分别记录发射、每次实际移动和碰撞爆炸；射程或寿命到期没有假爆炸。legacy trace保留诊断用途，完整Factory不能再从它重复发特效。
+
+捕获队列4096，溢出只计装饰丢弃；业务伤害、弹药和金币照常提交。effects返回冻结副本，acknowledgeEffects必须是同一对象顺序的准确前缀，全批验证后才清除；terminate停止未来弹体/二连发，保留已提交前缀。ArenaWeaponEffects在SERVICE一次绑定同场combat/scene，P10核对当前clock和真实队列身份，过期重试只消费旧装饰、不补播或重开枪。
+
+普通枪声/有限图形以当前owner连接和生命代际为未来帧守卫；同tick已提交攻击允许该tick后续倒地。已经发射的火箭采用独立shotKey/shotId作为source，玩家倒地或退出不能取消已在场飞行弹体的实际移动/爆炸；发射声和首位置粒子分开，不能在每次移动重播发射声。每把武器各等级仍用同一采用预设；visualSeed单独由捕获身份派生，不消耗业务随机流。
+
+P10依次尝试武器效果消费者、怪物效果消费者、战斗日志、剩余场景，各自失败保留自己未确认数据，其他消费者继续；最后汇总错误。经济日志消费者同样不能阻止后续场景发布，失败不重复扣款。已安装消费者且有未确认前缀时禁止world disposal越过它；没有安装消费者的测试夹具不能被当成完整READY服务图。
+
+WeaponEffectCaptureTest16项使用实际领域循环和明确物理/显示端口验证全部30等级、8弹片、5连锁分支、火箭碰撞/非碰撞到期、前缀/溢出、二连发、倒地主人与并发火箭、显示失败及付费日志失败。当前原生运行记录见build/runtime-verification.json；领域场景与原生记录分别保留。
+
+## 怪物实际事件投影（D73）
+
+子怪预留保存parentMob，Plan继续保留它；父怪已移除时仍以原族选择分裂预设。成功SPAWNED记录的feet才是特效锚点，不用预选preferred点；CHILD_SUPPRESSED、生成回滚和寿命移除无分裂。每个子怪有自己的causation/source，父怪ID作为共同声音emitter，抑制同tick兄弟重复FIZZ。Skelefish的周期召唤也通过实际成功生成记录播放，不能误当死亡分裂。
+
+MobAiService的SkillEvent在真实阶段回调前捕获Plan、sequence、tick、generation、phase、feet及已发次数；4096有界装饰队列，准确对象前缀确认，终止保留。WINDUP才提交技能蓄力，后续每帧核对同一活实体/born、当前WINDUP和代际；取消/开始发射/移除停止后续蓄力，不添加额外攻击计时器。EMITTING和COOLDOWN只消费阶段记录，不另外发通用技能音。
+
+HitEvent冻结当时怪族，仅正HP的非周期WEAPON命中以实际表面生成受击粒子；法术/火毒记录脚坐标不能假装弹道命中。KILLED读取实际死亡feet，已被业务移除的怪仍可在该捕获事件有效期内播放死亡图形。ambient每采用间隔读取当前live feet，只在脚+0.6发至多2点；死亡/移除停止后续ambient。
+
+生命周期/命中视觉各有4096独立前缀，和战斗日志分开；日志已成功消费也不会删掉失败视觉前缀。桥先验证三流全部准确对象身份、同场和时间，再offer任何效果。旧tick重试只丢装饰并确认；不会重复HP、金币或原生生成。九项MobEffectSceneTest覆盖真实P5/P6/P8/P10、两种死亡分裂、周期召唤、注册失败、蓄力取消、前缀消费者失败、环境退休和外场/错阶段拒绝，物理与输出为明确测试端口。
+
+原生怪物声音隔离、完整Factory的emitterCurrent和效果桥均已接入；视听运行记录见build/runtime-verification.json。
+
+
+2026-10-19：声音按已确认的专用提示／世界音效边界投影；队友枪声使用真实发射点并检查距离。头顶标识改为每4tick错开发送，最多预留24粒子，仍计入160粒子与96包总额。已结束、没有延迟任务且超过1200服务tick的特效历史记录定期回收；当前任务与最近诊断计数保留。

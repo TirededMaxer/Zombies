@@ -1,0 +1,604 @@
+{
+  "source_url": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/",
+  "source_author": "LittlePhilip",
+  "thread_started": "2017-07-06",
+  "evidence_class": "community_guide_with_embedded_game_crops",
+  "version_boundary": "帖始于2017，但本组附件文件名含2018-07-08/09与2018-08-04。文件名不是已认证拍摄时间，不能将本组认作2017首发或统一2018构建；难度和客户端版本未显示。",
+  "visual_boundary": "页面截图保存原小图与作者标题/回合上下文；不是原图二进制下载。画面无地图/回合计分板，Dead End关联来自作者标注。局部外观可见，客户端材质与渲染设置未认证。",
+  "interpretation_rules": [
+    "作者Full Armor标题不能替代可见装备；普通僵尸多图仍露绿头，不添加头盔。",
+    "色彩只记视觉颜色，不生成皮革RGB、附魔ID、头颅纹理、实体年龄或NBT。",
+    "静态图不证明移动/攻击AI、伤害、分裂、音效、粒子及确切碰撞体。",
+    "没有可见武器不等于空手；裁切、朝向和阴影可遮挡。",
+    "Boss血条记录红色竖条和灰色括号外观，不推断完整原文、条数、Unicode、血量映射、坐标或色码。",
+    "作者出现回合不是逐波配额或完整难度表，未并入已验证出怪配置。"
+  ],
+  "excluded_bad_blood_only_variants": [
+    "Zombie (No Armor)",
+    "Zombie (Only Pants; No Weapon)",
+    "其他Bad Blood专属怪物和首领"
+  ],
+  "boss_behavior_author_claims_only": {
+    "Bombie": "爆炸范围伤害，未提供半径/数值/频率。",
+    "Inferno": "移动留火径，静态图未测量。",
+    "Broodmother": "高单体伤害，未提供数值或分裂规则。"
+  },
+  "entries": [
+    {
+      "attachment_id": "953082",
+      "guide_label": "Zombie (Only Pants; Wooden Axe)",
+      "guide_claimed_dead_end_rounds": [
+        1
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、青色原生上身、深色带棕色斑块的裤部、紫灰色脚部；木色斧。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-8_17-41-51-png.953082/",
+      "attachment_filename": "upload_2018-7-8_17-41-51.png",
+      "natural_pixels": [
+        161,
+        255
+      ],
+      "context_screenshot": "images/mob-guide-953082.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "953059",
+      "guide_label": "Zombie (Shirt and Pants)",
+      "guide_claimed_dead_end_rounds": [
+        2,
+        3,
+        4
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、深色胸甲和裤部，脚部紫灰色；木色斧。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-8_17-13-1-png.953059/",
+      "attachment_filename": "upload_2018-7-8_17-13-1.png",
+      "natural_pixels": [
+        145,
+        238
+      ],
+      "context_screenshot": "images/mob-guide-953059.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978773",
+      "guide_label": "Zombie (Full Leather Armor; Wooden Axe)",
+      "guide_claimed_dead_end_rounds": [
+        4,
+        5
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、深色胸甲/裤部/靴部、木色斧；标题的Full不证明头盔。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_13-41-51-png.978773/",
+      "attachment_filename": "upload_2018-8-4_13-41-51.png",
+      "natural_pixels": [
+        117,
+        172
+      ],
+      "context_screenshot": "images/mob-guide-978773.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978775",
+      "guide_label": "Zombie (Full Leather Armor; Stone Axe)",
+      "guide_claimed_dead_end_rounds": [
+        6,
+        7
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、深色胸甲/裤部/靴部；手持部位暗，石斧材质主要来自作者标题。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_13-51-14-png.978775/",
+      "attachment_filename": "upload_2018-8-4_13-51-14.png",
+      "natural_pixels": [
+        133,
+        181
+      ],
+      "context_screenshot": "images/mob-guide-978775.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978779",
+      "guide_label": "Zombie (Chain Chestplate; Stone Axe)",
+      "guide_claimed_dead_end_rounds": [
+        8
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、胸部锁链网格、深色裤部/靴部；手持材质难辨。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_14-0-3-png.978779/",
+      "attachment_filename": "upload_2018-8-4_14-0-3.png",
+      "natural_pixels": [
+        106,
+        167
+      ],
+      "context_screenshot": "images/mob-guide-978779.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978787",
+      "guide_label": "Zombie (Chain Chestplate; Iron Axe)",
+      "guide_claimed_dead_end_rounds": [
+        9,
+        10
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、胸部锁链网格、深色裤部/靴部、亮灰色斧。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_14-24-32-png.978787/",
+      "attachment_filename": "upload_2018-8-4_14-24-32.png",
+      "natural_pixels": [
+        126,
+        194
+      ],
+      "context_screenshot": "images/mob-guide-978787.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978820",
+      "guide_label": "Zombie (Full Chain Armor)",
+      "guide_claimed_dead_end_rounds": [
+        11,
+        12
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、胸部和腿部锁链网格；脚与斧在暗处，材质不完全可辨。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_15-12-5-png.978820/",
+      "attachment_filename": "upload_2018-8-4_15-12-5.png",
+      "natural_pixels": [
+        129,
+        189
+      ],
+      "context_screenshot": "images/mob-guide-978820.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978825",
+      "guide_label": "Zombie (Iron Chestplate)",
+      "guide_claimed_dead_end_rounds": [
+        13,
+        14,
+        15
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、亮灰色胸甲、腿部锁链网格；脚和手持物很暗。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_15-17-55-png.978825/",
+      "attachment_filename": "upload_2018-8-4_15-17-55.png",
+      "natural_pixels": [
+        132,
+        192
+      ],
+      "context_screenshot": "images/mob-guide-978825.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "978826",
+      "guide_label": "Zombie (Full Iron Armor)",
+      "guide_claimed_dead_end_rounds": [
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、浅灰色胸甲/裤部/靴部、灰色斧；没有可见铁头盔。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-8-4_15-23-11-png.978826/",
+      "attachment_filename": "upload_2018-8-4_15-23-11.png",
+      "natural_pixels": [
+        120,
+        151
+      ],
+      "context_screenshot": "images/mob-guide-978826.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "953058",
+      "guide_label": "Pig Zombie",
+      "guide_claimed_dead_end_rounds": [
+        3,
+        6,
+        7,
+        10,
+        13,
+        16,
+        19
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "粉绿相间猪人头与手臂、金黄色胸甲/裤部/靴部、金黄色剑，头部裸露。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-8_17-11-46-png.953058/",
+      "attachment_filename": "upload_2018-7-8_17-11-46.png",
+      "natural_pixels": [
+        147,
+        268
+      ],
+      "context_screenshot": "images/mob-guide-953058.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "953262",
+      "guide_label": "Zombie Wolf",
+      "guide_claimed_dead_end_rounds": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        17,
+        21,
+        26,
+        29
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "灰白狼体、红色双眼；未见装备或骑乘者。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-8_21-15-4-png.953262/",
+      "attachment_filename": "upload_2018-7-8_21-15-4.png",
+      "natural_pixels": [
+        134,
+        124
+      ],
+      "context_screenshot": "images/mob-guide-953262.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "953089",
+      "guide_label": "Lil' Bombie",
+      "guide_claimed_dead_end_rounds": [
+        5,
+        10,
+        15,
+        25
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "TNT方块状头部、绿色双臂、黑色上身与裤部棕斑、深紫色脚；没有比例尺以确定年龄标志。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-8_17-46-19-png.953089/",
+      "attachment_filename": "upload_2018-7-8_17-46-19.png",
+      "natural_pixels": [
+        111,
+        188
+      ],
+      "context_screenshot": "images/mob-guide-953089.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954194",
+      "guide_label": "Empowered Zombie",
+      "guide_claimed_dead_end_rounds": [
+        7,
+        8,
+        12,
+        13,
+        17
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、青蓝色斧、红色胸甲/裤部/靴部；单帧不确定染色值或渲染影响。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_18-26-22-png.954194/",
+      "attachment_filename": "upload_2018-7-9_18-26-22.png",
+      "natural_pixels": [
+        148,
+        192
+      ],
+      "context_screenshot": "images/mob-guide-954194.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954271",
+      "guide_label": "Fire Zombie",
+      "guide_claimed_dead_end_rounds": [
+        11,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "绿头裸露、金橙色胸甲/裤部/靴部，带紫色光泽；手持金橙/紫色长条物，像烈焰棒。具体物品ID/附魔未知。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-16-1-png.954271/",
+      "attachment_filename": "upload_2018-7-9_20-16-1.png",
+      "natural_pixels": [
+        152,
+        207
+      ],
+      "context_screenshot": "images/mob-guide-954271.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954276",
+      "guide_label": "Magma Zombie",
+      "guide_claimed_dead_end_rounds": [
+        12,
+        14,
+        18,
+        19,
+        20
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "黑褐方块脸与红黄双眼，绿色双臂、金黄色胸甲/裤部/靴部和剑；头部实现方式未知。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-18-29-png.954276/",
+      "attachment_filename": "upload_2018-7-9_20-18-29.png",
+      "natural_pixels": [
+        181,
+        250
+      ],
+      "context_screenshot": "images/mob-guide-954276.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954270",
+      "guide_label": "Blaze Zombie",
+      "guide_claimed_dead_end_rounds": [
+        15,
+        18
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "烈焰人外形，黄色头与环绕条状体；图像不显示投射物或攻击过程。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-15-13-png.954270/",
+      "attachment_filename": "upload_2018-7-9_20-15-13.png",
+      "natural_pixels": [
+        174,
+        231
+      ],
+      "context_screenshot": "images/mob-guide-954270.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954280",
+      "guide_label": "Skelefish",
+      "guide_claimed_dead_end_rounds": [
+        21,
+        24,
+        28
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "灰色人形躯干、浅灰方块脸、灰色护甲部件、紫色光泽弓；头部实现和准确装备槽未知。画面没有蠹虫分裂过程。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-39-53-png.954280/",
+      "attachment_filename": "upload_2018-7-9_20-39-53.png",
+      "natural_pixels": [
+        230,
+        305
+      ],
+      "context_screenshot": "images/mob-guide-954280.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954283",
+      "guide_label": "Guardian Zombie",
+      "guide_claimed_dead_end_rounds": [
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "带橙色尖角的青绿守卫者外形位于头部，绿色双臂、青色胸甲/裤部/靴部；不能据小图决定骑乘或头饰实现。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-41-46-png.954283/",
+      "attachment_filename": "upload_2018-7-9_20-41-46.png",
+      "natural_pixels": [
+        132,
+        218
+      ],
+      "context_screenshot": "images/mob-guide-954283.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954284",
+      "guide_label": "Ender Zombie",
+      "guide_claimed_dead_end_rounds": [
+        23,
+        24,
+        27,
+        28,
+        30
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "黑色方块脸、紫色双眼、绿色双臂、深紫色上身与裤部/靴部；头部实现及色值未知。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-44-6-png.954284/",
+      "attachment_filename": "upload_2018-7-9_20-44-6.png",
+      "natural_pixels": [
+        114,
+        182
+      ],
+      "context_screenshot": "images/mob-guide-954284.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954200",
+      "guide_label": "Bombie",
+      "guide_claimed_dead_end_rounds": [
+        10
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "TNT方块状头部、绿色双臂、黑色上身与裤部棕斑、深紫色脚；上方红色竖条与灰色方括号样血条。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_18-31-17-png.954200/",
+      "attachment_filename": "upload_2018-7-9_18-31-17.png",
+      "natural_pixels": [
+        214,
+        395
+      ],
+      "context_screenshot": "images/mob-guide-954200.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954278",
+      "guide_label": "Inferno",
+      "guide_claimed_dead_end_rounds": [
+        20
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "烈焰人脸状头部、绿色双臂、金黄色胸甲/剑、红色裤部和靴部；上方红色竖条与灰色括号。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-32-44-png.954278/",
+      "attachment_filename": "upload_2018-7-9_20-32-44.png",
+      "natural_pixels": [
+        242,
+        411
+      ],
+      "context_screenshot": "images/mob-guide-954278.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    },
+    {
+      "attachment_id": "954288",
+      "guide_label": "Broodmother",
+      "guide_claimed_dead_end_rounds": [
+        30
+      ],
+      "rounds_independently_verified": false,
+      "visible_appearance": "青绿与橙色守卫者头部外形、绿色双臂、金黄色胸甲/裤部/靴部；上方红色竖条与灰色括号。",
+      "attachment_url": "https://hypixel.net/attachments/upload_2018-7-9_20-57-37-png.954288/",
+      "attachment_filename": "upload_2018-7-9_20-57-37.png",
+      "natural_pixels": [
+        211,
+        400
+      ],
+      "context_screenshot": "images/mob-guide-954288.jpg",
+      "server_version": null,
+      "client_version": null,
+      "equipment_nbt": null,
+      "entity_mount_relationship": null,
+      "particle_id": null,
+      "attack_damage_verified": null,
+      "split_rules_verified": null
+    }
+  ],
+  "remaining_gaps": [
+    "原服版本与难度定位",
+    "怪物装备全部槽/ID/NBT/颜色/纹理",
+    "头部与骑乘关系",
+    "碰撞箱与年龄",
+    "受击和死亡过程及分裂数量/继承属性",
+    "攻击粒子与声音原始事件",
+    "怪物配置覆盖完整性"
+  ]
+}

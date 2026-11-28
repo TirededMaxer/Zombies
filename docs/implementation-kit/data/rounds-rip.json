@@ -1,0 +1,1692 @@
+{
+  "difficulty": "rip",
+  "use": "community_scheduler_fixture",
+  "original_server_version": null,
+  "source_snapshot": "evidence/previous-DER_WAVES.json",
+  "rounds": [
+    {
+      "round": 1,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 5,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 5
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 5,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 400,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 5
+          }
+        }
+      ],
+      "scheduled_count_sum": 10,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 2,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 7,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 7
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 7,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 400,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 7
+          }
+        }
+      ],
+      "scheduled_count_sum": 14,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 3,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 8,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 8
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 5,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 400,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 5
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 5,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 700,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 5
+          }
+        }
+      ],
+      "scheduled_count_sum": 18,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 4,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 7,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 7
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 6,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 400,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 6
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 6,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 700,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 6
+          }
+        }
+      ],
+      "scheduled_count_sum": 19,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 5,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 8,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 8
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 8,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 440,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 8
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 740,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 10
+          }
+        }
+      ],
+      "scheduled_count_sum": 26,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 6,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 10
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 440,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 10
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 880,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 12,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 880,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 12
+          }
+        }
+      ],
+      "scheduled_count_sum": 32,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 7,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 10
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 9,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 9
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 8,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 940,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 8
+          }
+        }
+      ],
+      "scheduled_count_sum": 27,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 8,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 10
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 8,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 8
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 9,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 1000,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 9
+          }
+        }
+      ],
+      "scheduled_count_sum": 27,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 9,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 14,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 14
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 12,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 440,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 12
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 12,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 760,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 12
+          }
+        }
+      ],
+      "scheduled_count_sum": 38,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 10,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 12,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 12
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 12,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 12
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 9,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 900,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 9
+          }
+        },
+        {
+          "wave": 4,
+          "tick": 960,
+          "source_prefixes": [
+            "BOSS"
+          ],
+          "source_mob_count": 1,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 960,
+            "prefixes": [
+              "BOSS"
+            ],
+            "mobCount": 1
+          }
+        }
+      ],
+      "scheduled_count_sum": 34,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 11,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 18,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 18
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 14,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 14
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 960,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 960,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 10
+          }
+        }
+      ],
+      "scheduled_count_sum": 42,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 12,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 19,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 19
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 11,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 11
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 10,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 1000,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 10
+          }
+        }
+      ],
+      "scheduled_count_sum": 40,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 13,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 24,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 24
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 13,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 13
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 12,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 1000,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 12
+          }
+        }
+      ],
+      "scheduled_count_sum": 49,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 14,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 23
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 16,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 16
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 16,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 900,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 16
+          }
+        }
+      ],
+      "scheduled_count_sum": 55,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 15,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ],
+          "source_mob_count": 24,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW",
+              "BLAZES"
+            ],
+            "mobCount": 24
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 13,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 500,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 13
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 920,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 11,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 920,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 11
+          }
+        }
+      ],
+      "scheduled_count_sum": 48,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 24,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 24
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 15,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 15
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 15,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 940,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 15
+          }
+        }
+      ],
+      "scheduled_count_sum": 54,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 17,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 24,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 24
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 17,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 17
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 17,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 940,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 17
+          }
+        }
+      ],
+      "scheduled_count_sum": 58,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 18,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW",
+              "BLAZES"
+            ],
+            "mobCount": 23
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 17,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 17
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 15,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 940,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 15
+          }
+        }
+      ],
+      "scheduled_count_sum": 55,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 19,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 25,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 25
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 25,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 25
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 25,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 940,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 25
+          }
+        }
+      ],
+      "scheduled_count_sum": 75,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 20,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 23
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 23
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 980,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 21,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 980,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 21
+          }
+        },
+        {
+          "wave": 4,
+          "tick": 1040,
+          "source_prefixes": [
+            "BOSS"
+          ],
+          "source_mob_count": 1,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 1040,
+            "prefixes": [
+              "BOSS"
+            ],
+            "mobCount": 1
+          }
+        }
+      ],
+      "scheduled_count_sum": 68,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 21,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 28,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 28
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 24,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 460,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 24
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 880,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 24,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 880,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 24
+          }
+        }
+      ],
+      "scheduled_count_sum": 76,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 22,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 23
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 460,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 23
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 23,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 900,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 23
+          }
+        }
+      ],
+      "scheduled_count_sum": 69,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 23,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 27,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 27
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 460,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 26
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 840,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 26
+          }
+        }
+      ],
+      "scheduled_count_sum": 79,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 24,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 30,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 30
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 460,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 26
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 860,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 860,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 26
+          }
+        }
+      ],
+      "scheduled_count_sum": 82,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 25,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 26
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 460,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 26
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 860,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 26,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 860,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 26
+          }
+        }
+      ],
+      "scheduled_count_sum": 78,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 26,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 34,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 34
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 33,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 460,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 33
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 720,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 33,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 720,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 33
+          }
+        }
+      ],
+      "scheduled_count_sum": 100,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 27,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 32,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 32
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 31,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 31
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 880,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 31,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 880,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 31
+          }
+        }
+      ],
+      "scheduled_count_sum": 94,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 28,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 39,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 39
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 34,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 34
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 34,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 840,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 34
+          }
+        }
+      ],
+      "scheduled_count_sum": 107,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 29,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 38,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 38
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 37,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 37
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_mob_count": 36,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 840,
+            "prefixes": [
+              "WINDOW"
+            ],
+            "mobCount": 36
+          }
+        }
+      ],
+      "scheduled_count_sum": 111,
+      "sum_is_not_total_kills": true
+    },
+    {
+      "round": 30,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 39,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 200,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 39
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 36,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 480,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 36
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "source_mob_count": 36,
+          "mob_quotas": null,
+          "source_payload": {
+            "ticks": 900,
+            "prefixes": [
+              "WINDOW",
+              "BOSS"
+            ],
+            "mobCount": 36
+          }
+        }
+      ],
+      "scheduled_count_sum": 111,
+      "sum_is_not_total_kills": true
+    }
+  ],
+  "not_proven": [
+    "每波怪种配额",
+    "计时起点",
+    "实体间隔与顺序",
+    "Boss/分裂是否计入",
+    "人数影响",
+    "目标版一致性"
+  ]
+}

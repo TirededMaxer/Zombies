@@ -1,0 +1,647 @@
+{
+  "schema_version": 1,
+  "platform": "v1_8_R3",
+  "server_version": "1.8.8",
+  "client_target": "1.8.9",
+  "scope": "Source-derived serialization and metadata specification. Not ProtocolLib accessor indices, packet fixture execution, live server or client acceptance.",
+  "native_artifact_sha256": "fc5f0bc6965e407190c39e84c87ed6343b5219ec641ab9250c49dbac4b557ce7",
+  "refs": {
+    "BuildData": "838b40587fa7a68a130b75252959bc8a3481d94f",
+    "Bukkit": "01d1820664a5f881665b84b28871dadd132deaef",
+    "CraftBukkit": "741a1bdf3db8c4d5237407df2872d9857427bfaf",
+    "Spigot": "3c60ece1480c9b686b06f33daa6ca23c8883e9f2"
+  },
+  "minecraft_executed": false,
+  "protocol_fixture_executed": false,
+  "packets": [
+    {
+      "packet_type": "CHAT",
+      "native_class": "PacketPlayOutChat",
+      "use": "聊天、ActionBar",
+      "storage_fields": "a:component（components非null时走Spigot分支）; b:byte position",
+      "wire_order": "component/JSON string → position Byte",
+      "factory_rule": "position0=聊天，1=系统，2=ActionBar；显式指定，不用默认构造的position1",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/PacketPlayOutChat.java",
+      "source_sha256": "dfbd911bc876050f0884ba257bd2d77f11e7a777a73ef1e6fbdb3af9584e31b4",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "TITLE",
+      "native_class": "PacketPlayOutTitle",
+      "use": "标题",
+      "storage_fields": "a:EnumTitleAction; b:component; c/d/e:int fadeIn/stay/fadeOut",
+      "wire_order": "action VarInt → TITLE/SUBTITLE时component；TIMES时3个Int；CLEAR/RESET无其余字段",
+      "factory_rule": "TIMES→SUBTITLE→TITLE；RESET清旧时长；不用不存在的现代标题包",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutTitle.java",
+      "source_sha256": "ad59b348506cc54ce21aea50e072348d61fd5fdf826c508845d96a222d2fb294",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "PLAYER_INFO",
+      "native_class": "PacketPlayOutPlayerInfo",
+      "use": "假玩家皮肤/Tab",
+      "storage_fields": "a:EnumPlayerInfoAction; b:List<PlayerInfoData>",
+      "wire_order": "action VarInt → count VarInt → 按action写各条UUID与对应字段",
+      "factory_rule": "ADD写UUID/name/properties签名/gameMode/ping/optional display；REMOVE只写UUID",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutPlayerInfo.java",
+      "source_sha256": "1128e45f4b5054b30dfbe4835ebdf83bd63d2dcb6abc4cb17b9f3a245da2a888",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "NAMED_ENTITY_SPAWN",
+      "native_class": "PacketPlayOutNamedEntitySpawn",
+      "use": "假玩家",
+      "storage_fields": "a:int ID; b:UUID; c/d/e:int XYZ; f/g:byte yaw/pitch; h:int heldItemId; i:DataWatcher",
+      "wire_order": "ID VarInt → UUID → XYZ Int → yaw/pitch Byte → heldItem Short → metadata",
+      "factory_rule": "heldItem只有基础ID；完整装备随后单独发送ENTITY_EQUIPMENT；spawn元数据必须是玩家类型",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutNamedEntitySpawn.java",
+      "source_sha256": "92295bbd73aafaa2ee2a5c3dd4b9b76ab2eb895a3f25a958e0fc6f63cdeef4aa",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "BED",
+      "native_class": "PacketPlayOutBed",
+      "use": "假玩家睡姿",
+      "storage_fields": "a:int ID; b:BlockPosition",
+      "wire_order": "ID VarInt → position Long",
+      "factory_rule": "两块虚拟床先发；不调用真实玩家sleep，不改服务器方块",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutBed.java",
+      "source_sha256": "bf0ec56f7ceb50e746dce17260a2c149c546fa707f271086ea099cd03739c9a3",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "ENTITY_EQUIPMENT",
+      "native_class": "PacketPlayOutEntityEquipment",
+      "use": "装备",
+      "storage_fields": "a:int ID; b:int slot; c:ItemStack",
+      "wire_order": "ID VarInt → slot Short → ItemStack",
+      "factory_rule": "旧版单槽0手/1靴/2腿/3胸/4头；null为空；不得发现代装备列表",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutEntityEquipment.java",
+      "source_sha256": "efa17e615ffb38da1b8d8d21edde3506f1b6ba1613f62f2f2da75acee442fe34",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "ENTITY_METADATA",
+      "native_class": "PacketPlayOutEntityMetadata",
+      "use": "元数据变更",
+      "storage_fields": "a:int ID; b:List<WatchableObject>",
+      "wire_order": "ID VarInt → metadata entries → terminator Byte127",
+      "factory_rule": "首次全量、后续明确diff；不同实体继承不同表，不能通用现代pose索引",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutEntityMetadata.java",
+      "source_sha256": "d870acde8643a04278c1803bd67f8d7dbdf9063c87c1a8e20a4aa7c5bf0336a5",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "SPAWN_ENTITY_LIVING",
+      "native_class": "PacketPlayOutSpawnEntityLiving",
+      "use": "盔甲架/Wither/Guardian",
+      "storage_fields": "a:int ID; b:int type; c/d/e:int XYZ; f/g/h:int velocity; i/j/k:byte yaw/pitch/headYaw; l:DataWatcher",
+      "wire_order": "ID VarInt → type Byte → XYZ Int → yaw/pitch/headYaw Byte → velocity XYZ Short → metadata",
+      "factory_rule": "存储声明顺序不等于wire顺序；type来自EntityTypes：30/64/68",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutSpawnEntityLiving.java",
+      "source_sha256": "8f4654449b35779211a96af67bcf257caee901c704ba8d45482aaa2a3eddcf52",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "ENTITY_TELEPORT",
+      "native_class": "PacketPlayOutEntityTeleport",
+      "use": "虚拟实体定位",
+      "storage_fields": "a:int ID; b/c/d:int XYZ; e/f:byte yaw/pitch; g:boolean onGround",
+      "wire_order": "ID VarInt → XYZ Int → yaw/pitch Byte → onGround Boolean",
+      "factory_rule": "实体固定点坐标；头朝向如需单独改变再发HEAD_ROTATION",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutEntityTeleport.java",
+      "source_sha256": "777b3aee6c3f0b8d5de955a689210f34d640f327b264bf219f8f56b749d35df8",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "ENTITY_HEAD_ROTATION",
+      "native_class": "PacketPlayOutEntityHeadRotation",
+      "use": "虚拟实体头朝向",
+      "storage_fields": "a:int ID; b:byte headYaw",
+      "wire_order": "ID VarInt → headYaw Byte",
+      "factory_rule": "不能认为ENTITY_TELEPORT一定更新独立头朝向",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutEntityHeadRotation.java",
+      "source_sha256": "ec3d63a7f067e75b79b85b1fe597079f2187fb325c6d6725aa5b80ff140fdabb",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "ENTITY_DESTROY",
+      "native_class": "PacketPlayOutEntityDestroy",
+      "use": "销毁",
+      "storage_fields": "a:int[] IDs",
+      "wire_order": "count VarInt → IDs各VarInt",
+      "factory_rule": "只发当前viewer成功spawn过的ID；批量销毁仍逐角色释放引用",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutEntityDestroy.java",
+      "source_sha256": "0783a35e1dc1bb8aa61b04c2b95cb8b91d63dd96d7444d4d3611443d073531fe",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "BLOCK_CHANGE",
+      "native_class": "PacketPlayOutBlockChange",
+      "use": "虚拟床与还原",
+      "storage_fields": "a:BlockPosition; block:IBlockData",
+      "wire_order": "position Long → Block.d registry state VarInt",
+      "factory_rule": "state经固定native registry解析，不能用materialId代替完整blockData",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutBlockChange.java",
+      "source_sha256": "9da2419536741ecedf88b1b11b0379f6797447fbbb323e0183f97732fd978bf6",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "WORLD_BORDER",
+      "native_class": "PacketPlayOutWorldBorder",
+      "use": "倒地红边/恢复",
+      "storage_fields": "a:action; b:int portalBoundary; c/d:double center; e/f:double target/currentSize; g:long lerpMillis; h/i:int warningTime/distance",
+      "wire_order": "action VarInt → 对应条件字段；INITIALIZE=center2Double/current,target2Double/lerp VarLong/portal,warningDistance,warningTime3VarInt",
+      "factory_rule": "顺序特别是warningDistance先于warningTime；仅viewer投影，退出从当前真实world border恢复",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutWorldBorder.java",
+      "source_sha256": "cb2bcbb0dad38b40db03981d9d68a7814745b0448f0d9c2c0b18326ffd8b31a2",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "NAMED_SOUND_EFFECT",
+      "native_class": "PacketPlayOutNamedSoundEffect",
+      "use": "声音",
+      "storage_fields": "a:String registryName; b/c/d:int XYZ; e:float volume; f:int pitchByte",
+      "wire_order": "name String → XYZ Int → volume Float → pitch Byte",
+      "factory_rule": "XYZ为(int)(coord*8)，向零截断；pitch=(int)(pitch*63)，factory先合法范围检查",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutNamedSoundEffect.java",
+      "source_sha256": "a3625024b21e5c0fc1e8745bd7ab65f7f2eb944fcd4d2f0b4ce395be8d33028f",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "WORLD_PARTICLES",
+      "native_class": "PacketPlayOutWorldParticles",
+      "use": "粒子",
+      "storage_fields": "a:EnumParticle; b/c/d:float XYZ; e/f/g:float offsets; h:float speed; i:int count; j:boolean longDistance; k:int[] data",
+      "wire_order": "particleId Int → longDistance Boolean → XYZ/offset/speed共7Float → count Int → 该类型要求的data各VarInt",
+      "factory_rule": "data长度=EnumParticle.d()；count_per_point>0；不能拿存储字段顺序直接写wire",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutWorldParticles.java",
+      "source_sha256": "fe307d8d6fd6c954043f264bcb8065165519fd824e208472c5e707efe540ebd1",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "SCOREBOARD_OBJECTIVE",
+      "native_class": "PacketPlayOutScoreboardObjective",
+      "use": "侧栏目标",
+      "storage_fields": "a:String name; b:String display; c:render enum; d:int mode",
+      "wire_order": "name String → mode Byte → mode0/2时display String与render String",
+      "factory_rule": "mode0创建/1删除/2更新；render为integer/hearts",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutScoreboardObjective.java",
+      "source_sha256": "65483b6e7021e0a1d97311687814de8763f98316cacf76e1a21b8aba2bf41e5b",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "SCOREBOARD_DISPLAY_OBJECTIVE",
+      "native_class": "PacketPlayOutScoreboardDisplayObjective",
+      "use": "显示槽",
+      "storage_fields": "a:int slot; b:String objective",
+      "wire_order": "slot Byte → objective String",
+      "factory_rule": "比赛侧栏slot1；外部完整板仍保留0..18槽",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutScoreboardDisplayObjective.java",
+      "source_sha256": "6eb45a21d135eef4ed701f96849df088f6206e5ef6e5adc89faf15fd034dbc37",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "SCOREBOARD_SCORE",
+      "native_class": "PacketPlayOutScoreboardScore",
+      "use": "侧栏排序分数",
+      "storage_fields": "a:String entry; b:String objective; c:int score; d:EnumScoreboardAction",
+      "wire_order": "entry String → action VarInt → objective String → CHANGE时score VarInt",
+      "factory_rule": "CHANGE0/REMOVE1；空白行entry仍唯一；删除不发score",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutScoreboardScore.java",
+      "source_sha256": "40332ce9961a1eaf77167d9152bdb472255b4d42f6663bda9a9bd30782a28883",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "SCOREBOARD_TEAM",
+      "native_class": "PacketPlayOutScoreboardTeam",
+      "use": "侧栏文字/样式",
+      "storage_fields": "a:name; b:display; c:prefix; d:suffix; e:nameTagVisibility; f:color int; g:entries; h:mode int; i:flags int",
+      "wire_order": "name String → mode Byte → mode0/2时display/prefix/suffix String,flags Byte,visibility String,color Byte → mode0/3/4时count VarInt及entries String",
+      "factory_rule": "mode0建/1删/2改/3加成员/4移成员；death visibility在此旧包不序列化，外部板快照仍保存",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutScoreboardTeam.java",
+      "source_sha256": "7dea032ddc299cec9962a20ceeb9991f0da7d666f53216a3833633e608128a87",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "CUSTOM_PAYLOAD",
+      "native_class": "PacketPlayOutCustomPayload",
+      "use": "原生书籍打开",
+      "storage_fields": "a:String channel; b:PacketDataSerializer payload",
+      "wire_order": "channel string(max20) → payload bytes(max1048576)",
+      "factory_rule": "本插件仅MC|BOpen，1.8空payload，无现代hand byte；Unpooled.EMPTY_BUFFER不分配有主buffer，重复writer不消耗数据。打开是eventId动作。",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutCustomPayload.java",
+      "source_sha256": "dba8db3ad6f3e02344515dbc64d953d975e1c410fd36d8c0b2feb67cd6dcef53",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    },
+    {
+      "packet_type": "SET_SLOT",
+      "native_class": "PacketPlayOutSetSlot",
+      "use": "受控玩法书槽更新",
+      "storage_fields": "a:int windowId; b:int slot; c:ItemStack clone",
+      "wire_order": "window Byte → native slot Short → legacy ItemStack",
+      "factory_rule": "书只更新window0/native slot36（玩家热键槽0），完整ItemStack深克隆；确认槽包后才发送打开事件。其他窗口不借此绕过资产锁。",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/PacketPlayOutSetSlot.java",
+      "source_sha256": "8ce0278112e6fdaf676ca74b735c7154ab6f666476704558b2a0606e7cb97e1d",
+      "verification": "fixed_source_inspected_only",
+      "fixture_status": "planned",
+      "client_status": "planned"
+    }
+  ],
+  "metadata": [
+    {
+      "entity_class": "Entity",
+      "parent": null,
+      "index": 0,
+      "java_type": "Byte",
+      "meaning": "实体flags",
+      "projection_rule": "bit0燃烧/bit1潜行/bit3冲刺/bit4使用/bit5隐身；只改所属位",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/Entity.java",
+      "source_sha256": "b128cb3422d989113177eb7447513dbb735ec5249763b979b31f9d68b7674193"
+    },
+    {
+      "entity_class": "Entity",
+      "parent": null,
+      "index": 1,
+      "java_type": "Short",
+      "meaning": "剩余空气",
+      "projection_rule": "原状保留signed short；假实体可用300",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/Entity.java",
+      "source_sha256": "b128cb3422d989113177eb7447513dbb735ec5249763b979b31f9d68b7674193"
+    },
+    {
+      "entity_class": "Entity",
+      "parent": null,
+      "index": 2,
+      "java_type": "String",
+      "meaning": "custom name",
+      "projection_rule": "浮空字逐viewer已编译legacy文本",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/Entity.java",
+      "source_sha256": "b128cb3422d989113177eb7447513dbb735ec5249763b979b31f9d68b7674193"
+    },
+    {
+      "entity_class": "Entity",
+      "parent": null,
+      "index": 3,
+      "java_type": "Byte",
+      "meaning": "custom name visible",
+      "projection_rule": "1显示，0隐藏",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/Entity.java",
+      "source_sha256": "b128cb3422d989113177eb7447513dbb735ec5249763b979b31f9d68b7674193"
+    },
+    {
+      "entity_class": "Entity",
+      "parent": null,
+      "index": 4,
+      "java_type": "Byte",
+      "meaning": "silent",
+      "projection_rule": "纯显示实体1，不制造原生声音",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/Entity.java",
+      "source_sha256": "b128cb3422d989113177eb7447513dbb735ec5249763b979b31f9d68b7674193"
+    },
+    {
+      "entity_class": "EntityLiving",
+      "parent": "Entity",
+      "index": 6,
+      "java_type": "Float",
+      "meaning": "health",
+      "projection_rule": "视觉HP；实际战斗HP由领域持有；Wither条使用该值",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityLiving.java",
+      "source_sha256": "20cc33caa742cd0c11816d5d7d7fe1e07387132449b99a8acb21e630cde989cf"
+    },
+    {
+      "entity_class": "EntityLiving",
+      "parent": "Entity",
+      "index": 7,
+      "java_type": "Integer",
+      "meaning": "potion color",
+      "projection_rule": "按视觉需；不能作为业务状态读取",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityLiving.java",
+      "source_sha256": "20cc33caa742cd0c11816d5d7d7fe1e07387132449b99a8acb21e630cde989cf"
+    },
+    {
+      "entity_class": "EntityLiving",
+      "parent": "Entity",
+      "index": 8,
+      "java_type": "Byte",
+      "meaning": "ambient potion",
+      "projection_rule": "按视觉需，无效果设0",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityLiving.java",
+      "source_sha256": "20cc33caa742cd0c11816d5d7d7fe1e07387132449b99a8acb21e630cde989cf"
+    },
+    {
+      "entity_class": "EntityLiving",
+      "parent": "Entity",
+      "index": 9,
+      "java_type": "Byte",
+      "meaning": "arrows count",
+      "projection_rule": "纯显示设0",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityLiving.java",
+      "source_sha256": "20cc33caa742cd0c11816d5d7d7fe1e07387132449b99a8acb21e630cde989cf"
+    },
+    {
+      "entity_class": "EntityHuman",
+      "parent": "EntityLiving",
+      "index": 10,
+      "java_type": "Byte",
+      "meaning": "skin parts",
+      "projection_rule": "捕获原玩家皮肤部件mask；不要用现代17",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityHuman.java",
+      "source_sha256": "7e89c54d188b87d8e3009867dfed1c5197d4c9708efbc6be3fbc73bf9bc1f976"
+    },
+    {
+      "entity_class": "EntityHuman",
+      "parent": "EntityLiving",
+      "index": 16,
+      "java_type": "Byte",
+      "meaning": "human flags",
+      "projection_rule": "按固定player fixture，不当睡姿pose字段",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityHuman.java",
+      "source_sha256": "7e89c54d188b87d8e3009867dfed1c5197d4c9708efbc6be3fbc73bf9bc1f976"
+    },
+    {
+      "entity_class": "EntityHuman",
+      "parent": "EntityLiving",
+      "index": 17,
+      "java_type": "Float",
+      "meaning": "absorption",
+      "projection_rule": "尸体显示可0；外部真实吸收由原状恢复",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityHuman.java",
+      "source_sha256": "7e89c54d188b87d8e3009867dfed1c5197d4c9708efbc6be3fbc73bf9bc1f976"
+    },
+    {
+      "entity_class": "EntityHuman",
+      "parent": "EntityLiving",
+      "index": 18,
+      "java_type": "Integer",
+      "meaning": "score",
+      "projection_rule": "假玩家0",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityHuman.java",
+      "source_sha256": "7e89c54d188b87d8e3009867dfed1c5197d4c9708efbc6be3fbc73bf9bc1f976"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 10,
+      "java_type": "Byte",
+      "meaning": "armor stand flags",
+      "projection_rule": "bit0 small/bit1 NoGravity/bit2 arms/bit3 NoBasePlate/bit4 marker；浮空字采用0x1A并另设实体隐身",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 11,
+      "java_type": "Vector3f",
+      "meaning": "head pose",
+      "projection_rule": "需要时读取原始展示定义，3个Float",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 12,
+      "java_type": "Vector3f",
+      "meaning": "body pose",
+      "projection_rule": "同上",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 13,
+      "java_type": "Vector3f",
+      "meaning": "left arm pose",
+      "projection_rule": "同上",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 14,
+      "java_type": "Vector3f",
+      "meaning": "right arm pose",
+      "projection_rule": "同上",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 15,
+      "java_type": "Vector3f",
+      "meaning": "left leg pose",
+      "projection_rule": "同上",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityArmorStand",
+      "parent": "EntityLiving",
+      "index": 16,
+      "java_type": "Vector3f",
+      "meaning": "right leg pose",
+      "projection_rule": "同上",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityArmorStand.java",
+      "source_sha256": "583df4d92e8fb634be3ec82f9fc026785a24544b28b76b2053293dc79b34e07d"
+    },
+    {
+      "entity_class": "EntityGuardian",
+      "parent": "EntityLiving",
+      "index": 16,
+      "java_type": "Integer",
+      "meaning": "guardian flags",
+      "projection_rule": "bit1移动/bit2elder；本项目非elder，固定0",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/EntityGuardian.java",
+      "source_sha256": "ce7452e198b94949179bf32762d80e1b1285489d12da6b1a4652ff0b77d277c8"
+    },
+    {
+      "entity_class": "EntityGuardian",
+      "parent": "EntityLiving",
+      "index": 17,
+      "java_type": "Integer",
+      "meaning": "beam target ID",
+      "projection_rule": "本项目0，无激光",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/EntityGuardian.java",
+      "source_sha256": "ce7452e198b94949179bf32762d80e1b1285489d12da6b1a4652ff0b77d277c8"
+    },
+    {
+      "entity_class": "EntityWither",
+      "parent": "EntityLiving",
+      "index": 17,
+      "java_type": "Integer",
+      "meaning": "head target0",
+      "projection_rule": "fake条0",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityWither.java",
+      "source_sha256": "b134992d11e02754aa6569a1243e4185a37b8c08091aa3e9285abfa0499b79a0"
+    },
+    {
+      "entity_class": "EntityWither",
+      "parent": "EntityLiving",
+      "index": 18,
+      "java_type": "Integer",
+      "meaning": "head target1",
+      "projection_rule": "fake条0",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityWither.java",
+      "source_sha256": "b134992d11e02754aa6569a1243e4185a37b8c08091aa3e9285abfa0499b79a0"
+    },
+    {
+      "entity_class": "EntityWither",
+      "parent": "EntityLiving",
+      "index": 19,
+      "java_type": "Integer",
+      "meaning": "head target2",
+      "projection_rule": "fake条0",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityWither.java",
+      "source_sha256": "b134992d11e02754aa6569a1243e4185a37b8c08091aa3e9285abfa0499b79a0"
+    },
+    {
+      "entity_class": "EntityWither",
+      "parent": "EntityLiving",
+      "index": 20,
+      "java_type": "Integer",
+      "meaning": "invulnerable time",
+      "projection_rule": "fake条0，不生成原生出生爆炸",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityWither.java",
+      "source_sha256": "b134992d11e02754aa6569a1243e4185a37b8c08091aa3e9285abfa0499b79a0"
+    }
+  ],
+  "metadata_wire_types": {
+    "Byte": 0,
+    "Short": 1,
+    "Integer": 2,
+    "Float": 3,
+    "String": 4,
+    "ItemStack": 5,
+    "BlockPosition": 6,
+    "Vector3f": 7
+  },
+  "supporting_sources": [
+    {
+      "native_class": "DataWatcher",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/DataWatcher.java",
+      "source_sha256": "bc9eb51d03fcbe461361270a487f4c52957cf83fdcf76ef60da627a75ee2300b"
+    },
+    {
+      "native_class": "PacketDataSerializer",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/PacketDataSerializer.java",
+      "source_sha256": "929223d716418e37994c1765d6f4e25d2beada0f84ddc2eaa522272ebafbb1e6"
+    },
+    {
+      "native_class": "EntityTypes",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/EntityTypes.java",
+      "source_sha256": "e38bedc669c02f1d481c6e6b1012a637c88a2a7bf02a2efcc6d14e34c62de463"
+    },
+    {
+      "native_class": "EnumParticle",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/EnumParticle.java",
+      "source_sha256": "1a611869f7aa01fd29b5aab8f13971b49d5bf9b92af3cda9d1fd89926820f9cb"
+    },
+    {
+      "native_class": "BlockPosition",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/BlockPosition.java",
+      "source_sha256": "91ad312fe8f88fa68a6ab06d3e8b399e823af1549df7395cf0e7d032061e14a6"
+    },
+    {
+      "native_class": "EntityPlayer",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/EntityPlayer.java",
+      "source_sha256": "ec5a4c65a8b19635122e567dfb1ae0b806e055df9294c83f160bfbaa91fbdccd"
+    },
+    {
+      "native_class": "ContainerPlayer",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/ContainerPlayer.java",
+      "source_sha256": "343eb764378a5833940a7bb0fbdd3bc9b17976658a10b88b183dd91d1bd02f9e"
+    },
+    {
+      "native_class": "ChatClickable",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/ChatClickable.java",
+      "source_sha256": "f9a7ce9df04d1f635c0949f7f22c2f9050784a8529c2cd86675029d485f3b4bf"
+    },
+    {
+      "native_class": "ChatHoverable",
+      "source": "work/decompile-ba9a3cce/net/minecraft/server/ChatHoverable.java",
+      "source_sha256": "3ea3dbf2ad07187ab22c17e27e8ff619d8fccb2f7ef63a066f56ff7083e00dc0"
+    },
+    {
+      "native_class": "ChatModifier",
+      "source": "Spigot/Spigot-Server/src/main/java/net/minecraft/server/ChatModifier.java",
+      "source_sha256": "bf5e67564c8ab01b4d50f8a2f8bce2341cfb177060c5ebf27eccedebcb1689b8"
+    }
+  ],
+  "encoding_vectors": [
+    {
+      "id": "P-ENC-01",
+      "kind": "entity_coordinate",
+      "input": -0.1,
+      "expected": -4
+    },
+    {
+      "id": "P-ENC-02",
+      "kind": "sound_coordinate",
+      "input": -0.1,
+      "expected": 0
+    },
+    {
+      "id": "P-ENC-03",
+      "kind": "rotation_byte",
+      "input": -90,
+      "expected": -64
+    },
+    {
+      "id": "P-ENC-04",
+      "kind": "velocity_short",
+      "input": 4,
+      "expected": 31200
+    },
+    {
+      "id": "P-ENC-05",
+      "kind": "pitch_byte",
+      "input": 1,
+      "expected": 63
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "slot_indexing": "zero_based",
+  "entries": [
+    {
+      "id": "team-en-2018",
+      "date": "2018-11-16",
+      "rows": 3,
+      "columns": 9,
+      "slots_zero_based": [
+        11,
+        13,
+        15,
+        22
+      ],
+      "full_revive": {
+        "source_frame": "images/20d6YjS1abs-725.663-full-revive-tooltip.png",
+        "menu_title": "Team Machine",
+        "slot_zero_based": 13,
+        "item": "minecraft:golden_apple",
+        "data_value": 0,
+        "lines": [
+          {
+            "text": "Full Revive",
+            "visible_color": "green"
+          },
+          {
+            "text": "Revives all downed and dead",
+            "visible_color": "gray"
+          },
+          {
+            "text": "teammates.",
+            "visible_color": "gray"
+          },
+          {
+            "text": "",
+            "visible_color": null
+          },
+          {
+            "text": "Cost: ",
+            "visible_color": "gray",
+            "suffix": {
+              "text": "2000 Gold",
+              "visible_color": "gold"
+            }
+          },
+          {
+            "text": "",
+            "visible_color": null
+          },
+          {
+            "text": "Click to purchase!",
+            "visible_color": "yellow"
+          }
+        ],
+        "client_debug_only": [
+          "(#0322/0)",
+          "minecraft:golden_apple",
+          "NBT: 2 tag(s)"
+        ],
+        "exact_format_codes": null,
+        "chinese_translation": null
+      },
+      "source": "evidence/current-percy-team-machine-observations.json",
+      "use": "dated_visual_fixture"
+    },
+    {
+      "id": "team-zh-sample-2022",
+      "date": "2022-04-25",
+      "client": "1.16.5",
+      "rows": 3,
+      "columns": 9,
+      "ammo_supply": {
+        "slot_zero_based": 11,
+        "name_visible": "Ammo Supply",
+        "visible_lines": [
+          "Ammo Supply",
+          "填满你和队友所有武器的弹药。",
+          "",
+          "花费:1000金钱",
+          "",
+          "点击购买!"
+        ],
+        "exact_whitespace_verified": false,
+        "item_id": null,
+        "format_codes": null,
+        "evidence": "images/BV1LR4y1P7cm-2294.133.png",
+        "video_time_seconds": 2294.133284,
+        "visible_colors": {
+          "name": "green bold",
+          "description": "gray",
+          "cost_label": "gray",
+          "price": "gold",
+          "buy_prompt": "yellow"
+        }
+      },
+      "source": "evidence/current-menu-tooltip-observations.json",
+      "use": "dated_visual_fixture_not_1_8_9_pixels"
+    },
+    {
+      "id": "party-official-2018",
+      "value": {
+        "source_id": "arcade_september",
+        "page_url": "https://hypixel.net/threads/arcade-zombies-update-and-miniwalls-maps.1814731/",
+        "image_url": "https://staticassets.hypixel.net/news/5b916c46b71b4.partyoptions.png",
+        "browser_capture": "sources/official-2018-party-options.png",
+        "remote_natural_dimensions": [
+          550,
+          236
+        ],
+        "visible_title": "Party Options",
+        "visible_inventory_label": "Inventory",
+        "container_rows": 4,
+        "container_columns": 9,
+        "slot_indexing": "zero-based, inferred by visible grid; protocol window packet not captured",
+        "observed_slots": [
+          {
+            "slot": 11,
+            "appearance": "purple block with enchantment-like glint",
+            "item_id": null,
+            "label_hidden": true
+          },
+          {
+            "slot": 13,
+            "appearance": "tan/orange block under hovered Hard tooltip",
+            "item_id": null
+          },
+          {
+            "slot": 31,
+            "appearance": "barrier icon",
+            "item_id": null,
+            "lore_not_shown": true
+          }
+        ],
+        "tooltip_lines": [
+          "Difficulty - Hard",
+          "Harder difficulty recommended",
+          "for players looking for a",
+          "challenge.",
+          "",
+          "Click to select!"
+        ],
+        "visible_colors": {
+          "Difficulty": "bright green, bold",
+          "separator": "gray",
+          "Hard": "red",
+          "description": "gray",
+          "click_instruction": "yellow"
+        },
+        "limitations": [
+          "Right-hand slots obscured by tooltip; no complete contents claim.",
+          "Colors/glyph spacing are visual observations, not exact format codes.",
+          "No client version shown; bottom player inventory cropped.",
+          "Screenshot is official illustration, not packet capture or proof of every permission state.",
+          "Saved file is browser screenshot, not original PNG bytes."
+        ]
+      },
+      "source": "evidence/current-official-party-menu.json",
+      "use": "partial_official_screenshot"
+    }
+  ],
+  "ultimate_menu_exists": null,
+  "warning": "不因团队机器有菜单就预设Ultimate也有菜单。"
+}

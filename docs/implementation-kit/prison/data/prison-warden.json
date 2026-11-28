@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "adopted_working_parameters_not_original_numeric_certification",
+  "source_observations": "docs/research/prison/extracted/warden-pattern-observations.json",
+  "first_ticks": {
+    "normal": 300,
+    "hard": 300,
+    "rip": 300
+  },
+  "cooldown_ticks": {
+    "normal": 300,
+    "hard": 300,
+    "rip": 300
+  },
+  "windup_ticks": {
+    "summon": 60,
+    "fireball": 20,
+    "lightning": 120
+  },
+  "summon_warning_interval_ticks": 15,
+  "lightning_warning_interval_ticks": 10,
+  "fireball": {
+    "count": 12,
+    "interval_ticks": 5,
+    "lifetime_ticks": 100,
+    "speed": 0.9,
+    "gravity": 0,
+    "damage_hp": 6,
+    "blast_radius": 2.5,
+    "fire_ticks": 40
+  },
+  "lightning": {
+    "radius": 8,
+    "damage_hp": 12,
+    "line_of_sight": false,
+    "bypass_armor": false
+  },
+  "warning_sound": "note.pling",
+  "warning_volume": 0.8,
+  "warning_pitch": 1,
+  "summon_quotas": {
+    "Guard Zombie": 6,
+    "Drowned Wolf": 6
+  },
+  "known_behavior": [
+    "First completed pattern is Summon Minions; subsequent patterns are random among all three, with repeats allowed.",
+    "Summon warning has four alarm pulses.",
+    "Warning text is in English even in the retained Chinese client footage."
+  ],
+  "unverified": [
+    "Exact original delay/cooldown, fireball count/cadence/ballistics/damage and lightning geometry/damage.",
+    "Actual native Warden fight, client warning/volley/strike and complete escape/two-Warden games."
+  ],
+  "full_profile_compiled": false,
+  "native_boss_validated": false,
+  "released": false,
+  "adopted_choices": [
+    "Source first pattern, later random selection, four summon warnings and six+six quota are retained.",
+    "Source approximate20s pattern spacing is implemented as15s post-completion cooldown. Windups/emission duration yield roughly18-21s between warning starts; this is explicit tuning, not an exact source timer.",
+    "First15s delay and summon3s windup are working choices consistent with sampled warning context, not frame-certified entity spawn boundaries.",
+    "Lightning6s windup uses the KR approximate six-second warning as a selected120tick value.8block radius,12HP,through-wall area damage with ordinary armor are selected engineering behavior.",
+    "Fireball12x5tick volley,1s windup, speed/radius/damage/lifetime and alarm sound are working parameters.",
+    "All modes use the same controller timings. Existing final-damage factors apply once; per-mode source absolute HP remains separate."
+  ],
+  "original_parameters_certified": false,
+  "inputs": [
+    {
+      "path": "docs/implementation-kit/prison/data/prison-warden-research.json",
+      "sha256": "a8c9078c2a7a884308f4a55ffc146890a0978987e9e7ea2e1ef70c61d8486fec"
+    },
+    {
+      "path": "docs/research/prison/extracted/warden-pattern-observations.json",
+      "sha256": "57383711dec8f3f4d9032d25f7c19607651923eba988b560a9f2b60e63e32fd5"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    }
+  ]
+}

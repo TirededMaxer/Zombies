@@ -1,0 +1,102 @@
+name: Build and release Zombies
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zombies-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+          cache: maven
+          cache-dependency-path: |
+            pom.xml
+            .github/workflows/release.yml
+      - name: Prepare Spigot 1.8.8
+        shell: bash
+        run: |
+          spigot="$HOME/.m2/repository/org/spigotmc/spigot/1.8.8-R0.1-SNAPSHOT/spigot-1.8.8-R0.1-SNAPSHOT.jar"
+          if [[ ! -f "$spigot" ]]; then
+            mkdir -p "$RUNNER_TEMP/spigot-build"
+            cd "$RUNNER_TEMP/spigot-build"
+            curl --fail --location --retry 3 --output BuildTools.jar \
+              https://hub.spigotmc.org/jenkins/job/BuildTools/201/artifact/target/BuildTools.jar
+            echo '81ed06f5ce5fb705b558bf9b3cc2c5c53cdd9742406c5338c452faa13a1e1c24  BuildTools.jar' | sha256sum --check
+            java -jar BuildTools.jar --rev 1.8.8 --compile SPIGOT --nogui
+            test -f "$spigot"
+          fi
+      - name: Install ProtocolLib 4.8.0
+        run: |
+          curl --fail --location --retry 3 --output "$RUNNER_TEMP/ProtocolLib.jar" \
+            https://github.com/dmulloy2/ProtocolLib/releases/download/4.8.0/ProtocolLib.jar
+          python3 tools/install-protocollib.py --online --jar "$RUNNER_TEMP/ProtocolLib.jar"
+      - name: Build and test
+        run: ./mvnw --batch-mode clean verify
+      - name: Package three maps
+        run: |
+          python3 tools/prison/package-update.py --output dist/Zombies-three-maps.zip
+          cd dist
+          sha256sum Zombies-three-maps.zip > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zombies-release
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  release:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: zombies-release
+          path: dist
+      - name: Publish latest release
+        shell: bash
+        run: |
+          if [[ "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" != "$GITHUB_SHA" ]]; then
+            echo 'A newer push to main is waiting to build.'
+            exit 0
+          fi
+          tag="build-$GITHUB_RUN_NUMBER"
+          (cd dist && sha256sum --check SHA256SUMS.txt)
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --target "$GITHUB_SHA" --draft \
+              --title "Zombies $tag" --notes 'Includes Dead End, Bad Blood and Prison.'
+          fi
+          gh release upload "$tag" dist/Zombies-three-maps.zip dist/SHA256SUMS.txt --clobber
+          verified="$(mktemp -d)"
+          gh release download "$tag" --dir "$verified"
+          cmp dist/SHA256SUMS.txt "$verified/SHA256SUMS.txt"
+          (cd "$verified" && sha256sum --check SHA256SUMS.txt)
+          gh release edit "$tag" --draft=false --latest
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = "$tag"
+          gh api --paginate "repos/$GH_REPO/releases?per_page=100" --jq '.[].tag_name' > "$RUNNER_TEMP/release-tags"
+          while IFS= read -r older; do
+            if [[ "$older" != "$tag" ]]; then
+              gh release delete "$older" --yes --cleanup-tag
+            fi
+          done < "$RUNNER_TEMP/release-tags"

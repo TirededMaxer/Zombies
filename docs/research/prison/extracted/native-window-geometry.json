@@ -1,0 +1,2752 @@
+{
+  "status": "native_window_geometry_survey_passed",
+  "window_count": 62,
+  "physics_movement_tested": false,
+  "windows": [
+    {
+      "id": "window_01",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            15.0,
+            72.0,
+            26.0
+          ],
+          "positive_side": [
+            18.0,
+            71.0,
+            26.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            14.0,
+            72.0,
+            26.0
+          ],
+          "positive_side": [
+            19.0,
+            71.0,
+            26.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_02",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            15.0,
+            72.0,
+            47.0
+          ],
+          "positive_side": [
+            18.0,
+            71.0,
+            47.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            14.0,
+            72.0,
+            47.0
+          ],
+          "positive_side": [
+            19.0,
+            72.0,
+            47.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_03",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            15.0,
+            74.0,
+            41.0
+          ],
+          "positive_side": [
+            18.0,
+            73.0,
+            41.0
+          ],
+          "crossing_y": 74.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            14.0,
+            74.0,
+            41.0
+          ],
+          "positive_side": [
+            19.0,
+            73.0,
+            41.0
+          ],
+          "crossing_y": 74.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_04",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            19.0,
+            72.0,
+            -4.0
+          ],
+          "positive_side": [
+            22.0,
+            71.0,
+            -4.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            18.0,
+            72.0,
+            -4.0
+          ],
+          "positive_side": [
+            23.0,
+            71.0,
+            -4.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_05",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            19.0,
+            72.0,
+            9.0
+          ],
+          "positive_side": [
+            22.0,
+            71.0,
+            9.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            18.0,
+            72.0,
+            9.0
+          ],
+          "positive_side": [
+            23.0,
+            71.0,
+            9.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_06",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            33.0,
+            74.0,
+            18.0
+          ],
+          "positive_side": [
+            33.0,
+            73.0,
+            21.0
+          ],
+          "crossing_y": 74.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            33.0,
+            74.0,
+            17.0
+          ],
+          "positive_side": [
+            33.0,
+            74.0,
+            22.0
+          ],
+          "crossing_y": 74.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_07",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            35.0,
+            63.0,
+            3.0
+          ],
+          "positive_side": [
+            35.0,
+            62.0,
+            6.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            35.0,
+            63.0,
+            2.0
+          ],
+          "positive_side": [
+            35.0,
+            62.0,
+            7.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": false,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_08",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            37.0,
+            73.0,
+            38.0
+          ],
+          "positive_side": [
+            37.0,
+            74.0,
+            41.0
+          ],
+          "crossing_y": 74.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            37.0,
+            73.0,
+            37.0
+          ],
+          "positive_side": [
+            37.0,
+            74.0,
+            42.0
+          ],
+          "crossing_y": 74.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_09",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            36.0,
+            72.0,
+            86.0
+          ],
+          "positive_side": [
+            39.0,
+            71.0,
+            86.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            35.0,
+            72.0,
+            86.0
+          ],
+          "positive_side": [
+            40.0,
+            71.0,
+            86.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_10",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            38.0,
+            72.0,
+            48.0
+          ],
+          "positive_side": [
+            41.0,
+            71.0,
+            48.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_11",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            40.0,
+            79.0,
+            82.0
+          ],
+          "positive_side": [
+            43.0,
+            78.0,
+            82.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            39.0,
+            79.0,
+            82.0
+          ],
+          "positive_side": [
+            44.0,
+            79.0,
+            82.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_12",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            40.0,
+            79.0,
+            91.0
+          ],
+          "positive_side": [
+            43.0,
+            78.0,
+            91.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            39.0,
+            79.0,
+            91.0
+          ],
+          "positive_side": [
+            44.0,
+            78.0,
+            91.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_13",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            54.0,
+            71.0,
+            87.0
+          ],
+          "positive_side": [
+            54.0,
+            72.0,
+            90.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            54.0,
+            71.0,
+            86.0
+          ],
+          "positive_side": [
+            54.0,
+            72.0,
+            91.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_14",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            53.0,
+            63.0,
+            -3.0
+          ],
+          "positive_side": [
+            56.0,
+            62.0,
+            -3.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            52.0,
+            63.0,
+            -3.0
+          ],
+          "positive_side": [
+            57.0,
+            62.0,
+            -3.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_15",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            55.0,
+            71.0,
+            56.0
+          ],
+          "positive_side": [
+            55.0,
+            72.0,
+            59.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            55.0,
+            71.0,
+            55.0
+          ],
+          "positive_side": [
+            55.0,
+            72.0,
+            60.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_16",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            56.0,
+            72.0,
+            -8.0
+          ],
+          "positive_side": [
+            56.0,
+            71.0,
+            -5.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            56.0,
+            72.0,
+            -9.0
+          ],
+          "positive_side": [
+            56.0,
+            71.0,
+            -4.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_17",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            56.0,
+            71.0,
+            6.0
+          ],
+          "positive_side": [
+            56.0,
+            72.0,
+            9.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            56.0,
+            71.0,
+            5.0
+          ],
+          "positive_side": [
+            56.0,
+            72.0,
+            10.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_18",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            54.0,
+            72.0,
+            66.0
+          ],
+          "positive_side": [
+            57.0,
+            71.0,
+            66.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            53.0,
+            72.0,
+            66.0
+          ],
+          "positive_side": [
+            58.0,
+            71.0,
+            66.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_19",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            54.0,
+            71.0,
+            82.0
+          ],
+          "positive_side": [
+            57.0,
+            72.0,
+            82.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            53.0,
+            71.0,
+            82.0
+          ],
+          "positive_side": [
+            58.0,
+            72.0,
+            82.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_20",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            58.0,
+            65.0,
+            -22.0
+          ],
+          "positive_side": [
+            58.0,
+            64.0,
+            -19.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            58.0,
+            65.0,
+            -23.0
+          ],
+          "positive_side": [
+            58.0,
+            64.0,
+            -18.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_21",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            67.0,
+            62.0,
+            9.0
+          ],
+          "positive_side": [
+            67.0,
+            63.0,
+            12.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            67.0,
+            62.0,
+            8.0
+          ],
+          "positive_side": [
+            67.0,
+            63.0,
+            13.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_22",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            67.0,
+            65.0,
+            -22.0
+          ],
+          "positive_side": [
+            67.0,
+            64.0,
+            -19.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            67.0,
+            65.0,
+            -23.0
+          ],
+          "positive_side": [
+            67.0,
+            64.0,
+            -18.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_23",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            74.0,
+            72.0,
+            61.0
+          ],
+          "positive_side": [
+            74.0,
+            71.0,
+            64.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            74.0,
+            72.0,
+            60.0
+          ],
+          "positive_side": [
+            74.0,
+            71.0,
+            65.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_24",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            72.0,
+            71.0,
+            100.0
+          ],
+          "positive_side": [
+            75.0,
+            72.0,
+            100.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            71.0,
+            71.5,
+            100.0
+          ],
+          "positive_side": [
+            76.0,
+            72.0,
+            100.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_25",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            79.0,
+            72.0,
+            81.0
+          ],
+          "positive_side": [
+            79.0,
+            71.0,
+            84.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_26",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            81.0,
+            63.0,
+            -22.0
+          ],
+          "positive_side": [
+            81.0,
+            62.0,
+            -19.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            81.0,
+            63.0,
+            -23.0
+          ],
+          "positive_side": [
+            81.0,
+            62.0,
+            -18.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_27",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            84.0,
+            60.0,
+            3.0
+          ],
+          "positive_side": [
+            84.0,
+            61.0,
+            6.0
+          ],
+          "crossing_y": 61.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            84.0,
+            60.0,
+            2.0
+          ],
+          "positive_side": [
+            84.0,
+            61.0,
+            7.0
+          ],
+          "crossing_y": 61.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_28",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            86.0,
+            78.0,
+            82.0
+          ],
+          "positive_side": [
+            89.0,
+            79.0,
+            82.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_29",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            86.0,
+            78.0,
+            91.0
+          ],
+          "positive_side": [
+            89.0,
+            79.0,
+            91.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            85.0,
+            78.0,
+            91.0
+          ],
+          "positive_side": [
+            90.0,
+            79.0,
+            91.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": false,
+          "adult_crossing_clear": false,
+          "tall_crossing_clear": false,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_30",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            89.0,
+            71.0,
+            41.0
+          ],
+          "positive_side": [
+            92.0,
+            72.0,
+            41.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            88.0,
+            71.0,
+            41.0
+          ],
+          "positive_side": [
+            93.0,
+            72.0,
+            41.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_31",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            89.0,
+            71.0,
+            60.0
+          ],
+          "positive_side": [
+            92.0,
+            72.0,
+            60.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            88.0,
+            71.0,
+            60.0
+          ],
+          "positive_side": [
+            93.0,
+            72.0,
+            60.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_32",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            93.0,
+            60.0,
+            3.0
+          ],
+          "positive_side": [
+            93.0,
+            61.0,
+            6.0
+          ],
+          "crossing_y": 61.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            93.0,
+            60.0,
+            2.0
+          ],
+          "positive_side": [
+            93.0,
+            61.0,
+            7.0
+          ],
+          "crossing_y": 61.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_33",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            93.0,
+            78.0,
+            -4.0
+          ],
+          "positive_side": [
+            96.0,
+            79.0,
+            -4.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            92.0,
+            78.0,
+            -4.0
+          ],
+          "positive_side": [
+            97.0,
+            79.0,
+            -4.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_34",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            93.0,
+            78.0,
+            5.0
+          ],
+          "positive_side": [
+            96.0,
+            79.0,
+            5.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            92.0,
+            78.0,
+            5.0
+          ],
+          "positive_side": [
+            97.0,
+            79.0,
+            5.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_35",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            96.0,
+            63.0,
+            -30.0
+          ],
+          "positive_side": [
+            99.0,
+            62.0,
+            -30.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_36",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            100.0,
+            71.0,
+            8.0
+          ],
+          "positive_side": [
+            100.0,
+            72.0,
+            11.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            100.0,
+            71.0,
+            7.0
+          ],
+          "positive_side": [
+            100.0,
+            72.0,
+            12.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_37",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            100.0,
+            72.0,
+            13.0
+          ],
+          "positive_side": [
+            100.0,
+            71.0,
+            16.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            100.0,
+            72.0,
+            12.0
+          ],
+          "positive_side": [
+            100.0,
+            71.0,
+            17.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_38",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            101.0,
+            64.0,
+            12.0
+          ],
+          "positive_side": [
+            101.0,
+            65.0,
+            15.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            101.0,
+            64.0,
+            11.0
+          ],
+          "positive_side": [
+            101.0,
+            65.0,
+            16.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_39",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            99.0,
+            79.0,
+            -2.0
+          ],
+          "positive_side": [
+            102.0,
+            78.0,
+            -2.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_40",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            100.0,
+            62.0,
+            -30.0
+          ],
+          "positive_side": [
+            103.0,
+            63.0,
+            -30.0
+          ],
+          "crossing_y": 63.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_41",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            105.0,
+            78.0,
+            9.0
+          ],
+          "positive_side": [
+            105.0,
+            79.0,
+            12.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            105.0,
+            78.0,
+            8.0
+          ],
+          "positive_side": [
+            105.0,
+            79.0,
+            13.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_42",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            106.0,
+            78.0,
+            23.0
+          ],
+          "positive_side": [
+            106.0,
+            79.0,
+            26.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_43",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            110.0,
+            71.0625,
+            75.0
+          ],
+          "positive_side": [
+            110.0,
+            72.0,
+            78.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_44",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            111.0,
+            65.0,
+            -22.0
+          ],
+          "positive_side": [
+            111.0,
+            64.0,
+            -19.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            111.0,
+            65.0,
+            -23.0
+          ],
+          "positive_side": [
+            111.0,
+            64.0,
+            -18.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_45",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            111.0,
+            72.0,
+            -6.0
+          ],
+          "positive_side": [
+            114.0,
+            71.0,
+            -6.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            110.0,
+            72.0,
+            -6.0
+          ],
+          "positive_side": [
+            115.0,
+            71.0,
+            -6.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_46",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            111.0,
+            79.0,
+            -6.0
+          ],
+          "positive_side": [
+            114.0,
+            78.0,
+            -6.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            110.0,
+            79.0,
+            -6.0
+          ],
+          "positive_side": [
+            115.0,
+            78.0,
+            -6.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_47",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            114.0,
+            64.0,
+            12.0
+          ],
+          "positive_side": [
+            114.0,
+            65.0,
+            15.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_48",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            117.0,
+            72.0,
+            -22.0
+          ],
+          "positive_side": [
+            117.0,
+            71.0,
+            -19.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": false,
+          "adult_crossing_clear": false,
+          "tall_crossing_clear": false,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            117.0,
+            72.0,
+            -23.0
+          ],
+          "positive_side": [
+            117.0,
+            71.0,
+            -18.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": false,
+          "adult_crossing_clear": false,
+          "tall_crossing_clear": false,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_49",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            117.0,
+            64.0,
+            -11.0
+          ],
+          "positive_side": [
+            120.0,
+            65.0,
+            -11.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            116.0,
+            64.0,
+            -11.0
+          ],
+          "positive_side": [
+            121.0,
+            65.0,
+            -11.0
+          ],
+          "crossing_y": 65.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_50",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            120.0,
+            71.0,
+            33.0
+          ],
+          "positive_side": [
+            120.0,
+            72.0,
+            36.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            120.0,
+            71.0,
+            32.0
+          ],
+          "positive_side": [
+            120.0,
+            72.0,
+            37.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_51",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            122.0,
+            71.0,
+            12.0
+          ],
+          "positive_side": [
+            122.0,
+            72.0,
+            15.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_52",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            123.0,
+            79.0,
+            5.0
+          ],
+          "positive_side": [
+            123.0,
+            78.0,
+            8.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            123.0,
+            79.0,
+            4.0
+          ],
+          "positive_side": [
+            123.0,
+            78.0,
+            9.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_53",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            121.0,
+            78.0,
+            20.0
+          ],
+          "positive_side": [
+            124.0,
+            79.0,
+            20.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            120.0,
+            78.0,
+            20.0
+          ],
+          "positive_side": [
+            125.0,
+            79.0,
+            20.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_54",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            126.0,
+            71.0625,
+            75.0
+          ],
+          "positive_side": [
+            126.0,
+            72.0,
+            78.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_55",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            128.0,
+            72.0,
+            -22.0
+          ],
+          "positive_side": [
+            128.0,
+            71.0,
+            -19.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            128.0,
+            72.0,
+            -23.0
+          ],
+          "positive_side": [
+            128.0,
+            71.0,
+            -18.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_56",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            129.0,
+            72.0,
+            16.0
+          ],
+          "positive_side": [
+            129.0,
+            71.0,
+            19.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            129.0,
+            72.0,
+            15.0
+          ],
+          "positive_side": [
+            129.0,
+            71.0,
+            20.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_57",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            129.0,
+            78.0,
+            0.0
+          ],
+          "positive_side": [
+            132.0,
+            79.0,
+            0.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            128.0,
+            78.0,
+            0.0
+          ],
+          "positive_side": [
+            133.0,
+            79.0,
+            0.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_58",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            132.0,
+            79.0,
+            -22.0
+          ],
+          "positive_side": [
+            132.0,
+            78.0,
+            -19.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            132.0,
+            79.0,
+            -23.0
+          ],
+          "positive_side": [
+            132.0,
+            78.0,
+            -18.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_59",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            133.0,
+            71.0,
+            3.0
+          ],
+          "positive_side": [
+            136.0,
+            72.0,
+            3.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            132.0,
+            72.0,
+            3.0
+          ],
+          "positive_side": [
+            137.0,
+            72.0,
+            3.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_60",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            133.0,
+            71.0,
+            21.0
+          ],
+          "positive_side": [
+            136.0,
+            72.0,
+            21.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            132.0,
+            71.0,
+            21.0
+          ],
+          "positive_side": [
+            137.0,
+            72.0,
+            21.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_61",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            133.0,
+            78.0,
+            21.0
+          ],
+          "positive_side": [
+            136.0,
+            79.0,
+            21.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            132.0,
+            78.0,
+            21.0
+          ],
+          "positive_side": [
+            137.0,
+            79.0,
+            21.0
+          ],
+          "crossing_y": 79.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    },
+    {
+      "id": "window_62",
+      "supported_side_pairs": [
+        {
+          "negative_side": [
+            135.0,
+            71.0,
+            41.0
+          ],
+          "positive_side": [
+            138.0,
+            72.0,
+            41.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        },
+        {
+          "negative_side": [
+            134.0,
+            71.0,
+            41.0
+          ],
+          "positive_side": [
+            139.0,
+            72.0,
+            41.0
+          ],
+          "crossing_y": 72.5,
+          "player_crossing_clear": true,
+          "adult_crossing_clear": true,
+          "tall_crossing_clear": true,
+          "player_throat_clear": true,
+          "adult_throat_clear": true,
+          "tall_throat_clear": true,
+          "negative_tall_safe": true,
+          "positive_tall_safe": true
+        }
+      ],
+      "original_boards_restored": true
+    }
+  ]
+}

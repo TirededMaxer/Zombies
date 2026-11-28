@@ -1,0 +1,114 @@
+{
+  "text_count": 350,
+  "review_status_counts": {
+    "replica_source_adopted": 161,
+    "visual_color_roles": 64,
+    "visual_absence_in_observed_game_chat": 1,
+    "project_authored_or_unverified": 88,
+    "indexed_original_tooltip_color": 28,
+    "visual_palette_applied_to_project_text": 1,
+    "visual_palette_applied_to_project_stat_labels": 7
+  },
+  "particle_presets": 24,
+  "effect_events": 52,
+  "map_text_fields": 290,
+  "references": [
+    {
+      "id": "down",
+      "file": "assets/reference/51546aa0ef9f-gaara-down-timer-1598.464.jpg",
+      "sha256": "51546aa0ef9f6cea98613905d165b862de7f1023b0ca1b332669047d3a7bb10a"
+    },
+    {
+      "id": "death",
+      "file": "assets/reference/733085054f71-cast-local-death-817.819.jpg",
+      "sha256": "733085054f716ec4e58aee903f98074800ec20bdfcdbf6e0f70827a1b54267be"
+    },
+    {
+      "id": "rescue",
+      "file": "assets/reference/9b22eb491569-BV1LR4y1P7cm-1635.149.png",
+      "sha256": "9b22eb49156938281f34b9618f40519330e5025080f62f8ed4d60fef62b1d499"
+    },
+    {
+      "id": "corpse",
+      "file": "assets/reference/7fda99a09e19-statistics2017-00.png",
+      "sha256": "7fda99a09e19035742f51c6cf83c926c3b2d3940d47a25c394d4559c9ad74ddf"
+    },
+    {
+      "id": "results",
+      "file": "assets/reference/4d6f96c4562e-sumo-second-win-stats-2306.016.jpg",
+      "sha256": "4d6f96c4562e2fcb1cd5223a787cba38e5bd41a4104f558773ab281d7a0c8919"
+    },
+    {
+      "id": "powerups",
+      "file": "assets/reference/10134b9d6e50-sumo-second-double-gold-1801.280.jpg",
+      "sha256": "10134b9d6e5096f78dcb135de2b117aad095e8885a5c14e0bcad6a9073a89335"
+    },
+    {
+      "id": "maxammo",
+      "file": "assets/reference/975c54832325-statistics2017-07.png",
+      "sha256": "975c548323251280a479c2f418b18be20028959572f4c233b46eda78f08cfb3c"
+    },
+    {
+      "id": "instakill",
+      "file": "assets/reference/ebb9970d372f-statistics2017-08.png",
+      "sha256": "ebb9970d372fb9e226cd42eef2d61acbcba6643b2f207628112fa9ce9345a501"
+    },
+    {
+      "id": "puncher",
+      "file": "assets/reference/51fdd2fb2142-guide-015.png",
+      "sha256": "51fdd2fb214226a070d7ec91dffd1b65559ead0b709d5aa828d9e40b45095af6"
+    },
+    {
+      "id": "weaponlore",
+      "file": "assets/reference/a7fd38bc794c-guide-004.png",
+      "sha256": "a7fd38bc794c5402b785e6ba420a433526e62b7639f321fc7a6525813fa5be90"
+    },
+    {
+      "id": "fullrevive",
+      "file": "assets/reference/294d88144d83-20d6YjS1abs-725.663-full-revive-tooltip.png",
+      "sha256": "294d88144d839f620a2d6f295e8e56481fffa2b1977f666e590bcd770f7ee0f6"
+    },
+    {
+      "id": "ammo",
+      "file": "assets/reference/4cc7853a5b07-BV1LR4y1P7cm-2294.133.png",
+      "sha256": "4cc7853a5b079f0b0426e029bc525fdbe148b241ad40a69937850532bf3e3e7b"
+    },
+    {
+      "id": "close",
+      "file": "assets/reference/8ed67d84cca2-20d6YjS1abs-725.073-close-tooltip.png",
+      "sha256": "8ed67d84cca2b99581bca862ff95bd8d9de512cc2b566069dcca1c42dd61496e"
+    },
+    {
+      "id": "book",
+      "file": "assets/reference/be1e5e04ebb5-tutorial-diary-page2-072.334.jpg",
+      "sha256": "be1e5e04ebb5a7488642f1a374a05f5a2428931c992c59fcefa0e8962b4d00d9"
+    },
+    {
+      "id": "bookhover",
+      "file": "assets/reference/57d4bbb51d3b-tutorial-sumo-controls-hover-019.059.jpg",
+      "sha256": "57d4bbb51d3bc79c6e1ce29c8624483c8104cbc5682c1fb80ca944c82a5f23db"
+    },
+    {
+      "id": "difficulty",
+      "file": "assets/reference/cc70e326c3b9-official-2018-party-options.png",
+      "sha256": "cc70e326c3b96fd59240344751e75b45881a6d5ab6b144c69807aec436e448f2"
+    },
+    {
+      "id": "oldperk",
+      "file": "assets/reference/062d0b0dcd1e-guide-067.png",
+      "sha256": "062d0b0dcd1ec2d4e673e346652ed95c27690a2e3440ee0492361231e428c880"
+    },
+    {
+      "id": "newperk",
+      "file": "working-profile/sources/video-visual-check/moon-1063-extraweapon-machine.jpg",
+      "sha256": "513997bb5e7389050f701733418401eca0c5df25da56922bd422e52bb156ce25"
+    },
+    {
+      "id": "common",
+      "file": "working-profile/sources/video-visual-check/moon-0010-round1.jpg",
+      "sha256": "052882a6546036f772664927c9f6aab2e8b25826f43a3f1e9669c1dfa3c4cb2c"
+    }
+  ],
+  "unreviewed_catalog_entries": [],
+  "all_original_confirmed": false
+}

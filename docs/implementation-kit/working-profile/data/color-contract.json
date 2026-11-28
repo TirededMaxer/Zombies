@@ -1,0 +1,348 @@
+{
+  "palette": {
+    "0": {
+      "name": "黑",
+      "hex": "#000000"
+    },
+    "1": {
+      "name": "深蓝",
+      "hex": "#0000AA"
+    },
+    "2": {
+      "name": "深绿",
+      "hex": "#00AA00"
+    },
+    "3": {
+      "name": "深青",
+      "hex": "#00AAAA"
+    },
+    "4": {
+      "name": "深红",
+      "hex": "#AA0000"
+    },
+    "5": {
+      "name": "紫",
+      "hex": "#AA00AA"
+    },
+    "6": {
+      "name": "金",
+      "hex": "#FFAA00"
+    },
+    "7": {
+      "name": "灰",
+      "hex": "#AAAAAA"
+    },
+    "8": {
+      "name": "深灰",
+      "hex": "#555555"
+    },
+    "9": {
+      "name": "蓝",
+      "hex": "#5555FF"
+    },
+    "a": {
+      "name": "绿",
+      "hex": "#55FF55"
+    },
+    "b": {
+      "name": "青",
+      "hex": "#55FFFF"
+    },
+    "c": {
+      "name": "红",
+      "hex": "#FF5555"
+    },
+    "d": {
+      "name": "浅紫",
+      "hex": "#FF55FF"
+    },
+    "e": {
+      "name": "黄",
+      "hex": "#FFFF55"
+    },
+    "f": {
+      "name": "白",
+      "hex": "#FFFFFF"
+    }
+  },
+  "styles": {
+    "l": "bold",
+    "o": "italic",
+    "n": "underline",
+    "m": "strikethrough",
+    "k": "obfuscated",
+    "r": "reset to container default and clear styles"
+  },
+  "engine": "Minecraft1.8.9 non-anaglyph; color code resets styles, style code preserves color; shadow uses quarter RGB; actual world text is lit/blended",
+  "scope": "all current catalog entries, all24particle presets, all52event mappings; not every unobserved original-server branch",
+  "dynamic_tokens": {
+    "displayName/revivedDisplayName": "preserve trusted player display color/rank component; project fallback gray &7; never force white, never accept player-injected formatting",
+    "name": "context-specific mob/boss or rescuer display component; ordinary mob chat name uses &f fallback, bosses use BombieName/InfernoName/TheBroodmotherName; Guardian &b and Lil Bombie &c visually supported. Restore following literal style explicitly",
+    "weaponName": "plain localized name in shop heading/purchase/upgrade fragments where caller sets color; colored item name for chest reward/claim placeholders without color; Puncher/Knife green, other guns gold",
+    "perkName/armorName/doorName": "plain localized string; outer template sets style",
+    "effectName": "Double Gold &6, Max Ammo &9, Insta Kill &c",
+    "status_color": "trusted player color for player name; state rendered separately: &6gold amount,&eREVIVE,&cDEAD/QUIT",
+    "difficulty": "Normal &a,Hard &c,RIP &4; choice except Hard color corroborated",
+    "numeric_and_other_tokens": "unformatted numeric/plain text, inherit exact surrounding fragment; no section-sign injection"
+  },
+  "native_nonparticle": [
+    {
+      "id": "bossbar_fill",
+      "color": "vanilla1.8 purple/magenta GUI texture",
+      "status": "visual_native",
+      "evidence": "assets/reference/10134b9d6e50-sumo-second-double-gold-1801.280.jpg"
+    },
+    {
+      "id": "entity_hurt",
+      "color": "red overlay",
+      "status": "native_client"
+    },
+    {
+      "id": "enchant_glint",
+      "color": "vanilla purple animated item overlay",
+      "status": "video_corrob",
+      "evidence": "video-visual-audit.json#weapon_upgrade"
+    },
+    {
+      "id": "downed_vignette",
+      "color": "red world-border warning vignette",
+      "status": "project_authored"
+    },
+    {
+      "id": "fire_overlay",
+      "color": "orange/yellow flame texture",
+      "status": "native_client"
+    },
+    {
+      "id": "ammo_xp_number",
+      "color": "native XP #80FF20 with black outline, GuiIngame.java:438",
+      "status": "visual_native",
+      "evidence": "working-profile/sources/video-visual-check/moon-0010-round1.jpg"
+    },
+    {
+      "id": "match_win_lose",
+      "color": "no added dragon beam/dragon entity; sound ENDERDRAGON_DEATH only; title Win&a/Lose&c",
+      "status": "existing_project_contract"
+    }
+  ],
+  "era_conflicts": [
+    {
+      "field": "perk hologram",
+      "older": "2017/2018 aqua &b appearance",
+      "newer": "2023 blue &9 appearance",
+      "adopted": "&9",
+      "evidence": [
+        "assets/reference/062d0b0dcd1e-guide-067.png",
+        "working-profile/sources/video-visual-check/moon-1063-extraweapon-machine.jpg"
+      ],
+      "reason": "use2023visual baseline; same-era map assumption does not prove UI never changed"
+    }
+  ],
+  "native_color_source": "sources/particle-color-reference/manifest.json",
+  "native_texture_source": "sources/vanilla-color-assets/manifest.json",
+  "corrections": [
+    {
+      "key": "ReviveActionBar",
+      "before": "&aYou will die in &c%time%s",
+      "after": "&c&lYOU WILL DIE IN &e&l%time%s&c&l!"
+    },
+    {
+      "key": "revive.progress",
+      "before": "&aReviving &f%displayName% &e%progress%%",
+      "after": "&2Reviving %displayName% &7- &c%time%s"
+    },
+    {
+      "key": "death.actionbar",
+      "before": null,
+      "after": "&e&lYOU WILL RESPAWN NEXT ROUND!"
+    },
+    {
+      "key": "corpse.prompt",
+      "before": null,
+      "after": "&e&lHOLD SNEAK TO REVIVE!"
+    },
+    {
+      "key": "corpse.timer",
+      "before": null,
+      "after": "&c%time%s"
+    },
+    {
+      "key": "corpse.decoration",
+      "before": null,
+      "after": "&e&l••••••••••••••"
+    },
+    {
+      "key": "KnockedDownTitle",
+      "before": "&f%displayName% &7was knocked down!",
+      "after": "%displayName% &7was knocked down!"
+    },
+    {
+      "key": "Revive",
+      "before": "%prefix%&f%displayName% &ewas knocked down by &7%name%&e! You have &c%time%s &eto revive them!",
+      "after": "%prefix%%displayName% &ewas knocked down by &7%name%&e! You have &c%time%s &eto revive them!"
+    },
+    {
+      "key": "Revived",
+      "before": "%prefix%&f%displayName% &erevived &f%revivedDisplayName%&e!",
+      "after": "%prefix%%displayName% &erevived %revivedDisplayName%&e!"
+    },
+    {
+      "key": "ReviveDead",
+      "before": "%prefix%&f%displayName% &7was killed by %name%&7!",
+      "after": "%prefix%%displayName% &7was killed by %name%&7!"
+    },
+    {
+      "key": "ReviveDeadUnknown",
+      "before": "%prefix%&f%displayName% &7died.",
+      "after": "%prefix%%displayName% &7died."
+    },
+    {
+      "key": "prefix",
+      "before": "&7[&6Zombies&7] ",
+      "after": ""
+    },
+    {
+      "key": "result.0",
+      "before": "&7Zombies Killed: &e%value%",
+      "after": "&fZombies Killed: &a%value%"
+    },
+    {
+      "key": "result.1",
+      "before": "&7Rounds Survived: &e%value%",
+      "after": "&fRounds Survived: &a%value%"
+    },
+    {
+      "key": "result.2",
+      "before": "&7Doors Opened: &e%value%",
+      "after": "&fDoors Opened: &a%value%"
+    },
+    {
+      "key": "result.3",
+      "before": "&7Windows Repaired: &e%value%",
+      "after": "&fWindows Repaired: &a%value%"
+    },
+    {
+      "key": "result.4",
+      "before": "&7Teammates Revived: &e%value%",
+      "after": "&fTeammates Revived: &a%value%"
+    },
+    {
+      "key": "result.5",
+      "before": "&7Deaths: &e%value%",
+      "after": "&fDeaths: &a%value%"
+    },
+    {
+      "key": "result.6",
+      "before": "&7Time Survived: &e%value%",
+      "after": "&fTime Survived: &a%value%"
+    },
+    {
+      "key": "weapon.stat.upgrade",
+      "before": null,
+      "after": "&7• %label%: &8%old% -> &a%new%"
+    },
+    {
+      "key": "weapon.fixture.skyline-09.name",
+      "before": "&6The Puncher",
+      "after": "&aThe Puncher"
+    },
+    {
+      "key": "weapon.fixture.skyline-10.name",
+      "before": "&6&lThe Puncher Ultimate",
+      "after": "&a&lThe Puncher Ultimate"
+    },
+    {
+      "key": "weapon.fixture.littlephilip-11_base.name",
+      "before": "&6The Puncher",
+      "after": "&aThe Puncher"
+    },
+    {
+      "key": "weapon.fixture.littlephilip-11_ultimate.name",
+      "before": "&6&lThe Puncher Ultimate",
+      "after": "&a&lThe Puncher Ultimate"
+    },
+    {
+      "key": "weapon.active.knife.0",
+      "before": "&6Knife",
+      "after": "&aKnife"
+    },
+    {
+      "key": "weapon.active.knife.1",
+      "before": "&6&lKnife Ultimate",
+      "after": "&a&lKnife Ultimate"
+    },
+    {
+      "key": "weapon.active.the_puncher.0",
+      "before": "&6The Puncher",
+      "after": "&aThe Puncher"
+    },
+    {
+      "key": "weapon.active.the_puncher.1",
+      "before": "&6&lThe Puncher Ultimate",
+      "after": "&a&lThe Puncher Ultimate"
+    },
+    {
+      "key": "powerup.bossbar",
+      "before": null,
+      "after": "%effectName% &7- &a%time%s"
+    },
+    {
+      "key": "team.ammo_supply.enabled",
+      "before": "&aAmmo Supply",
+      "after": "&a&lAmmo Supply"
+    },
+    {
+      "key": "book.heading",
+      "before": null,
+      "after": "&4&l&nHypixel Zombies"
+    },
+    {
+      "key": "book.controls",
+      "before": null,
+      "after": "&0&l&nControls"
+    },
+    {
+      "key": "book.hide",
+      "before": null,
+      "after": "&4&lHIDE"
+    },
+    {
+      "key": "book.back",
+      "before": null,
+      "after": "&2&lGO BACK"
+    },
+    {
+      "key": "book.controls_button",
+      "before": null,
+      "after": "&2&lCONTROLS"
+    },
+    {
+      "key": "book.controls_hover",
+      "before": null,
+      "after": "&eClick to see a list of controls."
+    },
+    {
+      "key": "book.back_hover",
+      "before": null,
+      "after": "&eClick to go back."
+    },
+    {
+      "key": "book.1",
+      "before": "&0Right-click to shoot. Left-click to reload.",
+      "after": "&6RIGHT-CLICK &0to shoot. &6LEFT-CLICK &0to reload."
+    },
+    {
+      "key": "menu.difficulty.hard.name",
+      "before": null,
+      "after": "&a&lDifficulty &7- &cHard"
+    }
+  ],
+  "remaining_original_evidence": [
+    "Unshown failure/disabled/cooldown/no-target menu states",
+    "Spectator settings and most waiting/practice item hover colors",
+    "Exact same-version text formatting for all336+templates; family-level observations do not prove unseen members",
+    "24particle mappings are authorized project design, not proof of Hypixel packet types/RGB",
+    "Rank-dependent player colors remain contextual; fixed-color screenshot is not universal"
+  ],
+  "runtime_acceptance": false
+}

@@ -1,0 +1,22 @@
+{
+  "source": "https://hypixel.net/threads/arcade-build-battle-bug-fix-patch-arcade-maps-january-2024.5541780/post-39261950",
+  "author": "2008Choco",
+  "date": "2024-01-16",
+  "evidence_class": "official_developer_text_examples_not_game_capture",
+  "entries": [
+    {
+      "text": "Please switch to your Shotgun to refill your ammo",
+      "trigger": "Pistol and Shotgun owned; Pistol held when clicking Shotgun refill shop.",
+      "map": "not specified in example"
+    },
+    {
+      "text": "Please switch to your Rifle to refill your ammo",
+      "trigger": "Rainbow Rifle and Rifle owned; Rainbow Rifle held at Rifle refill shop.",
+      "map": "Alien Arcadium context"
+    }
+  ],
+  "format_codes": null,
+  "colors": null,
+  "exact_punctuation_in_game": null,
+  "hypixel_zh_CN": null
+}

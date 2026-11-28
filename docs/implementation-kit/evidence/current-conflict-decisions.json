@@ -1,0 +1,471 @@
+{
+  "date": "2026-10-04",
+  "meaning": "resolved只表示列出的差异已裁定，不表示整个系统已验收",
+  "decisions": [
+    {
+      "id": "pistol",
+      "subject": "终极手枪15/450与14/448",
+      "status": "resolved_exact",
+      "resolution": "2018-09-06明确15→14、450→448；保留前期图，改后值不能覆盖旧图。",
+      "patch_ids": [
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/skyline-weapon-tooltips.json"
+      ],
+      "categories": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "window_radius",
+      "subject": "窗口启用40/50格",
+      "status": "resolved_exact",
+      "resolution": "2024-06-20发布节点为40格，6月26日DE恢复50格；发布前50由后续公告回溯确认。",
+      "patch_ids": [
+        "prison_release",
+        "prison_followup"
+      ],
+      "evidence_files": [],
+      "categories": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "chest",
+      "subject": "Weapons Chest/Lucky Chest",
+      "status": "resolved_exact",
+      "resolution": "2018-09-06改名；不将旧名误认为汉化差异。",
+      "patch_ids": [
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/lucky-chest-2024-observations.json"
+      ],
+      "categories": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "instakill",
+      "subject": "秒杀剑/骷髅图标",
+      "status": "resolved_exact",
+      "resolution": "2018-09-06替换图标。",
+      "patch_ids": [
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/video-observations.json"
+      ],
+      "categories": [
+        2
+      ]
+    },
+    {
+      "id": "practice",
+      "subject": "候场无练习枪/有练习枪",
+      "status": "resolved_feature",
+      "resolution": "2018-09-06引入；每个物品槽仍按对应录像，不从公告推槽位。",
+      "patch_ids": [
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/tutorial-ui-observations.json",
+        "data/archive-pregame-inventory-audit.json"
+      ],
+      "categories": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "down_tint_sound",
+      "subject": "倒地红屏与事件声音",
+      "status": "resolved_feature",
+      "resolution": "2018-09-06为新增节点；音效ID、音高、音量未因此获得。",
+      "patch_ids": [
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/nonweapon-sound-candidates.json"
+      ],
+      "categories": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "room_down",
+      "subject": "倒地提示是否含房间",
+      "status": "resolved_feature",
+      "resolution": "2017-10-19增加房间信息；完整措辞和显示表面继续引用录像。",
+      "patch_ids": [
+        "v03"
+      ],
+      "evidence_files": [
+        "data/spectator-source-followup.json"
+      ],
+      "categories": [
+        2,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "difficulty",
+      "subject": "Hard/RIP与Endless的出现/消失",
+      "status": "resolved_feature",
+      "resolution": "2017-08-16加入；2018-06-21移除；2018-09-06只恢复四人队伍Hard/RIP，不恢复Endless。",
+      "patch_ids": [
+        "v02",
+        "arcade_release",
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/official-party-menu.json"
+      ],
+      "categories": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "leaderboard",
+      "subject": "最快通关榜是否被取消",
+      "status": "resolved_feature",
+      "resolution": "2018-09-06暂改累计回合，9月7日补记DE/BB两榜并存。",
+      "patch_ids": [
+        "rejoin",
+        "sep2018",
+        "sep2018_restore"
+      ],
+      "evidence_files": [
+        "data/tutorial-ui-observations.json"
+      ],
+      "categories": [
+        2
+      ]
+    },
+    {
+      "id": "book_currency",
+      "subject": "教学书coins/gold",
+      "status": "resolved_exact",
+      "resolution": "2020-12-10官方纠正书中称呼；不是全部UI货币统一改名日，更不是经济币种替换。",
+      "patch_ids": [
+        "dec2020"
+      ],
+      "evidence_files": [
+        "data/tutorial-book-candidates.json",
+        "data/tutorial-hover-observations.json"
+      ],
+      "categories": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "arcade_coins",
+      "subject": "2018奖励10倍是否代表命中Gold10倍",
+      "status": "scope_separated",
+      "resolution": "2018-07-17是Arcade收益；局内金币算法保留独立。",
+      "patch_ids": [
+        "arcade_release",
+        "summer2018"
+      ],
+      "evidence_files": [
+        "data/hit-economy-source-audit.json"
+      ],
+      "categories": [
+        4
+      ]
+    },
+    {
+      "id": "corpse",
+      "subject": "完全死亡/退出后的地面身体",
+      "status": "resolved_feature",
+      "resolution": "2019-03-01公告后保留身体；旧死亡录像不得覆盖新状态，清理时间仍待查。",
+      "patch_ids": [
+        "march2019"
+      ],
+      "evidence_files": [
+        "data/cast-death-spectator-observations.json",
+        "data/gaara-round-respawn-observations.json"
+      ],
+      "categories": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "revive_teleport",
+      "subject": "队伍机器复活位置",
+      "status": "resolved_feature",
+      "resolution": "2024-06-20改为操作者位置；旧规则不能从新公告反推。",
+      "patch_ids": [
+        "prison_release"
+      ],
+      "evidence_files": [
+        "data/percy-team-machine-observations.json",
+        "data/death-retention-version-audit.json"
+      ],
+      "categories": [
+        7
+      ]
+    },
+    {
+      "id": "scoreboard_zone",
+      "subject": "计分板是否始终显示当前区域",
+      "status": "resolved_feature",
+      "resolution": "2024-06-20通用改动加入；之后的UI不能回填为2017/2022原貌。",
+      "patch_ids": [
+        "prison_release"
+      ],
+      "evidence_files": [
+        "data/video-observations.json"
+      ],
+      "categories": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "normal_nerf",
+      "subject": "早期怪物强弱差异",
+      "status": "bounded_unresolved_values",
+      "resolution": "2017-11-16明确Normal前期猪人/狼/强化僵尸削弱，但无逐项数值；不能按比例换算，更不能套Hard/RIP。",
+      "patch_ids": [
+        "rejoin",
+        "v02",
+        "normal_nerf",
+        "sep2018"
+      ],
+      "evidence_files": [
+        "data/community-mob-attribute-changes.json",
+        "data/littlephilip-mob-appearance-audit.json"
+      ],
+      "categories": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "soaker_typo",
+      "subject": "Soaker的3blockX/4blockX",
+      "status": "bounded_unresolved_values",
+      "resolution": "2018-07-17确认修复属性说明拼写，与早图异常相容；公告没写哪行或替换内容，保留异常原文，不认证倍率。",
+      "patch_ids": [
+        "summer2018"
+      ],
+      "evidence_files": [
+        "data/soaker-image-recheck.json",
+        "data/skyline-weapon-tooltips.json"
+      ],
+      "categories": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "rifle_damage",
+      "subject": "Rifle历史4、5→6、后期6→8HP",
+      "status": "bounded_unresolved_values",
+      "resolution": "2017-07-19有未详枪械调整，8月16明确加强Rifle；未找到覆盖全部变化的精确差量，分来源保留。不要把升级箭头误作补丁前后。",
+      "patch_ids": [
+        "rejoin",
+        "v02"
+      ],
+      "evidence_files": [
+        "data/skyline-weapon-tooltips.json",
+        "data/faircauth-source-audit.json"
+      ],
+      "categories": [
+        6
+      ]
+    },
+    {
+      "id": "rifle_price",
+      "subject": "Rifle400/500同攻略矛盾",
+      "status": "source_conflict",
+      "resolution": "Kaisheng正文400与配图500同时存在，未取得各自采集日期；不能仅凭攻略日期强行作版本差。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/kaisheng-public-guide-observations.json"
+      ],
+      "categories": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "sniper_price",
+      "subject": "Sniper900/700",
+      "status": "unresolved",
+      "resolution": "保存早期900和2018攻略700，具体改价节点及截图拍摄版本未查实。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/historical-weapon-shop-holograms.json",
+        "data/kaisheng-public-guide-observations.json"
+      ],
+      "categories": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "rocket",
+      "subject": "Rocket20、13→18、后期10HP",
+      "status": "unresolved",
+      "resolution": "各来源数值分栏；没有精确补丁支持强制统一，tooltip与实际伤害测量分开。",
+      "patch_ids": [
+        "rejoin"
+      ],
+      "evidence_files": [
+        "data/skyline-weapon-tooltips.json",
+        "data/faircauth-source-audit.json"
+      ],
+      "categories": [
+        6
+      ]
+    },
+    {
+      "id": "machine_prices",
+      "subject": "Full Revive2000与Ammo Supply1000",
+      "status": "scope_separated",
+      "resolution": "不同购买项，不是价格冲突；Dragon Wrath的2018 Endless截图地图未确认，不能自动收入DE故事。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/percy-team-machine-observations.json",
+        "data/menu-tooltip-observations.json",
+        "data/dragon-wrath-historical-tooltip.json"
+      ],
+      "categories": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "ammo_respawn",
+      "subject": "死亡前22→重生26发",
+      "status": "state_confounded",
+      "resolution": "同局录像在装填中死亡，不能当补丁或通用死亡补弹公式；保留单次观测。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/gaara-round-respawn-observations.json"
+      ],
+      "categories": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "paper_slot",
+      "subject": "2017观战纸张槽7与另局空槽7",
+      "status": "unresolved",
+      "resolution": "未证明版本、状态或客户端差异成因，保留两份视角。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/cast-death-spectator-observations.json",
+        "data/gaara-round-respawn-observations.json"
+      ],
+      "categories": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "map_format",
+      "subject": "地图1.12.1/1.20.4与目标1.8.9",
+      "status": "scope_separated",
+      "resolution": "存档格式、游戏拍摄日、服务端更新、客户端版本是四个独立维度。地图只做候选，漏洞修复公告无方块差分。",
+      "patch_ids": [
+        "rejoin",
+        "v02",
+        "v03",
+        "arcade_release"
+      ],
+      "evidence_files": [
+        "data/historical-map-summary.json",
+        "data/map-candidate-spatial-comparison.json"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "id": "child_mobs",
+      "subject": "子怪生成/伤害矛盾",
+      "status": "unresolved",
+      "resolution": "蠹虫定时/箭命中与末影螨伤害冲突未被日志解释；不以日志沉默统一。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/child-mob-lifecycle-audit.json"
+      ],
+      "categories": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "repeated_fixes",
+      "subject": "多次护甲/救援/浮空字修复",
+      "status": "bounded_unresolved_values",
+      "resolution": "按各次条件记录，不能据重复公告推断中间版本始终坏或已永久修复。",
+      "patch_ids": [
+        "oct2021",
+        "march2023",
+        "jan2024",
+        "sep2025"
+      ],
+      "evidence_files": [
+        "data/death-retention-version-audit.json"
+      ],
+      "categories": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "other_maps",
+      "subject": "Prison/AA/BB与DE材料混入",
+      "status": "scope_separated",
+      "resolution": "Prison区域全窗口启用、炮塔、部件100Gold、AA枪械和女巫索敌均另列；Blocking Dead/Disasters同名僵尸更不纳入。",
+      "patch_ids": [
+        "sep2018",
+        "feb2022",
+        "prison_followup",
+        "sep2025"
+      ],
+      "evidence_files": [
+        "data/official-version-boundaries.json"
+      ],
+      "categories": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "zh_cn",
+      "subject": "官方简中与作者翻译/繁体/模组文本",
+      "status": "scope_separated",
+      "resolution": "保留原始语言证据，英文字保留英文；Crowdin暂跳过；更新公告不包含完整历史简中资源。",
+      "patch_ids": [],
+      "evidence_files": [
+        "data/nmz-recognizer-source-audit.json",
+        "data/video-observations.json"
+      ],
+      "categories": [
+        2,
+        8
+      ]
+    }
+  ]
+}

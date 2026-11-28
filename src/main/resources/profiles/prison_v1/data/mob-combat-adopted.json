@@ -1,0 +1,1509 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "independent_working_enemy_definitions_with_explicit_remaining_behaviors",
+  "inputs": [
+    {
+      "path": "docs/implementation-kit/prison/data/prison-enemies.json",
+      "sha256": "111cf66fc7f8389bb3d9be2c41d39f4a8834500cff7c3d7af89f82090fa74265"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/mob-visuals-candidate.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/spatial-survey.json",
+      "sha256": "2e28f8cc72bf29808bb07286b1552f67a10d0fd3ed89df185095a316dcd1faf6"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-boiler-candidate.json",
+      "sha256": "646ee0f72b53b40164f01012a02dd7a44c31eb0b71b6a2ddbb8d4581f3898520"
+    },
+    {
+      "path": "docs/research/prison/extracted/region-floor-samples.json",
+      "sha256": "8c5488f1e555876f653677f43fd21bfaad0adc54f16f2bcb99df76a294a10789"
+    },
+    {
+      "path": "docs/research/prison/extracted/prepared-native-floor.csv.gz",
+      "sha256": "fd60a33f58646f138aadb72dd3191f5b9187b99f2ec783bcf0f56e4c662eca9e"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    }
+  ],
+  "full_profile_compiled": false,
+  "native_complete_combat_validated": false,
+  "released": false,
+  "mobs": [
+    {
+      "name": "Zombie",
+      "boss": false,
+      "melee_base_hp": 3,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Prisoner Zombie",
+      "boss": false,
+      "melee_base_hp": 3,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Celled Prisoner Zombie",
+      "boss": false,
+      "melee_base_hp": 3,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "cell_interiors",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Prisoner Pigman",
+      "boss": false,
+      "melee_base_hp": 5,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Celled Prisoner Pigman",
+      "boss": false,
+      "melee_base_hp": 5,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "cell_interiors",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Guard Zombie",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "cell_guards",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Baby Prisoner Pigman",
+      "boss": false,
+      "melee_base_hp": 6,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Zombie Wolf",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Celled Prisoner Pigman Follower",
+      "boss": false,
+      "melee_base_hp": 3,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "cell_interiors",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Tank Zombie",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "projectile_knockback": true
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Prisoner Skeleton",
+      "boss": false,
+      "melee_base_hp": 2,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "arrow",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "interval_ticks": 0,
+        "damage_hp": 3,
+        "speed": 1.2,
+        "gravity": 0.05,
+        "spread_degrees": 0
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Shady Skeleton",
+      "boss": false,
+      "melee_base_hp": 2,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "arrow",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "interval_ticks": 0,
+        "damage_hp": 3,
+        "speed": 1.2,
+        "gravity": 0.05,
+        "spread_degrees": 0
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements.",
+      "traits": {
+        "proximity_invisibility_radius": 8
+      },
+      "invisibility_choice": "Source says near players hides body but retains head.8block 3D feet radius, any living target, no LOS requirement and reveal when none are near are explicit working choices."
+    },
+    {
+      "name": "Bomb",
+      "boss": false,
+      "melee_base_hp": 0,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "thrown_item",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "interval_ticks": 0,
+        "damage_hp": 4,
+        "speed": 0.8,
+        "gravity": 0.025,
+        "spread_degrees": 0,
+        "projectile_material": "TNT",
+        "blast_radius": 3,
+        "blast_linear_falloff": true
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements.",
+      "melee_enabled": false,
+      "on_death_explosion": {
+        "radius": 2.5,
+        "damage_hp": 4,
+        "linear_falloff": true
+      }
+    },
+    {
+      "name": "Human Zombie",
+      "boss": false,
+      "melee_base_hp": 3,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "hitscan",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 50,
+        "count": 3,
+        "interval_ticks": 3,
+        "damage_hp": 2,
+        "speed": 0,
+        "gravity": 0,
+        "spread_degrees": 0
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Murder Zombie",
+      "boss": false,
+      "melee_base_hp": 7,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Murder Pigman",
+      "boss": false,
+      "melee_base_hp": 7,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Inferno Pigman",
+      "boss": false,
+      "melee_base_hp": 5,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "melee_ignite",
+        "fire_ticks": 40
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "King Drowned",
+      "boss": false,
+      "melee_base_hp": 6,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "thrown_item",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "interval_ticks": 0,
+        "damage_hp": 18,
+        "speed": 0.9,
+        "gravity": 0.02,
+        "spread_degrees": 0,
+        "projectile_material": "PRISMARINE_SHARD"
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Tank Drowned",
+      "boss": false,
+      "melee_base_hp": 6,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Basketball Zombie",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Frost Zombie",
+      "boss": false,
+      "melee_base_hp": 3,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements.",
+      "melee_slowness": {
+        "duration_ticks": 100,
+        "amplifier": 2,
+        "probability": 1.0
+      }
+    },
+    {
+      "name": "Drowned",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "thrown_item",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "interval_ticks": 0,
+        "damage_hp": 6,
+        "speed": 0.9,
+        "gravity": 0.02,
+        "spread_degrees": 0,
+        "projectile_material": "PRISMARINE_SHARD"
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Scuba Zombie",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 5,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Drowned Wolf",
+      "boss": false,
+      "melee_base_hp": 5,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Knight Drowned",
+      "boss": false,
+      "melee_base_hp": 10,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Fly Zombie",
+      "boss": false,
+      "melee_base_hp": 5,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "melee_ignite",
+        "fire_ticks": 40
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Fly Pigman",
+      "boss": false,
+      "melee_base_hp": 6,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "melee_ignite",
+        "fire_ticks": 40
+      },
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Nurse Zombie",
+      "boss": false,
+      "melee_base_hp": 4,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements.",
+      "traits": {
+        "heal_hp": 2,
+        "heal_ticks": 120
+      }
+    },
+    {
+      "name": "Blaze",
+      "boss": false,
+      "melee_base_hp": 0,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": {
+        "kind": "fireball_burst",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 60,
+        "count": 3,
+        "interval_ticks": 6,
+        "damage_hp": 5,
+        "speed": 0.8,
+        "gravity": 0,
+        "blast_radius": 1.5,
+        "fire_ticks": 40
+      },
+      "spawn_profile": "boiler_blazes",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements. Boiler Blazes use a three-fireball working burst; exact original cadence/damage is unverified.",
+      "melee_enabled": false
+    },
+    {
+      "name": "Angry Prisoner Zombie",
+      "boss": true,
+      "melee_base_hp": 7,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Angry Prisoner Zombie Minion",
+      "boss": false,
+      "melee_base_hp": 6,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Angry Prisoner Zombie Follower",
+      "boss": false,
+      "melee_base_hp": 5,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Corrupeted Pigman",
+      "boss": true,
+      "melee_base_hp": 8,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements.",
+      "damage_summons": {
+        "health_fraction": 0.25,
+        "mob_quotas": {
+          "Headless Pigman": 3
+        }
+      },
+      "conditional_summon_choice": "Source specifies repeated groups of3 on an unspecified condition. Adopt once at75/50/25percent HP, never on lethal damage; exact original trigger is unverified."
+    },
+    {
+      "name": "Headless Pigman",
+      "boss": false,
+      "melee_base_hp": 6,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements."
+    },
+    {
+      "name": "Warden",
+      "boss": true,
+      "melee_base_hp": 9,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "skill": null,
+      "spawn_profile": "window",
+      "vanilla_ai_disabled": true,
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "damage_growth": "base*(1+.02*(round-1))*difficulty.final_attack_damage, once",
+      "parameter_origin": "Independent Prison working parameters. HP/body/equipment/roles derive from retained sources; exact numeric speed, effective melee damage, cadence and immunity choices are not original-server measurements.",
+      "external_controller": "prison-warden"
+    }
+  ],
+  "spawn_profiles": {
+    "window": {
+      "kind": "WINDOW"
+    },
+    "cell_interiors": {
+      "kind": "SITES",
+      "sites": [
+        {
+          "region": "cell_block",
+          "position": [
+            61.5,
+            71.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            61.5,
+            78.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            61.5,
+            71.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            61.5,
+            78.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            68.5,
+            71.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            68.5,
+            78.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            68.5,
+            71.0,
+            8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            68.5,
+            78.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            75.5,
+            71.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            75.5,
+            78.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            75.5,
+            71.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            75.5,
+            78.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            82.5,
+            71.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            82.5,
+            78.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            82.5,
+            71.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            82.5,
+            78.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            89.5,
+            71.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            89.5,
+            78.0,
+            -8.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            89.5,
+            71.0,
+            9.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            89.5,
+            78.0,
+            9.5
+          ]
+        }
+      ],
+      "separation": 1.2,
+      "overflow_distance": 0
+    },
+    "cell_guards": {
+      "kind": "SITES",
+      "sites": [
+        {
+          "region": "cell_block",
+          "position": [
+            58.5,
+            71,
+            0.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            64.5,
+            71,
+            0.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            71.5,
+            71,
+            0.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            78.5,
+            71,
+            0.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            85.5,
+            71,
+            0.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            92.5,
+            71,
+            0.5
+          ]
+        },
+        {
+          "region": "cell_block",
+          "position": [
+            98.5,
+            71,
+            0.5
+          ]
+        }
+      ],
+      "separation": 1.2,
+      "overflow_distance": 1
+    },
+    "boiler_blazes": {
+      "kind": "SITES",
+      "sites": [
+        {
+          "region": "boiler_room",
+          "position": [
+            56.5,
+            62,
+            -7.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            56.5,
+            62,
+            -3.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            56.5,
+            62,
+            3.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            56.5,
+            62,
+            7.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            60.5,
+            62,
+            -7.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            60.5,
+            62,
+            -3.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            64.5,
+            62,
+            -3.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            64.5,
+            62,
+            0.5
+          ]
+        },
+        {
+          "region": "boiler_room",
+          "position": [
+            64.5,
+            62,
+            3.5
+          ]
+        }
+      ],
+      "stationary": true,
+      "airborne": true,
+      "separation": 1.5,
+      "overflow_distance": 1
+    }
+  },
+  "ranged": {
+    "projectile_lifetime_ticks": 100,
+    "origin": "Explicit working5s maximum for ordinary enemy projectiles; Warden has its own configured100tick lifetime."
+  },
+  "spawn_origin": "Source fixes Celled families in cells and Guards in the central Cell Block.20cell/7guard anchors are measured native safe-floor candidates, not source-coordinate certification. Bosses enter eligible windows; child/Boiler/Escape services supply encounter locations.",
+  "remaining": [
+    "Original Shady radius and Corrupeted trigger certification",
+    "Warden native fight and exact parameter certification",
+    "Original heads, exact wardrobe and numeric source comparison"
+  ]
+}

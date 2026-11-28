@@ -1,0 +1,1033 @@
+{
+  "schema_version": 1,
+  "status": "specified_not_implemented",
+  "phases": [
+    "SERVICE",
+    "INLINE",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10"
+  ],
+  "routes": [
+    {
+      "action": "JOIN",
+      "owner": "ArenaManager",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/0",
+      "allowed_states": [
+        "WAITING"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Before inventory mutation require durable original snapshot; completion rechecks restore/connection/match generations.",
+      "resources": "reservation, original snapshot, player binding"
+    },
+    {
+      "action": "REJOIN",
+      "owner": "LifeStateMachine",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/1",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Preserve original restoreId; rebind as DEAD, clear owned perks; never capture arena items as originals.",
+      "resources": "binding, loadout, corpse, viewer"
+    },
+    {
+      "action": "LEAVE",
+      "owner": "ArenaManager",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/2",
+      "allowed_states": [
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE",
+        "WON",
+        "LOST",
+        "ABORTED"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Safety path bypasses ordinary rate limit; permanent leave revokes rejoin eligibility.",
+      "resources": "rescue/window locks, binding, restore"
+    },
+    {
+      "action": "DISCONNECT",
+      "owner": "LifeStateMachine",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/3",
+      "allowed_states": [
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE",
+        "WON",
+        "LOST",
+        "ABORTED"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Safety path bypasses rate limit. In terminal states preserve frozen result and do not add Deaths.",
+      "resources": "connection, rescue locks, pending restore"
+    },
+    {
+      "action": "START",
+      "owner": "MatchStateMachine",
+      "phase": "SERVICE",
+      "clock": "STATE_AGE",
+      "trigger": "player_command",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/4",
+      "allowed_states": [
+        "WAITING"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "SELECT_DIFFICULTY",
+      "owner": "MatchStateMachine",
+      "phase": "P1",
+      "clock": "SERVICE",
+      "trigger": "player_command",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/5",
+      "allowed_states": [
+        "WAITING",
+        "COUNTDOWN"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "SET_LOCALE",
+      "owner": "LocaleService",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/6",
+      "allowed_states": [
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "WON",
+        "LOST"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "SELECT_SLOT",
+      "owner": "WeaponService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/7",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "FIRE",
+      "owner": "WeaponService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/8",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "MELEE",
+      "owner": "WeaponService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/9",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "RELOAD",
+      "owner": "ReloadService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/10",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "RELOAD_COMPLETE",
+      "owner": "ReloadService",
+      "phase": "P4",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/11",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "DAMAGE",
+      "owner": "DamageService",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/12",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Execute in caller P1/P5/P6, never one tick later. Intermission only accepts existing player combat DoT.",
+      "resources": "HP, immunity/cooldown, wallet, death children"
+    },
+    {
+      "action": "BUY_DOOR",
+      "owner": "DoorService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/13",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "BUY_WEAPON",
+      "owner": "ShopService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/14",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "REFILL",
+      "owner": "ShopService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/15",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "BUY_ARMOR",
+      "owner": "ShopService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/16",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "BUY_PERK",
+      "owner": "PerkService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/17",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "POWER_ON",
+      "owner": "ShopService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/18",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "UPGRADE",
+      "owner": "WeaponService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/19",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "TEAM_AMMO",
+      "owner": "ShopService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/20",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "TEAM_REVIVE",
+      "owner": "ReviveService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/21",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "TEAM_WRATH",
+      "owner": "ShopService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/22",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "WRATH_RESOLVE",
+      "owner": "DamageService",
+      "phase": "P6",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/14-mob-execution.md",
+      "operation_pointer": "/operations/23",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "No alive targets after early clear: close pending task harmlessly without deferred next-round damage or refund.",
+      "resources": "scheduled spell, normal combat-death lifecycle"
+    },
+    {
+      "action": "CHEST_ROLL",
+      "owner": "ChestController",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/24",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "CHEST_AWARD",
+      "owner": "ChestController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/25",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Normally P8; also settle inline before P5 claim guard on award tick; same transaction idempotence.",
+      "resources": "fixed prize display, stage"
+    },
+    {
+      "action": "CHEST_CLAIM",
+      "owner": "ChestController",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/26",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Inline settleDueAward first, then require now<deadline; failure does not extend deadline.",
+      "resources": "loadout, prize display, finalized transaction"
+    },
+    {
+      "action": "CHEST_EXPIRE",
+      "owner": "ChestController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/27",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Deadline is exclusive even before this P8 cleanup; one private message, discard at teardown.",
+      "resources": "prize, message delivery state"
+    },
+    {
+      "action": "CHEST_MIGRATE",
+      "owner": "ChestController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/28",
+      "allowed_states": [
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Nonterminal clear only; wait paid transaction, uniform region then site; no candidate keeps site.",
+      "resources": "site, click mapping, old/new displays"
+    },
+    {
+      "action": "REPAIR_START",
+      "owner": "WindowService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/17-player-execution.md",
+      "operation_pointer": "/operations/29",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "REPAIR_COMPLETE",
+      "owner": "WindowService",
+      "phase": "P7",
+      "clock": "SIMULATION",
+      "trigger": "system_progress",
+      "chapter": "details/17-player-execution.md",
+      "operation_pointer": "/operations/30",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "P7 follows enemy break/damage and rescue processing; reward base cap before DoubleGold.",
+      "resources": "board block, owner, wallet, repair cap"
+    },
+    {
+      "action": "BREAK_BOARD",
+      "owner": "WindowService",
+      "phase": "P6",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/14-mob-execution.md",
+      "operation_pointer": "/operations/31",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "RESCUE_START",
+      "owner": "ReviveService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/17-player-execution.md",
+      "operation_pointer": "/operations/32",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Entry input claims first owner; valid P7 frame counts first progress tick.",
+      "resources": "bidirectional rescue ownership"
+    },
+    {
+      "action": "RESCUE_CANCEL",
+      "owner": "ReviveService",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/33",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "May execute P1/P5/P6/P7 immediately; pause alone freezes rather than cancels.",
+      "resources": "both rescue indexes, progress"
+    },
+    {
+      "action": "RESCUE_COMPLETE",
+      "owner": "ReviveService",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/34",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Execute P7 before target bleed decrement; full HP, immunity60 and current authoritative ammo.",
+      "resources": "life, corpse, border, rescue locks"
+    },
+    {
+      "action": "BLEED_EXPIRE",
+      "owner": "LifeStateMachine",
+      "phase": "P7",
+      "clock": "SIMULATION",
+      "trigger": "system_progress",
+      "chapter": "details/17-player-execution.md",
+      "operation_pointer": "/operations/35",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "ROUND_START",
+      "owner": "RoundController",
+      "phase": "P3",
+      "clock": "SIMULATION",
+      "trigger": "system_boundary",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/36",
+      "allowed_states": [
+        "COUNTDOWN",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Initial countdown uses stateAge; later boundary P3 precedes machines; clear DEAD perks and repair cap.",
+      "resources": "life/perks, corpse, drop cleanup, quotas"
+    },
+    {
+      "action": "SPAWN",
+      "owner": "MobFactory",
+      "phase": "P6",
+      "clock": "ROUND",
+      "trigger": "system_due",
+      "chapter": "details/14-mob-execution.md",
+      "operation_pointer": "/operations/37",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Wave eligibility uses round clock; entity lifetime/AI use simulation clock; primary budget4/tick.",
+      "resources": "pending token, capacity reservation, native entity"
+    },
+    {
+      "action": "POWERUP_PICKUP",
+      "owner": "PowerupController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/38",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "SPECTATOR_TELEPORT",
+      "owner": "UiService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/18-presentation-execution.md",
+      "operation_pointer": "/operations/39",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "SPECTATOR_SPEED",
+      "owner": "UiService",
+      "phase": "P5",
+      "clock": "SIMULATION",
+      "trigger": "player_command",
+      "chapter": "details/18-presentation-execution.md",
+      "operation_pointer": "/operations/40",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "TERMINATE",
+      "owner": "TerminalArbiter",
+      "phase": "INLINE",
+      "clock": "SERVICE",
+      "trigger": "terminal_arbiter",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/41",
+      "allowed_states": [
+        "PREPARING",
+        "WAITING",
+        "COUNTDOWN",
+        "ROUND_ACTIVE",
+        "INTERMISSION",
+        "TECHNICAL_PAUSE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Called from P2/P7/P9 or administrative safety path, set terminal once; preparing/waiting cancellation unranked.",
+      "resources": "all gameplay generations, result, recovery"
+    },
+    {
+      "action": "DO_DOWN",
+      "owner": "LifeStateMachine",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/42",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Synchronous lethal transition; new down tick preserves bleed500; terminal check precedes later machines.",
+      "resources": "life, locks, corpse, pending weapon tasks"
+    },
+    {
+      "action": "MOB_DEATH",
+      "owner": "MobController",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/43",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Synchronous lethal removal; child reservations precede parent count decrement.",
+      "resources": "hostile registry, child capacity, killer stats, drops"
+    },
+    {
+      "action": "CHILD_EXPIRE",
+      "owner": "MobController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/44",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "REPAIR_CANCEL",
+      "owner": "WindowService",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/45",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "BREAK_CANCEL",
+      "owner": "WindowService",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/46",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "VAULT_BEGIN",
+      "owner": "MobController",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/47",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "VAULT_END",
+      "owner": "MobController",
+      "phase": "INLINE",
+      "clock": "SIMULATION",
+      "trigger": "synchronous_domain",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/48",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "BUFF_EXPIRE",
+      "owner": "PowerupController",
+      "phase": "P4",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/15-weapon-execution.md",
+      "operation_pointer": "/operations/49",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "DROP_EXPIRE",
+      "owner": "PowerupController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/50",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "ROUND_CLEAR",
+      "owner": "RoundController",
+      "phase": "P9",
+      "clock": "SIMULATION",
+      "trigger": "system_clear",
+      "chapter": "details/01-kernel.md",
+      "operation_pointer": "/operations/51",
+      "allowed_states": [
+        "ROUND_ACTIVE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "MIGRATION_COMPLETE",
+      "owner": "ChestController",
+      "phase": "P8",
+      "clock": "SIMULATION",
+      "trigger": "system_due",
+      "chapter": "details/16-economy-execution.md",
+      "operation_pointer": "/operations/52",
+      "allowed_states": [
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "TECH_PAUSE",
+      "owner": "ArenaEventLoop",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/53",
+      "allowed_states": [
+        "ROUND_ACTIVE",
+        "INTERMISSION"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "TECH_RESUME",
+      "owner": "ArenaEventLoop",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/54",
+      "allowed_states": [
+        "TECHNICAL_PAUSE"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Revalidate guards in execution phase; reject changes nothing; committed duplicate follows operation idempotence.",
+      "resources": "operation atomic_changes and its owning service registry"
+    },
+    {
+      "action": "RESULT_RETURN",
+      "owner": "ArenaManager",
+      "phase": "SERVICE",
+      "clock": "SERVICE",
+      "trigger": "safety_or_completion",
+      "chapter": "details/13-service-assembly.md",
+      "operation_pointer": "/operations/55",
+      "allowed_states": [
+        "WON",
+        "LOST",
+        "ABORTED"
+      ],
+      "invalidation": "match/generation, actor connection where applicable, owner/instance generation for deferred work",
+      "presentation_stage": "P10 after commit; service-only safety output may flush immediately",
+      "event_consumer_rule": "journal/stats/presentation consume committed events, never execute this command again",
+      "boundary": "Due at terminalServiceTick+400; abort returns promptly; never wait on frozen simulation clock.",
+      "resources": "restore locks, owned world, all displays"
+    }
+  ]
+}

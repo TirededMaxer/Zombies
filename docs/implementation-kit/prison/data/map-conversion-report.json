@@ -1,0 +1,6 @@
+{
+  "profileId": "prison_v1",
+  "source": "Downloaded Prison-1.8.9 template",
+  "source_sha256": "43bbf131933d77096cf1ba624d75455d3248c5df03d0298be1187c74e2b0eb50",
+  "note": "Scene installs only14air-substrate chest blocks. Original chest locations/count remain unverified."
+}

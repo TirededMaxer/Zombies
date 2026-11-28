@@ -1,0 +1,52 @@
+{
+  "status": "gameplay_template_offline_preparation_passed",
+  "source_archive_sha256": "43bbf131933d77096cf1ba624d75455d3248c5df03d0298be1187c74e2b0eb50",
+  "no_buildings_reconstructed": true,
+  "source_block_count": 345295,
+  "remaining_blocks": 343059,
+  "removed_author_blocks": 2236,
+  "removed_author_entities": 26,
+  "removed_author_tiles": 30,
+  "preserved_entities": 96,
+  "preserved_tiles": 960,
+  "every_other_block_state_identical": true,
+  "all_remaining_entity_and_tile_nbt_identical": true,
+  "chunks": 527,
+  "files": [
+    {
+      "path": "level.dat",
+      "bytes": 414,
+      "sha256": "512fdfb24eafd45fbe11f7bc59194e8fefb602aa5d58fb62d4edaf56c53b6220"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "bytes": 323584,
+      "sha256": "ed27b7ba11c4a0953eb36243f20f9b8efa2ee75033f11289deb86e2a2ccae50d"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "bytes": 323584,
+      "sha256": "4a7f9937b540c1dc494d1fa478568745dddca7597d398f699e9bdcfa9ffd1168"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "bytes": 778240,
+      "sha256": "ad95fd11459f478a2d2ee400772c44db0a050c8001108fc331a1fe14f0618adf"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "bytes": 802816,
+      "sha256": "c436f17fbd81c5f331d812d1cb1fd5f62a18209a0915c06bd5585eb83f1029bd"
+    }
+  ],
+  "world_spawn": [
+    76,
+    71,
+    0
+  ],
+  "world_spawn_scope": "Safe template fallback in Cell Block, not a claim about original player seats.",
+  "native_loaded": true,
+  "client_validated": false,
+  "released": false,
+  "native_validation": "native-prepared-map-verification.json"
+}

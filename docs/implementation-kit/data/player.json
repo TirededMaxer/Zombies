@@ -1,0 +1,1255 @@
+{
+  "entries": [
+    {
+      "id": "gaara-round-respawn-observations",
+      "source_snapshot": "evidence/current-gaara-round-respawn-observations.json",
+      "assets": [
+        "assets/reference/8478ca4161c9-gaara-before-down-clear-1580.704.jpg",
+        "assets/reference/9ac3ddccbffc-gaara-before-down-1582.677.jpg",
+        "assets/reference/51546aa0ef9f-gaara-down-timer-1598.464.jpg",
+        "assets/reference/542e1bd97632-gaara-dead-before-round15-1657.667.jpg",
+        "assets/reference/b6d0e67b9652-gaara-last-two-before-respawn-1659.640.jpg",
+        "assets/reference/2207a1d4200e-gaara-respawn-round15-1661.614.jpg",
+        "assets/reference/9d088259d103-gaara-shotgun-after-respawn-1665.561.jpg",
+        "assets/reference/c4b6082f2e3d-gaara-after-respawn-ammo-1667.534.jpg"
+      ],
+      "value": {
+        "accessed": "2026-10-04",
+        "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+        "uploader": "Gaara Of Benton",
+        "publication_date": "2017-08-12",
+        "publication_date_kind": "YouTube livestream start",
+        "scoreboard_date_visible": "08/11/17",
+        "map": "Dead End (city and room geometry; pregame map name already observed in source)",
+        "client_version": null,
+        "difficulty": "not stated in sampled scoreboard",
+        "decoded_video_size": [
+          1280,
+          720
+        ],
+        "resource_pack": "Modified weapons, mobs, font and HUD appearance; description explicitly links a custom texture pack.",
+        "observations": [
+          {
+            "file": "images/gaara-before-down-clear-1580.704.jpg",
+            "video_time_seconds": 1580.703768,
+            "state": "alive_round14",
+            "observations": [
+              "08/11/17，Round14，局内14:11，本地金币1213，击杀125。",
+              "零基0刀形物品、1手枪图标计数10、2长枪图标计数5（选中），6黄色技能图标、7白色技能图标、8灰色占位；其他空。",
+              "绿色弹药显示23；HUD有护甲图标和两行心形。资源包改装，不能直接认定技能物品ID或具体护甲部件。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-before-down-1582.677.jpg",
+            "video_time_seconds": 1582.677181,
+            "state": "last_saved_alive_reloading",
+            "observations": [
+              "Round14，局内14:13，本地金币1313，击杀126。",
+              "红色RELOADING，火焰覆盖部分HUD；第二枪计数4，绿色弹药显示22。手枪仍计数10，技能图标6/7仍在。",
+              "这是最后保存的存活帧，不保证实际倒地前最后一tick，也未测服务端弹药字段。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-down-timer-1598.464.jpg",
+            "video_time_seconds": 1598.464484,
+            "state": "downed_countdown",
+            "observations": [
+              "Round14，局内14:29，本地REVIVE；其他玩家一DEAD、一REVIVE、一余额384。",
+              "九格热栏空、选中槽2；上方YOU WILL DIE IN 9.4s!，主体红色，9.4s为黄色，末尾叹号红色。",
+              "中央_JustSilver_ was knocked down!，玩家名青色、剩余文字灰色；这是队友倒地提示，不是本地倒地时刻。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-dead-before-round15-1657.667.jpg",
+            "video_time_seconds": 1657.666873,
+            "state": "dead_round14",
+            "observations": [
+              "Round14剩6，局内15:28，本地DEAD，另外两名队友DEAD，Flurpledur显示1053金币。",
+              "黄色YOU WILL RESPAWN NEXT ROUND!；热栏0指南针、4红石元件、8床，7号为空。与此前2017年7月纸占7格画面有差异，具体原因未定。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-last-two-before-respawn-1659.640.jpg",
+            "video_time_seconds": 1659.640285,
+            "state": "dead_round14_last_two",
+            "observations": [
+              "Round14剩2，局内15:30，本地及另两人仍DEAD。",
+              "场景队友正在对怪物挥动刀形武器；未见团队机器菜单或激活消息，但稀疏采样不构成穷尽排除。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-respawn-round15-1661.614.jpg",
+            "video_time_seconds": 1661.613698,
+            "state": "respawned_round15",
+            "observations": [
+              "Round15中央红色标题，侧栏剩40，局内15:32；本地金币1313、击杀126，其他三人均余额。",
+              "热栏0刀、1手枪计数10（选中）、2第二枪计数4，技能6/7/8均灰色占位；护甲HUD恢复，一行心形。",
+              "所选物品金色Pistol名称，绿色弹药显示300。无死前所选手枪弹药读数，不能证明它因死亡补满。",
+              "画面位置、视角已变化；未确认固定/随机/原地复活规则或精确坐标。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-shotgun-after-respawn-1665.561.jpg",
+            "video_time_seconds": 1665.560524,
+            "state": "shotgun_selected_after_respawn",
+            "observations": [
+              "Round15，局内15:36，本地金币1313。",
+              "第二枪切换后金色名称Shotgun可读，零基槽2计数4，绿色弹药26。",
+              "枪模型为作者资源包，不能作为原版武器模型验收。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/gaara-after-respawn-ammo-1667.534.jpg",
+            "video_time_seconds": 1667.533937,
+            "state": "continued_alive_after_respawn",
+            "observations": [
+              "Round15，局内15:38，本地金币1313，击杀126；所选第二枪仍计数4、绿色弹药26。",
+              "三技能格仍灰色占位；人物在继续移动，不是新一局候场。"
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          }
+        ],
+        "supported_in_this_observed_case": {
+          "state_chain": "R14 alive → downed → DEAD while teammate survives → R15 alive, same teammates/date and increasing match clock",
+          "gold": {
+            "last_saved_alive": 1313,
+            "after_respawn": 1313,
+            "boundary": "No observed net loss in this case; not a universal proof that no hidden gain/penalty could offset."
+          },
+          "hotbar": "Weapon icons return to slots0/1/2; two perk icons in6/7 replaced by gray placeholders; item NBT/lore and enchantments not captured.",
+          "armor": "Armor HUD visible before and after; exact pieces and NBT not established.",
+          "health": "Two-row display before death, one row after respawn; exact max/currentHP and hidden status effects not established.",
+          "ammo": {
+            "last_alive_second_weapon_count": 4,
+            "last_alive_green_display": 22,
+            "after_second_weapon_count": 4,
+            "after_green_display": 26,
+            "boundary": "Death occurred during RELOADING; observed displays differ. Do not infer a general refill, ammo preservation formula, or total/reserve accounting from this case."
+          }
+        },
+        "timing_boundary": {
+          "dead_at_video_seconds": 1659.640285,
+          "alive_round15_at_video_seconds": 1661.613698,
+          "note": "Sampling bounds only. Not server tick time, exact title duration, or proof of unedited continuous packets."
+        },
+        "limits": [
+          "No full inventory hover before/after; perk names from graphics not certified.",
+          "No official Simplified Chinese text or1.8.9client proof.",
+          "No raw packet log or audio extraction.",
+          "Revive/respawn spawn coordinates and direction not measured.",
+          "Does not establish TeamMachine, disconnect/rejoin, ExtraWeapon, upgraded guns or all difficulty branches."
+        ],
+        "comparison_alerts": [
+          "Cast07/06/17spectator slot7 paper exists; this08/11/17spectator slot7 appears empty. Keep both snapshots; no declared change date or universal layout.",
+          "Do not adopt modded monster/weapon shapes from this video into original models."
+        ],
+        "unproductive_candidate_checked": {
+          "url": "https://www.youtube.com/watch?v=xFQU2SEvooc",
+          "samples_seconds": [
+            1897.447527,
+            1700.327902,
+            1200.54673,
+            799.917854,
+            900.410047,
+            830.73546,
+            600.273365,
+            815.996605,
+            680.667119
+          ],
+          "result": "Multiple matches and lobby segments; first match local DEAD atR11 then all-deadGameOver11:46, followed by lobby. No local respawn captured; facecam obscures chat. Sampled only, not entire video exhausted."
+        }
+      }
+    },
+    {
+      "id": "cast-death-spectator-observations",
+      "source_snapshot": "evidence/current-cast-death-spectator-observations.json",
+      "assets": [
+        "assets/reference/b25c8971ed74-cast-downed-805.893.jpg",
+        "assets/reference/733085054f71-cast-local-death-817.819.jpg",
+        "assets/reference/8e4c7d28f86c-cast-spectator-826.876.jpg",
+        "assets/reference/34b1af18fbd1-wall-report-alien-replay-0.239.jpg"
+      ],
+      "value": {
+        "accessed": "2026-10-04",
+        "local_minecraft_used": false,
+        "goal_complete": false,
+        "cast": {
+          "url": "https://www.youtube.com/watch?v=PKyKkfOET1w",
+          "title": "FIRST TIME TRYING HYPIXEL ZOMBIES | Minecraft Zombies",
+          "uploader": "Cast Central",
+          "publication_date": "2017-07-08",
+          "scoreboard_date": "07/06/17",
+          "map": "Dead End (city geometry; map name not shown in sampled old scoreboard)",
+          "difficulty": "not directly displayed in sampled scoreboard",
+          "duration_seconds": 835.421,
+          "client_version": null,
+          "playback_evidence": "Selected1080p60; video element reported1920x1080/readyState4/paused at saved HD samples. Full browser viewport screenshots, no upscaling or image edits.",
+          "client_modifications": "potion HUD visible; exact mod/version unknown",
+          "observations": [
+            {
+              "file": "images/cast-downed-805.893.jpg",
+              "video_time_seconds": 805.892543,
+              "state": "local_player_downed_round_10",
+              "observations": [
+                "07/06/17，Round 10，Zombie Kills 42，局内10:18；本地BrickBuilderMC为黄色REVIVE，CooCoo05为红色DEAD，另两人仍有金币余额。",
+                "九格热栏空，零基选中槽4；场景中带金色胸甲外观的人形上方有黄色HOLD SNEAK TO REVIVE!和上下装饰短条。红色倒计时被身体与文字叠加，不录精确值。",
+                "左侧客户端药水HUD写Invisibility 1、Regeneration 3、Mining Fatigue 5；不能当原版HUD、原始药水NBT或确定生命值。"
+              ],
+              "format_codes": null,
+              "world_coordinates": null
+            },
+            {
+              "file": "images/cast-local-death-817.819.jpg",
+              "video_time_seconds": 817.818601,
+              "state": "local_player_dead_team_still_playing",
+              "observations": [
+                "07/06/17，Round10，局内10:30；本地和另一名玩家DEAD，另外两人699/1066金币，故非团灭结算。",
+                "中央红色You died!；浅灰色副标题可见You will respawn next roun，末尾被计分板叠加，标点不确定。",
+                "热栏上方完整黄色大写YOU WILL RESPAWN NEXT ROUND!。",
+                "聊天BrickBuilderMC was killed by Lil Bombie!：玩家名青色、连接文字浅灰、怪物名与末尾叹号红色；没有反推原始格式码。",
+                "零基槽0指南针、4红石元件外观、7纸、8红床，其余空，选中槽2；4号ID未确定，不能凭通用旁观菜单命名。",
+                "左侧客户端HUD变为Night Vision 1、Speed 4、Invisibility 1。屏幕仍绘制满心与饥饿图标，不据此推断死者实体有20HP。"
+              ],
+              "format_codes": null,
+              "world_coordinates": null
+            },
+            {
+              "file": "images/cast-spectator-826.876.jpg",
+              "video_time_seconds": 826.876374,
+              "state": "dead_spectator_prompt_remains",
+              "observations": [
+                "Round10，局内10:39；本地仍DEAD，热栏0/4/7/8和黄色大写重生提示仍在。",
+                "画面位于室内，与此前巷道位置不同；没有点击指南针、菜单或传送动作，移动方式不确定。"
+              ],
+              "format_codes": null,
+              "world_coordinates": null
+            }
+          ],
+          "limitations": [
+            "No weapon/armor/perk inventory before/after respawn comparison.",
+            "Subtitle end occluded; no exact JSON/color-code/GUI title/item lore acquired.",
+            "The video includes edits; sparse samples do not certify continuous time or exact bleedout duration.",
+            "832.564290s shows creator end card; no next-round respawn obtained.",
+            "No audio extraction or sound identification."
+          ]
+        },
+        "excluded_replay": {
+          "forum_url": "https://hypixel.net/threads/stuck-in-the-wall.5987105/",
+          "forum_author": "178taka",
+          "forum_date": "2025-09-14",
+          "video_url": "https://www.youtube.com/watch?v=YaqokbNn23I",
+          "video_title": "alien arcadium bug",
+          "uploader": "784 126",
+          "publication_date": "2025-09-14",
+          "duration_seconds": 40.841,
+          "visibility": "unlisted, publicly embedded by author",
+          "observation": {
+            "file": "images/wall-report-alien-replay-0.239.jpg",
+            "video_time_seconds": 0.239328,
+            "state": "excluded_alien_arcadium_replay_view",
+            "observations": [
+              "Mode: Zombies Alien Arcadium与Map: Alien Arcadium可见；玩家标签[Viewer]和回放进度01:24:51 / 01:25:55、0.25x可见。",
+              "截图保存聊天中有2025-09-14日期；这是回放查看界面，热栏不可用于原局玩家死亡UI。"
+            ],
+            "excluded_from_dead_end_acceptance": true,
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          "full_video_reviewed": false,
+          "reason": "Different map and server-replay viewer perspective; this hotbar is not player-death evidence.",
+          "replay_file_acquired": false
+        },
+        "next_work": [
+          "Find another full match containing death then next-round respawn; Cast ends too early.",
+          "Find spectator compass/settings/leave/play-again hover and menu interaction on Dead End.",
+          "Resolve slot4 item identity from direct hover, not matching SkyWars.",
+          "Verify official simplified Chinese and same-build1.8.9 visuals."
+        ]
+      }
+    },
+    {
+      "id": "sumo-death-result-observations",
+      "source_snapshot": "evidence/current-sumo-death-result-observations.json",
+      "assets": [
+        "assets/reference/d8abd738fbe3-sumo-downed-transition-769.679.jpg",
+        "assets/reference/8d68a0faf592-sumo-downed-empty-hotbar-771.835.jpg",
+        "assets/reference/e8f7038521e5-sumo-failure-start-773.991.jpg",
+        "assets/reference/23fd75fb730b-sumo-gameover-780.459.jpg",
+        "assets/reference/61fe0c30a6ee-sumo-gameover-hotbar-787.465.jpg",
+        "assets/reference/3b89e580658a-sumo-r30-revived-1903.147.jpg",
+        "assets/reference/deb967c96e40-sumo-win-stats-1917.529.jpg",
+        "assets/reference/700c7bab1c48-sumo-win-1921.456.jpg"
+      ],
+      "value": {
+        "source_ids": [
+          "aFTTTe-unmc",
+          "EIV4wqaNmes"
+        ],
+        "failure_frames": [
+          {
+            "file": "images/sumo-downed-transition-769.679.jpg",
+            "video_time_seconds": 769.67875,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "R12 local knocked-down transition; nine empty hotbar slots, selected2; dismount prompt; sidebar still shows local gold."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/sumo-downed-empty-hotbar-771.835.jpg",
+            "video_time_seconds": 771.834713,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "R12 local REVIVE; nine empty hotbar slots, selected2; gray Press LSHIFT to dismount;25s revive chat; Tab overlay open."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/sumo-failure-start-773.991.jpg",
+            "video_time_seconds": 773.990676,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "Red Game Over title and seven result stats; new hotbar0/4/7/8; sidebar still R12 with three REVIVE statuses and one balance."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/sumo-gameover-780.459.jpg",
+            "video_time_seconds": 780.458565,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "Red Game Over! sidebar; all four DEAD;21 enemies left;66kills;12:08; result hotbar0/4/7/8."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/sumo-gameover-hotbar-787.465.jpg",
+            "video_time_seconds": 787.465444,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "Same result hotbar and all-DEAD sidebar, no item hover or container open."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          }
+        ],
+        "win_frames": [
+          {
+            "file": "images/sumo-r30-revived-1903.147.jpg",
+            "video_time_seconds": 1903.147476,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "R30 one enemy remains; chat local knocked down by The Broodmother,25s warning, then revived by DoubleGsOnMyBelt; local alive with combat hotbar."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/sumo-win-stats-1917.529.jpg",
+            "video_time_seconds": 1917.528852,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "Green You Win title; red Game Over! sidebar; zero enemies;407kills;35:13; lower four stats and completion/personal-best chat; combat items retained."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          },
+          {
+            "file": "images/sumo-win-1921.456.jpg",
+            "video_time_seconds": 1921.455532,
+            "time_precision": "read-only currentTime; paused and readyState4 checked",
+            "observations": [
+              "Same win result with empty slot4 selected; combat items remain in0/1/2/6/7/8; screenshot-save client message is not Zombies server chat."
+            ],
+            "format_codes": null,
+            "world_coordinates": null
+          }
+        ],
+        "version_boundary": "Separate recordings dated07/05/17 and07/06/17; adjacent dates do not establish identical server builds. Neither proves Minecraft1.8.9.",
+        "downed_ui": {
+          "hotbar": {
+            "occupied_slots": [],
+            "selected_zero_based": 2
+          },
+          "sidebar_status": {
+            "text": "REVIVE",
+            "color_family": "yellow"
+          },
+          "dismount_prompt": {
+            "visible_text": "Press LSHIFT to dismount",
+            "color_family": "gray",
+            "exact_punctuation": null
+          },
+          "chat_visible_text": "FirstClassStatus was knocked down by Zombie! You have 25s to revive them!",
+          "chat_color_families": {
+            "player": "cyan",
+            "body": "yellow",
+            "25s": "red",
+            "Zombie": "light neutral; exact color unresolved"
+          },
+          "limits": [
+            "Empty hotbar is visible UI, not proof server deleted inventory.",
+            "Dismount text supports mounted-looking presentation, not a particular hidden entity type or leave behavior.",
+            "Tab list showing two names does not establish disconnect/death rules."
+          ]
+        },
+        "failure_result": {
+          "sidebar": {
+            "status": "Game Over!",
+            "status_color": "red",
+            "all_four_player_statuses": "DEAD",
+            "player_status_color": "red",
+            "zombies_left": 21,
+            "zombie_kills": 66,
+            "time": "12:08"
+          },
+          "title": {
+            "visible_prefix": "Game Over",
+            "color_family": "red",
+            "right_edge_obscured": true
+          },
+          "subtitle": {
+            "visible_prefix": "You made it to Roun",
+            "color_family": "gray",
+            "full_text": null
+          },
+          "stats": {
+            "Times Knocked Down": 2,
+            "Deaths": 1,
+            "Zombie Kills": 66,
+            "Players Revived": 2,
+            "Doors Opened": 0,
+            "Gun Accuracy": "78%",
+            "Headshot Accuracy": "12%"
+          },
+          "stats_colors": {
+            "labels": "white",
+            "values": "green"
+          },
+          "hotbar_zero_based": {
+            "0": "compass-like",
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": "unresolved small icon",
+            "5": null,
+            "6": null,
+            "7": "paper-like",
+            "8": "bed-like"
+          },
+          "selected_slot": 2,
+          "item_names_lore_ids_actions": null,
+          "timing_boundary": {
+            "first_local_down_frame": 769.67875,
+            "first_failure_frame": 773.990676,
+            "video_time_gap_seconds": 4.311926,
+            "interpretation": "Failure observed before25s after first down sample, conditional on local segment continuity. Last living teammate death not captured; no exact team-wipe trigger or timer established."
+          },
+          "update_order": "First failure-title frame still shows R12 and mixed balances/REVIVE in sidebar; later frames show allDEAD. Not proof another player remains alive after defeat."
+        },
+        "win_result": {
+          "sidebar": {
+            "status": "Game Over!",
+            "status_color": "red",
+            "zombies_left": 0,
+            "zombie_kills": 407,
+            "time": "35:13",
+            "player_balances": {
+              "FirstClassStatus": 9083,
+              "AsapTrap": 3136,
+              "DoubleGsOnMyBelt": 10169,
+              "LilSumoVert": 2278
+            }
+          },
+          "title": {
+            "visible_prefix": "You Win",
+            "color_family": "green",
+            "right_edge_obscured": true
+          },
+          "subtitle": {
+            "visible_prefix": "You made it to Roun",
+            "color_family": "gray",
+            "full_text": null
+          },
+          "stats_visible": {
+            "Times Knocked Down": null,
+            "Deaths": null,
+            "Zombie Kills": null,
+            "Players Revived": 7,
+            "Doors Opened": 1,
+            "Gun Accuracy": "70%",
+            "Headshot Accuracy": "19%"
+          },
+          "chat": [
+            {
+              "text": "You completed Round 30 in 35:13!",
+              "color_families": {
+                "body": "yellow",
+                "Round 30": "red",
+                "35:13": "green"
+              }
+            },
+            {
+              "visible_core": "NEW PERSONAL BEST!",
+              "color_family": "gold/yellow",
+              "exact_decoration": null
+            }
+          ],
+          "hotbar_zero_based": {
+            "0": "sword-like",
+            "1": "gold-colored hoe-like,49",
+            "2": "gray hoe-like,4",
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": "cookie-like",
+            "7": "golden rod-like",
+            "8": "small yellow icon"
+          },
+          "selected_slot_at_1917_529": 2,
+          "selected_slot_at_1921_456": 4,
+          "item_names_lore_ids_actions": null,
+          "preceding_revive_chat": [
+            "FirstClassStatus was knocked down by The Broodmother!",
+            "You have 25s to revive them!",
+            "DoubleGsOnMyBelt revived FirstClassStatus!"
+          ],
+          "revive_chat_color_families": {
+            "players": "cyan",
+            "body": "yellow",
+            "The Broodmother": "purple",
+            "25s": "red"
+          }
+        },
+        "cross_source_conclusion": "Game Over! sidebar appears in both victory and failure. Recorded failure swaps to result icons; recorded victory retains combat icons. No item4 identity or spectator menu inferred from other games.",
+        "remaining": [
+          "spectator menu opening, all slots/names/lore/actions",
+          "mid-round full death, respawn and inventory restoration",
+          "exact down/death and team-wipe triggers/timers",
+          "full unobscured result subtitle and title punctuation",
+          "sound IDs,volume,pitch and exact timing",
+          "raw formatting codes",
+          "official Simplified Chinese",
+          "one coherent build"
+        ],
+        "minecraft_used": false,
+        "crowdin_application_sent": false
+      }
+    },
+    {
+      "id": "sumo-remaining-candidates",
+      "source_snapshot": "evidence/current-sumo-remaining-candidates.json",
+      "assets": [
+        "assets/reference/742b5befd4ca-sumo-first-win-2779.323.jpg",
+        "assets/reference/10134b9d6e50-sumo-second-double-gold-1801.280.jpg",
+        "assets/reference/4d6f96c4562e-sumo-second-win-stats-2306.016.jpg",
+        "assets/reference/0f132c3e984f-sumo-second-lobby-stats-2317.057.jpg"
+      ],
+      "value": {
+        "sources": [
+          {
+            "uploader": "strangersumo3",
+            "map": "Dead End",
+            "difficulty": null,
+            "client_version": null,
+            "language": "English",
+            "video_downloaded": false,
+            "audio_extracted": false,
+            "limitations": [
+              "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+              "Starts mid-match; not a full continuous run from pregame.",
+              "No raw sound events, formatted packets or item NBT."
+            ],
+            "id": "kc7hHGvHZwI",
+            "url": "https://www.youtube.com/watch?v=kc7hHGvHZwI",
+            "title": "FIRST TO BEAT NEW PROTOTYPE GAME ON HYPIXEL! (Minecraft Zombies #1)",
+            "publication_date": "2017-07-06",
+            "scoreboard_date_visible": "07/05/17",
+            "duration_seconds": 2794.521,
+            "observations": [
+              {
+                "file": "images/sumo-first-win-2779.323.jpg",
+                "video_time_seconds": 2779.32281,
+                "time_precision": "read-only currentTime; paused readyState4 verified",
+                "observations": [
+                  "Green You Win title; red Game Over! sidebar;0remaining;651kills;51:09.",
+                  "Letterkenny remains DEAD while other three show balances. Death/disconnect cause unknown.",
+                  "Completion chat Round30 in51:09 and NEW PERSONAL BEST; combat icons remain. Upper result stats no longer readable."
+                ],
+                "format_codes": null,
+                "world_coordinates": null
+              }
+            ]
+          },
+          {
+            "uploader": "strangersumo3",
+            "map": "Dead End",
+            "difficulty": null,
+            "client_version": null,
+            "language": "English",
+            "video_downloaded": false,
+            "audio_extracted": false,
+            "limitations": [
+              "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+              "Starts mid-match; not a full continuous run from pregame.",
+              "No raw sound events, formatted packets or item NBT."
+            ],
+            "id": "uxNq0seIuNY",
+            "url": "https://www.youtube.com/watch?v=uxNq0seIuNY",
+            "title": "THIS GAME IS TOO EASY (Minecraft Zombies #2 WITH @DOOPLIX)",
+            "publication_date": "2017-07-07",
+            "scoreboard_date_visible": "07/06/17",
+            "duration_seconds": 2323.401,
+            "observations": [
+              {
+                "file": "images/sumo-second-double-gold-1801.280.jpg",
+                "video_time_seconds": 1801.27952,
+                "time_precision": "read-only currentTime; paused readyState4 verified",
+                "observations": [
+                  "R25; chat DoubleGsOnMyBelt activated Double Gold for30s!; gold central Double Gold title.",
+                  "Top bar Double Gold -29.1s, gold effect name and green countdown, magenta bar.",
+                  "Recent +8Gold and +16Gold lines present; not matched same-target shot measurements."
+                ],
+                "format_codes": null,
+                "world_coordinates": null
+              },
+              {
+                "file": "images/sumo-second-win-stats-2306.016.jpg",
+                "video_time_seconds": 2306.016338,
+                "time_precision": "read-only currentTime; paused readyState4 verified",
+                "observations": [
+                  "R30 won40:02; full result stats:down3,deaths0,kills464,revived3,doors3,accuracy69%,headshot28%.",
+                  "Header Zombies -40:02 (Round30); boss kill chat LilSumoVert killed The Broodmother!; combat hotbar.",
+                  "Title partially obscured by sidebar/hologram. Chat input visible but no exit command readable."
+                ],
+                "format_codes": null,
+                "world_coordinates": null
+              },
+              {
+                "file": "images/sumo-second-lobby-stats-2317.057.jpg",
+                "video_time_seconds": 2317.057456,
+                "time_precision": "read-only currentTime; paused readyState4 verified",
+                "observations": [
+                  "Now in PROTOTYPE lobby; same game result chat remains fully visible with seven stats.",
+                  "Lobby inventory and advertising are outside DeadEnd gameplay; transition cause not captured."
+                ],
+                "format_codes": null,
+                "world_coordinates": null
+              }
+            ]
+          }
+        ],
+        "double_gold": {
+          "frame": "images/sumo-second-double-gold-1801.280.jpg",
+          "chat": "DoubleGsOnMyBelt activated Double Gold for 30s!",
+          "chat_colors": {
+            "player": "cyan",
+            "body": "yellow",
+            "Double Gold": "gold, visually emphasized",
+            "30s": "red"
+          },
+          "central_title": {
+            "text": "Double Gold",
+            "color_family": "gold"
+          },
+          "top_bar": {
+            "text": "Double Gold - 29.1s",
+            "name_color_family": "gold",
+            "time_color_family": "green",
+            "bar_color_family": "magenta"
+          },
+          "candidate_crosscheck": "micu-21 wording and broad color families corroborated for this historical DeadEnd recording; literal formatting codes/reset placement not certified.",
+          "boundary": "30s is displayed duration, not measured tick timing. No complete activation-to-expiration sequence, stacking rules, spawning schedule, pickup model ID or sound. +8/+16 lines do not isolate the same shot/target."
+        },
+        "second_win": {
+          "time": "40:02",
+          "round": 30,
+          "stats": {
+            "Times Knocked Down": 3,
+            "Deaths": 0,
+            "Zombie Kills": 464,
+            "Players Revived": 3,
+            "Doors Opened": 3,
+            "Gun Accuracy": "69%",
+            "Headshot Accuracy": "28%"
+          },
+          "header": {
+            "text": "Zombies - 40:02 (Round 30)",
+            "colors": {
+              "Zombies": "yellow",
+              "separator_time": "white",
+              "Round30": "red",
+              "parentheses": "gray"
+            }
+          },
+          "boss_kill_chat": {
+            "text": "LilSumoVert killed The Broodmother!",
+            "colors": {
+              "player": "cyan",
+              "killed": "gray/white",
+              "boss": "purple"
+            },
+            "exact_codes": null
+          },
+          "win_chat": "You completed Round 30 in 40:02!",
+          "postgame_lobby": {
+            "frame": "images/sumo-second-lobby-stats-2317.057.jpg",
+            "result_chat_preserved": true,
+            "return_method": null,
+            "bed_click_or_command": null,
+            "lobby_items_are_gameplay_items": false
+          },
+          "routing_decision": "Full result says Deaths0, so no further local-death/respawn hunt in this particular match; downed/revive sequences may still exist."
+        },
+        "first_win": {
+          "time": "51:09",
+          "round": 30,
+          "kills_sidebar": 651,
+          "teammate_dead": "Letterkenny",
+          "death_cause": null,
+          "local_death_count": null,
+          "boundary": "A teammate DEAD during win does not distinguish full death from disconnect or establish respawn rules."
+        },
+        "remaining": [
+          "local complete death→spectator→next-round respawn recording",
+          "spectator container and item hovers",
+          "exact return-to-lobby input and cancel behavior",
+          "original1.8.9 UI and official SimplifiedChinese",
+          "powerup sound IDs,pitch,volume,stacking and schedule"
+        ],
+        "minecraft_used": false,
+        "crowdin_application_sent": false
+      }
+    },
+    {
+      "id": "revive-followup",
+      "source_snapshot": "evidence/current-revive-followup.json",
+      "assets": [
+        "assets/reference/3836db8afdbf-BV1LR4y1P7cm-1634.365.png",
+        "assets/reference/62689da3cd21-BV1LR4y1P7cm-1634.963.png",
+        "assets/reference/86cd5f77d35a-BV1LR4y1P7cm-1635.305.png",
+        "assets/reference/1fd24f000f24-BV1LR4y1P7cm-1635.586.png",
+        "assets/reference/5cb9bd9744ba-BV1LR4y1P7cm-1635.882.png",
+        "assets/reference/7a25864d0df3-BV1LR4y1P7cm-1636.145.png"
+      ],
+      "value": {
+        "scope": "Dead End rescue follow-up, source-specific observations, no accepted exact mechanical constants",
+        "video_source": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+        "scoreboard_date": "04/25/22",
+        "client_version": "1.16.5",
+        "frames": [
+          {
+            "file": "images/BV1LR4y1P7cm-1634.365.png",
+            "video_time_seconds": 1634.364605,
+            "state": "revive_nearby_prompt",
+            "visible_text_normalized": "按住shift来救援britishlime。",
+            "format_codes": null,
+            "world_coordinates": null,
+            "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+            "observations": [
+              "按住shift来救援britishlime。"
+            ],
+            "colors": {
+              "player_name": "aqua",
+              "other_text": "yellow/gold, dim in nearby prompt"
+            }
+          },
+          {
+            "file": "images/BV1LR4y1P7cm-1634.963.png",
+            "video_time_seconds": 1634.962526,
+            "state": "revive_sequence_0",
+            "visible_text_normalized": "Reviving britishlime - 1.1s",
+            "format_codes": null,
+            "world_coordinates": null,
+            "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+            "observations": [
+              "Reviving britishlime - 1.1s"
+            ],
+            "colors": {
+              "Reviving": "dark green",
+              "player_name": "aqua",
+              "separator": "gray",
+              "remaining_time": "red"
+            }
+          },
+          {
+            "file": "images/BV1LR4y1P7cm-1635.305.png",
+            "video_time_seconds": 1635.305369,
+            "state": "revive_sequence_10",
+            "visible_text_normalized": "Reviving britishlime - 0.9s",
+            "format_codes": null,
+            "world_coordinates": null,
+            "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+            "observations": [
+              "Reviving britishlime - 0.9s",
+              "Selected diamond hoe remains; EXP ammo changes from 70 to 69 while revival continues."
+            ],
+            "colors": {
+              "Reviving": "dark green",
+              "player_name": "aqua",
+              "separator": "gray",
+              "remaining_time": "red"
+            }
+          },
+          {
+            "file": "images/BV1LR4y1P7cm-1635.586.png",
+            "video_time_seconds": 1635.585916,
+            "state": "revive_sequence_20",
+            "visible_text_normalized": "Reviving britishlime - 0.6s",
+            "format_codes": null,
+            "world_coordinates": null,
+            "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+            "observations": [
+              "Reviving britishlime - 0.6s",
+              "Selection changes to enchanted shovel-shaped shotgun; revival still shows 0.6s."
+            ],
+            "colors": {
+              "Reviving": "dark green",
+              "player_name": "aqua",
+              "separator": "gray",
+              "remaining_time": "red"
+            }
+          },
+          {
+            "file": "images/BV1LR4y1P7cm-1635.882.png",
+            "video_time_seconds": 1635.881839,
+            "state": "revive_sequence_30",
+            "visible_text_normalized": "Reviving britishlime - 0.3s",
+            "format_codes": null,
+            "world_coordinates": null,
+            "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+            "observations": [
+              "Reviving britishlime - 0.3s",
+              "Selection changes to enchanted pickaxe-shaped sniper; weapon effects and dying enemies visible while revival shows 0.3s."
+            ],
+            "colors": {
+              "Reviving": "dark green",
+              "player_name": "aqua",
+              "separator": "gray",
+              "remaining_time": "red"
+            }
+          },
+          {
+            "file": "images/BV1LR4y1P7cm-1636.145.png",
+            "video_time_seconds": 1636.144526,
+            "state": "revive_sequence_40",
+            "visible_text_normalized": "yangyulu救援了britishlime!",
+            "format_codes": null,
+            "world_coordinates": null,
+            "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+            "observations": [
+              "yangyulu救援了britishlime!",
+              "Target scoreboard changes from 等待救援 to displayed gold 2,375. Local balance 4,809 -> 4,839 coincides with two kills and two +15金钱 messages; do not label this as revive gold."
+            ],
+            "colors": {
+              "rescuer_name": "green",
+              "target_name": "aqua",
+              "other_text": "yellow/gold"
+            }
+          }
+        ],
+        "direct_findings": [
+          "Nearby prompt in Chinese, subsequent rescue progress in English in same recording.",
+          "Four sampled remaining values 1.1s, 0.9s, 0.6s, 0.3s precede successful rescue.",
+          "Weapon switching and shooting occur while this rescue progresses. Do not invent a general cancellation rule that any shot or weapon change interrupts rescue."
+        ],
+        "not_proven": [
+          "Exact initial rescue duration, Fast Revive ownership or successful perk effect.",
+          "Server tick precision, client latency, start radius, line of sight, multiple-rescuer target selection.",
+          "Rescued player health or inventory restoration; the recording is the rescuer perspective.",
+          "Whether releasing sneak resets, pauses or restarts the down timer in this version.",
+          "No exact format codes or 1.8.9 rendering proof."
+        ],
+        "community_reports": [
+          {
+            "url": "https://hypixel.net/threads/zombies-reviving-inactity.5732387/",
+            "source_dom": "sources/forum-5732387-visible.txt",
+            "date": "2024-07-29 to 2024-08-18",
+            "map_in_firsthand_report": "Dead End",
+            "reported_by": "WalkerScolex (#1); ProBot (#7/#12); Melongan (#13)",
+            "paraphrase": "First poster reports repeated partial rescues followed by an inactivity kick. Replies distinguish downed immobility from death/spectating and claim interrupted rescue resets the 25-second down timer.",
+            "limits": "No video, timestamps, exact AFK threshold, reset amount or version. Initial replies disagree over network vs immobility; original poster appears to confuse down timer with AFK timer. Treat reset behavior as unverified claim, not measured specification."
+          },
+          {
+            "url": "https://hypixel.net/threads/zombies-bugs-and-suggestions.4022765/",
+            "source_dom": "sources/forum-4022765-visible.txt",
+            "author": "Percy84",
+            "posted": "2021-03-20",
+            "edited": "2021-04-23",
+            "paraphrase": "Reports intended fast/base rescue durations 0.5/1.5 seconds and failures around corners, holograms or multiple downed players. A reply proposes intentional anti-corner behavior; author says no explanation was provided.",
+            "limits": "This 2021 discussion alone establishes neither intentional behavior nor armor-stand causation. The later 2024 official reply confirms conditional Fast Revive suppression (see official-version-boundaries.json), but not every reported cause or the disputed 0.3/0.5 duration."
+          }
+        ],
+        "new_acceptance_cases": [
+          "Rescue interrupted by sneak release, leaving radius, damage, rescuer down/death, target death or disconnect.",
+          "Down-clock before/during/after partial rescue, including repeated interruption and interaction with AFK warning/kick.",
+          "Multiple rescuers and multiple downed targets; target selection and progress ownership.",
+          "Shooting, switching and reload during rescue; distinguish observed success from universal behavior."
+        ]
+      }
+    },
+    {
+      "id": "death-retention-version-audit",
+      "source_snapshot": "evidence/current-death-retention-version-audit.json",
+      "assets": [],
+      "value": {
+        "accessed": "2026-10-04",
+        "complete": false,
+        "local_minecraft_used": false,
+        "new_video_frames": 0,
+        "sources": [
+          {
+            "id": "2017-machine",
+            "file": "sources/death-retention-2017-machine-source.json",
+            "url": "https://hypixel.net/threads/reviving-takes-away-perks.1218234/"
+          },
+          {
+            "id": "2017-extra-slot",
+            "file": "sources/death-retention-2017-extra-slot-source.json",
+            "url": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/"
+          },
+          {
+            "id": "2021-retention",
+            "file": "sources/death-retention-2021-retention-source.json",
+            "url": "https://hypixel.net/threads/top-5-reasons-zombies-deserves-its-own-lobby-and-some-updates-too.3732410/page-2/"
+          },
+          {
+            "id": "2022-qol",
+            "file": "sources/death-retention-2022-qol-source.json",
+            "url": "https://hypixel.net/threads/zombies-qol-bug-fixes-balancing-megathread-update-suggestion.5177363/page-2/"
+          },
+          {
+            "id": "2021-official",
+            "file": "sources/death-retention-2021-official-source.json",
+            "url": "https://hypixel.net/threads/arcade-update-cosmetics-achievements-and-more.4520048/"
+          },
+          {
+            "id": "2023-official",
+            "file": "sources/death-retention-2023-official-source.json",
+            "url": "https://hypixel.net/threads/bug-fixes-march-2023.5285394/"
+          },
+          {
+            "id": "2025-official",
+            "file": "sources/death-retention-2025-official-source.json",
+            "url": "https://hypixel.net/threads/arcade-bug-fixes-september-2025.5986071/"
+          }
+        ],
+        "candidate_transitions": [
+          {
+            "event": "倒地→队友救援或回合结束",
+            "claims": "技能保留；回合结束自动救起",
+            "evidence": [
+              "2021-retention",
+              "2022-qol"
+            ],
+            "level": "community claim; complete before/after sequence missing"
+          },
+          {
+            "event": "完全死亡→下一回合重生",
+            "claims": "丢技能，保留普通枪械、护甲、金币和升级状态",
+            "evidence": [
+              "2021-retention",
+              "2022-qol"
+            ],
+            "level": "community claim; no numeric balance/ammo/armor comparison"
+          },
+          {
+            "event": "完全死亡且装备Extra Weapon",
+            "claims": "早期资料称丢额外槽位和对应枪",
+            "evidence": [
+              "2017-extra-slot",
+              "2017-machine"
+            ],
+            "level": "historical claim; restoration on rebuy and later versions unknown"
+          },
+          {
+            "event": "Team Machine Full Revive",
+            "claims": "2017报告复活后无技能；不能定位丢失时刻",
+            "evidence": [
+              "2017-machine"
+            ],
+            "level": "do not infer extra machine penalty"
+          },
+          {
+            "event": "倒地离开→重连→重生",
+            "claims": "历史丢护甲故障；2023/2025官方有修复记录",
+            "evidence": [
+              "2022-qol",
+              "2023-official",
+              "2025-official"
+            ],
+            "level": "official acknowledgement of fix scope; no build-specific packet verification"
+          }
+        ],
+        "official_timeline": [
+          {
+            "date": "2021-10-21",
+            "source": "2021-official",
+            "confirmed": "官方曾宣布修复旁观者救援；空弹枪耐久修复明确不彻底"
+          },
+          {
+            "date": "2023-03-02",
+            "source": "2023-official",
+            "confirmed": "过去数月修复汇总再次列旁观者救援，并列重连保甲、浮空字射击、计数结算和难度锁定"
+          },
+          {
+            "date": "2025-09-30",
+            "source": "2025-official",
+            "confirmed": "倒地离开重连保甲再次出现；另有1.8本地耐久及Extra Weapon占位染料修复"
+          }
+        ],
+        "inference_limits": [
+          "相似修复出现多次不足以证明同一bug连续存在、首次彻底修复或回归日期。",
+          "普通死亡、倒地获救、机器复活、断线重连不可合并成单一装备恢复规则。",
+          "2022文章致谢gladius22；与2021同作者说法可能有关，不能当两次独立实测。",
+          "社区所说保留所有枪不能抹掉早期额外槽位例外；也不能据差异直接宣告版本改动。",
+          "官方版本边界不提供完整参数。出生坐标、生命、弹匣/备用弹、冷却、第三枪重购恢复、颜色/声音仍缺。"
+        ],
+        "executed_routes": [
+          "公开检索death/respawn/lose perks/armor/gold/extra weapon rebuy；取得社区与官方文字。",
+          "YouTube域限定 died / spectating 两查询无结果；未找到新连续死亡重生录像。",
+          "2025官方页面web超时；Chrome同页导航超时，之后两次读取仍空document；未取得截图。",
+          "2017机器帖web直读429，搜索索引可读；证据明确标索引来源。"
+        ],
+        "next_candidates": [
+          {
+            "url": "https://hypixel.net/threads/stuck-in-the-wall.5987105/",
+            "reason": "2025作者帖子含嵌入媒体和Hypixel replay id；视频URL未解析，回放可用性未知；不使用本机MC"
+          },
+          {
+            "url": "https://hypixel.net/threads/small-hypixel-zombie-tips.5235914/",
+            "reason": "检索片段复述保甲保升级，需核对作者与日期，避免同作者重复计为独立证据"
+          }
+        ],
+        "remaining_required": [
+          "同局完整倒地→计时耗尽→旁观→下一回合重生录像",
+          "死亡前后金币、护甲、枪械升级、弹药/弹匣、技能槽对照",
+          "Extra Weapon丢失及重购恢复过程",
+          "原服死亡/旁观菜单与悬停的英文及官方简体文字、颜色、槽位",
+          "同一历史服务端基准及Java1.8.9显示确认"
+        ],
+        "visual_followup": "evidence/current-cast-death-spectator-observations.json",
+        "same_match_respawn_visual_followup": "evidence/current-gaara-round-respawn-observations.json"
+      }
+    },
+    {
+      "id": "spectator-source-followup",
+      "source_snapshot": "evidence/current-spectator-source-followup.json",
+      "assets": [
+        "assets/reference/7202c6aea19f-official-2017-spectator-menu.png",
+        "assets/reference/64b6283f6674-For6P_eZ-Ac-0018.447.png",
+        "assets/reference/74d16845d562-For6P_eZ-Ac-0021.741.png"
+      ],
+      "value": {
+        "official_network_update": {
+          "url": "https://hypixel.net/threads/spectating-update.1341124/",
+          "date": "2017-09-15",
+          "last_staff_edit": "2017-09-21",
+          "author": "DeprecatedNether",
+          "evidence_scope": "Official network-wide announcement; illustrated in SkyWars, not Zombies.",
+          "controls_paraphrased": [
+            "Right-click a player to enter first-person spectating.",
+            "Left-click during spectating to open the player/menu selection.",
+            "Sneak exits first-person spectating.",
+            "Comparator opens spectator settings; clock enables first-person behavior for compass selection.",
+            "Right-click a living player in compass menu opens report flow."
+          ],
+          "zombies_application_verified": false
+        },
+        "official_image": {
+          "url": "https://staticassets.hypixel.net/news/59bbf7f5ae3f8.2017-09-15_17.46.45.png",
+          "capture": "sources/official-2017-spectator-menu.png",
+          "remote_dimensions": [
+            513,
+            433
+          ],
+          "source_game_visible": "SkyWars",
+          "title": "Spectator Settings",
+          "inventory_label": "Inventory",
+          "container_rows": 4,
+          "columns": 9,
+          "indexing": "zero-based inferred from visible grid",
+          "visible_item_appearances": [
+            {
+              "slot": 11,
+              "appearance": "leather boots"
+            },
+            {
+              "slot": 12,
+              "appearance": "chainmail-like boots"
+            },
+            {
+              "slot": 13,
+              "appearance": "iron boots"
+            },
+            {
+              "slot": 14,
+              "appearance": "gold boots"
+            },
+            {
+              "slot": 15,
+              "appearance": "diamond boots"
+            },
+            {
+              "slot": 20,
+              "appearance": "compass"
+            },
+            {
+              "slot": 21,
+              "appearance": "ender pearl"
+            },
+            {
+              "slot": 22,
+              "appearance": "clock (hovered)"
+            }
+          ],
+          "clock_tooltip_lines": [
+            "Enable First Person (#0347)",
+            "Click to enable first person",
+            "spectating when using the",
+            "compass!",
+            "You can also right-click a",
+            "player to spectate them in",
+            "first person.",
+            "minecraft:clock",
+            "NBT: 2 tag(s)"
+          ],
+          "colors": {
+            "name": "green",
+            "description": "gray",
+            "debug_footer": "dark gray"
+          },
+          "hotbar_visible": {
+            "0": "compass",
+            "4": "comparator",
+            "7": "paper",
+            "8": "red bed"
+          },
+          "limits": [
+            "Right side of container/inventory obscured by tooltip.",
+            "Numeric ID, minecraft:clock and NBT count are advanced tooltip diagnostics, not custom server lore.",
+            "Client version and original format codes unknown.",
+            "No evidence this exact inventory applies to Dead End."
+          ]
+        },
+        "failure_video": {
+          "url": "https://www.youtube.com/watch?v=For6P_eZ-Ac",
+          "author_channel_visible": "AndryGaming",
+          "forum_author": "xMikyGamingYT",
+          "forum_date": "2019-04-07",
+          "forum": "https://hypixel.net/threads/video-hypixel-zombies-stupid-fails-by-pro-zombies-players.2007117/",
+          "duration_seconds": 303.081,
+          "first_clip_map": "Dead End",
+          "first_clip_difficulty": "Story (RIP) visible in scoreboard; DE/RIP in editor heading",
+          "first_clip_scoreboard_date": "01/18/18",
+          "client_version": null,
+          "resource_pack_and_mods": "Modified textures and potion/armor HUD visible; do not use as vanilla pixel or potion implementation acceptance.",
+          "observations": [
+            {
+              "file": "images/For6P_eZ-Ac-0018.447.png",
+              "time_seconds": 18.447058,
+              "state": "teammate_downed",
+              "text_normalized": [
+                "mees20 was knocked down by Guardian Zombie in Alley! You have 25s to revive them!",
+                "Hold SNEAK to revive mees20."
+              ],
+              "colors": {
+                "chat_body": "yellow",
+                "player": "gray",
+                "mob": "aqua",
+                "room": "green and bold",
+                "25s": "red",
+                "nearby_prompt": "yellow/gold with gray target name"
+              },
+              "scoreboard": {
+                "round": 25,
+                "zombies_left": 25,
+                "FightCore": "DEAD red",
+                "mees20": "REVIVE yellow",
+                "JorDanJor4": "DEAD red"
+              },
+              "limits": [
+                "Exact whitespace/format codes not captured.",
+                "This POV remains alive; it is not a self-downed inventory sample."
+              ]
+            },
+            {
+              "file": "images/For6P_eZ-Ac-0021.741.png",
+              "time_seconds": 21.741176,
+              "state": "team_failure",
+              "visible_text": [
+                "Game Over!",
+                "Times Knocked Down - 15",
+                "Deaths - 2",
+                "Zombie Kills - 355",
+                "Players Revived - 10",
+                "Gun Accuracy - 72%",
+                "Headshot Accuracy - 32%"
+              ],
+              "colors": {
+                "title": "red/orange while fading",
+                "statistics_labels": "white bold",
+                "statistics_values": "green"
+              },
+              "hotbar_partial": {
+                "4": "comparator-shaped icon",
+                "7": "paper",
+                "8": "red bed"
+              },
+              "limits": [
+                "Top part of video outside captured viewport; title partially cropped.",
+                "Player controls obscure part of hotbar; full inventory/slot contents not accepted.",
+                "Doors Opened label visible but value partly overlapped, not transcribed.",
+                "Failure summary does not establish mid-round death/spectating state.",
+                "Potion HUD is a mod overlay; do not assert server potion effects/amplifiers."
+              ]
+            }
+          ],
+          "sample_timing": "Paused browser media times; seek precision is not server tick precision.",
+          "editing_limits": "First clip ends and changes to reaction footage by sampled 23.059s. No claim of a continuous death-to-respawn recording."
+        },
+        "other_routes": [
+          {
+            "url": "https://www.bilibili.com/video/BV19a5QzpEvE/",
+            "samples_seconds": [
+              1505.981907,
+              1757.610324
+            ],
+            "result": "Alive gameplay at rounds 24 and 28; no death menu in these samples. Not a full-video negative finding."
+          },
+          {
+            "url": "https://www.namu.moe/w/하이픽셀/Zombies/머신",
+            "result": "Existing three team tooltip image URLs re-found; natural image dimensions zero. No new tooltip pixels. Same failed image route already recorded; do not retry unchanged."
+          }
+        ],
+        "remaining": [
+          "Full Revive / Dragon's Wrath / Close original tooltips and purchase-failure states.",
+          "Dead End mid-round death, complete spectator inventory/menu/lore, respawn transition and restored health/perks/weapons.",
+          "Same-version English and official Simplified Chinese pairing."
+        ]
+      }
+    }
+  ],
+  "use": "source_scoped_behavior_or_sound_fixtures",
+  "not_accepted_as_global_runtime_parameters": true,
+  "reference_path_policy": "Cross-references rebased to this kit; byte-identical originals remain in evidence/."
+}

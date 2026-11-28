@@ -1,0 +1,54 @@
+[
+  {
+    "name": "MHF_Enderman",
+    "uuid": "40ffb37212f64678b3f22176bf56dd4b",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MTQ1MzgxOTAxNiwKICAicHJvZmlsZUlkIiA6ICI0MGZmYjM3MjEyZjY0Njc4YjNmMjIxNzZiZjU2ZGQ0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfRW5kZXJtYW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWIwOWEzNzUyNTEwZTkxNGIwYmRjOTA5NmIzOTJiYjM1OWY3YThlOGE5NTY2YTAyZTdmNjZmYWZmOGQ2Zjg5ZSIKICAgIH0KICB9Cn0=",
+      "signature": "rKLBfYg9C5OcTLYt0wy4+mdORoYQHCWXApIoEW36bVyc9M6L11EWG9dHSEJUpghfa2NyNijgF81OBLrtgKhy+Jz1lb7pTlH9Qn9v9l5LOHyIs1Hji0Lg5eyzBTZ3D5cbLWgOB360LuMGQdIiC/8lrq5Vqs+qIKgrsc6f6vWdByghgZyBqvORxpRxwBZQnEKheZFFQRYd8tMRZPsNyElnZejew6OiqHBJN2LZQFXjSaUL7sFcxmHIFH0hNznyt0kb7x1fOC6d+4msnBVzij4uSDGlzcW0kAp4SYWOfLqRN+Bv/d55eTQkavLN78TVllBgNXDbTk8jw2412emYG3WIFFu2uff8/yaiFl7NUoeauaj+ZncWWq9+QH2ILjjRE8qACYi11QG5e7LD1UghNfK8BHv/+VDFmW9WrYYgM6KOxyuJfvKeyi5oCGn3bxmPN4MpvIiuxtDnSd1B1AgBbr5Thd+bCW8W1kWYfQ8CY3cyj9GCTQPpSdHcaEwyvPaOur0SaDOz4I47DA4BPiGOOAphnIvnd5DbDaDg6Y0jl1bOfzuv2zictZXrKHCvJcdDCFXK4ENIHtSwr6CxMQe6qAwB4MgkUCdP6GWFbsJC58Ybgnb2/u6fmvxmf/xPvgndiXdq+ULEpwx1xMJz73gLupXuWQ3o9UjULJU61sN7tqkkn7o="
+    },
+    "texture_url": "https://textures.minecraft.net/texture/1b09a3752510e914b0bdc9096b392bb359f7a8e8a9566a02e7f66faff8d6f89e",
+    "file": "sources/mob-heads/MHF_Enderman.png",
+    "sha256": "1b09a3752510e914b0bdc9096b392bb359f7a8e8a9566a02e7f66faff8d6f89e",
+    "original_hypixel_match_verified": false
+  },
+  {
+    "name": "MHF_Blaze",
+    "uuid": "4c38ed11596a4fd4ab1d26f386c1cbac",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MTQ1MzgyMzU1NiwKICAicHJvZmlsZUlkIiA6ICI0YzM4ZWQxMTU5NmE0ZmQ0YWIxZDI2ZjM4NmMxY2JhYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfQmxhemUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA2ZTM0MmY5MGVjNTM4YWFhMTU1MmIyMjRmMjY0YTA0MDg0MDkwMmUxMjZkOTFlY2U2MTM5YWE1YjNjN2NjMyIKICAgIH0KICB9Cn0=",
+      "signature": "KKtFhkImEL0EFp53eryUh+UZTZg2ABgBQnIyJ3KnJl2q8IoZxG4KKFNV0wmuop5k6mCgaV5halozvQoiMq/sOc9tRCCLgtEJltSTAdP17VqdQg97DKyovvdFKVgc4TFRim1fQAjjhYRUptOMMWg6Ewf2Vul5PxBgVqUHnHbxOOzf4suFB3dlVEmCbN7ZcVlHyGIFLytAbuyPchkQ3wcP3loOdZrChGsgNNZ6UbAiend2PE9XnxaEvfra9wcPIIuoUQIcQaNvLyu50MXo6HYk/0YiLkpono6Pe6f5f817CignS1VVm+fmaF4aQdY7f5hWLxVRvRQ+TB/THL7hi7xaQuiOgJfS3UIr1fUXpsvzFNr9MVPPx35ilLhxj5APofOzpTtAN+VBR0oiU8QDYtyjlOk8lKKCzJP5fxFyAg075m60FQb1Z76wxHJXarg/hCJj/NP33E9jtxBoS6SgjJoNAZhYyqDgU6d0q653Jcs3bsNoACxGGYEYE6dyW9IuhwtiXoO4fI1CYR7nbLxHK4sqXq1xiBSOV6UcFTzyswDLKkql8sDLLLm+iP6FYfpJ21XWD7zEMmwGRvGW+JjXcin0+FTc7lovNom+uF0il35RJ0OQIKoWkGqh6eXL5XvQt4etLouWjlaS12UgM7tszHhOjjqIGc2uRFtCAK0/aZ9N5D0="
+    },
+    "texture_url": "https://textures.minecraft.net/texture/d06e342f90ec538aaa1552b224f264a040840902e126d91ece6139aa5b3c7cc3",
+    "file": "sources/mob-heads/MHF_Blaze.png",
+    "sha256": "d06e342f90ec538aaa1552b224f264a040840902e126d91ece6139aa5b3c7cc3",
+    "original_hypixel_match_verified": false
+  },
+  {
+    "name": "MHF_LavaSlime",
+    "uuid": "0972bdd14b8649fb9ecca353f8491a51",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MTQ1NDY3MjQ0MCwKICAicHJvZmlsZUlkIiA6ICIwOTcyYmRkMTRiODY0OWZiOWVjY2EzNTNmODQ5MWE1MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfTGF2YVNsaW1lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q5MGQ2MWU4Y2U5NTExYTBhMmI1ZWEyNzQyY2IxZWYzNjEzMTM4MGVkNDEyOWUxYjE2M2NlOGZmMDAwZGU4ZWEiCiAgICB9CiAgfQp9",
+      "signature": "Ut9LCpx3l7w7qk/r7P7yHGEfKRfTd4o0WsYvx4X8g68/BsrODwjLtbVmfCStJb2Ee7suE3rYcUcLqSzdpF2ShVybc5vLVb7cQs3XY1ydbV++iwJ9N4QQA9vWhy3T8IYbC3756BNWt8Y//CNUW28Zq7j+ZgZnYN7WzQPF8XR5o0bkAjNTH6nMAzHFwgSf/e4kN68anoZ+LU99yW/MoxLwaffoNSxbY+C150+laBn12M11sV8PuOtYoDHgEyrDwhAonWaqfCGIJoN3LDrLeDdF0Mc1YcK1LXy4uFgYhs5wUiZfG9nTXpNMY4VIDp1jTlbdpodBbrgUNNLLgRywdk0uRmqyXILG8WHWOsW4+AuZFeWPNWTD2C07h4vEn+HCNWhsMKnbhBjkETUBR32Hkpe/Gpm5iqtc//fcs0qeHNqANfRaGG2cfBnjILE+9CE4SgqFhgyzpUHi7BL3wn1fUqnIiuMXvPAnWBrHre2cUBoF0j9PZ9TqQqus2A/5ZRIzf61pFIscOysyJWkiIqQ+QjPdKXNDFAHLC06mf3eLUDSJ23X1CqMMPzYCDhBEuvD4o3HQbdbCeNkX+Xk7Yp5XfKu+kE5gNPftmzk37k0yurmYEYjmWpQtC2eytcKKj81Rm9A8VTlipSL0yo2I5a9ky+4dj6VmAxQj6NL2jsc+TRMTplA="
+    },
+    "texture_url": "https://textures.minecraft.net/texture/d90d61e8ce9511a0a2b5ea2742cb1ef36131380ed4129e1b163ce8ff000de8ea",
+    "file": "sources/mob-heads/MHF_LavaSlime.png",
+    "sha256": "d90d61e8ce9511a0a2b5ea2742cb1ef36131380ed4129e1b163ce8ff000de8ea",
+    "original_hypixel_match_verified": false
+  },
+  {
+    "name": "MHF_Guardian",
+    "uuid": "15aa0c6bd1654fb6bfbc6eb5348157dd",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjQ1NjkwMzI1NSwKICAicHJvZmlsZUlkIiA6ICIxNWFhMGM2YmQxNjU0ZmI2YmZiYzZlYjUzNDgxNTdkZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfR3VhcmRpYW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmExMTViYWM5ZWUxMWNmYWY5YzlkNjIzYTM4MjNiMjFjZmJkZGMxYjM3MzRmNzFjZjY3ZmUyYWMwYWVkMTc1YyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+      "signature": "PDA1iyk2nhrod7DD/vN9Ky5U+S9VGk9X3IbhL+8ZFsjPGegtHwy1jZQE6cUj3Ng2KGKZlzb0H0I9Exur/9im/K2UXBKM8w2tO2h76e5sDpQtMjoz1pr0GENIXvnObjh+tBVWLrCe6ytEowlmKFrAb4VQSwX0uxbOQ5/5qcdD5NLL3x6t5exVaTvyQ2M8SKLSSkty+o5lJ1hJxUImmSbiehxC89GO7HhHo1O+/XfAzQK4B8GzvpVyHSizwq0j9yO0TQeP2Rwhe05gEE1JhB6ip4SFyiinwWJur4KEZA5OdgPpfu66RqctrWBYbh+9gz7z614O+9zKiLypIGV8Z6xoiUhwn0hV4hyIwuvwb78Bk+uI5agStGXwXp6rdPGJKGJyhpyiC5EdzpT9vnglAEo3BiKUSWJlfsZRXfG5PQ9a71ArAdUgEzbAookWoioa8zCpiMmRdio6qagf2o5tQIwB3FrBJtzEMdLN4heTamWvcikahXD0xikODDYnxnwqOd4MIh0yR96TJKJ4phUttuaycsE5ElbZ9T9ISUNe2tIEOVjtaMpnsd8wSwSf/C49Sr9XOvbwKWtHjw19njIqw40mba2g71JaRTnKPvRm44f7no0d5d4yKHQK/kX4iyntq3ESFFMyNVQ+uSYPPbDTaLqdsR3lCgUY5VL2lHuO9lzjKRs="
+    },
+    "texture_url": "https://textures.minecraft.net/texture/fa115bac9ee11cfaf9c9d623a3823b21cfbddc1b3734f71cf67fe2ac0aed175c",
+    "file": "sources/mob-heads/MHF_Guardian.png",
+    "sha256": "fa115bac9ee11cfaf9c9d623a3823b21cfbddc1b3734f71cf67fe2ac0aed175c",
+    "original_hypixel_match_verified": false
+  }
+]

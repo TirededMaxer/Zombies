@@ -1,0 +1,1595 @@
+{
+  "accessed": "2026-10-04",
+  "repository": "GongSunFangYun/NoMoreZombies",
+  "commit": "4b50290a8ce176f81d7424a35d79b0fe96653999",
+  "client_target": "Fabric Minecraft 1.21.4",
+  "source_index": "data/nmz-source-index.json",
+  "evidence_class": "community_client_recognizer_and_author_comments",
+  "declared_references": [
+    "Seosean/ShowSpawnTime",
+    "PingIsFun/NotEnoughZombies",
+    "FairCauth/Hypixel-Zombies-Mod"
+  ],
+  "independent_server_measurement": false,
+  "server_build": null,
+  "raw_hypixel_packet_or_log_fixture_obtained": false,
+  "claimed_measured_chinese_leads": [
+    {
+      "text_fragment": "你在幸运箱中领取了…",
+      "source": "nmz-RollStats.java.txt",
+      "meaning": "Author explicitly calls this Chinese claim wording measured; exact item, punctuation, colors and server build are absent."
+    },
+    {
+      "text_fragment": "等待救援",
+      "source": "nmz-TeamStats.java.txt",
+      "meaning": "Author says this is the tested Chinese downed scoreboard value. Other accepted variants are compatibility fallbacks."
+    },
+    {
+      "text_fragment": "X重新加入游戏.",
+      "source": "nmz-TeamStatsManager.java.txt",
+      "meaning": "Author calls this tested Chinese rejoin wording; X is a placeholder, not literal server output."
+    }
+  ],
+  "other_chinese_leads": [
+    {
+      "text_template": "你复活了N名玩家！",
+      "source": "nmz-TeamStatsManager.java.txt",
+      "status": "author-described counterpart; no raw screenshot/log included in acquired files"
+    },
+    {
+      "text_template": "你在幸运箱中获取到{item}！你有{seconds}秒的时间领取，否则它将消失！",
+      "source": "nmz-RollStats.java.txt",
+      "status": "normalized candidate assembled from regex, NOT a verbatim server transcript; regex allows punctuation/spacing alternatives"
+    }
+  ],
+  "explicitly_inferred_or_mod_only": [
+    "RollStats explicitly says English claim verbs claimed/have claimed/received/got are inferred and unconfirmed on a live client.",
+    "LanguageUtils explicitly says traditional-Chinese reward names are mechanical conversions, not in-game verification.",
+    "ROLL_ITEMS covers 11 recognized rewards across maps; it is not the complete Dead End loot pool, its probabilities, or a server slot layout.",
+    "RollStats PENDING_WINDOW_MS=60000 is a client deduplication interval, not the server claim duration.",
+    "TeamStatsManager BODY_ASSOC_RADIUS=3 is a client body-association heuristic, not the rescue interaction radius.",
+    "Team HUD colors, damage numbers, spawn warning sounds and translated display strings are mod output.",
+    "Broad gold filters accept both Arcade coins and in-match Gold; matches do not establish their equivalence.",
+    "Comments sometimes say exact matching while the implementation uses contains; comments do not certify original message wording."
+  ],
+  "lucky_chest_name_candidates": [
+    {
+      "key": "zombie_zapper",
+      "english": "Zombie Zapper",
+      "simplified_chinese_candidate": "电击枪",
+      "other_accepted_spellings": [
+        "電擊槍"
+      ]
+    },
+    {
+      "key": "gold_digger",
+      "english": "Gold Digger",
+      "simplified_chinese_candidate": "黄金矿工",
+      "other_accepted_spellings": [
+        "黃金礦工"
+      ]
+    },
+    {
+      "key": "rainbow_rifle",
+      "english": "Rainbow Rifle",
+      "simplified_chinese_candidate": "彩虹步枪",
+      "other_accepted_spellings": [
+        "彩虹步槍"
+      ]
+    },
+    {
+      "key": "double_barrel",
+      "english": "Double Barrel Shotgun",
+      "simplified_chinese_candidate": "双管霰弹枪",
+      "other_accepted_spellings": [
+        "雙管霰彈槍"
+      ]
+    },
+    {
+      "key": "elder_gun",
+      "english": "Elder Gun",
+      "simplified_chinese_candidate": "接骨木枪",
+      "other_accepted_spellings": [
+        "接骨木槍"
+      ]
+    },
+    {
+      "key": "zombie_soaker",
+      "english": "Zombie Soaker",
+      "simplified_chinese_candidate": "水枪",
+      "other_accepted_spellings": [
+        "水槍"
+      ]
+    },
+    {
+      "key": "blow_dart",
+      "english": "Blow Dart",
+      "simplified_chinese_candidate": "吹箭筒",
+      "other_accepted_spellings": []
+    },
+    {
+      "key": "flamethrower",
+      "english": "Flamethrower",
+      "simplified_chinese_candidate": "火焰发射器",
+      "other_accepted_spellings": [
+        "火焰發射器"
+      ]
+    },
+    {
+      "key": "the_puncher",
+      "english": "The Puncher",
+      "simplified_chinese_candidate": "击退斧",
+      "other_accepted_spellings": [
+        "擊退斧"
+      ]
+    },
+    {
+      "key": "lightning_rod_skill",
+      "english": "Lightning Rod Skill",
+      "simplified_chinese_candidate": "电击棒技能",
+      "other_accepted_spellings": [
+        "電擊棒技能"
+      ]
+    },
+    {
+      "key": "heal_skill",
+      "english": "Heal Skill",
+      "simplified_chinese_candidate": "恢复技能",
+      "other_accepted_spellings": [
+        "恢復技能"
+      ]
+    }
+  ],
+  "wave_audit": {
+    "table_has_difficulty_dimension": false,
+    "load_path": "CheckSpawnTimes.loadRoundTimes uses map and round only.",
+    "comparison_count": 90,
+    "matching_v2": 88,
+    "differences": [
+      {
+        "difficulty": "rip",
+        "round": 10,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900,
+          960
+        ],
+        "matches_v2": false
+      },
+      {
+        "difficulty": "rip",
+        "round": 20,
+        "nmz_seconds": [
+          10,
+          24,
+          49
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          980,
+          1040
+        ],
+        "matches_v2": false
+      }
+    ],
+    "rows": [
+      {
+        "difficulty": "normal",
+        "round": 1,
+        "nmz_seconds": [
+          10,
+          20
+        ],
+        "existing_v2_ticks": [
+          200,
+          400
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 2,
+        "nmz_seconds": [
+          10,
+          20
+        ],
+        "existing_v2_ticks": [
+          200,
+          400
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 3,
+        "nmz_seconds": [
+          10,
+          20,
+          35
+        ],
+        "existing_v2_ticks": [
+          200,
+          400,
+          700
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 4,
+        "nmz_seconds": [
+          10,
+          20,
+          35
+        ],
+        "existing_v2_ticks": [
+          200,
+          400,
+          700
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 5,
+        "nmz_seconds": [
+          10,
+          22,
+          37
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          740
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 6,
+        "nmz_seconds": [
+          10,
+          22,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 7,
+        "nmz_seconds": [
+          10,
+          25,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 8,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 9,
+        "nmz_seconds": [
+          10,
+          22,
+          38
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          760
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 10,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 11,
+        "nmz_seconds": [
+          10,
+          25,
+          48
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          960
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 12,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 13,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 14,
+        "nmz_seconds": [
+          10,
+          25,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 15,
+        "nmz_seconds": [
+          10,
+          25,
+          46
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          920
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 16,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 17,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 18,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 19,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 20,
+        "nmz_seconds": [
+          10,
+          24,
+          49
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          980
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 21,
+        "nmz_seconds": [
+          10,
+          23,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 22,
+        "nmz_seconds": [
+          10,
+          23,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 23,
+        "nmz_seconds": [
+          10,
+          23,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 24,
+        "nmz_seconds": [
+          10,
+          23,
+          43
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          860
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 25,
+        "nmz_seconds": [
+          10,
+          23,
+          43
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          860
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 26,
+        "nmz_seconds": [
+          10,
+          23,
+          36
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          720
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 27,
+        "nmz_seconds": [
+          10,
+          24,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 28,
+        "nmz_seconds": [
+          10,
+          24,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 29,
+        "nmz_seconds": [
+          10,
+          24,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "normal",
+        "round": 30,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 1,
+        "nmz_seconds": [
+          10,
+          20
+        ],
+        "existing_v2_ticks": [
+          200,
+          400
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 2,
+        "nmz_seconds": [
+          10,
+          20
+        ],
+        "existing_v2_ticks": [
+          200,
+          400
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 3,
+        "nmz_seconds": [
+          10,
+          20,
+          35
+        ],
+        "existing_v2_ticks": [
+          200,
+          400,
+          700
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 4,
+        "nmz_seconds": [
+          10,
+          20,
+          35
+        ],
+        "existing_v2_ticks": [
+          200,
+          400,
+          700
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 5,
+        "nmz_seconds": [
+          10,
+          22,
+          37
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          740
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 6,
+        "nmz_seconds": [
+          10,
+          22,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 7,
+        "nmz_seconds": [
+          10,
+          25,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 8,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 9,
+        "nmz_seconds": [
+          10,
+          22,
+          38
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          760
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 10,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 11,
+        "nmz_seconds": [
+          10,
+          25,
+          48
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          960
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 12,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 13,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 14,
+        "nmz_seconds": [
+          10,
+          25,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 15,
+        "nmz_seconds": [
+          10,
+          25,
+          46
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          920
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 16,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 17,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 18,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 19,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 20,
+        "nmz_seconds": [
+          10,
+          24,
+          49
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          980
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 21,
+        "nmz_seconds": [
+          10,
+          23,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 22,
+        "nmz_seconds": [
+          10,
+          23,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 23,
+        "nmz_seconds": [
+          10,
+          23,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 24,
+        "nmz_seconds": [
+          10,
+          23,
+          43
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          860
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 25,
+        "nmz_seconds": [
+          10,
+          23,
+          43
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          860
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 26,
+        "nmz_seconds": [
+          10,
+          23,
+          36
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          720
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 27,
+        "nmz_seconds": [
+          10,
+          24,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 28,
+        "nmz_seconds": [
+          10,
+          24,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 29,
+        "nmz_seconds": [
+          10,
+          24,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "hard",
+        "round": 30,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 1,
+        "nmz_seconds": [
+          10,
+          20
+        ],
+        "existing_v2_ticks": [
+          200,
+          400
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 2,
+        "nmz_seconds": [
+          10,
+          20
+        ],
+        "existing_v2_ticks": [
+          200,
+          400
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 3,
+        "nmz_seconds": [
+          10,
+          20,
+          35
+        ],
+        "existing_v2_ticks": [
+          200,
+          400,
+          700
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 4,
+        "nmz_seconds": [
+          10,
+          20,
+          35
+        ],
+        "existing_v2_ticks": [
+          200,
+          400,
+          700
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 5,
+        "nmz_seconds": [
+          10,
+          22,
+          37
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          740
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 6,
+        "nmz_seconds": [
+          10,
+          22,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 7,
+        "nmz_seconds": [
+          10,
+          25,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 8,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 9,
+        "nmz_seconds": [
+          10,
+          22,
+          38
+        ],
+        "existing_v2_ticks": [
+          200,
+          440,
+          760
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 10,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900,
+          960
+        ],
+        "matches_v2": false
+      },
+      {
+        "difficulty": "rip",
+        "round": 11,
+        "nmz_seconds": [
+          10,
+          25,
+          48
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          960
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 12,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 13,
+        "nmz_seconds": [
+          10,
+          25,
+          50
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          1000
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 14,
+        "nmz_seconds": [
+          10,
+          25,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 15,
+        "nmz_seconds": [
+          10,
+          25,
+          46
+        ],
+        "existing_v2_ticks": [
+          200,
+          500,
+          920
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 16,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 17,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 18,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 19,
+        "nmz_seconds": [
+          10,
+          24,
+          47
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          940
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 20,
+        "nmz_seconds": [
+          10,
+          24,
+          49
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          980,
+          1040
+        ],
+        "matches_v2": false
+      },
+      {
+        "difficulty": "rip",
+        "round": 21,
+        "nmz_seconds": [
+          10,
+          23,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 22,
+        "nmz_seconds": [
+          10,
+          23,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          900
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 23,
+        "nmz_seconds": [
+          10,
+          23,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 24,
+        "nmz_seconds": [
+          10,
+          23,
+          43
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          860
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 25,
+        "nmz_seconds": [
+          10,
+          23,
+          43
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          860
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 26,
+        "nmz_seconds": [
+          10,
+          23,
+          36
+        ],
+        "existing_v2_ticks": [
+          200,
+          460,
+          720
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 27,
+        "nmz_seconds": [
+          10,
+          24,
+          44
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          880
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 28,
+        "nmz_seconds": [
+          10,
+          24,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 29,
+        "nmz_seconds": [
+          10,
+          24,
+          42
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          840
+        ],
+        "matches_v2": true
+      },
+      {
+        "difficulty": "rip",
+        "round": 30,
+        "nmz_seconds": [
+          10,
+          24,
+          45
+        ],
+        "existing_v2_ticks": [
+          200,
+          480,
+          900
+        ],
+        "matches_v2": true
+      }
+    ],
+    "interpretation": "Matching static data is not independent validation. This source cannot settle RIP extra-wave discrepancies or monster quotas."
+  },
+  "powerup_configuration": {
+    "insta_kill": [
+      {
+        "rounds": [
+          2,
+          8,
+          11,
+          14,
+          17,
+          23
+        ]
+      },
+      {
+        "rounds": [
+          3,
+          6,
+          9,
+          12,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "max_ammo": [
+      {
+        "rounds": [
+          2,
+          8,
+          12,
+          16,
+          21,
+          26
+        ]
+      },
+      {
+        "rounds": [
+          3,
+          6,
+          9,
+          13,
+          17,
+          22,
+          27
+        ]
+      }
+    ]
+  },
+  "powerup_configuration_status": "client prediction patterns only; no demonstrated RNG choice, drop trigger, TTL or exact server version",
+  "sound_leads": [
+    {
+      "modern_id": "entity.wither.spawn",
+      "recognizer_use": "marks game started",
+      "source": "nmz-GameEventBus.java.txt"
+    },
+    {
+      "modern_id": "entity.ender_dragon.death",
+      "recognizer_use": "marks game won",
+      "source": "nmz-GameEventBus.java.txt",
+      "counterevidence_in_same_repo": "TeamStatsManager comments describe a 30-round clear where neither recognizable settlement title nor dragon sound fired."
+    }
+  ],
+  "sound_boundary": "The hook ignores pitch. No volume/position/timing or original 1.8.9 packet is supplied; do not certify victory sound.",
+  "remaining": "Official Simplified-Chinese full strings, formatting, menu lore and a coherent 1.8.9 baseline remain incomplete.",
+  "subsequent_visual_crosscheck": {
+    "evidence": "data/lucky-chest-2024-observations.json",
+    "chinese": "2024 footage directly shows 你在幸运箱中领取了水枪 and 水枪 naming, without locale menu/raw packet proof.",
+    "english": "Existing 2020 original-game frame explicitly shows You claimed Zombie Zapper in the Lucky Chest! Other accepted verbs/prepositions remain unconfirmed."
+  }
+}

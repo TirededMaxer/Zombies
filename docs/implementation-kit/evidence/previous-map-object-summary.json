@@ -1,0 +1,2332 @@
+{
+  "entities": {
+    "minecraft:armor_stand": 117,
+    "minecraft:painting": 1
+  },
+  "block_entities": {
+    "minecraft:sign": 69,
+    "minecraft:skull": 21,
+    "minecraft:comparator": 1,
+    "minecraft:furnace": 1,
+    "minecraft:banner": 2,
+    "minecraft:chest": 25,
+    "minecraft:jukebox": 1,
+    "minecraft:hopper": 4,
+    "minecraft:end_portal": 2
+  },
+  "textures": 36,
+  "armorstand_positions": [
+    [
+      8.6875,
+      68.0,
+      4.59375
+    ],
+    [
+      8.6875,
+      67.0,
+      4.5
+    ],
+    [
+      8.875,
+      68.0,
+      4.5
+    ],
+    [
+      13.5,
+      74.0,
+      2.28125
+    ],
+    [
+      2.6875,
+      74.0,
+      10.28125
+    ],
+    [
+      2.5,
+      74.0,
+      10.78125
+    ],
+    [
+      11.5,
+      66.0,
+      4.5
+    ],
+    [
+      12.5,
+      66.0,
+      5.5
+    ],
+    [
+      42.8125,
+      75.0,
+      2.15625
+    ],
+    [
+      43.0,
+      75.0,
+      2.5
+    ],
+    [
+      43.21875,
+      75.0,
+      2.5
+    ],
+    [
+      48.0,
+      75.0,
+      2.5
+    ],
+    [
+      48.0,
+      81.0,
+      2.0
+    ],
+    [
+      48.0,
+      81.0,
+      1.59375
+    ],
+    [
+      48.0,
+      81.0,
+      1.1875
+    ],
+    [
+      48.0,
+      81.0,
+      2.0
+    ],
+    [
+      48.0,
+      81.0,
+      1.59375
+    ],
+    [
+      48.0,
+      81.0,
+      1.1875
+    ],
+    [
+      0.5,
+      65.0,
+      25.5
+    ],
+    [
+      0.5,
+      66.0,
+      30.5
+    ],
+    [
+      25.78125,
+      66.0,
+      17.375
+    ],
+    [
+      28.5,
+      67.0,
+      17.28125
+    ],
+    [
+      26.5,
+      67.0,
+      17.28125
+    ],
+    [
+      25.6875,
+      67.0,
+      31.59375
+    ],
+    [
+      27.5,
+      67.0,
+      30.6875
+    ],
+    [
+      27.0,
+      67.0,
+      30.78125
+    ],
+    [
+      25.78125,
+      67.0,
+      31.0
+    ],
+    [
+      27.09375,
+      67.0,
+      31.09375
+    ],
+    [
+      27.5,
+      66.0,
+      28.78125
+    ],
+    [
+      27.5,
+      67.0,
+      28.78125
+    ],
+    [
+      27.5,
+      66.0,
+      28.28125
+    ],
+    [
+      26.5,
+      68.0,
+      31.6875
+    ],
+    [
+      25.5,
+      67.0,
+      29.1875
+    ],
+    [
+      27.0,
+      67.0,
+      17.28125
+    ],
+    [
+      27.5,
+      67.0,
+      17.28125
+    ],
+    [
+      28.0,
+      67.0,
+      17.28125
+    ],
+    [
+      26.5,
+      67.0,
+      17.5
+    ],
+    [
+      27.0,
+      67.0,
+      17.5
+    ],
+    [
+      28.0,
+      67.0,
+      17.5
+    ],
+    [
+      27.5,
+      67.0,
+      17.5
+    ],
+    [
+      28.5,
+      67.0,
+      17.5
+    ],
+    [
+      27.5,
+      66.0,
+      18.5
+    ],
+    [
+      24.5,
+      66.0,
+      17.5
+    ],
+    [
+      26.5,
+      66.0,
+      19.5
+    ],
+    [
+      27.5,
+      66.0,
+      19.875
+    ],
+    [
+      25.5,
+      66.0,
+      29.1875
+    ],
+    [
+      25.5,
+      67.0,
+      29.1875
+    ],
+    [
+      26.5,
+      67.0,
+      29.6875
+    ],
+    [
+      26.5,
+      67.0,
+      29.28125
+    ],
+    [
+      23.5,
+      80.0,
+      18.0
+    ],
+    [
+      33.5,
+      69.0,
+      31.6875
+    ],
+    [
+      53.5,
+      69.0,
+      19.40625
+    ],
+    [
+      53.5,
+      69.0,
+      18.5
+    ],
+    [
+      9.5,
+      67.0,
+      34.0
+    ],
+    [
+      10.09375,
+      67.0,
+      32.5
+    ],
+    [
+      15.0,
+      75.0,
+      47.5625
+    ],
+    [
+      15.0,
+      75.0,
+      47.5625
+    ],
+    [
+      0.5,
+      66.0,
+      34.5
+    ],
+    [
+      15.0,
+      75.0,
+      47.1875
+    ],
+    [
+      7.09375,
+      83.0,
+      43.46875
+    ],
+    [
+      6.875,
+      82.0,
+      43.78125
+    ],
+    [
+      23.5,
+      67.0,
+      46.5
+    ],
+    [
+      33.5,
+      69.0,
+      32.3125
+    ],
+    [
+      41.875,
+      74.0,
+      45.5
+    ],
+    [
+      41.875,
+      74.0,
+      45.5
+    ],
+    [
+      15.0,
+      75.0,
+      48.0
+    ],
+    [
+      5.5,
+      81.0,
+      50.0
+    ],
+    [
+      18.5,
+      67.75,
+      -32.0
+    ],
+    [
+      18.5,
+      67.75,
+      -32.0
+    ],
+    [
+      17.5,
+      66.0,
+      -31.21875
+    ],
+    [
+      17.5,
+      66.0,
+      -31.5
+    ],
+    [
+      42.5,
+      81.0,
+      -18.3125
+    ],
+    [
+      42.28125,
+      81.6875,
+      -18.4375
+    ],
+    [
+      43.28125,
+      81.0,
+      -22.5
+    ],
+    [
+      43.28125,
+      81.0,
+      -22.5
+    ],
+    [
+      48.5,
+      81.0,
+      -17.5
+    ],
+    [
+      4.09375,
+      75.0,
+      -5.71875
+    ],
+    [
+      11.59375,
+      75.0,
+      -13.71875
+    ],
+    [
+      12.5,
+      75.0,
+      -13.5
+    ],
+    [
+      12.78125,
+      74.0,
+      -12.8125
+    ],
+    [
+      15.59375,
+      75.0,
+      -13.3125
+    ],
+    [
+      14.5,
+      75.0,
+      -5.5
+    ],
+    [
+      17.5,
+      74.0,
+      -12.125
+    ],
+    [
+      17.5,
+      75.0,
+      -10.71875
+    ],
+    [
+      17.5,
+      75.6875,
+      -10.625
+    ],
+    [
+      16.28125,
+      75.0,
+      -13.3125
+    ],
+    [
+      17.5,
+      75.0,
+      -3.5
+    ],
+    [
+      17.5,
+      75.0,
+      -3.5
+    ],
+    [
+      42.375,
+      81.0,
+      -11.71875
+    ],
+    [
+      42.59375,
+      81.0,
+      -11.8125
+    ],
+    [
+      47.875,
+      82.0,
+      -7.5
+    ],
+    [
+      48.0,
+      81.875,
+      -3.5
+    ],
+    [
+      48.0,
+      81.0,
+      -7.8125
+    ],
+    [
+      -1.5,
+      65.0,
+      28.5
+    ],
+    [
+      -2.5,
+      65.0,
+      29.5
+    ],
+    [
+      -1.5,
+      65.0,
+      30.5
+    ],
+    [
+      -1.5,
+      65.0,
+      29.5
+    ],
+    [
+      -6.3125,
+      65.0,
+      31.5
+    ],
+    [
+      -9.5,
+      65.0,
+      31.5
+    ],
+    [
+      -7.5,
+      65.0,
+      26.5
+    ],
+    [
+      -0.5,
+      66.0,
+      29.5
+    ],
+    [
+      -0.5,
+      66.0,
+      30.5
+    ],
+    [
+      -3.5625,
+      75.0,
+      35.5
+    ],
+    [
+      -3.5,
+      65.0,
+      35.5
+    ],
+    [
+      -4.5,
+      65.0,
+      34.5
+    ],
+    [
+      -7.5,
+      65.0,
+      33.5
+    ],
+    [
+      -8.5,
+      65.0,
+      33.5
+    ],
+    [
+      -8.5,
+      65.0,
+      32.28125
+    ],
+    [
+      -4.0,
+      75.0,
+      35.5
+    ],
+    [
+      -4.21875,
+      75.0,
+      35.1875
+    ],
+    [
+      -15.125,
+      81.0,
+      45.5
+    ],
+    [
+      -15.125,
+      81.0,
+      45.5
+    ],
+    [
+      -15.125,
+      81.0,
+      45.5
+    ],
+    [
+      -40.0,
+      81.0,
+      51.5
+    ],
+    [
+      -40.0,
+      81.0,
+      51.5
+    ],
+    [
+      -40.5,
+      81.0,
+      50.875
+    ],
+    [
+      -40.125,
+      82.0625,
+      51.5
+    ]
+  ],
+  "sign_texts": [
+    {
+      "x": 9,
+      "y": 70,
+      "z": 5,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"yellow\",\"text\":\"Flame Bullets\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 43,
+      "y": 83,
+      "z": 2,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Extra-Health\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 81,
+      "z": 2,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"ExtraHealth\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 50,
+      "y": 81,
+      "z": 2,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"Speed\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 48,
+      "y": 83,
+      "z": 2,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Speed\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 1,
+      "y": 76,
+      "z": 24,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "\"Sniper\"",
+          "{\"color\":\"gold\",\"text\":\"750 Gold\"}",
+          "{\"extra\":[{\"color\":\"gold\",\"text\":\"200 Gold\"}],\"text\":\"Refill: \"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 24,
+      "y": 68,
+      "z": 28,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 22,
+      "y": 68,
+      "z": 28,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 21,
+      "y": 68,
+      "z": 29,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 23,
+      "y": 68,
+      "z": 28,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 32,
+      "y": 69,
+      "z": 28,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 33,
+      "y": 69,
+      "z": 28,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 34,
+      "y": 69,
+      "z": 28,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 11,
+      "y": 69,
+      "z": 33,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"blue\",\"text\":\"Fast Revive\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 25,
+      "y": 70,
+      "z": 35,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Armoured\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Transport\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 25,
+      "y": 68,
+      "z": 35,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 25,
+      "y": 68,
+      "z": 36,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 41,
+      "y": 77,
+      "z": 45,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"green\",\"text\":\"Extra Weapon\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 76,
+      "z": 46,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "\"Shotgun\"",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "{\"extra\":[{\"color\":\"gold\",\"text\":\"250 Gold\"}],\"text\":\"Refill: \"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 56,
+      "y": 76,
+      "z": 41,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Leather\"}",
+          "\"Lower Body\"",
+          "{\"color\":\"gold\",\"text\":\"75 Gold\"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 50,
+      "y": 78,
+      "z": 38,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 15,
+      "y": 77,
+      "z": 48,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"yellow\",\"text\":\"Speed\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 1,
+      "y": 77,
+      "z": 48,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"\\\"Frostbite\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"provided by the\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"National Art\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Gallery\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 15,
+      "y": 76,
+      "z": 58,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Divide\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 22,
+      "y": 75,
+      "z": 54,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 22,
+      "y": 75,
+      "z": 55,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 22,
+      "y": 75,
+      "z": 56,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 25,
+      "y": 76,
+      "z": 56,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Anger\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 24,
+      "y": 76,
+      "z": 49,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Stripe\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 31,
+      "y": 76,
+      "z": 59,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Dark\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"surroundings\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 75,
+      "z": 62,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 75,
+      "z": 63,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 31,
+      "y": 75,
+      "z": 66,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Soulmates\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 29,
+      "y": 76,
+      "z": 73,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Brown\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 25,
+      "y": 76,
+      "z": 64,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Distance\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 39,
+      "y": 76,
+      "z": 70,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Rocky\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 76,
+      "z": 73,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"gold\",\"extra\":[\" Armor\"],\"text\":\"Gold\"}",
+          "\"Upper Body\"",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 75,
+      "z": 64,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 75,
+      "z": 68,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 75,
+      "z": 67,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 36,
+      "y": 75,
+      "z": 69,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 28,
+      "y": 68,
+      "z": -20,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 27,
+      "y": 68,
+      "z": -21,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 27,
+      "y": 68,
+      "z": -22,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 28,
+      "y": 68,
+      "z": -24,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 27,
+      "y": 68,
+      "z": -23,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 81,
+      "z": -18,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"FrozenBullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 43,
+      "y": 83,
+      "z": -18,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Frozen-Bullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 81,
+      "z": -23,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"QuickFire\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 43,
+      "y": 83,
+      "z": -23,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Quick-Fire\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 16,
+      "y": 77,
+      "z": -12,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"blue\",\"text\":\"Frozen Bullets\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 81,
+      "z": -13,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"FlameBullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 43,
+      "y": 83,
+      "z": -13,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Flame-Bullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 81,
+      "z": -3,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"ExtraWeapon\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 43,
+      "y": 83,
+      "z": -3,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Extra-Weapon\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 45,
+      "y": 81,
+      "z": -8,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"FastRevive\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 43,
+      "y": 82,
+      "z": -8,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Fast-Revive\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 50,
+      "y": 81,
+      "z": -3,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"Pack-a-Punch\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"machine\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Ultimate\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Weapon\\\"\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 48,
+      "y": 83,
+      "z": -3,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"ULTIMATE WEAPON\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"MACHINE\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 50,
+      "y": 81,
+      "z": -8,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"Power\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Switch\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 48,
+      "y": 83,
+      "z": -8,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Power\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Switch\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": 50,
+      "y": 81,
+      "z": -13,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Random\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Box\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -11,
+      "y": 68,
+      "z": 30,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "\"Rifle\"",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "{\"extra\":[{\"color\":\"gold\",\"text\":\"250 Gold\"}],\"text\":\"Refill: \"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -45,
+      "y": 83,
+      "z": 44,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Iron\"}",
+          "\"Upper Body\"",
+          "{\"color\":\"gold\",\"text\":\"800 Gold\"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -4,
+      "y": 78,
+      "z": 35,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"light_purple\",\"text\":\"Quick Fire\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -16,
+      "y": 84,
+      "z": 45,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"color\":\"red\",\"text\":\"Extra Health\"}",
+          "{\"color\":\"gold\",\"text\":\"750 Gold\"}",
+          "\"\"",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -3,
+      "y": 77,
+      "z": 53,
+      "front_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\"\\\"Dawn\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"provided by the\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"National Art\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Gallery\"],\"italic\":false,\"text\":\"\"}"
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -5,
+      "y": 76,
+      "z": 58,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Iron\"}",
+          "\"Lower Body\"",
+          "{\"color\":\"gold\",\"text\":\"700 Gold\"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    },
+    {
+      "x": -3,
+      "y": 76,
+      "z": -2,
+      "front_text": {
+        "has_glowing_text": 1,
+        "color": "black",
+        "messages": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Leather\"}",
+          "\"Upper Body\"",
+          "{\"color\":\"gold\",\"text\":\"50 Gold\"}",
+          "\"\""
+        ]
+      },
+      "back_text": {
+        "has_glowing_text": 0,
+        "color": "black",
+        "messages": [
+          "\"\"",
+          "\"\"",
+          "\"\"",
+          "\"\""
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "entries": [
+    {
+      "id": "weapon-sound-candidates",
+      "source_snapshot": "evidence/current-weapon-sound-candidates.json",
+      "assets": [
+        "assets/reference/6b7dc006c467-BV1CE411W7c4-0123.763.png"
+      ],
+      "value": {
+        "evidence_class": "community_client_recognizer",
+        "callsite": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/mixins/MixinWorldClient.java#L55",
+        "limitations": [
+          "监听 WorldClient.playSound 的实际声音调用，不是模组自创提示音；映射与容差仍由模组作者编写。",
+          "未证明服务端版本、原音量、距离衰减或精确音高；不能直接作原服配置。",
+          "金币和伤害是识别器假设，非测量结果；WeaponInfo 罗马数字层级检测须另审。",
+          "缺火箭筒、近战以及装填、空弹、命中、机器、破窗、回合等完整事件。"
+        ],
+        "entries": [
+          {
+            "weapon": "Pistol",
+            "dead_end_scope": "candidate",
+            "sound_id": "mob.irongolem.hit",
+            "recognizer_pitch": 2.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 10,
+            "recognizer_critical_gold": 15,
+            "recognizer_item": "minecraft:wooden_hoe",
+            "recognizer_damage_sequence": [
+              6.0,
+              6.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L25",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "Shotgun",
+            "dead_end_scope": "candidate",
+            "sound_id": "random.explode",
+            "recognizer_pitch": 2.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 8,
+            "recognizer_critical_gold": 12,
+            "recognizer_item": "minecraft:iron_hoe",
+            "recognizer_damage_sequence": [
+              4.5,
+              4.5
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L26",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "Sniper",
+            "dead_end_scope": "candidate",
+            "sound_id": "fireworks.blast_far",
+            "recognizer_pitch": 0.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 30,
+            "recognizer_critical_gold": 45,
+            "recognizer_item": "minecraft:wooden_shovel",
+            "recognizer_damage_sequence": [
+              30.0,
+              40.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L27",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "Rifle",
+            "dead_end_scope": "candidate",
+            "sound_id": "fireworks.largeBlast",
+            "recognizer_pitch": 2.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 7,
+            "recognizer_critical_gold": 10,
+            "recognizer_item": "minecraft:stone_hoe",
+            "recognizer_damage_sequence": [
+              6.0,
+              8.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L28",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "ZombieZapper",
+            "dead_end_scope": "candidate",
+            "sound_id": "fire.ignite",
+            "recognizer_pitch": 0.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 15,
+            "recognizer_critical_gold": 20,
+            "recognizer_item": "minecraft:diamond_pickaxe",
+            "recognizer_damage_sequence": [
+              12.0,
+              18.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L29",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "ElderGun",
+            "dead_end_scope": "candidate",
+            "sound_id": "ambient.weather.thunder",
+            "recognizer_pitch": 2.0,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 20,
+            "recognizer_critical_gold": 30,
+            "recognizer_item": "minecraft:shears",
+            "recognizer_damage_sequence": [
+              15.0,
+              20.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L30",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "FlameThrower",
+            "dead_end_scope": "candidate",
+            "sound_id": "fire.fire",
+            "recognizer_pitch": 2.0,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 4,
+            "recognizer_critical_gold": 6,
+            "recognizer_item": "minecraft:golden_hoe",
+            "recognizer_damage_sequence": [
+              2.0,
+              2.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L31",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "BlowDart",
+            "dead_end_scope": "historically_observed_2020_01_05",
+            "sound_id": "random.bow",
+            "recognizer_pitch": 0.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 20,
+            "recognizer_critical_gold": 30,
+            "recognizer_item": "minecraft:iron_shovel",
+            "recognizer_damage_sequence": [
+              10.0,
+              10.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L32",
+            "scope_evidence": "images/BV1CE411W7c4-0123.763.png",
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "ZombieSoaker",
+            "dead_end_scope": "candidate",
+            "sound_id": "mob.slime.attack",
+            "recognizer_pitch": 2.0,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 5,
+            "recognizer_critical_gold": 10,
+            "recognizer_item": "minecraft:diamond_hoe",
+            "recognizer_damage_sequence": [
+              5.0,
+              8.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L33",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "RainbowRifle",
+            "dead_end_scope": "other_map_excluded",
+            "sound_id": "fireworks.largeBlast",
+            "recognizer_pitch": 2.5,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 5,
+            "recognizer_critical_gold": 7,
+            "recognizer_item": "minecraft:golden_shovel",
+            "recognizer_damage_sequence": [
+              5.0,
+              6.0,
+              6.5,
+              7.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L34",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "DoubleBarrelShotgun",
+            "dead_end_scope": "other_map_excluded",
+            "sound_id": "fireworks.largeBlast",
+            "recognizer_pitch": 0.8,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 8,
+            "recognizer_critical_gold": 12,
+            "recognizer_item": "minecraft:flint_and_steel",
+            "recognizer_damage_sequence": [
+              7.0,
+              7.0,
+              8.0,
+              8.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L35",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          },
+          {
+            "weapon": "GoldDigger",
+            "dead_end_scope": "candidate",
+            "sound_id": "dig.stone",
+            "recognizer_pitch": 2.0,
+            "pitch_match_tolerance_exclusive": 0.1,
+            "recognizer_body_gold": 10,
+            "recognizer_critical_gold": 15,
+            "recognizer_item": "minecraft:golden_pickaxe",
+            "recognizer_damage_sequence": [
+              6.0,
+              8.0,
+              10.0,
+              12.0,
+              15.0,
+              20.0
+            ],
+            "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L36",
+            "scope_evidence": null,
+            "server_version": null,
+            "original_volume": null,
+            "original_pitch_verified": false,
+            "original_mechanical_damage_verified": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "nonweapon-sound-candidates",
+      "source_snapshot": "evidence/current-nonweapon-sound-candidates.json",
+      "assets": [],
+      "value": {
+        "evidence_class": "community_received_sound_packet_recognizer_plus_protocol_mapping",
+        "received_packet_callsite": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/mixin/packet/ClientPacketListenerSoundMixin.java#L13",
+        "source_commit": "fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826",
+        "mapping_commit": "27ff6d493f6cf6fecf6ef1ba851d4029df292173",
+        "entries": [
+          {
+            "modern_sound_id": "minecraft:entity.elder_guardian.curse",
+            "candidate_event": "round_start",
+            "recognizer_source": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/tracker/ServerTracker.java#L68",
+            "implementation": "Sets roundStartSound; requires a numeric round title too.",
+            "association_evidence": "implemented_recognizer",
+            "viarewind_1_8_name": "mob.guardian.curse",
+            "mapping_source": "https://github.com/ViaVersion/ViaRewind/blob/27ff6d493f6cf6fecf6ef1ba851d4029df292173/common/src/main/java/com/viaversion/viarewind/protocol/protocol1_8to1_9/sound/SoundRemapper.java#L379",
+            "mapping_scope": "ViaRewind 3.0.0 Java 1.9 -> 1.8 compatibility mapping; not Hypixel packet proof",
+            "hypixel_original_1_8_id_verified": false,
+            "exact_pitch": null,
+            "exact_volume": null,
+            "position_attenuation": null,
+            "event_timing": null,
+            "dead_end_specific_original_sample": null
+          },
+          {
+            "modern_sound_id": "minecraft:entity.wither.spawn",
+            "candidate_event": "round_start",
+            "recognizer_source": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/tracker/ServerTracker.java#L73",
+            "implementation": "Sets roundStartSound; requires a numeric round title too.",
+            "association_evidence": "implemented_recognizer",
+            "viarewind_1_8_name": "mob.wither.spawn",
+            "mapping_source": "https://github.com/ViaVersion/ViaRewind/blob/27ff6d493f6cf6fecf6ef1ba851d4029df292173/common/src/main/java/com/viaversion/viarewind/protocol/protocol1_8to1_9/sound/SoundRemapper.java#L138",
+            "mapping_scope": "ViaRewind 3.0.0 Java 1.9 -> 1.8 compatibility mapping; not Hypixel packet proof",
+            "hypixel_original_1_8_id_verified": false,
+            "exact_pitch": null,
+            "exact_volume": null,
+            "position_attenuation": null,
+            "event_timing": null,
+            "dead_end_specific_original_sample": null
+          },
+          {
+            "modern_sound_id": "minecraft:entity.horse.armor",
+            "candidate_event": "double_gold_or_shopping_spree",
+            "recognizer_source": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/tracker/ServerTracker.java#L76",
+            "implementation": "Sets generic sound flag; subtitle color heuristic distinguishes Double Gold / Shopping Spree. Shopping Spree is not proven for Dead End.",
+            "association_evidence": "implemented_recognizer",
+            "viarewind_1_8_name": "mob.horse.armor",
+            "mapping_source": "https://github.com/ViaVersion/ViaRewind/blob/27ff6d493f6cf6fecf6ef1ba851d4029df292173/common/src/main/java/com/viaversion/viarewind/protocol/protocol1_8to1_9/sound/SoundRemapper.java#L403",
+            "mapping_scope": "ViaRewind 3.0.0 Java 1.9 -> 1.8 compatibility mapping; not Hypixel packet proof",
+            "hypixel_original_1_8_id_verified": false,
+            "exact_pitch": null,
+            "exact_volume": null,
+            "position_attenuation": null,
+            "event_timing": null,
+            "dead_end_specific_original_sample": null
+          },
+          {
+            "modern_sound_id": "minecraft:entity.wolf.shake",
+            "candidate_event": "max_ammo",
+            "recognizer_source": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/tracker/ServerTracker.java#L81",
+            "implementation": "Sets probableMaxAmmo.",
+            "association_evidence": "implemented_recognizer",
+            "viarewind_1_8_name": "mob.wolf.shake",
+            "mapping_source": "https://github.com/ViaVersion/ViaRewind/blob/27ff6d493f6cf6fecf6ef1ba851d4029df292173/common/src/main/java/com/viaversion/viarewind/protocol/protocol1_8to1_9/sound/SoundRemapper.java#L245",
+            "mapping_scope": "ViaRewind 3.0.0 Java 1.9 -> 1.8 compatibility mapping; not Hypixel packet proof",
+            "hypixel_original_1_8_id_verified": false,
+            "exact_pitch": null,
+            "exact_volume": null,
+            "position_attenuation": null,
+            "event_timing": null,
+            "dead_end_specific_original_sample": null
+          },
+          {
+            "modern_sound_id": "minecraft:block.anvil.use",
+            "candidate_event": "carpenter",
+            "recognizer_source": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/tracker/ServerTracker.java#L86",
+            "implementation": "Empty conditional body with carpenter comment only; no activation implemented here.",
+            "association_evidence": "comment_only_event_association",
+            "viarewind_1_8_name": "random.anvil_use",
+            "mapping_source": "https://github.com/ViaVersion/ViaRewind/blob/27ff6d493f6cf6fecf6ef1ba851d4029df292173/common/src/main/java/com/viaversion/viarewind/protocol/protocol1_8to1_9/sound/SoundRemapper.java#L144",
+            "mapping_scope": "ViaRewind 3.0.0 Java 1.9 -> 1.8 compatibility mapping; not Hypixel packet proof",
+            "hypixel_original_1_8_id_verified": false,
+            "exact_pitch": null,
+            "exact_volume": null,
+            "position_attenuation": null,
+            "event_timing": null,
+            "dead_end_specific_original_sample": null
+          },
+          {
+            "modern_sound_id": "minecraft:entity.zombie_horse.death",
+            "candidate_event": "insta_kill",
+            "recognizer_source": "https://github.com/FairCauth/Hypixel-Zombies-Mod/blob/fbc86a45c7f15a2fa720b411ad06d2d3ec5e9826/src/client/java/com/example/client/tracker/ServerTracker.java#L91",
+            "implementation": "Sets probableInstaKill.",
+            "association_evidence": "implemented_recognizer",
+            "viarewind_1_8_name": "mob.horse.zombie.death",
+            "mapping_source": "https://github.com/ViaVersion/ViaRewind/blob/27ff6d493f6cf6fecf6ef1ba851d4029df292173/common/src/main/java/com/viaversion/viarewind/protocol/protocol1_8to1_9/sound/SoundRemapper.java#L83",
+            "mapping_scope": "ViaRewind 3.0.0 Java 1.9 -> 1.8 compatibility mapping; not Hypixel packet proof",
+            "hypixel_original_1_8_id_verified": false,
+            "exact_pitch": null,
+            "exact_volume": null,
+            "position_attenuation": null,
+            "event_timing": null,
+            "dead_end_specific_original_sample": null
+          }
+        ],
+        "limitations": [
+          "Six distinct candidate names, not six complete or confirmed original event specifications.",
+          "Map guard permits multiple Zombies maps; no recorded Dead End session supplied with these constants.",
+          "Comment 1.3968254 is not a measured/validated pitch record.",
+          "No sound volume/pitch filtering in this handler.",
+          "Subtitle getString startsWith section-sign color checks are an author heuristic, not proof of original title text or formatting.",
+          "Modern sound names occur verbatim in a 1.9->1.8 compatibility table, but this does not prove the full newer-protocol conversion chain or the original Hypixel 1.8.9 packet.",
+          "Client-generated debug, damage, round/gold summaries and other helper UI are excluded.",
+          "Current ViaRewind NBT was downloaded but has compressed numeric IDs; it was not used to claim name mappings."
+        ]
+      }
+    },
+    {
+      "id": "replay-and-sound-route-audit",
+      "source_snapshot": "evidence/current-replay-and-sound-route-audit.json",
+      "assets": [
+        "assets/reference/33e114925c80-cowmunism-drive-minecraft-directory.jpg"
+      ],
+      "value": {
+        "sound_rendering_boundary": {
+          "source_url": "https://github.com/Marcelektro/MavenMCP-1.8.9/blob/077911526c083b5c6eefcef67db064dfa59ba04b/src/main/java/net/minecraft/client/audio/SoundManager.java#L419",
+          "source_class": "community-published MCP1.8.9 decompiled source mirror, not Hypixel source or current local binary",
+          "last_file_commit": "077911526c083b5c6eefcef67db064dfa59ba04b",
+          "extract": "sources/mcp189-sound-rendering-excerpt.json",
+          "method_line": 419,
+          "formula_line": 421,
+          "formula": "rendered_pitch = clamp(input_pitch * selected_resource_entry_pitch, 0.5, 2.0)",
+          "volume_method_line": 427,
+          "volume_paraphrase": "Input volume is multiplied by selected resource volume, clamped to0..1, then multiplied by category volume; playback also considers master volume and attenuation.",
+          "conditional_example": {
+            "input_pitch": 2.5,
+            "resource_entry_pitch": 1.0,
+            "rendered_pitch": 2.0,
+            "kind": "formula example only, not observed Hypixel packet or measured recording"
+          },
+          "conclusion": "SST recognizer constants cannot be treated as directly heard pitch; recorded audio also depends on resource selection and client settings.",
+          "packet_quantization": "Not promoted in this report. Direct S29 source retrieval via web returned restricted-URL failure; no bypass attempted.",
+          "original_client_binary_validated": false,
+          "original_hypixel_parameters_verified": false
+        },
+        "candidate_sound_inventory": {
+          "weapon_rows": 12,
+          "distinct_weapon_name_candidates": 10,
+          "by_sound_name": {
+            "mob.irongolem.hit": [
+              {
+                "weapon": "Pistol",
+                "recognizer_pitch": 2.5,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "random.explode": [
+              {
+                "weapon": "Shotgun",
+                "recognizer_pitch": 2.5,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "fireworks.blast_far": [
+              {
+                "weapon": "Sniper",
+                "recognizer_pitch": 0.5,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "fireworks.largeBlast": [
+              {
+                "weapon": "Rifle",
+                "recognizer_pitch": 2.5,
+                "dead_end_scope": "candidate"
+              },
+              {
+                "weapon": "RainbowRifle",
+                "recognizer_pitch": 2.5,
+                "dead_end_scope": "other_map_excluded"
+              },
+              {
+                "weapon": "DoubleBarrelShotgun",
+                "recognizer_pitch": 0.8,
+                "dead_end_scope": "other_map_excluded"
+              }
+            ],
+            "fire.ignite": [
+              {
+                "weapon": "ZombieZapper",
+                "recognizer_pitch": 0.5,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "ambient.weather.thunder": [
+              {
+                "weapon": "ElderGun",
+                "recognizer_pitch": 2.0,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "fire.fire": [
+              {
+                "weapon": "FlameThrower",
+                "recognizer_pitch": 2.0,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "random.bow": [
+              {
+                "weapon": "BlowDart",
+                "recognizer_pitch": 0.5,
+                "dead_end_scope": "historically_observed_2020_01_05"
+              }
+            ],
+            "mob.slime.attack": [
+              {
+                "weapon": "ZombieSoaker",
+                "recognizer_pitch": 2.0,
+                "dead_end_scope": "candidate"
+              }
+            ],
+            "dig.stone": [
+              {
+                "weapon": "GoldDigger",
+                "recognizer_pitch": 2.0,
+                "dead_end_scope": "candidate"
+              }
+            ]
+          },
+          "nonweapon_name_candidates": 6,
+          "original_game_sound_count": null,
+          "boundary": "12weapon recognizer rows collapse to10names; some rows are other maps. Six nonweapon names are separate recognizer/mapping candidates. Neither16 nor18 is a certified total of original DeadEnd sound events; reload/hit/empty/knife/rocket/windows/machines/death remain incomplete."
+        },
+        "outcome": "No downloadable original DeadEnd packet replay obtained; new source and rendering boundaries prevent false promotion of custom/derived audio."
+      }
+    }
+  ],
+  "use": "source_scoped_behavior_or_sound_fixtures",
+  "not_accepted_as_global_runtime_parameters": true,
+  "reference_path_policy": "Cross-references rebased to this kit; byte-identical originals remain in evidence/."
+}

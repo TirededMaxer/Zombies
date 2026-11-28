@@ -1,0 +1,232 @@
+{
+  "status": "downloaded_world_offline_audit_passed",
+  "source_url": "https://mega.nz/folder/zigm2SIb#tYUOFzpdng-PBsOx5cr85Q",
+  "discovery_url": "https://github.com/nightlibra/hypixel-assets",
+  "archive_path": "Hypixel Map Archive/!Hypixel Maps/Arcade Games/Regular Games/Zombies Maps/Prison.zip",
+  "archive_handle": "KuxGxbQD",
+  "source_archive_sha256": "43bbf131933d77096cf1ba624d75455d3248c5df03d0298be1187c74e2b0eb50",
+  "archive_node_timestamp_utc": "2025-04-18T19:38:54+00:00",
+  "timestamp_scope": "Archive upload metadata; not the game/map version.",
+  "source_identity": "Community archive; not an authenticated official world or certified June 2024 revision.",
+  "format": "Legacy numeric Blocks/Data Anvil; no DataVersion; all block IDs <=197; legacy entity/tile IDs.",
+  "chunks": 527,
+  "nonempty_chunks": 147,
+  "nonair_blocks": 345295,
+  "block_ids": {
+    "1": 137959,
+    "2": 12636,
+    "3": 91611,
+    "4": 1896,
+    "5": 10447,
+    "9": 1,
+    "12": 33,
+    "13": 1651,
+    "17": 3051,
+    "18": 7626,
+    "20": 400,
+    "23": 257,
+    "24": 584,
+    "25": 112,
+    "26": 118,
+    "28": 8,
+    "30": 746,
+    "31": 398,
+    "33": 40,
+    "34": 42,
+    "35": 3732,
+    "41": 1,
+    "42": 1405,
+    "43": 8250,
+    "44": 4974,
+    "45": 715,
+    "47": 308,
+    "48": 35,
+    "50": 15,
+    "51": 23,
+    "53": 112,
+    "55": 22,
+    "57": 2,
+    "58": 34,
+    "61": 8,
+    "63": 24,
+    "65": 95,
+    "66": 64,
+    "67": 338,
+    "68": 116,
+    "69": 73,
+    "71": 30,
+    "76": 48,
+    "77": 103,
+    "79": 10,
+    "82": 1553,
+    "85": 342,
+    "87": 20,
+    "95": 2280,
+    "96": 164,
+    "98": 1886,
+    "101": 2556,
+    "108": 554,
+    "109": 3152,
+    "112": 6036,
+    "114": 166,
+    "117": 5,
+    "118": 88,
+    "122": 1,
+    "123": 57,
+    "124": 31,
+    "125": 7,
+    "126": 1108,
+    "131": 13,
+    "134": 724,
+    "135": 96,
+    "136": 229,
+    "139": 369,
+    "140": 6,
+    "143": 85,
+    "144": 79,
+    "145": 19,
+    "148": 8,
+    "151": 365,
+    "153": 15,
+    "154": 15,
+    "155": 1488,
+    "156": 623,
+    "158": 1,
+    "159": 15073,
+    "160": 287,
+    "162": 494,
+    "163": 46,
+    "164": 127,
+    "166": 8566,
+    "167": 859,
+    "168": 791,
+    "169": 705,
+    "170": 1,
+    "171": 170,
+    "172": 3080,
+    "173": 346,
+    "174": 80,
+    "177": 2,
+    "179": 7,
+    "180": 122,
+    "181": 1,
+    "182": 2,
+    "183": 186,
+    "189": 46,
+    "191": 10
+  },
+  "data_versions": {
+    "None": 527
+  },
+  "bounds": {
+    "x": [
+      -13,
+      167
+    ],
+    "y": [
+      30,
+      107
+    ],
+    "z": [
+      -54,
+      130
+    ]
+  },
+  "entity_ids": {
+    "ArmorStand": 122
+  },
+  "tile_entity_ids": {
+    "Hopper": 15,
+    "Music": 112,
+    "Trap": 257,
+    "DLDetector": 365,
+    "Sign": 140,
+    "Skull": 79,
+    "FlowerPot": 6,
+    "Furnace": 8,
+    "Dropper": 1,
+    "Cauldron": 5,
+    "Banner": 2
+  },
+  "window_reference_anchors": 62,
+  "window_anchors_with_nearby_blocks": 62,
+  "original_level": {
+    "Data": {
+      "generatorName": "flat",
+      "GameType": 1,
+      "MapFeatures": 0,
+      "DayTime": 6000,
+      "initialized": 1,
+      "allowCommands": 1,
+      "GameRules": {
+        "doFireTick": "false",
+        "randomTickSpeed": "0",
+        "doMobSpawning": "false",
+        "doDaylightCycle": "false"
+      },
+      "Player": {
+        "SpawnForced": 1,
+        "abilities": {
+          "flying": 1
+        },
+        "playerGameType": 1,
+        "SpawnY": 256,
+        "SpawnZ": 0,
+        "SpawnX": 0,
+        "Dimension": 0,
+        "Rotation": [
+          0.0,
+          0.0
+        ],
+        "Pos": [
+          0.0,
+          256.0,
+          0.0
+        ]
+      },
+      "SpawnY": 256,
+      "SpawnZ": 0,
+      "SpawnX": 0,
+      "clearWeatherTime": 999999999,
+      "version": 19133,
+      "generatorOptions": ";0"
+    }
+  },
+  "original_world": "build/prison/downloaded-world/Prison",
+  "files": [
+    {
+      "path": "level.dat",
+      "bytes": 322,
+      "sha256": "25e061af9a695e8eb2682153650a426efa3704b09b35e2d42748976ba42ff8dc"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "bytes": 323584,
+      "sha256": "bb3a8fd214cc81579aafe05aa8b31ea5cc03222b15000731c43fdba99d6fbb52"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "bytes": 323584,
+      "sha256": "4393d2bafebb8789d04213d271288134ffa96dacfe9072c0fce91ac14e5f32ab"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "bytes": 778240,
+      "sha256": "1b4296ffd69c76a46c1a46e901790700d5517868bbfe4b4e985dcaad880e8dec"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "bytes": 802816,
+      "sha256": "5373cd8f3bd967f5e534932ebf8e89e45079c2e80253dcc03d4caf3876155a71"
+    }
+  ],
+  "source_world_bytes_preserved": true,
+  "remaining": [
+    "Original-server revision and complete block fidelity not certified.",
+    "Downloaded spawn is Y256; gameplay spawn must be surveyed before use.",
+    "Author floor-plan outlines at Y30..47 and model samples near Y56 remain in source template.",
+    "Window spawn/repair sides, shop/part bindings and native lighting not accepted yet."
+  ],
+  "native_loaded_in_this_offline_check": false,
+  "native_validation_report": "native-map-survey.json"
+}

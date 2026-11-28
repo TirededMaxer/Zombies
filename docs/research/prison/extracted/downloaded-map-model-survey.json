@@ -1,0 +1,169 @@
+{
+  "status": "saved_geometry_only",
+  "teleporter_models": [
+    {
+      "armor_stand_centroid": [
+        51.5,
+        69.78125,
+        9.5
+      ],
+      "entity_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "role": "map_pad",
+      "interaction_bounds_verified": false
+    },
+    {
+      "armor_stand_centroid": [
+        55.5,
+        69.78125,
+        22.5
+      ],
+      "entity_indices": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "role": "map_pad",
+      "interaction_bounds_verified": false
+    },
+    {
+      "armor_stand_centroid": [
+        97.5,
+        69.78125,
+        66.5
+      ],
+      "entity_indices": [
+        59,
+        60,
+        61,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "role": "map_pad",
+      "interaction_bounds_verified": false
+    },
+    {
+      "armor_stand_centroid": [
+        119.5,
+        62.78125,
+        8.5
+      ],
+      "entity_indices": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "role": "map_pad",
+      "interaction_bounds_verified": false
+    },
+    {
+      "armor_stand_centroid": [
+        122.5,
+        76.78125,
+        11.5
+      ],
+      "entity_indices": [
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "role": "map_pad",
+      "interaction_bounds_verified": false
+    },
+    {
+      "armor_stand_centroid": [
+        4.5,
+        55.78125,
+        -24.5
+      ],
+      "entity_indices": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        99,
+        100
+      ],
+      "role": "author_sample",
+      "interaction_bounds_verified": false
+    },
+    {
+      "armor_stand_centroid": [
+        93.5,
+        60.78125,
+        -17.5
+      ],
+      "entity_indices": [
+        109,
+        110,
+        111,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "role": "map_pad",
+      "interaction_bounds_verified": false
+    }
+  ],
+  "all_poses_and_equipment": "downloaded-map-entities.json",
+  "turret_and_quantum_turret_samples": "Author sample entities near (12.5,56,-24.5) and (28.5,56,-24.5).",
+  "native_model_visual_acceptance": false
+}

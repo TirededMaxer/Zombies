@@ -1,0 +1,149 @@
+{
+  "status": "prepared_world_native_load_and_geometry_preservation_passed",
+  "raw_floor_count": 49257,
+  "prepared_floor_count": 49256,
+  "removed_sample_only_floor": [
+    [
+      -4,
+      59.0,
+      -25
+    ]
+  ],
+  "gameplay_floor_coordinates_and_tall_safety_unchanged": true,
+  "native_block_changes": [
+    {
+      "position": [
+        -5,
+        58,
+        -26
+      ],
+      "before": [
+        55,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "position": [
+        -4,
+        58,
+        -26
+      ],
+      "before": [
+        55,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "position": [
+        -4,
+        58,
+        -25
+      ],
+      "before": [
+        122,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "position": [
+        -3,
+        58,
+        -25
+      ],
+      "before": [
+        55,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    {
+      "position": [
+        4,
+        58,
+        -25
+      ],
+      "before": [
+        148,
+        1
+      ],
+      "after": [
+        0,
+        0
+      ]
+    }
+  ],
+  "result": {
+    "status": "native_map_survey_passed",
+    "server": "git-Spigot-3c60ece-741a1bd (MC: 1.8.8)",
+    "player_width": 0.6,
+    "player_height": 1.8,
+    "tall_width": 0.7,
+    "tall_height": 2.4,
+    "floors": 49256,
+    "tall_floors": 47756,
+    "nonair_blocks_y58_plus": 325255,
+    "loaded_armor_stands": 96,
+    "elapsed_ms": 9427,
+    "client_launched": false,
+    "gameplay_validated": false
+  },
+  "window_geometry_counts": {
+    "player_crossing": 61,
+    "player_throat": 62,
+    "adult_crossing": 61,
+    "adult_throat": 62,
+    "tall_crossing": 61,
+    "tall_throat": 62
+  },
+  "window_route_exception": "window_48 needs descent after the sill; full native movement is not yet tested.",
+  "input_world_hashes": [
+    {
+      "path": "level.dat",
+      "sha256": "512fdfb24eafd45fbe11f7bc59194e8fefb602aa5d58fb62d4edaf56c53b6220"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "sha256": "ed27b7ba11c4a0953eb36243f20f9b8efa2ee75033f11289deb86e2a2ccae50d"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "sha256": "4a7f9937b540c1dc494d1fa478568745dddca7597d398f699e9bdcfa9ffd1168"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "sha256": "ad95fd11459f478a2d2ee400772c44db0a050c8001108fc331a1fe14f0618adf"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "sha256": "c436f17fbd81c5f331d812d1cb1fd5f62a18209a0915c06bd5585eb83f1029bd"
+    }
+  ],
+  "probe_source_hashes": [
+    {
+      "path": "tools/prison/native-survey/prepare.py",
+      "sha256": "3aa1341f3d2e52bdf085d89c085eb82ea26cdc109fcd04012e3387734c1d6ed0"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+      "sha256": "61c55a0011108cde82370d3f255e258dc3b51e3b821fd0feeeacb97d73f20748"
+    }
+  ],
+  "native_gameplay_validated": false,
+  "client_validated": false,
+  "released": false
+}

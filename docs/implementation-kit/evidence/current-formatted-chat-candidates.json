@@ -1,0 +1,426 @@
+{
+  "evidence_class": "formatted_client_recognizer_candidates_not_original_catalog",
+  "repository": "MinoraHaruki/MicuZombieHelper",
+  "commit": "541e624195f7db1cfbb6ebdf0c11abf80ec87c83",
+  "read_only_no_mod_execution": true,
+  "api_semantics": {
+    "method": "ChatLib.getChatMessage(event, true)",
+    "official_documentation": "https://chattriggers.com/javadocs/-chat-triggers/com.chattriggers.ctjs.minecraft.libs/-chat-lib/get-chat-message.html",
+    "verified_meaning": "true returns formatted text; ChatLib.replaceFormatting converts section-sign format markers into ampersand markers.",
+    "implementation_reference": "https://github.com/ChatTriggers/ChatTriggers/blob/master/src/main/kotlin/com/chattriggers/ctjs/minecraft/libs/ChatLib.kt"
+  },
+  "limitations": [
+    "作者手写匹配常量不是原始聊天抓包，可能陈旧、拼错或从未触发。",
+    "includes只匹配片段，不能补造用户名、前缀、空格或未出现的字段。",
+    "无同版本中文对照；不能从英文格式推算官方简中格式。",
+    "本模组新增音效和大字提醒不是原服内容，已另外明确排除。"
+  ],
+  "entries": [
+    {
+      "id": "micu-01",
+      "source_literal_ampersand_codes": "&r&aRepairing windows. Keep holding SNEAK to continue repairing.&r",
+      "unformatted_for_search": "Repairing windows. Keep holding SNEAK to continue repairing.",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 14,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L14",
+      "additional_callsites": [],
+      "visual_corroboration": "images/anpuuA4vFuY-0757.483.png corroborates visible English words and green color, not exact reset sequence or server version."
+    },
+    {
+      "id": "micu-02",
+      "source_literal_ampersand_codes": "&r&aYou have fully repaired this window!&r",
+      "unformatted_for_search": "You have fully repaired this window!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 15,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L15",
+      "additional_callsites": [
+        {
+          "file": "sources/MicuZombieHelper-features-windowalert.js",
+          "line": 36
+        }
+      ],
+      "visual_corroboration": "images/anpuuA4vFuY-0757.483.png corroborates visible English words and green color, not exact reset sequence or server version."
+    },
+    {
+      "id": "micu-03",
+      "source_literal_ampersand_codes": "&r&cStopped repairing. Hold SNEAK to continue repairing!&r",
+      "unformatted_for_search": "Stopped repairing. Hold SNEAK to continue repairing!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 16,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L16",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-04",
+      "source_literal_ampersand_codes": "&r&cStopped repairing. There are enemies nearby!&r",
+      "unformatted_for_search": "Stopped repairing. There are enemies nearby!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 17,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L17",
+      "additional_callsites": [
+        {
+          "file": "sources/MicuZombieHelper-features-windowalert.js",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "id": "micu-05",
+      "source_literal_ampersand_codes": "&r&cStopped repairing. Stay within range of the window to repair it!&r",
+      "unformatted_for_search": "Stopped repairing. Stay within range of the window to repair it!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 18,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L18",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-06",
+      "source_literal_ampersand_codes": "&r&cYou can't repair windows while enemies are nearby!&r",
+      "unformatted_for_search": "You can't repair windows while enemies are nearby!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 19,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L19",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-07",
+      "source_literal_ampersand_codes": "&r&erevived",
+      "unformatted_for_search": "revived",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 23,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L23",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-08",
+      "source_literal_ampersand_codes": "⊕",
+      "unformatted_for_search": "⊕",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 26,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L26",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-09",
+      "source_literal_ampersand_codes": "&r&7left the game.&r",
+      "unformatted_for_search": "left the game.",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 29,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L29",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-10",
+      "source_literal_ampersand_codes": "&r&7rejoined.&r",
+      "unformatted_for_search": "rejoined.",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 29,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L29",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-11",
+      "source_literal_ampersand_codes": "&r&7opened",
+      "unformatted_for_search": "opened",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 32,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L32",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-12",
+      "source_literal_ampersand_codes": "&r&7in the &r&5Lucky Chest&r&7! You have &r&c10s &r&7to claim it before it disappears!&r",
+      "unformatted_for_search": "in the Lucky Chest! You have 10s to claim it before it disappears!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 35,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L35",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-13",
+      "source_literal_ampersand_codes": "&r&7in the &r&5Lucky Chest&r&7!&r",
+      "unformatted_for_search": "in the Lucky Chest!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 36,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L36",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-14",
+      "source_literal_ampersand_codes": "&r&cSomeone else is using the Lucky Chest right now. Try again when they are finished!&r",
+      "unformatted_for_search": "Someone else is using the Lucky Chest right now. Try again when they are finished!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 37,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L37",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-15",
+      "source_literal_ampersand_codes": "&r&ewas knocked down by",
+      "unformatted_for_search": "was knocked down by",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 40,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L40",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-16",
+      "source_literal_ampersand_codes": "You have &r&c25s &r&eto revive them!&r",
+      "unformatted_for_search": "You have 25s to revive them!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 40,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L40",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-17",
+      "source_literal_ampersand_codes": "&r&eactivated &r&9&lMax Ammo&r&e!&r",
+      "unformatted_for_search": "activated Max Ammo!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 43,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L43",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-18",
+      "source_literal_ampersand_codes": "&r&eactivated &r&c&lInsta Kill&r&e for 10s!&r",
+      "unformatted_for_search": "activated Insta Kill for 10s!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 44,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L44",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-19",
+      "source_literal_ampersand_codes": "&r&eactivated &r&9&lCarpenter&r&e!&r",
+      "unformatted_for_search": "activated Carpenter!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 45,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L45",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-20",
+      "source_literal_ampersand_codes": "&r&eactivated &r&6&lBouns Gold&r&e!&r",
+      "unformatted_for_search": "activated Bouns Gold!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 46,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L46",
+      "additional_callsites": [],
+      "warning": "Source says Bouns Gold (spelling anomaly); retain source spelling, do not adopt as original Bonus Gold text."
+    },
+    {
+      "id": "micu-21",
+      "source_literal_ampersand_codes": "&r&eactivated &r&6&lDouble Gold&r&e for &r&c30s&r&e!&r",
+      "unformatted_for_search": "activated Double Gold for 30s!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 47,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L47",
+      "additional_callsites": [],
+      "visual_followup": {
+        "file": "images/sumo-second-double-gold-1801.280.jpg",
+        "report": "data/sumo-remaining-candidates.json",
+        "scope": "2017DeadEnd visible wording/color families only; rawformat remains unverified"
+      }
+    },
+    {
+      "id": "micu-22",
+      "source_literal_ampersand_codes": "&r&eactivated Shopping Spree for 20s!",
+      "unformatted_for_search": "activated Shopping Spree for 20s!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 48,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L48",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-23",
+      "source_literal_ampersand_codes": "&r  &r&e&l> &r&eThe &r&5Lucky Chest &r&eis temporarily dirt cheap. Buy now!&r",
+      "unformatted_for_search": "  > The Lucky Chest is temporarily dirt cheap. Buy now!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 49,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L49",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-24",
+      "source_literal_ampersand_codes": "&r&6+",
+      "unformatted_for_search": "+",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-hidemessages.js",
+      "source_line": 53,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/hidemessages.js#L53",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-25",
+      "source_literal_ampersand_codes": "&r&7You found &r&6The Puncher &r&7in the &r&5Lucky Chest&r&7! You have &r&c10s &r&7to claim it before it disappears!&r",
+      "unformatted_for_search": "You found The Puncher in the Lucky Chest! You have 10s to claim it before it disappears!",
+      "matching_kind": "apparently_complete_literal_matched_by_substring",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-puncher.js",
+      "source_line": 45,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/puncher.js#L45",
+      "additional_callsites": []
+    },
+    {
+      "id": "micu-26",
+      "source_literal_ampersand_codes": "&r&7&lSURVIVED!&r",
+      "unformatted_for_search": "SURVIVED!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-victory.js",
+      "source_line": 49,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/victory.js#L49",
+      "additional_callsites": [],
+      "warning": "Chat matching, not a title packet; scope may be other map. Custom victory overlay/audio explicitly excluded."
+    },
+    {
+      "id": "micu-27",
+      "source_literal_ampersand_codes": "&r&7&lESCAPED!&r",
+      "unformatted_for_search": "ESCAPED!",
+      "matching_kind": "fragment",
+      "map_scope": "module_targets_Alien_Arcadium_and_generic_Zombies_detection;_Dead_End_applicability_requires_corroboration",
+      "original_server_version": null,
+      "verified_original_format": false,
+      "source_file": "sources/MicuZombieHelper-features-victory.js",
+      "source_line": 49,
+      "source_url": "https://github.com/MinoraHaruki/MicuZombieHelper/blob/541e624195f7db1cfbb6ebdf0c11abf80ec87c83/features/victory.js#L49",
+      "additional_callsites": [],
+      "warning": "Chat matching, not a title packet; scope may be other map. Custom victory overlay/audio explicitly excluded."
+    }
+  ],
+  "excluded_custom_outputs": [
+    {
+      "file": "features/skillreadyalert.js",
+      "outputs": [
+        "Skill ready!",
+        "note.pling volume 2 pitch 3"
+      ],
+      "reason": "module constructs Text and calls World.playSound"
+    },
+    {
+      "file": "features/windowalert.js",
+      "outputs": [
+        "Fully Repaired!",
+        "Mobs Nearby!",
+        "note.pling volume 2 pitch 1"
+      ],
+      "reason": "module constructs overlay and calls World.playSound"
+    },
+    {
+      "file": "features/victory.js",
+      "outputs": [
+        "victory.ogg",
+        "victory.png"
+      ],
+      "reason": "module-owned playback and overlay on chat trigger"
+    },
+    {
+      "file": "features/puncher.js",
+      "outputs": [
+        "puncher.ogg",
+        "puncher.png"
+      ],
+      "reason": "module-owned playback and overlay on chat trigger"
+    }
+  ]
+}

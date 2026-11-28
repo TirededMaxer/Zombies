@@ -1,0 +1,161 @@
+{
+  "status": "all_seven_native_body_window_routes_passed",
+  "probe": "build/prison/native-window-prison-bodies-v3",
+  "raw_sha256": "6a9615b782a022f4d620b9b3ca013c8bcab4ad9409c26740d9643676bbc751af",
+  "cases": 434,
+  "windows": 62,
+  "body_forms": 7,
+  "closed": true,
+  "teleports_after_spawn": 0,
+  "groups": [
+    {
+      "entity_type": "BLAZE",
+      "baby": false,
+      "cases": 62,
+      "native_width": 0.6,
+      "native_height": 1.8
+    },
+    {
+      "entity_type": "PIG_ZOMBIE",
+      "baby": false,
+      "cases": 62,
+      "native_width": 0.6,
+      "native_height": 1.95
+    },
+    {
+      "entity_type": "PIG_ZOMBIE",
+      "baby": true,
+      "cases": 62,
+      "native_width": 0.3,
+      "native_height": 0.975
+    },
+    {
+      "entity_type": "SKELETON",
+      "baby": false,
+      "cases": 62,
+      "native_width": 0.6,
+      "native_height": 1.95
+    },
+    {
+      "entity_type": "WOLF",
+      "baby": false,
+      "cases": 62,
+      "native_width": 0.6,
+      "native_height": 0.8
+    },
+    {
+      "entity_type": "ZOMBIE",
+      "baby": false,
+      "cases": 62,
+      "native_width": 0.6,
+      "native_height": 1.95
+    },
+    {
+      "entity_type": "ZOMBIE",
+      "baby": true,
+      "cases": 62,
+      "native_width": 0.3,
+      "native_height": 0.975
+    }
+  ],
+  "source_snapshot": [
+    {
+      "path": "tools/prison/native-survey/prepare.py",
+      "sha256": "2867ed07296ffd242a69b90e3c2bf199e9acaf56a93f9b1067cbdb1af7abf551"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWorkbenchSurvey.java",
+      "sha256": "e79f234a472aea1a5b9807c7bc5947a33706f4a45e8b1e94a665cd3136ebc7ba"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+      "sha256": "653f6f273d95cc9b0ce50289b51d1d0db6500ae3a72a4182e06e0d037b314ca1"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWindowMotionSurvey.java",
+      "sha256": "2adb139bb3d8952f229af38f42d215dcda99e0c545c82ffc1474ffac272c744f"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonPartsSurvey.java",
+      "sha256": "13ce494d1bf72d279cbaa2cb72662f07c2f39d3bc38f749c0de739b2f280ab20"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMotionBodies.java",
+      "sha256": "fc7013e6a47a56d15e2a96eb6b911977ab952083bea0638fd0c6fa5630650d00"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+      "sha256": "b250bb4926a92e187d11faf52925c5b345dc1cd2c4b387e3ddba5816c3b99bb6"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/mob-visuals-adopted.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+      "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+      "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+      "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+      "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+      "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+      "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "b67246cc002b928f096d90232bdec2b3b043da86a2b1e05e6321e225ae5906f0"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+      "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+      "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "motion-bodies.json",
+      "sha256": "1177913d8d6884e4ae8226b90bc2ebbd56ed83819bac7a2cc31830688dac3a08"
+    },
+    {
+      "path": "spatial-candidate.json",
+      "sha256": "2e28f8cc72bf29808bb07286b1552f67a10d0fd3ed89df185095a316dcd1faf6"
+    },
+    {
+      "path": "plugins/PrisonMapSurvey.jar",
+      "sha256": "57e59b9a4b311b535ffd943efe5db71c1aa1ac1059f54efe98c4eb1040c3190d"
+    },
+    {
+      "path": "probe-source-hashes.json",
+      "sha256": "e64805c8e6467563456ab36d4754be141a4494fe0f0c76762891b4bd7b8e737a"
+    },
+    {
+      "path": "server.properties",
+      "sha256": "60abf94d666b8b5949b6b16d71ae66879960d4badc1907174344ccc260218da7"
+    }
+  ],
+  "boards_removed_before_motion": true,
+  "scope": "Production native body subclasses and ages, actual approach-to-landing movement, speed.25, boards removed before movement and restored after each body. Complete live breaking/repairing and player input have separate evidence.",
+  "full_gameplay_validated": false,
+  "released": false
+}

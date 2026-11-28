@@ -1,0 +1,30 @@
+[
+  {
+    "file": "sources/TileEntity.java",
+    "sha256": "f46a2cafcbc78a7d64e69fb7932ea70a9b0497cbef9f7328c93450a7d317ba97",
+    "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/master/src/main/java/net/minecraft/tileentity/TileEntity.java",
+    "role": "public decompiled 1.8.9 format reference, not official source publication",
+    "retrieved": "2026-10-08"
+  },
+  {
+    "file": "sources/EntityList.java",
+    "sha256": "f5c5d65feb096aa00df9eab04938694a4ace79a800f2c4e70da5a3703952b334",
+    "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/master/src/main/java/net/minecraft/entity/EntityList.java",
+    "role": "public decompiled 1.8.9 format reference, not official source publication",
+    "retrieved": "2026-10-08"
+  },
+  {
+    "file": "sources/AnvilChunkLoader.java",
+    "sha256": "eaebdc86bc94fe53b7aba4e59d0ed44743955ee98bfb58018ff66020e5a9b273",
+    "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/master/src/main/java/net/minecraft/world/chunk/storage/AnvilChunkLoader.java",
+    "role": "public decompiled 1.8.9 format reference, not official source publication",
+    "retrieved": "2026-10-08"
+  },
+  {
+    "file": "sources/EntityArmorStand.java",
+    "sha256": "8478478b292f9af9c18de9423b0aa129f7fc5fd16c69489dd82cc3fda34a8ac7",
+    "url": "https://raw.githubusercontent.com/Marcelektro/MavenMCP-1.8.9/master/src/main/java/net/minecraft/entity/item/EntityArmorStand.java",
+    "role": "public decompiled 1.8.9 format reference, not official source publication",
+    "retrieved": "2026-10-08"
+  }
+]

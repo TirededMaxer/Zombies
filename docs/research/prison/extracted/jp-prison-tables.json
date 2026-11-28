@@ -1,0 +1,1656 @@
+{
+  "source_url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "source_file": "docs/research/prison/sources/jp-wiki-prison.html",
+  "sha256": "6cae757bd131089e56266adc2898375ae2ec434cb54bdff927375dd27a5f6c9e",
+  "tables": [
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Fast Revive",
+        "Perk",
+        "500",
+        "Corridorsの扉の左"
+      ],
+      [
+        "Rifle",
+        "武器",
+        "500",
+        "2階の窓と反対の角"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Green Key Pass",
+        "Green Key Pass",
+        "緑のレコード",
+        "ランダムな独房の中"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Shotgun",
+        "武器",
+        "500",
+        "右奥の階段を降りてすぐ"
+      ],
+      [
+        "Sniper",
+        "武器",
+        "800",
+        "2階のMonito roomの先を左折した角"
+      ],
+      [
+        "革防具 C&B",
+        "防具",
+        "300",
+        "入ってすぐ"
+      ],
+      [
+        "Telepoter",
+        "-",
+        "250",
+        "2階の廊下の途中"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Faded Yellow Key Pass",
+        "Yellow Key Pass",
+        "白のレコード",
+        "入ってすぐ右の看守室の様な部屋の中"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Quick Fire",
+        "Perk",
+        "1000",
+        "入って左折した奥"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Yellow Ink",
+        "Yellow Key Pass",
+        "黄色の染料",
+        "ランダムな机の上"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "革防具 H&L",
+        "防具",
+        "300",
+        "入って右"
+      ],
+      [
+        "Flame Bullet",
+        "Perk",
+        "750",
+        "正面の窓際"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Sharpened \"Tool\"",
+        "Yellow Key Pass",
+        "ガストの涙",
+        "入口左右どちらかの棚or窓際の机の上"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Frozen Bullet",
+        "Perk",
+        "1000",
+        "入って右奥"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Shotgun",
+        "武器",
+        "500",
+        "入って右折した先"
+      ],
+      [
+        "Ultimate",
+        "-",
+        "1500",
+        "入って左折した先"
+      ],
+      [
+        "Telepoter",
+        "-",
+        "250",
+        "入って左折した左"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "チェーン防具 C&B",
+        "防具",
+        "550",
+        "奥の本棚の間"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Key Blueprint",
+        "Red Key Pass",
+        "本",
+        "ランダムな本棚の上"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Extra weapon",
+        "Perk",
+        "1500",
+        "入ってすぐ"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Old Key Printer",
+        "Red Key Pass",
+        "鉄の馬鎧",
+        "棚の上か下"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Nail Gun",
+        "武器",
+        "820",
+        "入って右側の通路を進み、右"
+      ],
+      [
+        "Extra Health",
+        "Perk",
+        "回数によって変動(下記参照)",
+        "入って右"
+      ]
+    ],
+    [
+      [
+        "回数",
+        "必要Gold"
+      ],
+      [
+        "1",
+        "500"
+      ],
+      [
+        "2",
+        "1000"
+      ],
+      [
+        "3",
+        "1500"
+      ],
+      [
+        "4",
+        "2000"
+      ],
+      [
+        "5",
+        "2500"
+      ],
+      [
+        "6",
+        "3500"
+      ],
+      [
+        "7",
+        "5000"
+      ]
+    ],
+    [
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Red Ink",
+        "Red Key Pass",
+        "レッドストーン",
+        "扉横の棚かパーテーションの上or右通路の窓横or右奥の部屋の椅子の後ろ"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Rocket Launcher",
+        "武器",
+        "900",
+        "Guard's Quartersの扉がある角"
+      ],
+      [
+        "チェーン H&L",
+        "防具",
+        "450",
+        "左手前の壁際"
+      ],
+      [
+        "Mega Critical Bullets",
+        "Perk",
+        "2500",
+        "左の壁際"
+      ],
+      [
+        "Telepoter",
+        "-",
+        "250",
+        "奥の鉄格子の手前"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Broken Key Pass",
+        "Red Key Pass",
+        "割れたレコード",
+        "奥の作業台が積まれた横(The Courtsにある場合もある)"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Double Barrel Shotgun",
+        "武器",
+        "1330",
+        "階段の左"
+      ],
+      [
+        "The Baller",
+        "武器",
+        "1200",
+        "コートの左サイド(パーツを集めて開放)"
+      ],
+      [
+        "Golden Bullets",
+        "Perk",
+        "1000",
+        "倉庫の間"
+      ],
+      [
+        "Telepoter",
+        "-",
+        "250",
+        "Allywayの壁の前"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Broken Key Pass",
+        "Red Key Pass",
+        "割れたレコード",
+        "どちらかの倉庫の棚の上(Yardにある場合もある)"
+      ],
+      [
+        "Orange Basketball",
+        "The Baller",
+        "バスケットボール",
+        "階段の左下"
+      ],
+      [
+        "Striped Basketball",
+        "The Baller",
+        "バスケットボール",
+        "階段の左上につながる梁の上"
+      ],
+      [
+        "Basketball-Flavored Basketball",
+        "The Baller",
+        "バスケットボール",
+        "階段右の窓横"
+      ],
+      [
+        "Basketball(バスケットボール)",
+        "The Baller",
+        "バスケットボール",
+        "Officesの扉がある段差の下"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Team Machine",
+        "-",
+        "-",
+        "奥右"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Turret Base",
+        "Deployable Turret",
+        "棒",
+        "左側の荷物の下or途中の柱の裏or奥のコンテナの裏"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Rail Gun",
+        "武器",
+        "820",
+        "入口から直進した先"
+      ],
+      [
+        "Telepoter",
+        "-",
+        "250",
+        "入ってすぐ右"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "Black Hole Gun",
+        "武器",
+        "2150",
+        "最奥"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "ダイヤモンドのブーツ",
+        "防具",
+        "1800",
+        "最奥"
+      ],
+      [
+        "Telepoter",
+        "-",
+        "250",
+        "入ってすぐ右"
+      ],
+      [
+        "Power Switch",
+        "-",
+        "1000Gold",
+        "進んで左の部屋(浸水解除で開放)"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "The Boiler",
+        "-",
+        "-",
+        "奥の段差の上のボタン"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Turret Zombie Sensor",
+        "Deployable Turret",
+        "レッドストーントーチ",
+        "右の棚or左の荷物の裏"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "ダイヤモンドのヘルメット",
+        "防具",
+        "1800",
+        "地下への階段の横"
+      ],
+      [
+        "Deployable Turret",
+        "Skill",
+        "1450",
+        "地下"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Turret Muzzle",
+        "Deployable Turret",
+        "鉄格子",
+        "地下の瓦礫の中(Guard's Quartersにある場合もある)"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "鉄防具 C&B",
+        "防具",
+        "1150",
+        "Yard側から入って右"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Turret Muzzle",
+        "Deployable Turret",
+        "鉄格子",
+        "Guard's Gunroomの扉横の棚の上(Guard's Gunroomにある場合もある)"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "鉄防具 H&L",
+        "防具",
+        "1050",
+        "最奥"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "Turret Head",
+        "Deployable Turret",
+        "白い立方体",
+        "入ってすぐ右の小部屋or左の棚or最奥の個室の中"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "ダイヤモンドのレギンス",
+        "防具",
+        "2250",
+        "入ってすぐ右"
+      ],
+      [
+        "ダイヤモンドのチェストプレート",
+        "防具",
+        "2500",
+        "廊下を右折して左折"
+      ],
+      [
+        "パーツ",
+        "完成品",
+        "見た目",
+        "場所"
+      ],
+      [
+        "NFC Chip",
+        "Black Key Pass",
+        "金塊",
+        "廊下の途中の棚or廊下の瓦礫のどちらか"
+      ],
+      [
+        "Black Key Pass Fragment",
+        "Black Key Pass",
+        "黒いレコード",
+        "廊下を直進して左の部屋の中"
+      ],
+      [
+        "Prison-Grade Key Pass Glue",
+        "Black Key Pass",
+        "砂糖",
+        "廊下を直進した先の机の下or観葉植物の上"
+      ]
+    ],
+    [
+      [
+        "買えるもの",
+        "種類",
+        "必要Gold",
+        "場所"
+      ],
+      [
+        "The Helicopter",
+        "-",
+        "難易度によって変動(下記参照)",
+        "中央の机の上"
+      ]
+    ],
+    [
+      [
+        "難易度",
+        "必要Gold"
+      ],
+      [
+        "Normal",
+        "3250"
+      ],
+      [
+        "Hard",
+        "5000"
+      ],
+      [
+        "RIP",
+        "7500"
+      ]
+    ],
+    [
+      [
+        "+",
+        "Prisonの敵mob一覧",
+        "Prisoner Zombie(Celled Prisoner Zombie) 普通のゾンビ枠。囚人服のような革防具を着て口を開けている。目を閉じている固体は基本素手で、見開いている固体は木の剣を持っている。Roundが進むと剣とブーツが強化される。 r3~10にCell Blockの独房に湧く固体は名前にCelledが付く。 Prisoner Pigman(Celled Prisoner Pigman) ゾンビピッグマン。囚人服のような革防具を着ている。目がつぶらな固体は素手で、見開いている固体は木の剣を持っている。火炎耐性を持つ(バニラの仕様)。 r3~10にCell Blockの独房に湧く固体は名前にCelledが付く。 Guard Zombie 看守の制服の様な見た目の革防具を着て棒を持ったゾンビ。Cell Blockの広場に不意打ちのごとく現れる点以外はあまり変わらない。少し体力が高い。 ボスのAngry Prisoner PigmanとWardenによって召喚される。 Baby Prisoner Pigman チビゾンビピッグマン。木の剣を持っている。小型mobなので1マスの穴を通れる。他の敵より足が速く攻撃力が高いため注意。湧いたら優先的に倒すべし。Roundが進むと剣が強化される。火炎耐性を持つ(バニラの仕様)。 Zombie Wolf 普通の狼。小型mobなので1マスの穴を通れる。序盤にしか出現せず他のマップのように大量発生はしないが、依然として厄介なので優先的に対処しよう。 Celled Prisoner Pigman Follower ゾンビピッグマン…の頭を被ったゾンビ。囚人服を着て木の剣を持っている。Round6にしか出現しない珍しい敵mob。足が非常に遅いのでなかなか独房から出てこない。他はPrisoner Zombieと同じ。 Tank Zombie 鉄とチェインの防具を着てフェイスシールドを被ったゾンビ。体力、防御力が高く、ノックバックしない。序盤は足が遅いがRoundが進むと他の敵mobと同等の速度になる。 Round11以降ではこの敵を倒しきれず倒されることも多い。遠くから倒すか、Shotgun等で大ダメージを与えよう。 銃ではノックバックしないが、近接武器などで殴るとノックバックさせられる。距離を取りたい時に使おう(？) Prisoner Skeleton 囚人服のような革防具を着たスケルトン。何も持っていないように見えるが、プレイヤーと一定の距離を保ち、矢を飛ばして遠距離攻撃をしてくる。Dead EndのSkeletonと違いダメージは高くないもののノックバックが厄介。矢の攻撃で他の敵を押し出してくることもある。 Shady Skeleton 帽子を被ったような見た目のスケルトン。プレイヤーに近づくと頭以外は透明化する。透明化なので当たり判定表示も消える。他はPrisoner Skeletonと同じ。 Human Zombie スティーブの頭を被ったゾンビ。銃(クワ)を持っており、中距離から一定間隔で3連撃をしてくる。最初に持っているのは木のクワだが、攻撃はおそらくライフルのもの。Roundが進むとチェーン防具を着用し、銃の素材が石に変わる。 Bomb 黒い革防具を着て頭に時限爆弾を被ったゾンビ。プレイヤーと一定の距離を保ち、爆弾を飛ばしてくる。爆発のダメージは低いものの範囲攻撃でノックバックがあるのでかなり厄介。また、死亡時に小規模な爆発を起こす。ゾンビだが近接攻撃はしてこない。 Murder Zombie 赤い革防具とチェーンレギンスを着て、鉄の斧を持ったゾンビ。赤いフェイスマスクをしているように見える。Round15にしか出現しないが、数が多く攻撃力も高いので注意。とはいえただのゾンビである。 Murder Pigman チェーン防具を着て金の斧を持ち、血塗れの顔のゾンビピッグマン。Prisoner Pigmanの強化版といったところだろうか。火炎耐性を持つ(バニラの仕様)。 Inferno Pigman 赤い革防具を着てブレイズロッドを持った、半分焼けたゾンビピッグマン頭のゾンビ。攻撃に着火能力を持つ。 King Drowned 金の防具を着て金の剣を持ち王冠を被ったドラウンド。プリズマリンの欠片を投げて遠距離攻撃をしてくる。ノックバックがウザいので優先的に処理すべきだが、攻撃力は高くないので防具が整っていれば放っておいても問題ない。 Basketball Zombie 青い革防具とハチマキを着てバスケットボールを持ったゾンビ。 Tank Drowned 鉄とチェーンの防具を着て鉄の斧を持ったドラウンド(実態はドラウンド頭を被ったゾンビ。以降も同じ)。Tank Zombieのドラウンド版のようだが、体力は高くなく足も遅くない。 Frost Zombie 空色の革防具を着た凍っているような見た目のゾンビ。周囲に白い霜のようなパーティクルを放っている。殴られると5秒間の移動速度低下Ⅲが付く。Roundが進むと石の剣、最終的にはダイヤの剣を持つ。 Drowned 革防具を着てプリズマリンの欠片を持ったドラウンド。King Drownedの手下(?)で、攻撃方法は同じ。こちらは数が多いので優先的に処理すべき。 Scuba Zombie シュノーケリングゴーグルを着けたゾンビ。攻撃力はそこまでだが攻撃頻度が高い。他が溺れている中こいつだけは用意周到である。(特筆すべき特徴がない) Drowned Wolf 泡を纏ったオオカミ。Dead EndのRound21以降のZombie Wolf枠。つまり足が速く数が多い。Round21以降の主な死因の1つ。 ボスのWardenによって召喚される。 Knight Drowned 青緑色の革防具を着てダイヤの剣を持ったドラウンド。攻撃力がとても高く、そこそこの数が出現する。Round21以降の主な死因の1つ。 Fly Zombie 某ハンバーガーチェーンの制服のような防具を着たゾンビ。石のシャベルを持っている。攻撃に着火能力がある。 Fly Pigman Fly Zombieのゾンビピッグマン版。火炎耐性を持つ(バニラの仕様)。 Nurse Zombie 看護師のような白い革防具を着たゾンビ。一定時間おきにハートのパーティクルを出して周囲の敵を回復する。 Blaze ただのブレイズ。Boiler Roomのスイッチを押すと室内に9体出現する。火炎耐性を持つ(バニラの仕様)。"
+      ]
+    ],
+    [
+      [
+        "特殊行動名",
+        "効果"
+      ],
+      [
+        "Summon Minions",
+        "Guard ZombieとDrowned Wolfを6体ずつ召喚する"
+      ],
+      [
+        "Fireball Mania",
+        "爆発する火球を連射してくる"
+      ],
+      [
+        "Lightning Armageddon",
+        "発動場所を中心とする広範囲に雷を落とし大ダメージを与える。"
+      ]
+    ],
+    [
+      [
+        "Round",
+        "wave",
+        "時刻",
+        "出現する敵",
+        "敵総数",
+        "敵総数",
+        "備考"
+      ],
+      [
+        "Round1",
+        "1",
+        "0:10",
+        "Prisoner Zombie×4",
+        "4",
+        "8",
+        ""
+      ],
+      [
+        "Round1",
+        "2",
+        "0:20",
+        "Prisoner Zombie×2、Prisoner Pigman×2",
+        "4",
+        "8",
+        ""
+      ],
+      [
+        "Round2",
+        "1",
+        "0:10",
+        "Prisoner Zombie×2、Prisoner Pigman×2",
+        "4",
+        "10",
+        ""
+      ],
+      [
+        "Round2",
+        "2",
+        "0:20",
+        "Celled Prisoner Zombie×2",
+        "2",
+        "10",
+        ""
+      ],
+      [
+        "Round2",
+        "3",
+        "0:30",
+        "Prisoner Zombie×2、Prisoner Pigman×2",
+        "4",
+        "10",
+        ""
+      ],
+      [
+        "Round3",
+        "1",
+        "0:10",
+        "Celled Prisoner Zombie×2、Celled Prisoner Pigman",
+        "3",
+        "14",
+        ""
+      ],
+      [
+        "Round3",
+        "2",
+        "0:17",
+        "Celled Prisoner Zombie×2、Celled Prisoner Pigman",
+        "3",
+        "14",
+        ""
+      ],
+      [
+        "Round3",
+        "3",
+        "0:24",
+        "Celled Prisoner Zombie×2、Celled Prisoner Pigman×2",
+        "4",
+        "14",
+        ""
+      ],
+      [
+        "Round3",
+        "4",
+        "0:31",
+        "Celled Prisoner Zombie×2、Celled Prisoner Pigman、Guard Zombie",
+        "4",
+        "14",
+        ""
+      ],
+      [
+        "Round4",
+        "1",
+        "0:10",
+        "Prisoner Zombie×2、Guard Zombie、Baby Prisoner Pigman",
+        "4",
+        "15",
+        "PZ:木剣"
+      ],
+      [
+        "Round4",
+        "2",
+        "0:17",
+        "Celled Prisoner Zombie、Celled Prisoner Pigman",
+        "2",
+        "15",
+        ""
+      ],
+      [
+        "Round4",
+        "3",
+        "0:24",
+        "Prisoner Zombie×3、Baby Prisoner Pigman",
+        "4",
+        "15",
+        "PZ:素手"
+      ],
+      [
+        "Round4",
+        "4",
+        "0:31",
+        "Celled Prisoner Zombie×2、Celled Prisoner Pigman、Guard Zombie×2",
+        "5",
+        "15",
+        ""
+      ],
+      [
+        "Round5",
+        "1",
+        "0:10",
+        "Guard Zombie×2、Zombie Wolf×2",
+        "4",
+        "16",
+        ""
+      ],
+      [
+        "Round5",
+        "2",
+        "0:20",
+        "Guard Zombie×2、Zombie Wolf×3",
+        "5",
+        "16",
+        ""
+      ],
+      [
+        "Round5",
+        "3",
+        "0:30",
+        "Guard Zombie×3、Zombie Wolf×4",
+        "7",
+        "16",
+        ""
+      ],
+      [
+        "Round6",
+        "1",
+        "0:10",
+        "Prisoner Zombie×2、Celled Prisoner Zombie、Guard Zombie×2",
+        "5",
+        "16",
+        "PZ,CZ:木剣"
+      ],
+      [
+        "Round6",
+        "2",
+        "0:20",
+        "Prisoner Zombie×5(3)",
+        "5",
+        "16",
+        "(PZ:素手)"
+      ],
+      [
+        "Round6",
+        "3",
+        "0:30",
+        "Celled Prisoner Zombie×3、Celled Prisoner Pigman Follower×3",
+        "6",
+        "16",
+        ""
+      ],
+      [
+        "Round7",
+        "1",
+        "0:10",
+        "Prisoner Zombie×3、Prisoner Pigman×3、Guard Zombie×3",
+        "9",
+        "20",
+        ""
+      ],
+      [
+        "Round7",
+        "2",
+        "0:20",
+        "Prisoner Zombie×3、Prisoner Pigman×2",
+        "5",
+        "20",
+        ""
+      ],
+      [
+        "Round7",
+        "3",
+        "0:30",
+        "Celled Prisoner Zombie×3、Celled Prisoner Pigman×2、Zombie Wolf",
+        "6",
+        "20",
+        "CZ:素手"
+      ],
+      [
+        "Round8",
+        "1",
+        "0:10",
+        "Celled Prisoner Zombie×2、Celled Prisoner Pigman×2、Guard Zombie×3",
+        "7",
+        "23",
+        ""
+      ],
+      [
+        "Round8",
+        "2",
+        "0:25",
+        "Prisoner Zombie×5(2)、Prisoner Pigman×3、Baby Prisoner Pigman×2",
+        "10",
+        "23",
+        "(PZ:石剣,鎖靴)"
+      ],
+      [
+        "Round8",
+        "3",
+        "0:40",
+        "Prisoner Zombie×4(1)、Prisoner Pigman×2",
+        "6",
+        "23",
+        ""
+      ],
+      [
+        "Round9",
+        "1",
+        "0:10",
+        "Prisoner Zombie×5(2)、Prisoner Pigman×2、Guard Zombie×4",
+        "11",
+        "24",
+        ""
+      ],
+      [
+        "Round9",
+        "2",
+        "0:25",
+        "Celled Prisoner Zombie×3、Celled Prisoner Pigman×3",
+        "6",
+        "24",
+        ""
+      ],
+      [
+        "Round9",
+        "3",
+        "0:35",
+        "Prisoner Zombie×5(2)、Prisoner Pigman×2",
+        "7",
+        "24",
+        ""
+      ],
+      [
+        "Round10",
+        "1",
+        "0:10",
+        "Prisoner Zombie×5(2)、Prisoner Pigman×2、Guard Zombie×4",
+        "11",
+        "17(41)",
+        ""
+      ],
+      [
+        "Round10",
+        "2",
+        "0:25",
+        "Celled Prisoner Zombie×3(2)、Celled Prisoner Pigman×2",
+        "5",
+        "17(41)",
+        "(CZ:木剣)"
+      ],
+      [
+        "Round10",
+        "3",
+        "0:45",
+        "Angry Prisoner Zombie(Angry Prisoner Zombie Minion×3、Angry Prisoner Zombie Follower×9、Guard Zombie×12)",
+        "1(25)",
+        "17(41)",
+        "(分裂、召喚)"
+      ],
+      [
+        "Round11",
+        "1",
+        "0:10",
+        "Prisoner Zombie×3、Guard Zombie×5、Baby Prisoner Pigman×2、Tank Zombie×2",
+        "12",
+        "29",
+        "PZ:石剣,鎖靴"
+      ],
+      [
+        "Round11",
+        "2",
+        "0:25",
+        "Prisoner Zombie×3、Guard Zombie、Baby Prisoner Pigman×2、Tank Zombie×2",
+        "8",
+        "29",
+        ""
+      ],
+      [
+        "Round11",
+        "3",
+        "0:40",
+        "Prisoner Zombie×3、Guard Zombie、Baby Prisoner Pigman×2、Tank Zombie×3",
+        "9",
+        "29",
+        ""
+      ],
+      [
+        "Round12",
+        "1",
+        "0:10",
+        "Prisoner Zombie×2、Guard Zombie×5、Tank Zombie×5、Prisoner Skeleton×2",
+        "14",
+        "33",
+        ""
+      ],
+      [
+        "Round12",
+        "2",
+        "0:25",
+        "Prisoner Zombie×3、Guard Zombie×2、Tank Zombie×3、Prisoner Skeleton×3",
+        "11",
+        "33",
+        ""
+      ],
+      [
+        "Round12",
+        "3",
+        "0:37",
+        "Prisoner Zombie×3、Guard Zombie、Tank Zombie×2、Prisoner Skeleton×2",
+        "8",
+        "33",
+        ""
+      ],
+      [
+        "Round13",
+        "1",
+        "0:10",
+        "Tank Zombie×2、Shady Skeleton×4、Human Zombie×4",
+        "10",
+        "31",
+        ""
+      ],
+      [
+        "Round13",
+        "2",
+        "0:22",
+        "Tank Zombie×2、Shady Skeleton×4、Human Zombie×3、Bomb×4",
+        "13",
+        "31",
+        ""
+      ],
+      [
+        "Round13",
+        "3",
+        "0:34",
+        "Tank Zombie×2、Shady Skeleton×3、Human Zombie×3",
+        "8",
+        "31",
+        ""
+      ],
+      [
+        "Round14",
+        "1",
+        "0:10",
+        "Tank Zombie×2、Shady Skeleton×3、Human Zombie×3、Bomb×4",
+        "12",
+        "34",
+        ""
+      ],
+      [
+        "Round14",
+        "2",
+        "0:25",
+        "Shady Skeleton×3、Human Zombie×4、Bomb×4",
+        "11",
+        "34",
+        ""
+      ],
+      [
+        "Round14",
+        "3",
+        "0:37",
+        "Tank Zombie×2、Shady Skeleton×3、Human Zombie×2、Bomb×4",
+        "11",
+        "34",
+        "HZ:石鍬,鎖胴"
+      ],
+      [
+        "Round15",
+        "1",
+        "0:10",
+        "Bomb×3、Murder Zombie×5、Murder Pigman×5",
+        "13",
+        "39",
+        ""
+      ],
+      [
+        "Round15",
+        "2",
+        "0:25",
+        "Bomb×3、Murder Zombie×5、Murder Pigman×5",
+        "13",
+        "39",
+        ""
+      ],
+      [
+        "Round15",
+        "3",
+        "0:40",
+        "Bomb×3、Murder Zombie×5、Murder Pigman×5",
+        "13",
+        "39",
+        ""
+      ],
+      [
+        "Round16",
+        "1",
+        "0:10",
+        "Prisoner Zombie×5、Baby Prisoner Pigman×4、Tank Zombie×3",
+        "12",
+        "40",
+        "PZ:木剣"
+      ],
+      [
+        "Round16",
+        "2",
+        "0:22",
+        "Prisoner Pigman×6、Baby Prisoner Pigman×5、Prisoner Skeleton×5",
+        "16",
+        "40",
+        "BP:石剣"
+      ],
+      [
+        "Round16",
+        "3",
+        "0:37",
+        "Prisoner Zombie×6、Tank Zombie×2、Prisoner Skeleton×4",
+        "12",
+        "40",
+        "PZ:鉄剣,鎖靴"
+      ],
+      [
+        "Round17",
+        "1",
+        "0:10",
+        "Prisoner Zombie×8(2)、Prisoner Pigman×2、Tank Zombie×3",
+        "13",
+        "44",
+        "(PZ:石剣,鎖靴)"
+      ],
+      [
+        "Round17",
+        "2",
+        "0:22",
+        "Prisoner Skeleton×8、Murder Pigman×4、Inferno Pigman×3",
+        "15",
+        "44",
+        ""
+      ],
+      [
+        "Round17",
+        "3",
+        "0:42",
+        "Tank Zombie×2、Shady Skeleton×5、Human Zombie×7、Bomb×2",
+        "16",
+        "44",
+        ""
+      ],
+      [
+        "Round18",
+        "1",
+        "0:10",
+        "Prisoner Zombie×7、Prisoner Pigman×3、Tank Zombie×4",
+        "14",
+        "42",
+        ""
+      ],
+      [
+        "Round18",
+        "2",
+        "0:25",
+        "Prisoner Skeleton×6、Murder Pigman×4、Inferno Pigman×4",
+        "14",
+        "42",
+        ""
+      ],
+      [
+        "Round18",
+        "3",
+        "0:45",
+        "Shady Skeleton×6、Human Zombie×5、Bomb×3",
+        "14",
+        "42",
+        "HZ:木鍬"
+      ],
+      [
+        "Round19",
+        "1",
+        "0:10",
+        "Tank Zombie×5、Murder Pigman×6、King Drowned×4",
+        "15",
+        "53",
+        ""
+      ],
+      [
+        "Round19",
+        "2",
+        "0:25",
+        "Prisoner Zombie×6、Shady Skeleton×6、Bomb×4、Inferno Pigman×5",
+        "21",
+        "53",
+        ""
+      ],
+      [
+        "Round19",
+        "3",
+        "0:45",
+        "Human Zombie×5、Basketball Zombie×6、Tank Drowned×6",
+        "17",
+        "53",
+        ""
+      ],
+      [
+        "Round20",
+        "1",
+        "0:10",
+        "Tank Zombie×6、Murder Pigman×6、King Drowned×4",
+        "16",
+        "38(+3x)",
+        ""
+      ],
+      [
+        "Round20",
+        "2",
+        "0:25",
+        "Prisoner Zombie×6、Shady Skeleton×6、Bomb×4、Inferno Pigman×5",
+        "21",
+        "38(+3x)",
+        ""
+      ],
+      [
+        "Round20",
+        "3",
+        "0:40",
+        "Corrupeted Pigman(Headless Pigman×3x)",
+        "1(+3x)",
+        "38(+3x)",
+        "(召喚)"
+      ],
+      [
+        "Round21",
+        "1",
+        "0:10",
+        "Frost Zombie×8",
+        "8",
+        "61",
+        ""
+      ],
+      [
+        "Round21",
+        "2",
+        "0:20",
+        "Frost Zombie×10",
+        "10",
+        "61",
+        ""
+      ],
+      [
+        "Round21",
+        "3",
+        "0:35",
+        "Frost Zombie×13",
+        "13",
+        "61",
+        ""
+      ],
+      [
+        "Round21",
+        "4",
+        "0:55",
+        "Frost Zombie×13",
+        "13",
+        "61",
+        ""
+      ],
+      [
+        "Round21",
+        "5",
+        "1:15",
+        "Bomb×4、Frost Zombie×13",
+        "17",
+        "61",
+        ""
+      ],
+      [
+        "Round22",
+        "1",
+        "0:10",
+        "King Drowned、Drowned×6、Scuba Zombie×6",
+        "13",
+        "69",
+        ""
+      ],
+      [
+        "Round22",
+        "2",
+        "0:25",
+        "Prisoner Zombie×8、King Drowned×2、Drowned×8、Scuba Zombie×8",
+        "26",
+        "69",
+        "PZ:鉄剣,鉄靴"
+      ],
+      [
+        "Round22",
+        "3",
+        "0:40",
+        "Prisoner Zombie×12、King Drowned×2、Drowned×8、Scuba Zombie×8",
+        "30",
+        "69",
+        ""
+      ],
+      [
+        "Round23",
+        "1",
+        "0:10",
+        "Tank Drowned、Scuba Zombie×6、Drowned Wolf×6",
+        "13",
+        "64",
+        ""
+      ],
+      [
+        "Round23",
+        "2",
+        "0:30",
+        "Prisoner Zombie×6、Tank Drowned×2、Scuba Zombie×8、Drowned Wolf×8",
+        "24",
+        "64",
+        ""
+      ],
+      [
+        "Round23",
+        "3",
+        "0:50",
+        "Prisoner Zombie×9、Tank Drowned×2、Scuba Zombie×8、Drowned Wolf×8",
+        "27",
+        "64",
+        ""
+      ],
+      [
+        "Round24",
+        "1",
+        "0:10",
+        "Tank Drowned×6、Frost Zombie×4、Scuba Zombie×8、Knight Drowned×2",
+        "20",
+        "70",
+        "FRZ:石剣"
+      ],
+      [
+        "Round24",
+        "2",
+        "0:30",
+        "Tank Drowned×8、Scuba Zombie×8、Drowned Wolf×8、Knight Drowned×2",
+        "26",
+        "70",
+        ""
+      ],
+      [
+        "Round24",
+        "3",
+        "0:50",
+        "Tank Drowned×2、Scuba Zombie×8、Drowned Wolf×8、Knight Drowned×6",
+        "24",
+        "70",
+        ""
+      ],
+      [
+        "Round25",
+        "1",
+        "0:10",
+        "Bomb×4、Tank Drowned×7、Knight Drowned×5、Fly Zombie×8",
+        "24",
+        "74",
+        ""
+      ],
+      [
+        "Round25",
+        "2",
+        "0:25",
+        "Tank Zombie×2、Bomb×8、Scuba Zombie×6、Drowned Wolf×8",
+        "24",
+        "74",
+        ""
+      ],
+      [
+        "Round25",
+        "3",
+        "0:45",
+        "Tank Drowned×8、Knight Drowned×7、Fly Pigman×7、Nurse Zombie×4",
+        "26",
+        "74",
+        ""
+      ],
+      [
+        "Round26",
+        "1",
+        "0:10",
+        "Prisoner Zombie×4、Human Zombie×3、Basketball Zombie×9、Knight Drowned×5、Fly Zombie×8",
+        "29",
+        "77",
+        "PZ:鉄剣,D靴HZ:石鍬,鎖胴"
+      ],
+      [
+        "Round26",
+        "2",
+        "0:30",
+        "Bomb×4、Tank Drowned×14、Drowned Wolf×2、Knight Drowned×4",
+        "24",
+        "77",
+        "PZ:鉄剣,D靴HZ:石鍬,鎖胴"
+      ],
+      [
+        "Round26",
+        "3",
+        "0:50",
+        "Tank Drowned×4、Drowned Wolf×4、Fly Pigman×14、Nurse Zombie×2",
+        "24",
+        "77",
+        ""
+      ],
+      [
+        "Round27",
+        "1",
+        "0:10",
+        "Prisoner Zombie×6、Frost Zombie×7、Fly Zombie×6",
+        "19",
+        "80",
+        ""
+      ],
+      [
+        "Round27",
+        "2",
+        "0:25",
+        "Bomb×6、Frost Zombie×7、Knight Drowned×2、Fly Zombie×8",
+        "23",
+        "80",
+        ""
+      ],
+      [
+        "Round27",
+        "3",
+        "0:45",
+        "Tank Zombie×6、Scuba Zombie×12、Drowned Wolf×12、Knight Drowned×8",
+        "38",
+        "80",
+        ""
+      ],
+      [
+        "Round28",
+        "1",
+        "0:10",
+        "Bomb×4、Frost Zombie×7、Fly Zombie×8",
+        "19",
+        "83",
+        ""
+      ],
+      [
+        "Round28",
+        "2",
+        "0:30",
+        "Frost Zombie×7、Knight Drowned×2、Fly Zombie×7",
+        "16",
+        "83",
+        ""
+      ],
+      [
+        "Round28",
+        "3",
+        "0:50",
+        "Prisoner Zombie×12、Tank Zombie×10、Scuba Zombie×10、Drowned Wolf×8、Knight Drowned×8",
+        "48",
+        "83",
+        ""
+      ],
+      [
+        "Round29",
+        "1",
+        "0:10",
+        "Bomb×8、Frost Zombie×13",
+        "21",
+        "95",
+        "FRZ:D剣"
+      ],
+      [
+        "Round29",
+        "2",
+        "0:30",
+        "Bomb×8、Frost Zombie×10、Knight Drowned×2、Fly Zombie×8",
+        "28",
+        "95",
+        ""
+      ],
+      [
+        "Round29",
+        "3",
+        "0:55",
+        "Tank Zombie×8、Shady Skeleton×2、Bomb×4、Scuba Zombie×12、Drowned Wolf×12、Knight Drowned×8",
+        "46",
+        "95",
+        ""
+      ],
+      [
+        "Round30",
+        "1",
+        "0:10",
+        "Warden(Guard Zombie×6x、Drowned Wolf×6x)",
+        "1(+12x)",
+        "1(+12x)",
+        "(召喚)"
+      ],
+      [
+        "The Boiler",
+        "The Boiler",
+        "即時",
+        "Blaze×9",
+        "(+9)",
+        "(+9)",
+        ""
+      ],
+      [
+        "Escape",
+        "1~8",
+        "0:00~15秒間隔",
+        "Prisoner Zombie、Baby Prisoner Pigman、Bomb、(Human Zombie、Inferno Pigman) or (Scuba Zombie、Knight Drowned)上記の組み合わせのうちどちらかランダムな5体×4つの窓×8wave",
+        "160",
+        "161(+12x)",
+        "PZ:D剣,D靴,鉄脚"
+      ],
+      [
+        "Escape",
+        "5",
+        "1:00",
+        "Warden(Guard Zombie×6x、Drowned Wolf×6x)",
+        "1(+12x)",
+        "161(+12x)",
+        "(召喚)"
+      ]
+    ],
+    [
+      [
+        "+",
+        "Prisonの主な防衛場所一覧",
+        "Cell Block Round10、Round20のボスがいるときに使う。机が完全な独房の石の仕切りの縁にスニークで立つと、敵が真下に集まって上から攻撃することで安全にボスを倒せる。近接攻撃のノックバックや遠距離攻撃が原因で落とされないよう注意。 Corridors(看守室) こちらもボスに使う。看守室の中から鉄格子のある段差に上ると、Cell Blockから来た敵が通路に留まるので鉄格子越しに安全に撃てる。ただしCorridors側の敵には入ってこられるので注意。 Corridors Basement Corridorsに続く階段と、Medical Bay扉の横が背後に窓がない一本道なので防衛しやすい(CafeteriaとYardの間が空いていると、屋外を経由して回り込まれる)。処理能力に自信があるなら1階のT字路や2階のMonitor Room扉がある角も絶好の狩場。窓が多いので野良で敵mobを多く確保するのにも向いている。 The Courts 平坦で広いので敵をトレインしつつHSを安定して狙える。Round30ボスのWardenを倉庫の周りでトレインすると、召喚された敵mobが鉄格子の外に隔離されるので対処が楽になる。 Yard 最も広いので大量の敵をトレインできる。The Courtsとの間が繋がっていれば2エリアにまたがってさらに広く使える。 Alleyway ここに全員でとどまり、Rail Gunで窓からの敵を倒す。全ての敵が2つの窓に集中するので倒せるだけの武器があれば非常に速い。 Head Manager's Office Escapeをする際の場所。ここで戦うことを強制されるが、2分間逃げるだけでよい。追手を倒すために予め弾を補充するとよい。"
+      ]
+    ],
+    [
+      [
+        "",
+        "武器1",
+        "武器2",
+        "武器3",
+        "Perk1",
+        "Perk2",
+        "Perk3",
+        "概要"
+      ],
+      [
+        "1",
+        "Shotgun",
+        "Sniper",
+        "",
+        "Speedor Golden Bullets",
+        "Quick Fire",
+        "(Extra Health)",
+        "汎用構成。中盤から使えてコストがかからない上に攻撃力もGold効率も申し分ない装備。ただし、Rail Gunを使えないため、思い切って構成2の構成もあり。Dead Endと同じく、この装備でゲームクリアを狙うのも良し、ガチャ武器を引くまでの繋ぎとして持ってても良し。"
+      ],
+      [
+        "2",
+        "Shotgun",
+        "Rail GunⅢ",
+        "",
+        "Speedor Golden Bullets",
+        "Quick Fire",
+        "Extra Health",
+        "Rail Gunの超火力で敵を倒し、近くの敵やリロードをShotgunでカバー。装備レシピ1でもいえるが、Golden Bulletは終盤まで持っておこう。"
+      ],
+      [
+        "3",
+        "Shotgun",
+        "Sniper",
+        "Raik GunⅢ",
+        "Extra Weapon",
+        "Quick Fire",
+        "Mega Critical Bullet",
+        "攻撃力全振り装備。レシピ1の順当強化といったところ。Prisonは敵の性質上ガチャ武器がなくとも十分クリアできるので、運ゲーを避けたいならこれ。体力に不安があるがダイヤ防具を買えていればなんとかなる。"
+      ],
+      [
+        "4",
+        "Gold DiggerⅤ",
+        "Rail GunⅢ",
+        "Double Barrel ShotgunⅢ",
+        "Extra Weapon",
+        "Quick Fire",
+        "Extra Health",
+        "真の攻撃力全振り装備。ただしUltimateだけでも16500Goldかかるため、野良で使うのは非常に難しい。SkillとしてHealを採用すると更に強固になる。高難易度攻略のお供に是非。"
+      ],
+      [
+        "5",
+        "Pistol(Ultimate推奨)",
+        "Shotgun",
+        "Rail GunⅢ",
+        "Golden Bullets",
+        "Extra Weapon",
+        "Extra Health",
+        "野良用装備。非常にお金を集めやすく、最悪そのままでも戦える。野良でなくても使える。"
+      ],
+      [
+        "6",
+        "Zombie Zapper",
+        "Shotgun",
+        "Rail GunⅢ",
+        "Speed",
+        "Extra Weapon",
+        "Extra Health",
+        "レシピ1を更に強化した野良での最も使いやすい装備。基本的にはレシピ5を使った後Round21以降にこちらにシフトする感じ。"
+      ],
+      [
+        "7",
+        "Zombie Zapper",
+        "Rail GunⅢ",
+        "Double Barrel ShotgunⅢ",
+        "Extra Weapon",
+        "Extra Health",
+        "Quick Fireor Fast Revive",
+        "Escape用装備。狭い範囲に大量の敵が集まるので範囲攻撃が重要。SkillはHealの方が保険として使えるのでgood。"
+      ]
+    ]
+  ]
+}

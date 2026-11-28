@@ -1,0 +1,137 @@
+{
+  "status": "proposed_plugin_organization_not_hypixel_source",
+  "modules": [
+    {
+      "id": "match",
+      "name": "对局与候场",
+      "responsibility": "WAITING、COUNTDOWN、ROUND_ACTIVE、ROUND_BREAK、WON、LOST等为本插件建议状态名；真实转移时机由证据定义。",
+      "inputs": [
+        "data/rules.json",
+        "data/visual-cases.json"
+      ],
+      "missing_groups": [
+        "VER",
+        "FLOW"
+      ]
+    },
+    {
+      "id": "world",
+      "name": "世界/区域/门窗",
+      "responsibility": "载入副本、区域检测、门窗状态、坐标映射、机器摆放。",
+      "inputs": [
+        "data/map-layout.json",
+        "data/map-assets.json"
+      ],
+      "missing_groups": [
+        "MAP",
+        "AREA",
+        "WIN",
+        "DISPLAY"
+      ]
+    },
+    {
+      "id": "rounds",
+      "name": "回合与刷怪",
+      "responsibility": "按难度调度；源表保留空配额，当前开发采用working-profile的项目设计配额。",
+      "inputs": [
+        "data/rounds-normal.json",
+        "data/rounds-hard.json",
+        "data/rounds-rip.json"
+      ],
+      "missing_groups": [
+        "WAVE",
+        "MOB",
+        "AI",
+        "BOSS",
+        "CHILD"
+      ]
+    },
+    {
+      "id": "combat",
+      "name": "武器与伤害",
+      "responsibility": "显示数据与实际伤害/弹道分字段；物品身份不要依赖可翻译displayName。",
+      "inputs": [
+        "data/weapons.json",
+        "data/mobs.json",
+        "data/rules.json"
+      ],
+      "missing_groups": [
+        "GUN",
+        "SPECW",
+        "MOB",
+        "AI"
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "交易与技能",
+      "responsibility": "局内Gold和Arcade币分账；成功/失败/并发交易保留独立事件。",
+      "inputs": [
+        "data/economy.json",
+        "data/ui-evidence.json"
+      ],
+      "missing_groups": [
+        "ECON",
+        "PERK",
+        "CHEST",
+        "POWER"
+      ]
+    },
+    {
+      "id": "player",
+      "name": "玩家生命周期",
+      "responsibility": "ALIVE/DOWNED/DEAD_SPECTATOR是建议业务状态；网络在线与否作为独立标记，断线按用户指示进入完全死亡状态。",
+      "inputs": [
+        "data/player.json",
+        "data/rules.json"
+      ],
+      "missing_groups": [
+        "PLAYER",
+        "DOWN",
+        "REV",
+        "DEATH"
+      ]
+    },
+    {
+      "id": "presentation",
+      "name": "菜单/文本/浮空字",
+      "responsibility": "物品槽用0起算；可见文字、格式码、客户端调试行分开存储。",
+      "inputs": [
+        "data/menus.json",
+        "data/text-fixtures.json",
+        "data/ui-evidence.json"
+      ],
+      "missing_groups": [
+        "DISPLAY",
+        "MENU",
+        "INV",
+        "TEXT",
+        "LANG"
+      ]
+    },
+    {
+      "id": "effects",
+      "name": "声音与粒子",
+      "responsibility": "每个事件独立描述声音层/粒子参数；社区识别音高不直接当最终播放参数。",
+      "inputs": [
+        "data/effects.json"
+      ],
+      "missing_groups": [
+        "SOUND",
+        "PART"
+      ]
+    },
+    {
+      "id": "results",
+      "name": "结算",
+      "responsibility": "按工作方案统计并结算；可选内容已移出本插件范围。",
+      "inputs": [
+        "data/visual-cases.json",
+        "working-profile/data/match-flow-adopted.json"
+      ],
+      "missing_groups": [
+        "FLOW"
+      ]
+    }
+  ]
+}

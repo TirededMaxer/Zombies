@@ -1,0 +1,125 @@
+{
+  "source": "https://github.com/PingIsFun/NotEnoughZombies/blob/b01356856e346296bcf47f7596644914e3784ceb/src/main/java/si/pingisfun/nez/handlers/base/ActionBarChatEventHandler.java",
+  "warning": "解析器使用 getUnformattedText；不能从这些正则恢复原服颜色，也不能证明所有分支文字。",
+  "entries": [
+    {
+      "event": "knockedDown",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) was knocked down by (.+) in (.+)! You have (\\\\d+)s to (get revived|revive them)!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "revived",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) revived ([a-zA-Z0-9_]{3,16})!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "powerUp",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) activated (Shopping Spree|Double Gold|Max Ammo|Insta Kill|Carpenter|Bonus Gold)(?:| for (\\\\d+)s)!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "foundInLChest",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) found (.+) in the Lucky Chest!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "selfFoundInLChest",
+      "java_regex_literal": "You found (.+) in the Lucky Chest! You have 10s to claim it before it disappears!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "playerLeft",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) left the game\\\\.",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "playerRejoined",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) rejoined\\\\.",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "openArea",
+      "java_regex_literal": "([a-zA-Z0-9_]{3,16}) opened (.+)!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "itemPurchase",
+      "java_regex_literal": "You purchased (.+)!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "hitTarget",
+      "java_regex_literal": " ⊕ ([a-zA-Z0-9_]{3,16}) hit the target!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "receiveGold",
+      "java_regex_literal": "\\\\+(\\\\d+) Gold(?: \\\\((.+)\\\\)|)",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "startRepairing",
+      "java_regex_literal": "Repairing windows\\\\. Keep holding SNEAK to continue repairing\\\\.",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "stopRepairing",
+      "java_regex_literal": "Stopped repairing\\\\. There are enemies nearby!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "stopRepairing",
+      "java_regex_literal": "Stopped repairing\\\\. Stay within range of the window to repair it!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "stopRepairing",
+      "java_regex_literal": "Stopped repairing\\\\. Hold SNEAK to continue repairing!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "enemyNearby",
+      "java_regex_literal": "You can't repair windows while enemies are nearby!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    },
+    {
+      "event": "finishRepairing",
+      "java_regex_literal": "You have fully repaired this window!",
+      "locale": "en_US",
+      "colors": null,
+      "status": "community_parser_not_packet_capture"
+    }
+  ]
+}

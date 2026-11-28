@@ -1,0 +1,1827 @@
+{
+  "evidence_class": "visually_read_historical_item_tooltips",
+  "thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+  "author": "SkylineX",
+  "thread_started": "2018-02-12",
+  "thread_last_edited": "2018-06-23",
+  "source_dom": "sources/forum-1552548-visible.txt",
+  "entries": [
+    {
+      "id": "wy8pU0i",
+      "page_url": "https://imgur.com/wy8pU0i",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-wy8pU0i.png",
+      "name_visible": "Rifle",
+      "state": "base",
+      "visible_description_lines": [
+        "Shoots at a faster rate than the",
+        "Pistol."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 5.0 HP",
+        "Ammo: 256",
+        "Clip Ammo: 32",
+        "Fire Rate: 0.2s",
+        "Reload: 1.5s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Rifle",
+        "Shoots at a faster rate than the",
+        "Pistol.",
+        "",
+        "· Damage: 5.0 HP",
+        "· Ammo: 256",
+        "· Clip Ammo: 32",
+        "· Fire Rate: 0.2s",
+        "· Reload: 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:20 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "Q347l93",
+      "page_url": "https://imgur.com/Q347l93",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-Q347l93.png",
+      "name_visible": "Rifle Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Shoots at a faster rate than the",
+        "Pistol."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 5.0 HP → 6.0 HP",
+        "Ammo: 256 → 280",
+        "Clip Ammo: 32 → 35",
+        "Fire Rate: 0.2s",
+        "Reload: 1.5s → 1.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Rifle Ultimate",
+        "Shoots at a faster rate than the",
+        "Pistol.",
+        "",
+        "· Damage: 5.0 HP → 6.0 HP",
+        "· Ammo: 256 → 280",
+        "· Clip Ammo: 32 → 35",
+        "· Fire Rate: 0.2s",
+        "· Reload: 1.5s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:47 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "1MJNxNw",
+      "page_url": "https://imgur.com/1MJNxNw",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-1MJNxNw.png",
+      "name_visible": "Sniper Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Deals high damage from long",
+        "distances. Bullets can penetrate",
+        "multiple enemies."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 30.0 HP → 40.0 HP",
+        "Ammo: 40 → 60",
+        "Clip Ammo: 4 → 5",
+        "Fire Rate: 1.0s",
+        "Reload: 2.0s → 1.5s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Sniper Ultimate",
+        "Deals high damage from long",
+        "distances. Bullets can penetrate",
+        "multiple enemies.",
+        "",
+        "· Damage: 30.0 HP → 40.0 HP",
+        "· Ammo: 40 → 60",
+        "· Clip Ammo: 4 → 5",
+        "· Fire Rate: 1.0s",
+        "· Reload: 2.0s → 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:57 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "hFg3dPj",
+      "page_url": "https://imgur.com/hFg3dPj",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-pistol-hFg3dPj.png",
+      "name_visible": "Pistol",
+      "state": "base",
+      "visible_description_lines": [
+        "This is your starter gun. You're",
+        "gonna want to upgrade this at",
+        "some point."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 6.0 HP",
+        "Ammo: 300",
+        "Clip Ammo: 10",
+        "Fire Rate: 0.5s",
+        "Reload: 1.5s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Pistol",
+        "This is your starter gun. You're",
+        "gonna want to upgrade this at",
+        "some point.",
+        "",
+        "· Damage: 6.0 HP",
+        "· Ammo: 300",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:46 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "PR6UQk4",
+      "page_url": "https://imgur.com/PR6UQk4",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-PR6UQk4.png",
+      "name_visible": "Pistol Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "This is your starter gun. You're",
+        "gonna want to upgrade this at",
+        "some point."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 6.0 HP",
+        "Ammo: 300 → 450",
+        "Clip Ammo: 10 → 15",
+        "Fire Rate: 0.5s → 0.4s",
+        "Reload: 1.5s → 1.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Pistol Ultimate",
+        "This is your starter gun. You're",
+        "gonna want to upgrade this at",
+        "some point.",
+        "",
+        "· Damage: 6.0 HP",
+        "· Ammo: 300 → 450",
+        "· Clip Ammo: 10 → 15",
+        "· Fire Rate: 0.5s → 0.4s",
+        "· Reload: 1.5s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:45 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "Uw3RNwR",
+      "page_url": "https://imgur.com/Uw3RNwR",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-Uw3RNwR.png",
+      "name_visible": "Shotgun",
+      "state": "base",
+      "visible_description_lines": [
+        "Shoots a barrage of bullets.",
+        "Good for close range combat."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 4.5 HP",
+        "Ammo: 65",
+        "Clip Ammo: 5",
+        "Fire Rate: 1.4s",
+        "Reload: 1.5s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Shotgun",
+        "Shoots a barrage of bullets.",
+        "Good for close range combat.",
+        "",
+        "· Damage: 4.5 HP",
+        "· Ammo: 65",
+        "· Clip Ammo: 5",
+        "· Fire Rate: 1.4s",
+        "· Reload: 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:56 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "WkhtaB7",
+      "page_url": "https://imgur.com/WkhtaB7",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-WkhtaB7.png",
+      "name_visible": "Shotgun Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Shoots a barrage of bullets.",
+        "Good for close range combat."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 4.5 HP",
+        "Ammo: 65 → 80",
+        "Clip Ammo: 5",
+        "Fire Rate: 1.4s → 1.0s",
+        "Reload: 1.5s → 1.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Shotgun Ultimate",
+        "Shoots a barrage of bullets.",
+        "Good for close range combat.",
+        "",
+        "· Damage: 4.5 HP",
+        "· Ammo: 65 → 80",
+        "· Clip Ammo: 5",
+        "· Fire Rate: 1.4s → 1.0s",
+        "· Reload: 1.5s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:54 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "GZMw8uN",
+      "page_url": "https://imgur.com/GZMw8uN",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-GZMw8uN.png",
+      "name_visible": "Knife",
+      "state": "base",
+      "visible_description_lines": [
+        "Basic melee weapon. It is not",
+        "recommended to use this",
+        "regularly."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [],
+      "visible_footer_lines": [
+        "When in main hand:",
+        "7.6 Attack Speed",
+        "6 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalized_visible_lines": [
+        "Knife",
+        "Basic melee weapon. It is not",
+        "recommended to use this",
+        "regularly.",
+        "",
+        "When in main hand:",
+        "7.6 Attack Speed",
+        "6 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:28 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": true,
+      "melee_attribute_warning": "When in main hand / Attack Speed resembles newer-client attribute UI. Do not copy all displayed lines into 1.8.9 server lore or use as custom server attack timing."
+    },
+    {
+      "id": "ROgLWa2",
+      "page_url": "https://imgur.com/ROgLWa2",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-ROgLWa2.png",
+      "name_visible": "Knife Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Basic melee weapon. It is not",
+        "recommended to use this",
+        "regularly."
+      ],
+      "visible_enchantment_line": "Smite II",
+      "visible_stat_lines": [],
+      "visible_footer_lines": [
+        "When in main hand:",
+        "7.6 Attack Speed",
+        "6 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalized_visible_lines": [
+        "Knife Ultimate",
+        "Smite II",
+        "Basic melee weapon. It is not",
+        "recommended to use this",
+        "regularly.",
+        "",
+        "When in main hand:",
+        "7.6 Attack Speed",
+        "6 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": "gray"
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:19 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": true,
+      "melee_attribute_warning": "When in main hand / Attack Speed resembles newer-client attribute UI. Do not copy all displayed lines into 1.8.9 server lore or use as custom server attack timing."
+    },
+    {
+      "id": "2Rlf1x7",
+      "page_url": "https://imgur.com/2Rlf1x7",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-2Rlf1x7.png",
+      "name_visible": "The Puncher",
+      "state": "base",
+      "visible_description_lines": [
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Enemies Affected: 3",
+        "Knockback Cooldown: 5.0s"
+      ],
+      "visible_footer_lines": [
+        "When in main hand:",
+        "7 Attack Speed",
+        "9 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalized_visible_lines": [
+        "The Puncher",
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down.",
+        "",
+        "· Enemies Affected: 3",
+        "· Knockback Cooldown: 5.0s",
+        "",
+        "When in main hand:",
+        "7 Attack Speed",
+        "9 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:47:00 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": true,
+      "melee_attribute_warning": "When in main hand / Attack Speed resembles newer-client attribute UI. Do not copy all displayed lines into 1.8.9 server lore or use as custom server attack timing."
+    },
+    {
+      "id": "C0WDahJ",
+      "page_url": "https://imgur.com/C0WDahJ",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-C0WDahJ.png",
+      "name_visible": "The Puncher Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Enemies Affected: 3 → 5",
+        "Knockback Cooldown: 5.0s → 3.0s"
+      ],
+      "visible_footer_lines": [
+        "When in main hand:",
+        "7 Attack Speed",
+        "9 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalized_visible_lines": [
+        "The Puncher Ultimate",
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down.",
+        "",
+        "· Enemies Affected: 3 → 5",
+        "· Knockback Cooldown: 5.0s → 3.0s",
+        "",
+        "When in main hand:",
+        "7 Attack Speed",
+        "9 Attack Damage",
+        "Unbreakable"
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "green",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": null,
+        "instruction_remainder": null,
+        "attribute_section": "gray",
+        "unbreakable": "blue-violet",
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:58 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": true,
+      "melee_attribute_warning": "When in main hand / Attack Speed resembles newer-client attribute UI. Do not copy all displayed lines into 1.8.9 server lore or use as custom server attack timing."
+    },
+    {
+      "id": "5Kes5Nb",
+      "page_url": "https://imgur.com/5Kes5Nb",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-5Kes5Nb.png",
+      "name_visible": "Rocket Launcher",
+      "state": "base",
+      "visible_description_lines": [
+        "Launches fire rockets that",
+        "explode on impact."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 13.0 HP",
+        "Ammo: 20",
+        "Clip Ammo: 4",
+        "Fire Rate: 2.0s",
+        "Reload: 3.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Rocket Launcher",
+        "Launches fire rockets that",
+        "explode on impact.",
+        "",
+        "· Damage: 13.0 HP",
+        "· Ammo: 20",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 2.0s",
+        "· Reload: 3.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:53 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "4MrmlE8",
+      "page_url": "https://imgur.com/4MrmlE8",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-4MrmlE8.png",
+      "name_visible": "Rocket Launcher Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Launches fire rockets that",
+        "explode on impact."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 13.0 HP → 18.0 HP",
+        "Ammo: 20 → 32",
+        "Clip Ammo: 4",
+        "Fire Rate: 2.0s → 1.5s",
+        "Reload: 3.0s → 2.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Rocket Launcher Ultimate",
+        "Launches fire rockets that",
+        "explode on impact.",
+        "",
+        "· Damage: 13.0 HP → 18.0 HP",
+        "· Ammo: 20 → 32",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 2.0s → 1.5s",
+        "· Reload: 3.0s → 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:49 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "UCsz6QE",
+      "page_url": "https://imgur.com/UCsz6QE",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-UCsz6QE.png",
+      "name_visible": "Zombie Zapper",
+      "state": "base",
+      "visible_description_lines": [
+        "When you shoot an enemy, nearby",
+        "enemies are electrified."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 12.0 HP",
+        "Ammo: 100",
+        "Clip Ammo: 10",
+        "Fire Rate: 0.5s",
+        "Reload: 2.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Zombie Zapper",
+        "When you shoot an enemy, nearby",
+        "enemies are electrified.",
+        "",
+        "· Damage: 12.0 HP",
+        "· Ammo: 100",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:47:05 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "IQciYEC",
+      "page_url": "https://imgur.com/IQciYEC",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-IQciYEC.png",
+      "name_visible": "Zombie Zapper Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "When you shoot an enemy, nearby",
+        "enemies are electrified."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 12.0 HP → 18.0 HP",
+        "Ammo: 100 → 120",
+        "Clip Ammo: 10",
+        "Fire Rate: 0.5s",
+        "Reload: 2.0s → 1.5s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Zombie Zapper Ultimate",
+        "When you shoot an enemy, nearby",
+        "enemies are electrified.",
+        "",
+        "· Damage: 12.0 HP → 18.0 HP",
+        "· Ammo: 100 → 120",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 2.0s → 1.5s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:47:04 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "nCbpd7I",
+      "page_url": "https://imgur.com/nCbpd7I",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-nCbpd7I.png",
+      "name_visible": "Gold Digger Ultimate",
+      "state": "ultimate_1",
+      "visible_description_lines": [
+        "This gun craves Gold. Can be",
+        "upgraded many times!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 6.0 HP → 8.0 HP",
+        "Ammo: 70 → 100",
+        "Clip Ammo: 7 → 10",
+        "Fire Rate: 0.5s → 0.5s",
+        "Reload: 1.5s → 1.4s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Gold Digger Ultimate",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 6.0 HP → 8.0 HP",
+        "· Ammo: 70 → 100",
+        "· Clip Ammo: 7 → 10",
+        "· Fire Rate: 0.5s → 0.5s",
+        "· Reload: 1.5s → 1.4s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:44 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "fSGzmvA",
+      "page_url": "https://imgur.com/fSGzmvA",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-fSGzmvA.png",
+      "name_visible": "Gold Digger Ultimate II",
+      "state": "ultimate_2",
+      "visible_description_lines": [
+        "This gun craves Gold. Can be",
+        "upgraded many times!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 8.0 HP → 10.0 HP",
+        "Ammo: 100 → 130",
+        "Clip Ammo: 10 → 13",
+        "Fire Rate: 0.5s → 0.4s",
+        "Reload: 1.4s → 1.3s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Gold Digger Ultimate II",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 8.0 HP → 10.0 HP",
+        "· Ammo: 100 → 130",
+        "· Clip Ammo: 10 → 13",
+        "· Fire Rate: 0.5s → 0.4s",
+        "· Reload: 1.4s → 1.3s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:32 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "N0AGC6L",
+      "page_url": "https://imgur.com/N0AGC6L",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-N0AGC6L.png",
+      "name_visible": "Gold Digger Ultimate III",
+      "state": "ultimate_3",
+      "visible_description_lines": [
+        "This gun craves Gold. Can be",
+        "upgraded many times!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 10.0 HP → 12.0 HP",
+        "Ammo: 130 → 160",
+        "Clip Ammo: 13 → 16",
+        "Fire Rate: 0.4s → 0.3s",
+        "Reload: 1.3s → 1.2s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Gold Digger Ultimate III",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 10.0 HP → 12.0 HP",
+        "· Ammo: 130 → 160",
+        "· Clip Ammo: 13 → 16",
+        "· Fire Rate: 0.4s → 0.3s",
+        "· Reload: 1.3s → 1.2s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:33 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "VX5bYdU",
+      "page_url": "https://imgur.com/VX5bYdU",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-VX5bYdU.png",
+      "name_visible": "Gold Digger Ultimate IV",
+      "state": "ultimate_4",
+      "visible_description_lines": [
+        "This gun craves Gold. Can be",
+        "upgraded many times!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 12.0 HP → 15.0 HP",
+        "Ammo: 160 → 200",
+        "Clip Ammo: 16 → 20",
+        "Fire Rate: 0.3s → 0.3s",
+        "Reload: 1.2s → 1.1s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Gold Digger Ultimate IV",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 12.0 HP → 15.0 HP",
+        "· Ammo: 160 → 200",
+        "· Clip Ammo: 16 → 20",
+        "· Fire Rate: 0.3s → 0.3s",
+        "· Reload: 1.2s → 1.1s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:35 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "VEVD2nh",
+      "page_url": "https://imgur.com/VEVD2nh",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-VEVD2nh.png",
+      "name_visible": "Gold Digger Ultimate V",
+      "state": "ultimate_5",
+      "visible_description_lines": [
+        "This gun craves Gold. Can be",
+        "upgraded many times!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 15.0 HP → 20.0 HP",
+        "Ammo: 200 → 250",
+        "Clip Ammo: 20 → 25",
+        "Fire Rate: 0.3s → 0.2s",
+        "Reload: 1.1s → 1.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Gold Digger Ultimate V",
+        "This gun craves Gold. Can be",
+        "upgraded many times!",
+        "",
+        "· Damage: 15.0 HP → 20.0 HP",
+        "· Ammo: 200 → 250",
+        "· Clip Ammo: 20 → 25",
+        "· Fire Rate: 0.3s → 0.2s",
+        "· Reload: 1.1s → 1.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:42 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "QDF0FuD",
+      "page_url": "https://imgur.com/QDF0FuD",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-QDF0FuD.png",
+      "name_visible": "Elder Gun",
+      "state": "base",
+      "visible_description_lines": [
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 15.0 HP",
+        "Ammo: 60",
+        "Clip Ammo: 4",
+        "Fire Rate: 0.9s",
+        "Reload: 2.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Elder Gun",
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them.",
+        "",
+        "· Damage: 15.0 HP",
+        "· Ammo: 60",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 0.9s",
+        "· Reload: 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:27 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "AvGa4YX",
+      "page_url": "https://imgur.com/AvGa4YX",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-AvGa4YX.png",
+      "name_visible": "Elder Gun Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 15.0 HP → 20.0 HP",
+        "Ammo: 60 → 100",
+        "Clip Ammo: 4",
+        "Fire Rate: 0.9s → 0.8s",
+        "Reload: 2.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Elder Gun Ultimate",
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them.",
+        "",
+        "· Damage: 15.0 HP → 20.0 HP",
+        "· Ammo: 60 → 100",
+        "· Clip Ammo: 4",
+        "· Fire Rate: 0.9s → 0.8s",
+        "· Reload: 2.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:25 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "PbZbZNx",
+      "page_url": "https://imgur.com/PbZbZNx",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-PbZbZNx.png",
+      "name_visible": "Blow Dart",
+      "state": "base",
+      "visible_description_lines": [
+        "Shoots poisonous darts, briefly",
+        "poisoning and slowing any hit",
+        "enemies!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 10.0 HP",
+        "Ammo: 100",
+        "Clip Ammo: 10",
+        "Fire Rate: 0.5s",
+        "Reload: 3.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Blow Dart",
+        "Shoots poisonous darts, briefly",
+        "poisoning and slowing any hit",
+        "enemies!",
+        "",
+        "· Damage: 10.0 HP",
+        "· Ammo: 100",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s",
+        "· Reload: 3.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:23 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "WloV1iQ",
+      "page_url": "https://imgur.com/WloV1iQ",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-WloV1iQ.png",
+      "name_visible": "Blow Dart Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Shoots poisonous darts, briefly",
+        "poisoning and slowing any hit",
+        "enemies!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 10.0 HP",
+        "Ammo: 100 → 150",
+        "Clip Ammo: 10",
+        "Fire Rate: 0.5s → 0.3s",
+        "Reload: 3.0s → 1.8s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Blow Dart Ultimate",
+        "Shoots poisonous darts, briefly",
+        "poisoning and slowing any hit",
+        "enemies!",
+        "",
+        "· Damage: 10.0 HP",
+        "· Ammo: 100 → 150",
+        "· Clip Ammo: 10",
+        "· Fire Rate: 0.5s → 0.3s",
+        "· Reload: 3.0s → 1.8s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:24 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "yt8KbRE",
+      "page_url": "https://imgur.com/yt8KbRE",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-yt8KbRE.png",
+      "name_visible": "Flamethrower",
+      "state": "base",
+      "visible_description_lines": [
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 2.0 HP",
+        "Ammo: 350",
+        "Clip Ammo: 50",
+        "Fire Rate: 0.1s",
+        "Reload: 3.0s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Flamethrower",
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies.",
+        "",
+        "· Damage: 2.0 HP",
+        "· Ammo: 350",
+        "· Clip Ammo: 50",
+        "· Fire Rate: 0.1s",
+        "· Reload: 3.0s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:29 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "NYN7hPW",
+      "page_url": "https://imgur.com/NYN7hPW",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-NYN7hPW.png",
+      "name_visible": "Flamethrower Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies."
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 2.0 HP",
+        "Ammo: 350 → 500",
+        "Clip Ammo: 50",
+        "Fire Rate: 0.1s",
+        "Reload: 3.0s → 1.8s"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Flamethrower Ultimate",
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies.",
+        "",
+        "· Damage: 2.0 HP",
+        "· Ammo: 350 → 500",
+        "· Clip Ammo: 50",
+        "· Fire Rate: 0.1s",
+        "· Reload: 3.0s → 1.8s",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:46:30 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "OLdQPUd",
+      "page_url": "https://imgur.com/OLdQPUd",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-OLdQPUd.png",
+      "name_visible": "Zombie Soaker",
+      "state": "base",
+      "visible_description_lines": [
+        "Deals bonus damage to fire",
+        "zombies!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 5.0 HP",
+        "Ammo: 256",
+        "Clip Ammo: 32",
+        "Fire Rate: 0.2s",
+        "Reload: 1.5s",
+        "Bonus Damage: 3blockX"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Zombie Soaker",
+        "Deals bonus damage to fire",
+        "zombies!",
+        "",
+        "· Damage: 5.0 HP",
+        "· Ammo: 256",
+        "· Clip Ammo: 32",
+        "· Fire Rate: 0.2s",
+        "· Reload: 1.5s",
+        "· Bonus Damage: 3blockX",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:47:03 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    },
+    {
+      "id": "AfZaRaC",
+      "page_url": "https://imgur.com/AfZaRaC",
+      "source_thread": "https://hypixel.net/threads/tier-list-info-of-all-the-weapons-in-game.1552548/",
+      "image_file": "sources/weapon-tooltip-AfZaRaC.png",
+      "name_visible": "Zombie Soaker Ultimate",
+      "state": "ultimate",
+      "visible_description_lines": [
+        "Deals bonus damage to fire",
+        "zombies!"
+      ],
+      "visible_enchantment_line": null,
+      "visible_stat_lines": [
+        "Damage: 5.0 HP → 8.0 HP",
+        "Ammo: 256 → 320",
+        "Clip Ammo: 32",
+        "Fire Rate: 0.2s → 0.2s",
+        "Reload: 1.5s → 1.0s",
+        "Bonus Damage: 3blockX → 4blockX"
+      ],
+      "visible_footer_lines": [
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalized_visible_lines": [
+        "Zombie Soaker Ultimate",
+        "Deals bonus damage to fire",
+        "zombies!",
+        "",
+        "· Damage: 5.0 HP → 8.0 HP",
+        "· Ammo: 256 → 320",
+        "· Clip Ammo: 32",
+        "· Fire Rate: 0.2s → 0.2s",
+        "· Reload: 1.5s → 1.0s",
+        "· Bonus Damage: 3blockX → 4blockX",
+        "",
+        "LEFT-CLICK to reload.",
+        "RIGHT-CLICK to shoot."
+      ],
+      "normalization": "Arrows and bullet glyphs normalized to Unicode; original exact glyph/spacing not certified. Description wrapping preserved as visually read.",
+      "visible_colors": {
+        "name": "gold-orange",
+        "name_weight": "visibly bold on Ultimate images; precise format code unknown",
+        "description": "gray",
+        "stat_labels": "gray",
+        "old_values_and_arrow": "dark gray on changed rows",
+        "current_values": "green",
+        "instruction_action": "yellow",
+        "instruction_remainder": "gray",
+        "attribute_section": null,
+        "unbreakable": null,
+        "enchantment": null
+      },
+      "upload_date_as_displayed": [
+        "Sun Feb 11 2018 06:47:02 GMT+0800 (中国标准时间)"
+      ],
+      "display_date_timezone": "Asia/Shanghai from browser tooltip; not game capture date",
+      "locale": "English text; locale setting not shown",
+      "map": "not shown in cropped image",
+      "client_version": null,
+      "server_version": null,
+      "exact_format_codes": null,
+      "actual_damage_or_timing_verified": false,
+      "client_generated_attribute_section_possible": false,
+      "melee_attribute_warning": null
+    }
+  ],
+  "important_findings": [
+    "Rifle historical images show 5 -> 6 HP and 256 -> 280 ammo, unlike later 6 -> 8 and 288 -> 315 images; preserve version separation. This does not settle later 315/320 disagreement.",
+    "Pistol Ultimate visibly says Clip Ammo 10 -> 15. Official September 6, 2018 patch explicitly changes 15/450 to 14/448 to ensure two bullets per shot; preserve earlier screenshot values. See official-version-boundaries.json.",
+    "Pistol/Shotgun image names and five stat rows plus shoot/reload hints are now readable despite prior missing images from a different guide. These are replacement evidence, not recovery of the same Discord files.",
+    "Knife Ultimate visibly has Smite II. Native-looking attribute sections do not prove 1.8.9 rendering or server melee behavior.",
+    "The Puncher shows Enemies Affected 3 -> 5 and Knockback Cooldown 5.0s -> 3.0s; exact radius/knockback magnitude/target selection remain unproved.",
+    "Gold Digger five upgrade levels are visible. First name has no Roman I. Fire Rate arrows 0.5s -> 0.5s and 0.3s -> 0.3s preserved; do not infer hidden precision.",
+    "Rocket Launcher shows historical 13 -> 18 HP, distinct from later community 10/10 values.",
+    "Soaker clearly displays anomalous 3blockX -> 4blockX; transcribed as visible text, not interpreted as a confirmed multiplier. Its Fire Rate 0.2s -> 0.2s is preserved.",
+    "Elder Gun stun and Blow Dart poison/slow descriptions do not specify duration, strength, range or tick damage."
+  ],
+  "limitations": [
+    "Images uploaded on February 11, 2018 in the browser timezone; no authenticated server revision or in-game date.",
+    "Cropped tooltip images do not establish Dead End map or client version by themselves.",
+    "UI numbers are display evidence, not independent damage, projectile, timing or economy measurements.",
+    "All 28 indexed images across 13 weapon groups reviewed. Base Sniper and base Gold Digger screenshots are absent; old values in upgrade arrows do not establish their complete base tooltip.",
+    "Saved captures are browser screenshots of Imgur pages, not original image byte downloads."
+  ]
+}

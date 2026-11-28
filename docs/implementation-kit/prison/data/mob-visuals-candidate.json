@@ -1,0 +1,1488 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "source_body_and_equipment_with_unresolved_original_heads",
+  "variants": [
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [],
+      "id": "prison_zombie_base",
+      "mob": "Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_base",
+      "mob": "Prisoner Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_celled_prisoner_zombie_base",
+      "mob": "Celled Prisoner Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": false,
+      "angry": true,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_pigman_base",
+      "mob": "Prisoner Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": false,
+      "angry": true,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_celled_prisoner_pigman_base",
+      "mob": "Celled Prisoner Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 2439256
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 2439256
+        }
+      },
+      "main_hand": "STICK",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_guard_zombie_base",
+      "mob": "Guard Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": true,
+      "angry": true,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "WOOD_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_baby_prisoner_pigman_base",
+      "mob": "Baby Prisoner Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "WOLF",
+      "baby": false,
+      "angry": true,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [],
+      "id": "prison_zombie_wolf_base",
+      "mob": "Zombie Wolf",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "WOOD_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "body_choice": "JP explicitly describes a Zombie carrying a pigman-like head; KR Inferno wording differs. Use ZOMBIE, not a modern entity.",
+      "id": "prison_celled_prisoner_pigman_follower_base",
+      "mob": "Celled Prisoner Pigman Follower",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified.",
+        "Face-shield original block/head not identified; no invented helmet used."
+      ],
+      "id": "prison_tank_zombie_base",
+      "mob": "Tank Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "SKELETON",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_skeleton_base",
+      "mob": "Prisoner Skeleton",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "SKELETON",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 0
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified.",
+        "Near-player invisibility/toggling is behavior, not a permanent invisible model flag.",
+        "Vanilla skeleton skull0 keeps a head visible while the body is hidden; original hat/head texture remains unconfirmed."
+      ],
+      "id": "prison_shady_skeleton_base",
+      "mob": "Shady Skeleton",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 1908001
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 1908001
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_bomb_base",
+      "mob": "Bomb",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": "WOOD_HOE",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Unsigned default Steve player head is a working appearance; exact original skin and wardrobe are unverified."
+      ],
+      "id": "prison_human_zombie_base",
+      "mob": "Human Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_murder_zombie_base",
+      "mob": "Murder Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": false,
+      "angry": true,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        }
+      },
+      "main_hand": "GOLD_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_murder_pigman_base",
+      "mob": "Murder Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "BLAZE_ROD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "body_choice": "JP explicitly describes a Zombie carrying a pigman-like head; KR Inferno wording differs. Use ZOMBIE, not a modern entity.",
+      "id": "prison_inferno_pigman_base",
+      "mob": "Inferno Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": {
+        "material": "LEATHER_HELMET",
+        "display_color_rgb": 16701501
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_king_drowned_base",
+      "mob": "King Drowned",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_tank_drowned_base",
+      "mob": "Tank Drowned",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3949738
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 3949738
+        }
+      },
+      "main_hand": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "PRISON_Basketball_Working_Candidate"
+      },
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified.",
+        "Held basketball reuses the existing part texture282 candidate; original enemy basketball texture unconfirmed."
+      ],
+      "id": "prison_basketball_zombie_base",
+      "mob": "Basketball Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3847130
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 3847130
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_frost_zombie_base",
+      "mob": "Frost Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "PRISMARINE_SHARD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_drowned_base",
+      "mob": "Drowned",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified.",
+        "Goggles head not identified; no fabricated texture."
+      ],
+      "id": "prison_scuba_zombie_base",
+      "mob": "Scuba Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "WOLF",
+      "baby": false,
+      "angry": true,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [],
+      "id": "prison_drowned_wolf_base",
+      "mob": "Drowned Wolf",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 1481884
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 1481884
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_knight_drowned_base",
+      "mob": "Knight Drowned",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "HELMET": {
+          "material": "LEATHER_HELMET",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 16701501
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 16701501
+        }
+      },
+      "main_hand": "STONE_SPADE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_fly_zombie_base",
+      "mob": "Fly Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": false,
+      "angry": true,
+      "equipment": {
+        "HELMET": {
+          "material": "LEATHER_HELMET",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 16701501
+        },
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 16701501
+        }
+      },
+      "main_hand": "STONE_SPADE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_fly_pigman_base",
+      "mob": "Fly Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 16383998
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 16383998
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_nurse_zombie_base",
+      "mob": "Nurse Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "BLAZE",
+      "baby": false,
+      "angry": false,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [],
+      "id": "prison_blaze_base",
+      "mob": "Blaze",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_angry_prisoner_zombie_base",
+      "mob": "Angry Prisoner Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_angry_prisoner_zombie_minion_base",
+      "mob": "Angry Prisoner Zombie Minion",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": true,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "WOOD_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_angry_prisoner_zombie_follower_base",
+      "mob": "Angry Prisoner Zombie Follower",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "LEGGINGS": {
+          "material": "DIAMOND_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "DIAMOND_BOOTS"
+        }
+      },
+      "main_hand": "DIAMOND_SPADE",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "body_choice": "JP explicitly describes a Zombie carrying a pigman-like head; KR Inferno wording differs. Use ZOMBIE, not a modern entity.",
+      "id": "prison_corrupeted_pigman_base",
+      "mob": "Corrupeted Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": {
+        "material": "WOOL",
+        "data": 15
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified.",
+        "Opaque black wool is an explicit black-head substitute; original texture not identified."
+      ],
+      "id": "prison_headless_pigman_base",
+      "mob": "Headless Pigman",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": false,
+      "angry": true,
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_warden_base",
+      "mob": "Warden",
+      "from_round": 1,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "WOOD_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_wood",
+      "mob": "Prisoner Zombie",
+      "from_round": 4,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        },
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_stone_chain_boots",
+      "mob": "Prisoner Zombie",
+      "from_round": 8,
+      "from_wave": 2,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        },
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_iron_chain_boots",
+      "mob": "Prisoner Zombie",
+      "from_round": 16,
+      "from_wave": 3,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        },
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_iron_iron_boots",
+      "mob": "Prisoner Zombie",
+      "from_round": 22,
+      "from_wave": 2,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        },
+        "BOOTS": {
+          "material": "DIAMOND_BOOTS"
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_iron_diamond_boots",
+      "mob": "Prisoner Zombie",
+      "from_round": 26,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "WOOD_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_celled_prisoner_zombie_wood",
+      "mob": "Celled Prisoner Zombie",
+      "from_round": 6,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "baby": true,
+      "angry": true,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 14188339
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_baby_prisoner_pigman_stone",
+      "mob": "Baby Prisoner Pigman",
+      "from_round": 16,
+      "from_wave": 2,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_HOE",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3
+      },
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Unsigned default Steve player head is a working appearance; exact original skin and wardrobe are unverified."
+      ],
+      "id": "prison_human_zombie_stone_chain_chest",
+      "mob": "Human Zombie",
+      "from_round": 14,
+      "from_wave": 3,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3847130
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 3847130
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_frost_zombie_stone",
+      "mob": "Frost Zombie",
+      "from_round": 24,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3847130
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 3847130
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_frost_zombie_diamond",
+      "mob": "Frost Zombie",
+      "from_round": 29,
+      "from_wave": 1,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    },
+    {
+      "entity_type_1_8": "ZOMBIE",
+      "baby": false,
+      "angry": false,
+      "equipment": {
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 14188339
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "BOOTS": {
+          "material": "DIAMOND_BOOTS"
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "drops": false,
+      "burn_in_sun": false,
+      "known_model_elements": [
+        "JP/KR named entity/body family and stated equipment, where present."
+      ],
+      "unresolved_original_elements": [
+        "Original head texture/helmet detail and exact leather dye/slot coverage remain unverified."
+      ],
+      "id": "prison_prisoner_zombie_escape_diamond",
+      "mob": "Prisoner Zombie",
+      "from_round": 30,
+      "from_wave": 5,
+      "available_from_round": 1,
+      "armor_from_equipment": true,
+      "origin": "JP Prison enemy prose / Normal equipment notes; KR named descriptions. Dye RGB and unstated garment slots are working choices, not original measurements."
+    }
+  ],
+  "source_files": [
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    },
+    {
+      "path": "docs/research/prison/extracted/normal-wave-candidates.json",
+      "sha256": "9bd7dd544e695c557c27c71f3ac049e3323658829e5a144071feb499f392fd8c"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-parts-candidate.json",
+      "sha256": "bcf13e3fb4bb20a3c3e73ff59622db9b4a5ad899c806c3825c71fd15f11f6794"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-enemies.json",
+      "sha256": "111cf66fc7f8389bb3d9be2c41d39f4a8834500cff7c3d7af89f82090fa74265"
+    }
+  ],
+  "armor_policy": "Custom damage uses equipped 1.8 ItemArmor points plus the native Zombie/PigZombie intrinsic2, clamped20. Unstated garment slots remain adopted wardrobe choices, not original-server armor measurements.",
+  "heads_and_exact_dyes_certified": false,
+  "full_profile_compiled": false,
+  "released": false
+}

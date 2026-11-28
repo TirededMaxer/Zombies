@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "profileId": "dead_end_v1",
+  "files": [
+    {
+      "path": "profile/data/spatial-adopted.json",
+      "sha256": "f5f88a4152713bae74f97c3a261878dea33ba7f920bb6db4c408591a1bd31713"
+    },
+    {
+      "path": "profile/data/map-models-adopted.json",
+      "sha256": "ef37740c47e3dbb103324cd77ca6737a30c2c1a182f1929f36d9cddefd7f596e"
+    },
+    {
+      "path": "profile/data/map-conversion-report.json",
+      "sha256": "c5d5bed19a8723db8ae7651d576474e60e0371fef84e0273c7bae59e9a949a1f"
+    },
+    {
+      "path": "profile/data/rounds-designed-normal.json",
+      "sha256": "499de0f301dd59560c07085ec8ec88d9ae70f7f3b7db88c316d9c2d9a7f2bcf3"
+    },
+    {
+      "path": "profile/data/rounds-designed-hard.json",
+      "sha256": "640fe50598e1628bda37cbbdc9b635334d73610c19aeb334acc8e13fdc1c5dc4"
+    },
+    {
+      "path": "profile/data/rounds-designed-rip.json",
+      "sha256": "255efad86bf7d3f13cea0be648256f8eb7d6a1227cfe1610bb8bed3b7051a201"
+    },
+    {
+      "path": "profile/data/wave-design.json",
+      "sha256": "6891de2a404798151d490b111f95ce60ea27b5d56e045ee8585ce052e06e9927"
+    },
+    {
+      "path": "profile/data/mob-attributes-adopted.json",
+      "sha256": "fd0a3facc84f4c19e1579017fd51213025b156f00e92cafea0dc4b860e1b3331"
+    },
+    {
+      "path": "profile/data/mob-combat-adopted.json",
+      "sha256": "823ebd0146b08c451102838b546f062dfd97b4433974a777963514976d87e37d"
+    },
+    {
+      "path": "profile/data/mob-visuals-adopted.json",
+      "sha256": "bb472b906b5515f1caa644610bffec644cf4d5ec0573a08d33e55a7877587341"
+    },
+    {
+      "path": "profile/data/mob-head-textures.json",
+      "sha256": "d7e28695490336f7c372b2c322310ed7009f3b106d9ff951fbc4c197d9a86d0f"
+    },
+    {
+      "path": "profile/data/ai-combat-adopted.json",
+      "sha256": "4ee8215157fb94f93425b52e6e0f0de944a959a412c30c5ab51946399e7d0f7c"
+    },
+    {
+      "path": "profile/data/weapon-runtime-adopted.json",
+      "sha256": "7c1f848a02ed5f73663e3b9f3526bfae3441fe46e8a56d8e1f9b3b45bcdb8fd5"
+    },
+    {
+      "path": "profile/data/economy-adopted.json",
+      "sha256": "d0c33d28f051efad3ffe533aee163576081cb81f41316ed78adaee79802a1400"
+    },
+    {
+      "path": "profile/data/perks-player-adopted.json",
+      "sha256": "d395baff148b7dfc36e9b256e01f3e6d830a926bee2bc73b64d72f4abf4089fa"
+    },
+    {
+      "path": "profile/data/powerups-adopted.json",
+      "sha256": "bc6a8144a6c1580550c93dbbd722c4b5c983b5ca9199091642c0a37bc811503a"
+    },
+    {
+      "path": "profile/data/revive-death.json",
+      "sha256": "3c1ba98778b6dcad9fae6ec7e76e800e0bc24fea2a78e2c7203a6d85eb7827df"
+    },
+    {
+      "path": "profile/data/corpse-model.json",
+      "sha256": "81fa567872917f0ef8c43039d771f1ebdf78769af3ff4443ef37561f8742d54e"
+    },
+    {
+      "path": "profile/data/chest-migration.json",
+      "sha256": "7ce35e908eb612f43c71a7e369c38a05bc8dc5dea0647f564f2c3a6afe5de9db"
+    },
+    {
+      "path": "profile/data/windows-adopted.json",
+      "sha256": "01556b55133b8e84efaaab1498d6227a9a76ac0ee3d15626126f3891b70f0e6a"
+    },
+    {
+      "path": "profile/data/match-flow-adopted.json",
+      "sha256": "999d1052344af04b8c93a1cd4e8c90abd5e725219e9de549c093f5a6fc7d246e"
+    },
+    {
+      "path": "profile/data/ui-catalog.json",
+      "sha256": "6ee1826e32be3e7d5e07b747d620202e2537f18f2fb737a3c54bc750fb4d1f32"
+    },
+    {
+      "path": "profile/data/ui-layouts.json",
+      "sha256": "91afd88cf4bb24317fb7ed9e83071a3ca5ccf025c893d3094bb17edb67f54e07"
+    },
+    {
+      "path": "profile/data/holograms-adopted.json",
+      "sha256": "856ac5c31e0e6bcfcaa4572dc9c13ff5c0a2cd0f7e8d370b5f18b8b3cd627b9c"
+    },
+    {
+      "path": "profile/data/color-contract.json",
+      "sha256": "8dabb3ae64a1d045fbda0638db77857814e267656c1d8a8dc6ce6fc08d4f40e2"
+    },
+    {
+      "path": "profile/data/effects-adopted.json",
+      "sha256": "e45b8380330178519e3e8f77f77e793d255b9bf96cfb6b58b60f876a5ab9fe35"
+    },
+    {
+      "path": "profile/data/particle-presets.json",
+      "sha256": "4d2422a83f1d3662e5a6d8759d47daf9500b50e9f9ee70ebd0318da5503069a6"
+    },
+    {
+      "path": "profile/contracts/engineering-messages.json",
+      "sha256": "1e29a149b6429a570c3d4fcf3f7e9df874d27c6312faa49fc2d217bdd0b1e738"
+    },
+    {
+      "path": "profile/contracts/event-bindings.json",
+      "sha256": "10afcab3ed171288f60f0c29cb6d3e36582a73b8ab6334fd24f7f67c2379a02c"
+    },
+    {
+      "path": "profile/contracts/text-resolvers.json",
+      "sha256": "cf04ac44c976bb3bd4f5a335bd980362c02c7a2a572771ee92bba403f11bf142"
+    },
+    {
+      "path": "profile/contracts/reason-codes.json",
+      "sha256": "75a5b0a3a7c3cd5b2cea49aaa92c89ab9f56f9cda0f01fef10930d4e97972ca8"
+    },
+    {
+      "path": "profile/contracts/config.schema.json",
+      "sha256": "955e6502f530b65c74b1e890a21dc378fe201ada69ce16c5ac0a3822b06c4ad3"
+    }
+  ],
+  "expectedCounts": {
+    "documents": 32,
+    "weaponFamilies": 13,
+    "weaponLevels": 30,
+    "mobFamilies": 17,
+    "visuals": 28,
+    "roundsPerDifficulty": 30,
+    "waves": 266,
+    "scheduledTotals": {
+      "normal": 1288,
+      "hard": 1469,
+      "rip": 1696
+    },
+    "spatial": {
+      "regions": 8,
+      "doors": 8,
+      "windows": 30,
+      "chest_sites": 5,
+      "interactions": 19
+    },
+    "chestPool": 7,
+    "effectEvents": 56,
+    "particlePresets": 29
+  }
+}

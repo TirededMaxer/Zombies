@@ -1,0 +1,260 @@
+{
+  "source_id": "BV1ZeYYeeEDm",
+  "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+  "observations": [
+    {
+      "file": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+      "video_time_seconds": 487.856077,
+      "state": "flamethrower_found",
+      "observations": [
+        "火焰发射器获取消息；标明10秒领取时间。",
+        "步枪绿色名称、500金钱浮空字可见。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-488.214-flamethrower-found.png",
+      "video_time_seconds": 488.213731,
+      "state": "flamethrower_claim_countdown",
+      "observations": [
+        "幸运箱上方可见8.8s红色倒计时、点击领取和火焰发射器名称。播放器控件覆盖底部部分聊天。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-499.086-item-expired.png",
+      "video_time_seconds": 499.086019,
+      "state": "item_expired",
+      "observations": [
+        "红色你的物品消失了提示；底部播放器控件遮挡。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-499.711-item-expired-clear.png",
+      "video_time_seconds": 499.711375,
+      "state": "item_expired_clear",
+      "observations": [
+        "红色你的物品消失了提示无遮挡；另一轮抽取正在进行。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+      "video_time_seconds": 509.493604,
+      "state": "soaker_claimed_and_held",
+      "observations": [
+        "水枪获取、六项参数和领取确认同时可见；零基3槽选中水枪，堆叠数字32，经验等级位置256。",
+        "余额2773，R15剩余4只，击杀387。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-509.897-lucky-chest-price.png",
+      "video_time_seconds": 509.897088,
+      "state": "lucky_chest_idle_price",
+      "observations": [
+        "紫色幸运箱、黄色1,000金钱；余额2773。",
+        "白色至少比火焰发射器好是作者字幕，排除。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-510.526-soaker-claim.png",
+      "video_time_seconds": 510.525505,
+      "state": "next_roll_started",
+      "observations": [
+        "水枪领取消息仍可见；金黄色Doraemonxhm正在抽取浮空字，余额1773。",
+        "多色粒子可见，但来源和ID未确定。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/BV1ZeYYeeEDm-518.113-rolling-zapper.png",
+      "video_time_seconds": 518.113084,
+      "state": "rolling_animation_zapper",
+      "observations": [
+        "正在抽取状态下出现电击枪名称和钻石镐状图标；不是已领取电击枪的证明。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    }
+  ],
+  "transcription_policy": "Visible strings are manually transcribed. Whitespace, full/half-width punctuation and exact section-sign formatting codes remain unverified. Not a Crowdin export or complete locale certification.",
+  "chat": [
+    {
+      "normalized_text": "你在幸运箱中获取到火焰发射器你有10秒的时间领取,否则它将消失!",
+      "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+      "colors": {
+        "body": "gray",
+        "幸运箱": "purple",
+        "火焰发射器": "gold",
+        "10秒": "red"
+      },
+      "boundary": "No visible exclamation separator after the item name; do not insert one from a mod regex."
+    },
+    {
+      "normalized_text": "你的物品消失了!",
+      "frame": "images/BV1ZeYYeeEDm-499.711-item-expired-clear.png",
+      "colors": {
+        "whole_message": "red"
+      }
+    },
+    {
+      "normalized_text": "你在幸运箱中获取到水枪你有10秒的时间领取,否则它将消失!",
+      "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+      "colors": {
+        "body": "gray",
+        "幸运箱": "purple",
+        "水枪": "gold",
+        "10秒": "red"
+      }
+    },
+    {
+      "normalized_text": "你在幸运箱中领取了水枪!",
+      "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+      "colors": {
+        "body": "gray",
+        "幸运箱": "purple",
+        "水枪": "gold"
+      }
+    },
+    {
+      "normalized_text": "正在修复窗户。保持潜行状态以继续修复。",
+      "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+      "colors": {
+        "whole_message": "green"
+      }
+    },
+    {
+      "normalized_text": "你已经完全修复此窗户!",
+      "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+      "colors": {
+        "whole_message": "green"
+      }
+    }
+  ],
+  "soaker_claim_summary": {
+    "name_visible": "水枪",
+    "english_identity": "Zombie Soaker; cross-source identification from existing weapon catalog",
+    "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+    "lines_normalized": [
+      "伤害: 5.0生命值",
+      "弹药: 256",
+      "弹夹弹药: 32",
+      "射速: 0.25s",
+      "装填: 1.5s",
+      "额外伤害: 3x"
+    ],
+    "colors": {
+      "labels": "gray",
+      "values": "green"
+    },
+    "stats": {
+      "display_damage_hp": 5.0,
+      "display_ammo": 256,
+      "display_clip_ammo": 32,
+      "display_fire_interval_seconds": 0.25,
+      "display_reload_seconds": 1.5,
+      "display_bonus_multiplier": 3
+    },
+    "not_established": [
+      "Exact damage implementation, bonus target set, range, penetration, armor/headshot interaction.",
+      "Whether reserve ammo excludes the loaded clip; both UI values retained without recomputation.",
+      "Hover lore; this is a chat summary, not an item tooltip."
+    ]
+  },
+  "holograms": [
+    {
+      "frame": "images/BV1ZeYYeeEDm-509.897-lucky-chest-price.png",
+      "lines": [
+        "幸运箱",
+        "1,000金钱"
+      ],
+      "colors": [
+        "purple",
+        "yellow"
+      ],
+      "world_position": null
+    },
+    {
+      "frame": "images/BV1ZeYYeeEDm-510.526-soaker-claim.png",
+      "visible_text": "Doraemonxhm正在抽取……",
+      "color": "yellow/gold",
+      "ellipsis_codepoints_unverified": true
+    },
+    {
+      "frame": "images/BV1ZeYYeeEDm-488.214-flamethrower-found.png",
+      "lines": [
+        "8.8s",
+        "幸运箱",
+        "点击领取",
+        "火焰发射器"
+      ],
+      "colors": [
+        "red",
+        "purple",
+        "yellow",
+        "gold"
+      ],
+      "world_position": null
+    },
+    {
+      "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+      "lines": [
+        "步枪",
+        "500金钱"
+      ],
+      "colors": [
+        "green",
+        "gold"
+      ],
+      "world_position": null
+    }
+  ],
+  "single_purchase_observation": {
+    "before_frame": "images/BV1ZeYYeeEDm-509.897-lucky-chest-price.png",
+    "before_balance": 2773,
+    "after_frame": "images/BV1ZeYYeeEDm-510.526-soaker-claim.png",
+    "after_balance": 1773,
+    "difference": 1000,
+    "shown_price": 1000,
+    "context": "Both R15, remaining 4, kills 387; idle-price state changes to next roll. Edited recording, no sub-tick timing or general algorithm inferred."
+  },
+  "inventory_observation": {
+    "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+    "zero_based_selected_slot": 3,
+    "item_name_visible": "水枪",
+    "visible_icon": "diamond-hoe-shaped, custom texture",
+    "stack_number": 32,
+    "experience_level_number": 256,
+    "boundary": "This records the post-claim slot only; replacement policy and earlier slot occupant not fully captured."
+  },
+  "english_recheck_existing_frame": {
+    "frame": "images/BV1CE411W7c4-0141.445.png",
+    "source_url": "https://www.bilibili.com/video/BV1CE411W7c4/",
+    "scoreboard_date": "01/05/20",
+    "map_label": "Dead End",
+    "exact_readable_sentence": "You claimed Zombie Zapper in the Lucky Chest!",
+    "colors": {
+      "body": "gray",
+      "Zombie Zapper": "gold",
+      "Lucky Chest": "purple"
+    },
+    "impact": "Supports historical claimed ... in wording. Does not confirm have claimed/received/got/from, or establish the same 2024/2026 wording."
+  },
+  "excluded": [
+    "Author captions, clown overlay, browser/player controls, HUD coordinates as exact hologram coordinates.",
+    "Multicolored particles as proven chest particles or weapon particles; their cause was not isolated.",
+    "The rolling-animation 电击枪 as a final award/claim.",
+    "A single observed Fire Rate as a basis to overwrite another version’s tooltip."
+  ],
+  "remaining": "Complete loot weights, reroll/move thresholds, all item lore, exact glyph colors/format codes and a coherent 1.8.9 locale baseline remain unverified."
+}

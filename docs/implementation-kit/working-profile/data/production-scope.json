@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-08",
+  "user_scope": "latest field-by-field decisions",
+  "map": "Dead End",
+  "difficulties": [
+    "normal",
+    "hard",
+    "rip"
+  ],
+  "player_count_scaling": false,
+  "removed_features": [
+    "EGG"
+  ],
+  "corrected_records": {
+    "VER-04": "撤回此前“用户提到第四档”的无依据归因；本项目只有Normal/Hard/RIP"
+  },
+  "runtime_integrated": false,
+  "authority": {
+    "explicit_user": [
+      "uniform non-direct-purchase weapon pool",
+      "200tick claim window; clear expired prize and privately notify",
+      "corpse copies player skin/held item/armor and lies down",
+      "disconnect/reconnect is fully dead",
+      "player count never changes waves/damage/gold/spawn rules"
+    ],
+    "design_allowed": [
+      "spawn caps/chunk failures",
+      "downed damage and ordering",
+      "timeout/terminal edge cases",
+      "version/source management",
+      "map/spatial",
+      "window behavior",
+      "missing display/menu/inventory behavior",
+      "economy fallback",
+      "chest rules"
+    ],
+    "evidence_first": [
+      "Perks",
+      "player survival",
+      "other unmentioned classes"
+    ],
+    "colors": "use observed palette and retained source formatting; unobserved branches tagged authored, never claim official-color proof"
+  },
+  "source_policy": {
+    "anchor": "2024-06-26 public rule baseline + older world/visual fixtures + explicit user overrides",
+    "unmatched_version": "retain source date and confidence; do not block implementation awaiting internal server build",
+    "client_acceptance": {
+      "version": "vanilla1.8.9",
+      "resource_pack": "default",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "gui_scale": 2,
+      "fov": 70,
+      "brightness": 0.5,
+      "particles": "all",
+      "master_volume": 1
+    },
+    "client_settings_status": "project acceptance baseline, not a guess about every recording",
+    "custom_recording_assets": "use for timing/transactions only; default textures from world/client registries",
+    "locale": "en_US and self-translated zh_CN, per-player; snapshot/version every catalog change",
+    "same_era_map": {
+      "status": "user_approved_working_assumption",
+      "rule": "Adopt the converted historical world as fixed map baseline; no same-era block-by-block proof required to begin production.",
+      "original_block_identity_proven": false
+    }
+  },
+  "material_boundary": "All chosen defaults remain distinguishable from original evidence. No local MC or downloaded plugin execution authorized."
+}

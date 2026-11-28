@@ -1,0 +1,1015 @@
+{
+  "status": "project_authored_visual_defaults",
+  "runtime_integrated": false,
+  "allowed_types": [
+    "CRIT",
+    "FIREWORKS_SPARK",
+    "SMOKE_NORMAL",
+    "FLAME",
+    "WATER_DROP",
+    "CRIT_MAGIC",
+    "SLIME",
+    "PORTAL",
+    "SPELL_WITCH",
+    "CLOUD",
+    "VILLAGER_HAPPY",
+    "ENCHANTMENT_TABLE",
+    "EXPLOSION_LARGE",
+    "VILLAGER_ANGRY"
+  ],
+  "presets": {
+    "bullet": {
+      "particle_1_8": "CRIT",
+      "geometry": "line",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.5,
+      "max_points": 48,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "米灰到棕橙",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "s in[.6,.9);RGB=(s,s,s), green*=.96 and blue*=.9 each update",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "rifle": {
+      "particle_1_8": "FIREWORKS_SPARK",
+      "geometry": "line",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.65,
+      "max_points": 48,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "白色闪光",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "default SparkFX tint white; no server firework RGB NBT supplied by this particle packet",
+        "source": "sources/particle-color-reference/EntityFirework.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "shotgun": {
+      "particle_1_8": "SMOKE_NORMAL",
+      "geometry": "actual_pellet_lines",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 1,
+      "max_points": 36,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "黑灰烟雾",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(s,s,s),s in[0,.3)",
+        "source": "sources/particle-color-reference/EntitySmokeFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "fire": {
+      "particle_1_8": "FLAME",
+      "geometry": "actual_hit_ray",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.35,
+      "max_points": 28,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "橙黄火焰",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(1,1,1); orange/yellow comes from flame texture; brightness evolves",
+        "source": "sources/particle-color-reference/EntityFlameFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "water": {
+      "particle_1_8": "WATER_DROP",
+      "geometry": "actual_hit_ray",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.3,
+      "max_points": 36,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "蓝色水滴",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(1,1,1); blue comes from particle atlas cells19..22",
+        "source": "sources/particle-color-reference/EntityRainFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "rocket_trail": {
+      "particle_1_8": "SMOKE_NORMAL",
+      "geometry": "projectile_position",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "interval_ticks": 2,
+      "max_points": 2,
+      "duration_ticks": "until impact or projectile removal",
+      "color": {
+        "family_zh": "黑灰烟雾",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(s,s,s),s in[0,.3)",
+        "source": "sources/particle-color-reference/EntitySmokeFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "rocket_impact": {
+      "particle_1_8": "EXPLOSION_LARGE",
+      "geometry": "point",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "max_points": 1,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "白灰爆炸",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(s,s,s),s in[.4,1); explosion animation texture",
+        "source": "sources/particle-color-reference/EntityLargeExplodeFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "elder": {
+      "particle_1_8": "CRIT_MAGIC",
+      "geometry": "line",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.35,
+      "max_points": 64,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "青蓝到青绿",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "MagicFactory multiplies initial CRIT RGB by(.3,.8,1); client aging changes G/B",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "dart": {
+      "particle_1_8": "SLIME",
+      "geometry": "line",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.7,
+      "max_points": 24,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "绿色黏液碎片",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "SlimeFactory uses slime_ball item texture with white tint",
+        "source": "sources/particle-color-reference/EntityBreakingFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "sniper": {
+      "particle_1_8": "FIREWORKS_SPARK",
+      "geometry": "line",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.8,
+      "max_points": 64,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "白色闪光",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "default SparkFX tint white; no server firework RGB NBT supplied by this particle packet",
+        "source": "sources/particle-color-reference/EntityFirework.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "punch": {
+      "particle_1_8": "CLOUD",
+      "geometry": "horizontal_ring",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius_start": 0.2,
+      "radius_end": 1.2,
+      "samples": 12,
+      "duration_ticks": 4,
+      "interval_ticks": 2,
+      "max_points": 24,
+      "color": {
+        "family_zh": "白灰云雾",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(s,s,s),s in[.7,1]",
+        "source": "sources/particle-color-reference/EntityCloudFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "knife": {
+      "particle_1_8": "CRIT",
+      "geometry": "hit_point",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "max_points": 3,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "米灰到棕橙",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "s in[.6,.9);RGB=(s,s,s), green*=.96 and blue*=.9 each update",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "gold": {
+      "particle_1_8": "CRIT",
+      "geometry": "line",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.5,
+      "max_points": 48,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "米灰到棕橙",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "s in[.6,.9);RGB=(s,s,s), green*=.96 and blue*=.9 each update",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "zapper": {
+      "particle_1_8": "CRIT_MAGIC",
+      "geometry": "segmented_chain",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "step_blocks": 0.35,
+      "transverse_jitter": 0.08,
+      "max_points": 64,
+      "duration_ticks": 2,
+      "seed": "shot_id; endpoints fixed to actual hit targets; no new target search for visuals",
+      "color": {
+        "family_zh": "青蓝到青绿",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "MagicFactory multiplies initial CRIT RGB by(.3,.8,1); client aging changes G/B",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "fire_charge": {
+      "particle_1_8": "FLAME",
+      "geometry": "horizontal_ring",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius_start": 0.3,
+      "radius_end": 1.3,
+      "samples": 16,
+      "duration_ticks": 20,
+      "interval_ticks": 4,
+      "max_points": 80,
+      "color": {
+        "family_zh": "橙黄火焰",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(1,1,1); orange/yellow comes from flame texture; brightness evolves",
+        "source": "sources/particle-color-reference/EntityFlameFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "magma_split": {
+      "particle_1_8": "FLAME",
+      "geometry": "horizontal_ring",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius_start": 0.2,
+      "radius_end": 0.9,
+      "samples": 12,
+      "duration_ticks": 8,
+      "interval_ticks": 2,
+      "max_points": 48,
+      "color": {
+        "family_zh": "橙黄火焰",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(1,1,1); orange/yellow comes from flame texture; brightness evolves",
+        "source": "sources/particle-color-reference/EntityFlameFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "ender_split": {
+      "particle_1_8": "PORTAL",
+      "geometry": "double_helix",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius": 0.4,
+      "height": 1.2,
+      "turns": 1,
+      "samples_per_strand": 10,
+      "duration_ticks": 8,
+      "interval_ticks": 2,
+      "max_points": 80,
+      "color": {
+        "family_zh": "紫色末影粒子",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(.9s,.3s,s),s in[.4,1)",
+        "source": "sources/particle-color-reference/EntityPortalFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "silverfish_spawn": {
+      "particle_1_8": "SPELL_WITCH",
+      "geometry": "point",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "max_points": 5,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "紫红法术",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(s,0,s),s in[.35,.85)",
+        "source": "sources/particle-color-reference/EntitySpellParticleFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "guardian_charge": {
+      "particle_1_8": "CRIT_MAGIC",
+      "geometry": "horizontal_ring",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius_start": 0.2,
+      "radius_end": 1,
+      "samples": 12,
+      "duration_ticks": 16,
+      "interval_ticks": 4,
+      "max_points": 48,
+      "color": {
+        "family_zh": "青蓝到青绿",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "MagicFactory multiplies initial CRIT RGB by(.3,.8,1); client aging changes G/B",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "mob_hit": {
+      "particle_1_8": "CRIT",
+      "geometry": "hit_point",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "max_points": 2,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "米灰到棕橙",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "s in[.6,.9);RGB=(s,s,s), green*=.96 and blue*=.9 each update",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "mob_death": {
+      "particle_1_8": "SMOKE_NORMAL",
+      "geometry": "point",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "max_points": 5,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "黑灰烟雾",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(s,s,s),s in[0,.3)",
+        "source": "sources/particle-color-reference/EntitySmokeFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "interaction": {
+      "particle_1_8": "VILLAGER_HAPPY",
+      "geometry": "horizontal_ring",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius_start": 0.35,
+      "radius_end": 0.65,
+      "samples": 8,
+      "duration_ticks": 4,
+      "interval_ticks": 2,
+      "max_points": 16,
+      "color": {
+        "family_zh": "绿色星形",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "HappyVillagerFactory uses atlas82 with RGB=(1,1,1); color is in texture",
+        "source": "sources/particle-color-reference/EntityAuraFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "chest_migrate": {
+      "particle_1_8": "ENCHANTMENT_TABLE",
+      "geometry": "double_helix",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius": 0.45,
+      "height": 1.4,
+      "turns": 1.5,
+      "samples_per_strand": 12,
+      "duration_ticks": 20,
+      "interval_ticks": 4,
+      "max_points": 120,
+      "color": {
+        "family_zh": "微蓝白色符文",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "RGB=(.9s,.9s,s),s in[.4,1); atlas glyph225..250",
+        "source": "sources/particle-color-reference/EntityEnchantmentTableParticleFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "rescue_progress": {
+      "particle_1_8": "VILLAGER_HAPPY",
+      "geometry": "horizontal_ring",
+      "count_per_point": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "radius_start": 0.45,
+      "radius_end": 0.45,
+      "samples": 8,
+      "duration_ticks": "while valid rescue owner",
+      "interval_ticks": 10,
+      "max_points": 8,
+      "color": {
+        "family_zh": "绿色星形",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "HappyVillagerFactory uses atlas82 with RGB=(1,1,1); color is in texture",
+        "source": "sources/particle-color-reference/EntityAuraFX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "head_flame": {
+      "particle_1_8": "FLAME",
+      "geometry": "point",
+      "count_per_point": 4,
+      "offset": [
+        0.16,
+        0.06,
+        0.16
+      ],
+      "speed": 0.015,
+      "packet_data": [],
+      "max_points": 1,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "头顶橙黄火焰",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "native FLAME texture and tint",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "head_guardian": {
+      "particle_1_8": "WATER_DROP",
+      "geometry": "point",
+      "count_per_point": 4,
+      "offset": [
+        0.16,
+        0.06,
+        0.16
+      ],
+      "speed": 0.015,
+      "packet_data": [],
+      "max_points": 1,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "头顶青蓝水滴",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "native WATER_DROP texture and tint",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "head_portal": {
+      "particle_1_8": "PORTAL",
+      "geometry": "point",
+      "count_per_point": 4,
+      "offset": [
+        0.16,
+        0.06,
+        0.16
+      ],
+      "speed": 0.015,
+      "packet_data": [],
+      "max_points": 1,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "头顶紫色传送粒子",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "native PORTAL texture and tint",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "head_witch": {
+      "particle_1_8": "SPELL_WITCH",
+      "geometry": "point",
+      "count_per_point": 4,
+      "offset": [
+        0.16,
+        0.06,
+        0.16
+      ],
+      "speed": 0.015,
+      "packet_data": [],
+      "max_points": 1,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "头顶紫色魔法粒子",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "native SPELL_WITCH texture and tint",
+        "source": "sources/particle-color-reference/EntityCrit2FX.java",
+        "server_rgb_override": null,
+        "hypixel_original_verified": false,
+        "adoption": "user_authorized_project_effect",
+        "same_at_all_weapon_levels": true
+      }
+    },
+    "head_angry": {
+      "particle_1_8": "VILLAGER_ANGRY",
+      "geometry": "point",
+      "count_per_point": 3,
+      "offset": [
+        0.24,
+        0.08,
+        0.24
+      ],
+      "speed": 0,
+      "packet_data": [],
+      "max_points": 1,
+      "duration_ticks": 1,
+      "color": {
+        "family_zh": "村民生气图标",
+        "mode": "native_1_8_9_texture_and_tint",
+        "client_tint_rule": "vanilla angryVillager sprite",
+        "source": "user screenshot 2026-10-20",
+        "server_rgb_override": null,
+        "hypixel_original_verified": true,
+        "adoption": "user confirmed Empowered Zombie overhead angry villager particles"
+      }
+    }
+  },
+  "geometry_contract": {
+    "origin": "event anchor: shot eye/muzzle, projectile position, hit position or entity feet; ring Y=feet+0.12",
+    "line": "sample resolved collision ray from start through actual penetrations to stop; shorten step sampling count uniformly to cap; never extend beyond hit",
+    "ring": "theta=2*pi*j/samples; radius linear over elapsed/duration; x=cos(theta)*radius,z=sin(theta)*radius",
+    "double_helix": "u=j/(samples_per_strand-1), theta=2*pi*(turns*u+elapsed/duration)+strand*pi; y=height*u; x/z=radius*cos/sin(theta)",
+    "point": "emit at anchor; each requested point separate or packet count batch, preserving particle cap",
+    "actual_pellet_lines": "distribute max_points across actual pellet rays; do not resample damage spread",
+    "interval": "emit t=0,interval,... strictly before duration; max_points is total cap per event unless duration is conditional; conditional cap per emission",
+    "lifetime": "duration is server emission period; intrinsic client particle lifetime cannot be forced by this setting; stop future emissions on entity/match removal",
+    "color": "vanilla particle palette; no resource pack or modern particle types"
+  },
+  "budgets": {
+    "visible_radius_blocks": 32,
+    "per_listener_particles_per_tick": 160,
+    "per_listener_packets_per_tick": 96,
+    "priority": [
+      "attack_telegraph",
+      "shot",
+      "impact",
+      "split",
+      "interaction",
+      "ambient"
+    ],
+    "overflow": "Reserve up to24 particles for visible overhead identifiers with rotating emitter order; remaining budget follows attack/shot/impact priorities. Thin visual samples, never gameplay.",
+    "ambient_interval_ticks": 4,
+    "ambient_max_points": 2,
+    "ambient_reserved_particles_per_tick": 24
+  },
+  "mob_event_bindings": {
+    "Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Prisoner Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Celled Prisoner Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Prisoner Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Celled Prisoner Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Guard Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Baby Prisoner Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Zombie Wolf": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Celled Prisoner Pigman Follower": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Tank Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Prisoner Skeleton": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Shady Skeleton": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Bomb": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Human Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Murder Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Murder Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Inferno Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "King Drowned": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Tank Drowned": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Basketball Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Frost Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Drowned": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Scuba Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Drowned Wolf": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Knight Drowned": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Fly Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Fly Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Nurse Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Blaze": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Angry Prisoner Zombie": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Angry Prisoner Zombie Minion": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Angry Prisoner Zombie Follower": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Corrupeted Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Headless Pigman": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    },
+    "Warden": {
+      "hit": "mob_hit",
+      "death": "mob_death",
+      "ambient": null,
+      "skill": null
+    }
+  },
+  "interaction_bindings": {
+    "purchase_success": "interaction",
+    "power_on": "interaction",
+    "chest_migrate": "chest_migrate",
+    "rescue_progress": "rescue_progress",
+    "rescue_success": "interaction",
+    "window_repair": null,
+    "door_open": null,
+    "powerup_pickup": "interaction"
+  },
+  "mob_event_contract": "Ambient uses dedicated POINT presets at live head height; no ray paths required. Combat skill effects retain their own geometry."
+}

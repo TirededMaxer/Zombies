@@ -1,0 +1,21 @@
+{
+  "reference": "docs/research/prison/sources/official-turret.png",
+  "reference_url": "https://hypixel.net/attachments/turret-png.3329185/",
+  "candidates": [
+    {
+      "source_url": "https://mcheads.ru/en/decoration/shri",
+      "texture_url": "https://textures.minecraft.net/texture/75fd7516ddbc81a9c81c1d9e1c2c9880d23ae163b3fb216ee0cc43917a8828",
+      "file": "docs/research/prison/sources/turret-head-14396.png",
+      "sha256": "27047c54ad508b7e2ee24cf354431cf69b7b902678a66f57aed7744d0b0cfc80",
+      "status": "candidate_not_selected_not_verified_as_original"
+    },
+    {
+      "source_url": "https://mcheads.ru/en/humanoid/ooak",
+      "texture_url": "https://textures.minecraft.net/texture/fa2c3e79d5f35a9dcab19e43c3e3a6519e426b64a61213cd2f1d28b57036f6",
+      "file": "docs/research/prison/sources/turret-head-14610.png",
+      "sha256": "3903c28220ffdd8605ab100c5c6725ffdd7bb7a446f562d4bc995b052f2c4503",
+      "status": "candidate_not_selected_not_verified_as_original"
+    }
+  ],
+  "scope": "Reference acquisition only; no texture or model promoted to production."
+}

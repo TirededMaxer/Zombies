@@ -1,0 +1,1558 @@
+{
+  "guide": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/",
+  "normal_counts_all_agree": true,
+  "zombies_utils_normal_wave_times_all_agree": true,
+  "warning": "同源转抄尚未排除；总数不覆盖死亡分裂、Boss召唤、随机点分配或每波怪种配额。时间以20 ticks每秒解释。",
+  "entries": [
+    {
+      "round": 1,
+      "guide_total": 8,
+      "addon_total": 8,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "guide_mob_codes": "+Z",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            400
+          ],
+          "wave_counts": [
+            4,
+            4
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            400
+          ],
+          "wave_counts": [
+            5,
+            4
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            400
+          ],
+          "wave_counts": [
+            5,
+            5
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 2,
+      "guide_total": 10,
+      "addon_total": 10,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "guide_mob_codes": "Z",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            400
+          ],
+          "wave_counts": [
+            5,
+            5
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            400
+          ],
+          "wave_counts": [
+            7,
+            6
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            400
+          ],
+          "wave_counts": [
+            7,
+            7
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 3,
+      "guide_total": 12,
+      "addon_total": 12,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "guide_mob_codes": "Z; +PZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            400,
+            700
+          ],
+          "wave_counts": [
+            5,
+            4,
+            3
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            400,
+            700
+          ],
+          "wave_counts": [
+            7,
+            5,
+            4
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            400,
+            700
+          ],
+          "wave_counts": [
+            8,
+            5,
+            5
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 4,
+      "guide_total": 14,
+      "addon_total": 14,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "guide_mob_codes": "Z; +ZW",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            400,
+            700
+          ],
+          "wave_counts": [
+            6,
+            4,
+            4
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            400,
+            700
+          ],
+          "wave_counts": [
+            6,
+            5,
+            5
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            400,
+            700
+          ],
+          "wave_counts": [
+            7,
+            6,
+            6
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 5,
+      "guide_total": 18,
+      "addon_total": 18,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "guide_mob_codes": "Z; +L'Z",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            440,
+            740
+          ],
+          "wave_counts": [
+            6,
+            5,
+            7
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            440,
+            740
+          ],
+          "wave_counts": [
+            9,
+            7,
+            8
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            440,
+            740
+          ],
+          "wave_counts": [
+            8,
+            8,
+            10
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 6,
+      "guide_total": 18,
+      "addon_total": 18,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "guide_mob_codes": "Z; PZ; ZW",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            440,
+            880
+          ],
+          "wave_counts": [
+            6,
+            6,
+            6
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            440,
+            880
+          ],
+          "wave_counts": [
+            8,
+            8,
+            10
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            440,
+            880
+          ],
+          "wave_counts": [
+            10,
+            10,
+            12
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 7,
+      "guide_total": 16,
+      "addon_total": 16,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "guide_mob_codes": "Z; PZ; +EmZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            940
+          ],
+          "wave_counts": [
+            6,
+            5,
+            5
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            940
+          ],
+          "wave_counts": [
+            8,
+            7,
+            6
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            940
+          ],
+          "wave_counts": [
+            10,
+            9,
+            8
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 8,
+      "guide_total": 20,
+      "addon_total": 20,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "guide_mob_codes": "Z; ZW; EmZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            7,
+            7,
+            6
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            8,
+            7,
+            7
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            10,
+            8,
+            9
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 9,
+      "guide_total": 26,
+      "addon_total": 26,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "guide_mob_codes": "Z; ZW",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            440,
+            760
+          ],
+          "wave_counts": [
+            10,
+            8,
+            8
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            440,
+            760
+          ],
+          "wave_counts": [
+            12,
+            10,
+            10
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            440,
+            760
+          ],
+          "wave_counts": [
+            14,
+            12,
+            12
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 10,
+      "guide_total": 26,
+      "addon_total": 26,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "guide_mob_codes": "Z; PZ; ZW; L'Z; Bombie ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            900
+          ],
+          "wave_counts": [
+            8,
+            9,
+            9
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            900
+          ],
+          "wave_counts": [
+            10,
+            10,
+            9
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            900,
+            960
+          ],
+          "wave_counts": [
+            12,
+            12,
+            9,
+            1
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 11,
+      "guide_total": 26,
+      "addon_total": 26,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "guide_mob_codes": "Z; +FZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            960
+          ],
+          "wave_counts": [
+            10,
+            9,
+            7
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            960
+          ],
+          "wave_counts": [
+            16,
+            12,
+            8
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            960
+          ],
+          "wave_counts": [
+            18,
+            14,
+            10
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 12,
+      "guide_total": 30,
+      "addon_total": 30,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "guide_mob_codes": "Z; EmZ; +MZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            15,
+            8,
+            7
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            17,
+            9,
+            8
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            19,
+            11,
+            10
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 13,
+      "guide_total": 32,
+      "addon_total": 32,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "guide_mob_codes": "Z; PZ; EmZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            15,
+            9,
+            8
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            21,
+            11,
+            10
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            1000
+          ],
+          "wave_counts": [
+            24,
+            13,
+            12
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 14,
+      "guide_total": 35,
+      "addon_total": 35,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "guide_mob_codes": "Z; FZ; MZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            900
+          ],
+          "wave_counts": [
+            18,
+            9,
+            8
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            900
+          ],
+          "wave_counts": [
+            20,
+            13,
+            13
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            900
+          ],
+          "wave_counts": [
+            23,
+            16,
+            16
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 15,
+      "guide_total": 38,
+      "addon_total": 38,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "guide_mob_codes": "Z; L'Z; FZ; +BZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            500,
+            920
+          ],
+          "wave_counts": [
+            20,
+            10,
+            8
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            500,
+            920
+          ],
+          "wave_counts": [
+            22,
+            11,
+            8
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            500,
+            920
+          ],
+          "wave_counts": [
+            24,
+            13,
+            11
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 16,
+      "guide_total": 37,
+      "addon_total": 37,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "guide_mob_codes": "Z; PZ; FZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            15,
+            11,
+            11
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            21,
+            12,
+            12
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            24,
+            15,
+            15
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 17,
+      "guide_total": 41,
+      "addon_total": 41,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "guide_mob_codes": "Z; ZW; FZ; -EmZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            17,
+            12,
+            12
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            21,
+            14,
+            14
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            24,
+            17,
+            17
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 18,
+      "guide_total": 37,
+      "addon_total": 37,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "guide_mob_codes": "Z; MZ; -BZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            15,
+            11,
+            11
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            20,
+            15,
+            13
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            23,
+            17,
+            15
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 19,
+      "guide_total": 42,
+      "addon_total": 42,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "guide_mob_codes": "Z; -PZ; FZ; MZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            14,
+            14,
+            14
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            19,
+            19,
+            19
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            940
+          ],
+          "wave_counts": [
+            25,
+            25,
+            25
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 20,
+      "guide_total": 50,
+      "addon_total": 50,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        980
+      ],
+      "guide_mob_codes": "-FZ; -MZ; Inferno ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            980
+          ],
+          "wave_counts": [
+            17,
+            17,
+            16
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            980
+          ],
+          "wave_counts": [
+            21,
+            21,
+            19
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            980,
+            1040
+          ],
+          "wave_counts": [
+            23,
+            23,
+            21,
+            1
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 21,
+      "guide_total": 61,
+      "addon_total": 61,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "guide_mob_codes": "Z; ZW; +SZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            460,
+            880
+          ],
+          "wave_counts": [
+            23,
+            19,
+            19
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            460,
+            880
+          ],
+          "wave_counts": [
+            26,
+            21,
+            21
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            460,
+            880
+          ],
+          "wave_counts": [
+            28,
+            24,
+            24
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 22,
+      "guide_total": 65,
+      "addon_total": 65,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "guide_mob_codes": "+GZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            460,
+            900
+          ],
+          "wave_counts": [
+            22,
+            22,
+            21
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            460,
+            900
+          ],
+          "wave_counts": [
+            23,
+            23,
+            22
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            460,
+            900
+          ],
+          "wave_counts": [
+            23,
+            23,
+            23
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 23,
+      "guide_total": 55,
+      "addon_total": 55,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "guide_mob_codes": "Z; +EnZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            460,
+            840
+          ],
+          "wave_counts": [
+            19,
+            18,
+            18
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            460,
+            840
+          ],
+          "wave_counts": [
+            24,
+            22,
+            22
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            460,
+            840
+          ],
+          "wave_counts": [
+            27,
+            26,
+            26
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 24,
+      "guide_total": 68,
+      "addon_total": 68,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "guide_mob_codes": "Z; SZ; EnZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            460,
+            860
+          ],
+          "wave_counts": [
+            24,
+            22,
+            22
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            460,
+            860
+          ],
+          "wave_counts": [
+            26,
+            24,
+            24
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            460,
+            860
+          ],
+          "wave_counts": [
+            30,
+            26,
+            26
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 25,
+      "guide_total": 69,
+      "addon_total": 69,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "guide_mob_codes": "Z; -L'Z; GZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            460,
+            860
+          ],
+          "wave_counts": [
+            23,
+            23,
+            23
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            460,
+            860
+          ],
+          "wave_counts": [
+            23,
+            23,
+            24
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            460,
+            860
+          ],
+          "wave_counts": [
+            26,
+            26,
+            26
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 26,
+      "guide_total": 78,
+      "addon_total": 78,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "guide_mob_codes": "ZW",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            460,
+            720
+          ],
+          "wave_counts": [
+            26,
+            26,
+            26
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            460,
+            720
+          ],
+          "wave_counts": [
+            29,
+            29,
+            29
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            460,
+            720
+          ],
+          "wave_counts": [
+            34,
+            33,
+            33
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 27,
+      "guide_total": 76,
+      "addon_total": 76,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "guide_mob_codes": "Z; GZ; EnZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            880
+          ],
+          "wave_counts": [
+            26,
+            25,
+            25
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            880
+          ],
+          "wave_counts": [
+            27,
+            25,
+            25
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            880
+          ],
+          "wave_counts": [
+            32,
+            31,
+            31
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 28,
+      "guide_total": 86,
+      "addon_total": 86,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "guide_mob_codes": "-SZ; GZ; EnZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            840
+          ],
+          "wave_counts": [
+            32,
+            27,
+            27
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            840
+          ],
+          "wave_counts": [
+            34,
+            29,
+            29
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            840
+          ],
+          "wave_counts": [
+            39,
+            34,
+            34
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 29,
+      "guide_total": 94,
+      "addon_total": 94,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "guide_mob_codes": "Z; -ZW; GZ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            840
+          ],
+          "wave_counts": [
+            33,
+            31,
+            30
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            840
+          ],
+          "wave_counts": [
+            34,
+            32,
+            31
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            840
+          ],
+          "wave_counts": [
+            38,
+            37,
+            36
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    },
+    {
+      "round": 30,
+      "guide_total": 100,
+      "addon_total": 100,
+      "delta": 0,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "guide_mob_codes": "Z; GZ; EnZ; Broodmother ",
+      "per_difficulty": {
+        "normal": {
+          "wave_ticks": [
+            200,
+            480,
+            900
+          ],
+          "wave_counts": [
+            35,
+            32,
+            33
+          ]
+        },
+        "hard": {
+          "wave_ticks": [
+            200,
+            480,
+            900
+          ],
+          "wave_counts": [
+            35,
+            33,
+            33
+          ]
+        },
+        "rip": {
+          "wave_ticks": [
+            200,
+            480,
+            900
+          ],
+          "wave_counts": [
+            39,
+            36,
+            36
+          ]
+        }
+      },
+      "exact_mob_quota_per_wave": null,
+      "status": "community_agreement_not_server_capture"
+    }
+  ]
+}

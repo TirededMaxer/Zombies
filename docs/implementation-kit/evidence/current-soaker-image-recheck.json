@@ -1,0 +1,29 @@
+{
+  "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-4-56-png.783213/",
+  "old_file": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-013.png",
+  "new_browser_capture": "sources/soaker-783213-recheck.png",
+  "remote_natural_dimensions": [
+    322,
+    183
+  ],
+  "finding": "Remote source also shows anomalous text on Bonus Damage line. Not justified to diagnose as a local download corruption.",
+  "visible_last_line_label": "Bonus Damage:",
+  "visible_value_prefixes": [
+    3,
+    4
+  ],
+  "suffix_transcription": null,
+  "mechanical_multiplier": null,
+  "reason": "Old low-resolution image suffix ambiguous; do not repair it or convert to confirmed 3x/4x damage.",
+  "new_source_comparison": {
+    "files": [
+      "sources/weapon-tooltip-OLdQPUd.png",
+      "sources/weapon-tooltip-AfZaRaC.png"
+    ],
+    "visible_text": [
+      "Bonus Damage: 3blockX",
+      "Bonus Damage: 3blockX → 4blockX"
+    ],
+    "conclusion": "Clearer separate 2018 source also has anomalous suffix. This does not change the old image transcription or establish a mechanical multiplier."
+  }
+}

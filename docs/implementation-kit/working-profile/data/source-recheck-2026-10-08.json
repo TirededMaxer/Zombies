@@ -1,0 +1,36 @@
+{
+  "scope": "targeted supplementary checks, not a full video viewing claim",
+  "sources": [
+    {
+      "url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+      "findings": [
+        "Fast Revive0.3s explicitly uncertain in page; no repeated penalty adopted due user override",
+        "DE direct weapon shops list Rifle/Shotgun/Sniper; historical Rocket wall shop not silently recreated",
+        "Perk max3 and third-slot removal candidate",
+        "DE powerups Max Ammo/Insta Kill/Double Gold; exclude other-map powerups"
+      ],
+      "kind": "community candidate"
+    },
+    {
+      "url": "https://hypixel.net/threads/zombies-fast-revive-bug.2546121/",
+      "findings": [
+        "2020 players disagree0.3/0.5; no definitive duration measurement"
+      ],
+      "kind": "firsthand reports with uncertainty"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lama06/Zombies-Plugin/8eabda58bd337a52080581d63e1c2aa89bd7b43e/src/main/java/io/lama06/zombies/util/PlayerHeads.java",
+      "findings": [
+        "replica MagmaCube head uses account name, not fixed texture; fetched fixed Mojang skin profiles for working materials instead"
+      ],
+      "kind": "primary repository code"
+    }
+  ],
+  "local_images_reviewed": [
+    "assets/reference/e56d26601485-mob-guide-954283.jpg",
+    "assets/reference/8d68a0faf592-sumo-downed-empty-hotbar-771.835.jpg",
+    "assets/reference/ef5664c682e7-20d6YjS1abs-725.209-full-revive-tooltip.png"
+  ],
+  "local_map_review": "exact block read +3layer plot; no Minecraft",
+  "video_boundary": "Existing dated full-run frame evidence reused. Searching did not supply a newly watched entire run; no claim that every hover/error branch appears in one playthrough."
+}

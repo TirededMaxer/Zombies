@@ -1,0 +1,331 @@
+{
+  "source": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/",
+  "warning": "装备材质/实体基类部分依据像素推断；没有NBT证明。回合集合来自攻略，不证明每波数量或各难度。颜色RGB、头颅纹理哈希、移动速度、伤害、AI仍未确定。",
+  "entries": [
+    {
+      "name": "Zombie pants wooden axe",
+      "image": "images/guide-024.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "皮革裤；木斧",
+      "normal_rounds_reported": [
+        1
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie shirt pants",
+      "image": "images/guide-025.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "皮革胸甲和裤；木斧",
+      "normal_rounds_reported": [
+        2,
+        3,
+        4
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie leather wooden axe",
+      "image": "images/guide-026.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "皮革套；木斧",
+      "normal_rounds_reported": [
+        4,
+        5
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie leather stone axe",
+      "image": "images/guide-027.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "皮革套；石斧",
+      "normal_rounds_reported": [
+        6,
+        7
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie chain chest stone axe",
+      "image": "images/guide-028.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "锁链胸甲与其余皮革；石斧",
+      "normal_rounds_reported": [
+        8
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie chain chest iron axe",
+      "image": "images/guide-029.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "锁链胸甲与其余皮革；铁斧",
+      "normal_rounds_reported": [
+        9,
+        10
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie chain",
+      "image": "images/guide-030.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "锁链套；手持未从此图确定",
+      "normal_rounds_reported": [
+        11,
+        12
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie iron chest",
+      "image": "images/guide-031.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "铁胸甲、其余锁链；手持未从此图确定",
+      "normal_rounds_reported": [
+        13,
+        14,
+        15
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie iron",
+      "image": "images/guide-032.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "铁套；石斧外观",
+      "normal_rounds_reported": [
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Pig Zombie",
+      "image": "images/guide-033.png",
+      "entity_inference": "zombie_pigman",
+      "appearance_observation": "金胸甲、裤；金剑",
+      "normal_rounds_reported": [
+        3,
+        6,
+        7,
+        10,
+        13,
+        16,
+        19
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Zombie Wolf",
+      "image": "images/guide-034.png",
+      "entity_inference": "wolf",
+      "appearance_observation": "红眼狼",
+      "normal_rounds_reported": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        17,
+        21,
+        26,
+        29
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Lil Bombie",
+      "image": "images/guide-035.png",
+      "entity_inference": "baby_zombie",
+      "appearance_observation": "TNT头；皮革外观",
+      "normal_rounds_reported": [
+        5,
+        10,
+        15,
+        25
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Empowered Zombie",
+      "image": "images/guide-036.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "红色皮革；钻石斧",
+      "normal_rounds_reported": [
+        7,
+        8,
+        12,
+        13,
+        17
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Fire Zombie",
+      "image": "images/guide-037.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "橙色皮革；烈焰棒",
+      "normal_rounds_reported": [
+        11,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Magma Zombie",
+      "image": "images/guide-038.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "岩浆怪头；金色护甲；金剑",
+      "normal_rounds_reported": [
+        12,
+        14,
+        18,
+        19,
+        20
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Blaze",
+      "image": "images/guide-039.png",
+      "entity_inference": "blaze",
+      "appearance_observation": "原版烈焰人",
+      "normal_rounds_reported": [
+        15,
+        18
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Skelefish",
+      "image": "images/guide-040.png",
+      "entity_inference": "skeleton",
+      "appearance_observation": "自定义浅灰头；铁甲；附魔弓",
+      "normal_rounds_reported": [
+        21,
+        24,
+        28
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Guardian Zombie",
+      "image": "images/guide-041.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "守卫者头；钻石色护甲",
+      "normal_rounds_reported": [
+        22,
+        25,
+        27,
+        28,
+        29,
+        30
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Ender Zombie",
+      "image": "images/guide-042.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "末影人头；紫色皮革",
+      "normal_rounds_reported": [
+        23,
+        24,
+        27,
+        28,
+        30
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Bombie",
+      "image": "images/guide-061.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "TNT头；皮革；红色分段头顶血条",
+      "normal_rounds_reported": [
+        10
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Inferno",
+      "image": "images/guide-062.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "烈焰人头；金色上身；红色下身；金剑；红色血条",
+      "normal_rounds_reported": [
+        20
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    },
+    {
+      "name": "Broodmother",
+      "image": "images/guide-063.png",
+      "entity_inference": "zombie",
+      "appearance_observation": "守卫者头；金色护甲；红色血条",
+      "normal_rounds_reported": [
+        30
+      ],
+      "server_version": null,
+      "exact_equipment_nbt": null,
+      "ai_parameters": null
+    }
+  ]
+}

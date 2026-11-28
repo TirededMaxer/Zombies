@@ -1,0 +1,365 @@
+{
+  "status": "independent_Prison_perks_and_armor_with_shared_player_lifecycle_rules",
+  "perks": [
+    {
+      "id": "fast_revive",
+      "material": "COOKIE",
+      "effect": {
+        "normal_ticks": 30,
+        "fast_ticks": 6,
+        "owner": "rescuer",
+        "repeat_suppression": false
+      },
+      "source": "source candidate0.3s, user no suppression",
+      "price": 500,
+      "original_verified": false
+    },
+    {
+      "id": "quick_fire",
+      "material": "REDSTONE",
+      "effect": {
+        "interval_multiplier": 0.75,
+        "rounding": "ceil(base_fire_ticks*.75), minimum1",
+        "reload_multiplier": 1,
+        "change_weapon": "each gun independent cooldown; no reset on switching"
+      },
+      "source": "source25% fire rate wording; chooses25% shorter interval explicitly, source ambiguity retained; redstone from source icon rather than replica blaze rod",
+      "price": 1000,
+      "original_verified": false
+    },
+    {
+      "id": "flame_bullets",
+      "material": "BLAZE_POWDER",
+      "effect": {
+        "chance": 1,
+        "fire_ticks": 40,
+        "refresh": "max(current,40), no stacking",
+        "damage": "vanilla1.8 burn ticker, no extra immediate damage",
+        "immune_targets": "do not override explicit fire immunity"
+      },
+      "source": "lore ignition;40ticks selected from replica fire behavior, not original measurement",
+      "price": 750,
+      "original_verified": false
+    },
+    {
+      "id": "frozen_bullets",
+      "material": "GHAST_TEAR",
+      "effect": {
+        "chance": 1,
+        "speed_multiplier": 0.75,
+        "duration_ticks": 20,
+        "refresh": "reset to20, one modifier",
+        "boss_multiplier": 1,
+        "immune_targets": [
+          "Blaze"
+        ]
+      },
+      "source": "source slow effect; exact duration/immunity authored fallback",
+      "price": 1000,
+      "original_verified": false
+    },
+    {
+      "id": "extra_weapon",
+      "material": "IRON_INGOT",
+      "effect": {
+        "slot": 3,
+        "on_loss": "remove gun in slot3 when perk clears, no automatic replacement of slots1/2"
+      },
+      "source": "Japanese guide third-slot loss; user defers clearing until round boundary",
+      "price": 1500,
+      "original_verified": false
+    },
+    {
+      "id": "extra_health",
+      "material": "GOLD_NUGGET",
+      "effect": {
+        "max_health_add": 4,
+        "purchase_current_health": "add4 capped to new maximum; shared project edge rule"
+      },
+      "source": "Prison source seven tiers of+4HP.",
+      "price": 500,
+      "original_verified": false,
+      "max_level": 7,
+      "level_prices": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3500,
+        5000
+      ]
+    },
+    {
+      "id": "mega_critical_bullets",
+      "price": 2500,
+      "material": "GOLD_INGOT",
+      "effect": {
+        "extra_damage_on_headshot": 2,
+        "selection": "JP specifies+2HP on a critical hit; a flat per-positive-head-hit bonus, not a multiplier."
+      },
+      "source": "Retained JP perk table appearance and effect.",
+      "original_verified": false
+    },
+    {
+      "id": "golden_bullets",
+      "price": 1000,
+      "material": "GOLD_ORE",
+      "effect": {
+        "extra_gold_on_headshot": 3,
+        "selection": "Existing Prison per-hit headshot reward implementation; Double Gold doubles the bonus."
+      },
+      "source": "Retained JP perk table appearance and effect.",
+      "original_verified": false
+    },
+    {
+      "id": "speed",
+      "material": "SUGAR",
+      "effect": {
+        "potion": "SPEED",
+        "amplifier": 0,
+        "scope": "ALIVE only",
+        "stack": "unique perk modifier"
+      },
+      "source": "JP Speed I effect; KR Corridors placement and original normal film2466s shows迅捷500金币 on the matched machine.",
+      "price": 500,
+      "original_verified": false
+    }
+  ],
+  "perk_limit": 3,
+  "replace": "hold active perk slot6/7/8 and right-click different perk machine; charge new price, no refund; same perk no charge",
+  "power_required": true,
+  "player": {
+    "base_max_health": 20,
+    "absorption_sources": [],
+    "walk_speed_bukkit": 0.2,
+    "sprint": "vanilla",
+    "sneak": "vanilla while alive",
+    "held_gun_speed_modifier": 1,
+    "hunger": 20,
+    "saturation": 20,
+    "food_depletion": false,
+    "natural_regen": false,
+    "regeneration": {
+      "delay_after_applied_damage_ticks": 0,
+      "heal_hp": 1,
+      "interval_ticks": 12,
+      "source": "Permanent Regeneration III: 1 HP every 12 simulation ticks (native 1.8.8 50 >> 2); no post-damage delay and damage does not reset the independent healing cadence. Native healing remains cancelled to avoid duplicate healing."
+    },
+    "environment_damage": {
+      "fall": false,
+      "drowning": false,
+      "suffocation": false,
+      "fire": "combat-applied fire only",
+      "lava": false,
+      "void": "safe-position recovery"
+    },
+    "friendly_fire": false,
+    "self_explosion_damage": false,
+    "spawn_invulnerability_ticks": 60,
+    "death_effect_cleanup": "stop damage/regen/reload tasks, remove fire and temporary debuffs; retain owned perks according to user timing",
+    "default_potions": {
+      "mining_fatigue_amplifier": 4,
+      "regeneration_amplifier": 2,
+      "sources": [
+        "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+        "https://hypixel.net/threads/max-gold-digger.1297730/"
+      ],
+      "melee_pacing": "native 1.8 swing cycle, one accepted melee attack per swing; no weapon attack CD",
+      "mining_fatigue_adoption": "Mining Fatigue V (amplifier 4), following recorded cast-downed-805.893 video HUD and replica tier 5. Historical forum claim of level I conflicts; V adopted for this implementation."
+    }
+  },
+  "source_precedence": "observed icon/lore > legacy replica disagreement; all fallback edge values tagged here, not claimed official",
+  "armor": {
+    "shops": [
+      {
+        "source": {
+          "position": {
+            "x": 109,
+            "y": 72,
+            "z": -2
+          },
+          "quality": "LEATHER",
+          "part": "CHEST_AND_BOOTS",
+          "price": 300
+        },
+        "slots": [
+          "CHESTPLATE",
+          "BOOTS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 106,
+            "y": 72,
+            "z": 15
+          },
+          "quality": "LEATHER",
+          "part": "HELMET_AND_LEGGINGS",
+          "price": 300
+        },
+        "slots": [
+          "HELMET",
+          "LEGGINGS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 122,
+            "y": 79,
+            "z": -15
+          },
+          "quality": "CHAINMAIL",
+          "part": "CHEST_AND_BOOTS",
+          "price": 550
+        },
+        "slots": [
+          "CHESTPLATE",
+          "BOOTS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 92,
+            "y": 72,
+            "z": 15
+          },
+          "quality": "CHAINMAIL",
+          "part": "HELMET_AND_LEGGINGS",
+          "price": 450
+        },
+        "slots": [
+          "HELMET",
+          "LEGGINGS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 74,
+            "y": 63,
+            "z": 11
+          },
+          "quality": "DIAMOND",
+          "part": "BOOTS",
+          "price": 1800
+        },
+        "slots": [
+          "BOOTS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 24,
+            "y": 72,
+            "z": 20
+          },
+          "quality": "DIAMOND",
+          "part": "HELMET",
+          "price": 1800
+        },
+        "slots": [
+          "HELMET"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 37,
+            "y": 74,
+            "z": 16
+          },
+          "quality": "IRON",
+          "part": "CHEST_AND_BOOTS",
+          "price": 1150
+        },
+        "slots": [
+          "CHESTPLATE",
+          "BOOTS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 17,
+            "y": 72,
+            "z": 52
+          },
+          "quality": "IRON",
+          "part": "HELMET_AND_LEGGINGS",
+          "price": 1050
+        },
+        "slots": [
+          "HELMET",
+          "LEGGINGS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 82,
+            "y": 72,
+            "z": 80
+          },
+          "quality": "DIAMOND",
+          "part": "LEGGINGS",
+          "price": 2250
+        },
+        "slots": [
+          "LEGGINGS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 63,
+            "y": 72,
+            "z": 78
+          },
+          "quality": "DIAMOND",
+          "part": "CHESTPLATE",
+          "price": 2500
+        },
+        "slots": [
+          "CHESTPLATE"
+        ]
+      }
+    ],
+    "durability_loss": false,
+    "allow_downgrade": false,
+    "mix": "each purchased pair replaces only its two slots",
+    "protection": "vanilla1.8 armor points, no hidden enchantments",
+    "purchase_full_price": true
+  },
+  "profileId": "prison_v1",
+  "inputs": [
+    {
+      "path": "docs/research/prison/extracted/map-interaction-bindings.json",
+      "sha256": "72e8aa3cfd0aac0ebc7daffcb037e6c1f785e761176f7214a5b1a0069e92af1c"
+    },
+    {
+      "path": "docs/research/prison/extracted/prison-map-content-candidates.json",
+      "sha256": "686abafeaf99f83eceefb0b0f816dff30027b5f865cc55d29225867d5cf91d68"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/weapon-runtime-adopted.json",
+      "sha256": "f8bd28a41e46768481cd9b81be881a5bbc4baa06c2833b7bbda6519bc0b10bd9"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/economy-adopted.json",
+      "sha256": "d0c33d28f051efad3ffe533aee163576081cb81f41316ed78adaee79802a1400"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/perks-player-adopted.json",
+      "sha256": "d395baff148b7dfc36e9b256e01f3e6d830a926bee2bc73b64d72f4abf4089fa"
+    }
+  ],
+  "shared_rule_scope": "Player lifecycle/regeneration/revive, existing perk mechanics and global economy rules are explicitly shared project behavior; old map shop rows/coordinates/weapon rosters are replaced.",
+  "full_profile_compiled": false,
+  "native_complete_shop_flow_validated": false,
+  "released": false
+}

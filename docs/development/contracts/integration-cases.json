@@ -1,0 +1,5506 @@
+{
+  "schema_version": 1,
+  "scope": "Planned operation and cross-module acceptance requirements; no run results.",
+  "cases": [
+    {
+      "id": "INT-JOIN-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "JOIN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING"
+        ],
+        "guards": [
+          "not bound elsewhere",
+          "durable original snapshot",
+          "free seat"
+        ],
+        "input_fields": [
+          "arenaId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "reserve seat",
+          "bind arena",
+          "project waiting inventory"
+        ],
+        "events": [
+          "PlayerJoined"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-JOIN-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "JOIN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING"
+        ],
+        "guards": [
+          "not bound elsewhere",
+          "durable original snapshot",
+          "free seat"
+        ],
+        "input_fields": [
+          "arenaId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "reserve seat",
+          "bind arena",
+          "project waiting inventory"
+        ],
+        "events": [
+          "PlayerJoined"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REJOIN-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "REJOIN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "original seat",
+          "rejoinEligible",
+          "restore locked"
+        ],
+        "input_fields": [
+          "playerUuid"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "increment connection generation",
+          "clear perks and slot3",
+          "DEAD connected"
+        ],
+        "events": [
+          "PlayerRejoined"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REJOIN-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "REJOIN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "original seat",
+          "rejoinEligible",
+          "restore locked"
+        ],
+        "input_fields": [
+          "playerUuid"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "increment connection generation",
+          "clear perks and slot3",
+          "DEAD connected"
+        ],
+        "events": [
+          "PlayerRejoined"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-LEAVE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "LEAVE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE",
+          "WON",
+          "LOST",
+          "ABORTED"
+        ],
+        "guards": [
+          "bound UUID"
+        ],
+        "input_fields": [
+          "reason"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "cancel actions",
+          "DEAD if active",
+          "mark not rejoinEligible",
+          "restore original"
+        ],
+        "events": [
+          "PlayerLeft",
+          "RestoreRequested"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-LEAVE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "LEAVE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE",
+          "WON",
+          "LOST",
+          "ABORTED"
+        ],
+        "guards": [
+          "bound UUID"
+        ],
+        "input_fields": [
+          "reason"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: restoreId plus leave episode",
+      "then": {
+        "atomic_changes": [
+          "cancel actions",
+          "DEAD if active",
+          "mark not rejoinEligible",
+          "restore original"
+        ],
+        "events": [
+          "PlayerLeft",
+          "RestoreRequested"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DISCONNECT-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "DISCONNECT"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE",
+          "WON",
+          "LOST",
+          "ABORTED"
+        ],
+        "guards": [
+          "current generation",
+          "terminal disconnect only unbinds connection and preserves frozen result; no new Deaths"
+        ],
+        "input_fields": [
+          "connectionGeneration"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "DEAD if active",
+          "cancel rescue",
+          "retain reservation",
+          "freeze corpse appearance"
+        ],
+        "events": [
+          "PlayerDisconnected",
+          "PlayerFullyDead"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DISCONNECT-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "DISCONNECT"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE",
+          "WON",
+          "LOST",
+          "ABORTED"
+        ],
+        "guards": [
+          "current generation",
+          "terminal disconnect only unbinds connection and preserves frozen result; no new Deaths"
+        ],
+        "input_fields": [
+          "connectionGeneration"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: connectionGeneration",
+      "then": {
+        "atomic_changes": [
+          "DEAD if active",
+          "cancel rescue",
+          "retain reservation",
+          "freeze corpse appearance"
+        ],
+        "events": [
+          "PlayerDisconnected",
+          "PlayerFullyDead"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-START-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING"
+        ],
+        "guards": [
+          "leader",
+          "at least1",
+          "world ready"
+        ],
+        "input_fields": [
+          "manual"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "lock difficulty",
+          "countdown400"
+        ],
+        "events": [
+          "CountdownStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-START-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING"
+        ],
+        "guards": [
+          "leader",
+          "at least1",
+          "world ready"
+        ],
+        "input_fields": [
+          "manual"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "lock difficulty",
+          "countdown400"
+        ],
+        "events": [
+          "CountdownStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SELECT_DIFFICULTY-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "SELECT_DIFFICULTY"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN"
+        ],
+        "guards": [
+          "leader",
+          "normal hard rip"
+        ],
+        "input_fields": [
+          "difficulty"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "set difficulty; P3 round start reads this committed value",
+          "P10 refreshes selected button from committed difficulty"
+        ],
+        "events": [
+          "DifficultySelected"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SELECT_DIFFICULTY-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "SELECT_DIFFICULTY"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN"
+        ],
+        "guards": [
+          "leader",
+          "normal hard rip"
+        ],
+        "input_fields": [
+          "difficulty"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "set difficulty; P3 round start reads this committed value",
+          "P10 refreshes selected button from committed difficulty"
+        ],
+        "events": [
+          "DifficultySelected"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SET_LOCALE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "SET_LOCALE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "WON",
+          "LOST"
+        ],
+        "guards": [
+          "known locale"
+        ],
+        "input_fields": [
+          "locale"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "set preference",
+          "invalidate own UI"
+        ],
+        "events": [
+          "LocaleChanged"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SET_LOCALE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "SET_LOCALE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "WON",
+          "LOST"
+        ],
+        "guards": [
+          "known locale"
+        ],
+        "input_fields": [
+          "locale"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "set preference",
+          "invalidate own UI"
+        ],
+        "events": [
+          "LocaleChanged"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SELECT_SLOT-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "SELECT_SLOT"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "0..8",
+          "legal role"
+        ],
+        "input_fields": [
+          "slot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "cancel previous reload/burst",
+          "set selected"
+        ],
+        "events": [
+          "SlotChanged"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SELECT_SLOT-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "SELECT_SLOT"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "0..8",
+          "legal role"
+        ],
+        "input_fields": [
+          "slot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "cancel previous reload/burst",
+          "set selected"
+        ],
+        "events": [
+          "SlotChanged"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-FIRE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "FIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "ALIVE",
+          "held instance",
+          "ready tick",
+          "clip positive"
+        ],
+        "input_fields": [
+          "weaponInstanceId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "cancel rescue",
+          "clip--",
+          "nextAttack",
+          "resolve shots"
+        ],
+        "events": [
+          "ShotFired",
+          "DamageApplied"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-FIRE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "FIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "ALIVE",
+          "held instance",
+          "ready tick",
+          "clip positive"
+        ],
+        "input_fields": [
+          "weaponInstanceId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "cancel rescue",
+          "clip--",
+          "nextAttack",
+          "resolve shots"
+        ],
+        "events": [
+          "ShotFired",
+          "DamageApplied"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-MELEE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "MELEE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "ALIVE",
+          "held melee",
+          "cooldown",
+          "server geometry"
+        ],
+        "input_fields": [
+          "weaponInstanceId",
+          "targetHint"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "cancel rescue",
+          "nextAttack",
+          "resolve one hit and Puncher skill"
+        ],
+        "events": [
+          "ShotFired",
+          "DamageApplied"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-MELEE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "MELEE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "ALIVE",
+          "held melee",
+          "cooldown",
+          "server geometry"
+        ],
+        "input_fields": [
+          "weaponInstanceId",
+          "targetHint"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "cancel rescue",
+          "nextAttack",
+          "resolve one hit and Puncher skill"
+        ],
+        "events": [
+          "ShotFired",
+          "DamageApplied"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RELOAD-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "RELOAD"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "reserve>0",
+          "clip not full"
+        ],
+        "input_fields": [
+          "weaponInstanceId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "cancel rescue",
+          "set reload generation/end"
+        ],
+        "events": [
+          "ReloadStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RELOAD-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "RELOAD"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "reserve>0",
+          "clip not full"
+        ],
+        "input_fields": [
+          "weaponInstanceId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "cancel rescue",
+          "set reload generation/end"
+        ],
+        "events": [
+          "ReloadStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RELOAD_COMPLETE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "RELOAD_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "same instance",
+          "valid timer",
+          "held and ALIVE"
+        ],
+        "input_fields": [
+          "instanceId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "move min missing/reserve",
+          "clear timer"
+        ],
+        "events": [
+          "ReloadCompleted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RELOAD_COMPLETE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "RELOAD_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "same instance",
+          "valid timer",
+          "held and ALIVE"
+        ],
+        "input_fields": [
+          "instanceId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "move min missing/reserve",
+          "clear timer"
+        ],
+        "events": [
+          "ReloadCompleted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DAMAGE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "DAMAGE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "valid mode source",
+          "alive target",
+          "immunity and cooldown",
+          "INTERMISSION accepts already-applied player combat DoT only; no direct attacks, AI or new projectiles"
+        ],
+        "input_fields": [
+          "DamageIntent"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "apply once",
+          "gold if allowed",
+          "down/death path"
+        ],
+        "events": [
+          "DamageApplied"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DAMAGE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "DAMAGE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "valid mode source",
+          "alive target",
+          "immunity and cooldown",
+          "INTERMISSION accepts already-applied player combat DoT only; no direct attacks, AI or new projectiles"
+        ],
+        "input_fields": [
+          "DamageIntent"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: shot/pellet/target/part or skill instance",
+      "then": {
+        "atomic_changes": [
+          "apply once",
+          "gold if allowed",
+          "down/death path"
+        ],
+        "events": [
+          "DamageApplied"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_DOOR-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BUY_DOOR"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "adjacent accessible",
+          "distance<=3",
+          "balance or free connector"
+        ],
+        "input_fields": [
+          "doorId",
+          "quotedRevision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "undo log blocks",
+          "debit if new region",
+          "open gate",
+          "unlock region"
+        ],
+        "events": [
+          "DoorOpened"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_DOOR-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BUY_DOOR"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "adjacent accessible",
+          "distance<=3",
+          "balance or free connector"
+        ],
+        "input_fields": [
+          "doorId",
+          "quotedRevision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "undo log blocks",
+          "debit if new region",
+          "open gate",
+          "unlock region"
+        ],
+        "events": [
+          "DoorOpened"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_WEAPON-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BUY_WEAPON"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "open region",
+          "distance",
+          "valid slot",
+          "balance"
+        ],
+        "input_fields": [
+          "shopId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "replace/new instance base level full ammo",
+          "debit"
+        ],
+        "events": [
+          "WeaponPurchased"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_WEAPON-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BUY_WEAPON"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "open region",
+          "distance",
+          "valid slot",
+          "balance"
+        ],
+        "input_fields": [
+          "shopId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "replace/new instance base level full ammo",
+          "debit"
+        ],
+        "events": [
+          "WeaponPurchased"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REFILL-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "REFILL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "same weapon owned",
+          "not full",
+          "balance"
+        ],
+        "input_fields": [
+          "shopId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "fill held matching weapon capacities",
+          "cancel reload",
+          "debit"
+        ],
+        "events": [
+          "AmmoRefilled"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REFILL-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "REFILL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "same weapon owned",
+          "not full",
+          "balance"
+        ],
+        "input_fields": [
+          "shopId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "fill held matching weapon capacities",
+          "cancel reload",
+          "debit"
+        ],
+        "events": [
+          "AmmoRefilled"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_ARMOR-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BUY_ARMOR"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "pair upgrade",
+          "balance"
+        ],
+        "input_fields": [
+          "shopId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "replace corresponding pair",
+          "debit"
+        ],
+        "events": [
+          "ArmorPurchased"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_ARMOR-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BUY_ARMOR"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "pair upgrade",
+          "balance"
+        ],
+        "input_fields": [
+          "shopId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "replace corresponding pair",
+          "debit"
+        ],
+        "events": [
+          "ArmorPurchased"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_PERK-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BUY_PERK"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "power",
+          "not duplicate",
+          "empty or selected perk slot",
+          "balance"
+        ],
+        "input_fields": [
+          "perkId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "replace perk",
+          "derive maxHP speed slots",
+          "debit"
+        ],
+        "events": [
+          "PerkPurchased"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUY_PERK-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BUY_PERK"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "power",
+          "not duplicate",
+          "empty or selected perk slot",
+          "balance"
+        ],
+        "input_fields": [
+          "perkId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "replace perk",
+          "derive maxHP speed slots",
+          "debit"
+        ],
+        "events": [
+          "PerkPurchased"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-POWER_ON-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "POWER_ON"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "open region",
+          "distance",
+          "not already on",
+          "balance"
+        ],
+        "input_fields": [
+          "interactionId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "powerOn=true",
+          "debit1000"
+        ],
+        "events": [
+          "PowerActivated"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-POWER_ON-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "POWER_ON"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "open region",
+          "distance",
+          "not already on",
+          "balance"
+        ],
+        "input_fields": [
+          "interactionId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "powerOn=true",
+          "debit1000"
+        ],
+        "events": [
+          "PowerActivated"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-UPGRADE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "UPGRADE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "power",
+          "held supported",
+          "not max",
+          "balance"
+        ],
+        "input_fields": [
+          "instanceId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "level++",
+          "refill",
+          "cancel reload/burst",
+          "debit1500"
+        ],
+        "events": [
+          "WeaponUpgraded"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-UPGRADE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "UPGRADE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "power",
+          "held supported",
+          "not max",
+          "balance"
+        ],
+        "input_fields": [
+          "instanceId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "level++",
+          "refill",
+          "cancel reload/burst",
+          "debit1500"
+        ],
+        "events": [
+          "WeaponUpgraded"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TEAM_AMMO-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "TEAM_AMMO"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "buyer ALIVE",
+          "power",
+          "cooldown",
+          "at least one nonfull connected",
+          "balance"
+        ],
+        "input_fields": [
+          "menuNonce",
+          "revision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "fill all connected loadouts",
+          "debit1000",
+          "cooldown20"
+        ],
+        "events": [
+          "TeamAmmoPurchased"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TEAM_AMMO-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "TEAM_AMMO"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "buyer ALIVE",
+          "power",
+          "cooldown",
+          "at least one nonfull connected",
+          "balance"
+        ],
+        "input_fields": [
+          "menuNonce",
+          "revision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "fill all connected loadouts",
+          "debit1000",
+          "cooldown20"
+        ],
+        "events": [
+          "TeamAmmoPurchased"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TEAM_REVIVE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "TEAM_REVIVE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "buyer ALIVE",
+          "power",
+          "cooldown",
+          "online DOWNED or DEAD targets",
+          "all destinations safe",
+          "balance"
+        ],
+        "input_fields": [
+          "menuNonce",
+          "revision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "revive entire planned set",
+          "retain owned perks",
+          "debit2000",
+          "cooldown20"
+        ],
+        "events": [
+          "TeamRevivePurchased"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TEAM_REVIVE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "TEAM_REVIVE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "buyer ALIVE",
+          "power",
+          "cooldown",
+          "online DOWNED or DEAD targets",
+          "all destinations safe",
+          "balance"
+        ],
+        "input_fields": [
+          "menuNonce",
+          "revision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "revive entire planned set",
+          "retain owned perks",
+          "debit2000",
+          "cooldown20"
+        ],
+        "events": [
+          "TeamRevivePurchased"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TEAM_WRATH-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "TEAM_WRATH"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "buyer ALIVE",
+          "power",
+          "cooldown",
+          "live enemies",
+          "price current",
+          "balance"
+        ],
+        "input_fields": [
+          "menuNonce",
+          "quotedRevision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "snapshot anchor",
+          "debit price",
+          "wrath count++",
+          "schedule40",
+          "cooldown20"
+        ],
+        "events": [
+          "WrathPurchased"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TEAM_WRATH-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "TEAM_WRATH"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "buyer ALIVE",
+          "power",
+          "cooldown",
+          "live enemies",
+          "price current",
+          "balance"
+        ],
+        "input_fields": [
+          "menuNonce",
+          "quotedRevision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "snapshot anchor",
+          "debit price",
+          "wrath count++",
+          "schedule40",
+          "cooldown20"
+        ],
+        "events": [
+          "WrathPurchased"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-WRATH_RESOLVE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "WRATH_RESOLVE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "nonterminal",
+          "due tick"
+        ],
+        "input_fields": [
+          "effectId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "kill valid radius15 targets through death lifecycle"
+        ],
+        "events": [
+          "WrathResolved"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-WRATH_RESOLVE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "WRATH_RESOLVE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "nonterminal",
+          "due tick"
+        ],
+        "input_fields": [
+          "effectId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: effectId",
+      "then": {
+        "atomic_changes": [
+          "kill valid radius15 targets through death lifecycle"
+        ],
+        "events": [
+          "WrathResolved"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_ROLL-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "CHEST_ROLL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "ALIVE",
+          "active open site",
+          "range",
+          "not busy",
+          "no pending migration",
+          "eligible slot",
+          "balance"
+        ],
+        "input_fields": [
+          "siteId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "debit1000",
+          "select prize once",
+          "store transaction"
+        ],
+        "events": [
+          "ChestOpened"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_ROLL-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "CHEST_ROLL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "ALIVE",
+          "active open site",
+          "range",
+          "not busy",
+          "no pending migration",
+          "eligible slot",
+          "balance"
+        ],
+        "input_fields": [
+          "siteId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "debit1000",
+          "select prize once",
+          "store transaction"
+        ],
+        "events": [
+          "ChestOpened"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_AWARD-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "CHEST_AWARD"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ROLLING",
+          "now>=start+80"
+        ],
+        "input_fields": [
+          "receiptId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "stage CLAIMABLE",
+          "fixed deadline start+280"
+        ],
+        "events": [
+          "ChestAwarded"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_AWARD-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "CHEST_AWARD"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ROLLING",
+          "now>=start+80"
+        ],
+        "input_fields": [
+          "receiptId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: receiptId plus award",
+      "then": {
+        "atomic_changes": [
+          "stage CLAIMABLE",
+          "fixed deadline start+280"
+        ],
+        "events": [
+          "ChestAwarded"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_CLAIM-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "CHEST_CLAIM"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "settle due award inline once when now >= awardTick before checking CLAIMABLE; deadline remains exclusive",
+          "owner ALIVE",
+          "range",
+          "CLAIMABLE",
+          "now<deadline",
+          "valid slot"
+        ],
+        "input_fields": [
+          "receiptId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "apply prize or duplicate refill",
+          "stage CLAIMED"
+        ],
+        "events": [
+          "ChestClaimed"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_CLAIM-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "CHEST_CLAIM"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "settle due award inline once when now >= awardTick before checking CLAIMABLE; deadline remains exclusive",
+          "owner ALIVE",
+          "range",
+          "CLAIMABLE",
+          "now<deadline",
+          "valid slot"
+        ],
+        "input_fields": [
+          "receiptId",
+          "selectedSlot"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: receiptId finalization",
+      "then": {
+        "atomic_changes": [
+          "apply prize or duplicate refill",
+          "stage CLAIMED"
+        ],
+        "events": [
+          "ChestClaimed"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_EXPIRE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "CHEST_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "CLAIMABLE",
+          "now>=deadline"
+        ],
+        "input_fields": [
+          "receiptId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "stage EXPIRED",
+          "clear visual",
+          "queue or send one private message"
+        ],
+        "events": [
+          "ChestExpired"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_EXPIRE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "CHEST_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "CLAIMABLE",
+          "now>=deadline"
+        ],
+        "input_fields": [
+          "receiptId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: receiptId finalization",
+      "then": {
+        "atomic_changes": [
+          "stage EXPIRED",
+          "clear visual",
+          "queue or send one private message"
+        ],
+        "events": [
+          "ChestExpired"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_MIGRATE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "CHEST_MIGRATE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "INTERMISSION"
+        ],
+        "guards": [
+          "pending round",
+          "transaction finalized"
+        ],
+        "input_fields": [
+          "roundId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "pick other open region or stay",
+          "20tick migration",
+          "revision++"
+        ],
+        "events": [
+          "ChestMigrationStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHEST_MIGRATE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "CHEST_MIGRATE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "INTERMISSION"
+        ],
+        "guards": [
+          "pending round",
+          "transaction finalized"
+        ],
+        "input_fields": [
+          "roundId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: roundId migration",
+      "then": {
+        "atomic_changes": [
+          "pick other open region or stay",
+          "20tick migration",
+          "revision++"
+        ],
+        "events": [
+          "ChestMigrationStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REPAIR_START-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "REPAIR_START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "sneaking",
+          "range2",
+          "missing board",
+          "no nearby hostile",
+          "free repair owner"
+        ],
+        "input_fields": [
+          "windowId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "assign board and owner",
+          "progress0"
+        ],
+        "events": [
+          "RepairStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REPAIR_START-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "REPAIR_START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "sneaking",
+          "range2",
+          "missing board",
+          "no nearby hostile",
+          "free repair owner"
+        ],
+        "input_fields": [
+          "windowId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "assign board and owner",
+          "progress0"
+        ],
+        "events": [
+          "RepairStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REPAIR_COMPLETE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "REPAIR_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "owner valid",
+          "board still missing",
+          "progress30"
+        ],
+        "input_fields": [
+          "windowId",
+          "revision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "restore exact block",
+          "reward under cap",
+          "stats++"
+        ],
+        "events": [
+          "BoardRepaired"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REPAIR_COMPLETE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "REPAIR_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "owner valid",
+          "board still missing",
+          "progress30"
+        ],
+        "input_fields": [
+          "windowId",
+          "revision"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: window revision plus board transition",
+      "then": {
+        "atomic_changes": [
+          "restore exact block",
+          "reward under cap",
+          "stats++"
+        ],
+        "events": [
+          "BoardRepaired"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BREAK_BOARD-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BREAK_BOARD"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "one owner",
+          "eye distanceSquared<9",
+          "20tick progress"
+        ],
+        "input_fields": [
+          "windowId",
+          "mobId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "remove first existing block",
+          "revision++"
+        ],
+        "events": [
+          "BoardBroken"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BREAK_BOARD-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BREAK_BOARD"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "one owner",
+          "eye distanceSquared<9",
+          "20tick progress"
+        ],
+        "input_fields": [
+          "windowId",
+          "mobId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: window revision plus board transition",
+      "then": {
+        "atomic_changes": [
+          "remove first existing block",
+          "revision++"
+        ],
+        "events": [
+          "BoardBroken"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESCUE_START-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "RESCUE_START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "rescuer ALIVE",
+          "sneak new attempt",
+          "feet sphere<=4",
+          "target DOWNED",
+          "not tookPositiveDamage",
+          "owner empty"
+        ],
+        "input_fields": [
+          "targetUuid"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "cancel repair/reload",
+          "assign owner",
+          "required30or6",
+          "progress starts this tick"
+        ],
+        "events": [
+          "RescueStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESCUE_START-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "RESCUE_START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "rescuer ALIVE",
+          "sneak new attempt",
+          "feet sphere<=4",
+          "target DOWNED",
+          "not tookPositiveDamage",
+          "owner empty"
+        ],
+        "input_fields": [
+          "targetUuid"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "cancel repair/reload",
+          "assign owner",
+          "required30or6",
+          "progress starts this tick"
+        ],
+        "events": [
+          "RescueStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESCUE_CANCEL-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "RESCUE_CANCEL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE"
+        ],
+        "guards": [
+          "same target generation"
+        ],
+        "input_fields": [
+          "attemptId",
+          "reason"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "release both mappings",
+          "progress0",
+          "resume bleed same tick if sim advances"
+        ],
+        "events": [
+          "RescueCancelled"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESCUE_CANCEL-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "RESCUE_CANCEL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE"
+        ],
+        "guards": [
+          "same target generation"
+        ],
+        "input_fields": [
+          "attemptId",
+          "reason"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: attemptId cancellation",
+      "then": {
+        "atomic_changes": [
+          "release both mappings",
+          "progress0",
+          "resume bleed same tick if sim advances"
+        ],
+        "events": [
+          "RescueCancelled"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESCUE_COMPLETE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "RESCUE_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "owner valid",
+          "target DOWNED",
+          "progress enough"
+        ],
+        "input_fields": [
+          "attemptId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "revive at down safe anchor",
+          "fullHP",
+          "60tick immunity",
+          "stats rescuer++",
+          "corpse destroy"
+        ],
+        "events": [
+          "PlayerRevived"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESCUE_COMPLETE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "RESCUE_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "owner valid",
+          "target DOWNED",
+          "progress enough"
+        ],
+        "input_fields": [
+          "attemptId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: target downGeneration revival",
+      "then": {
+        "atomic_changes": [
+          "revive at down safe anchor",
+          "fullHP",
+          "60tick immunity",
+          "stats rescuer++",
+          "corpse destroy"
+        ],
+        "events": [
+          "PlayerRevived"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BLEED_EXPIRE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BLEED_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "DOWNED",
+          "no valid owner",
+          "remaining0"
+        ],
+        "input_fields": [
+          "playerUuid",
+          "downGeneration"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "DEAD",
+          "owned perks retained effects disabled",
+          "deaths++",
+          "spectator"
+        ],
+        "events": [
+          "PlayerFullyDead"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BLEED_EXPIRE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BLEED_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "DOWNED",
+          "no valid owner",
+          "remaining0"
+        ],
+        "input_fields": [
+          "playerUuid",
+          "downGeneration"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: downGeneration full death",
+      "then": {
+        "atomic_changes": [
+          "DEAD",
+          "owned perks retained effects disabled",
+          "deaths++",
+          "spectator"
+        ],
+        "events": [
+          "PlayerFullyDead"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-ROUND_START-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "ROUND_START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "COUNTDOWN",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "eligible roster",
+          "world ready",
+          "intermission chest done"
+        ],
+        "input_fields": [
+          "nextRound"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "clear DEAD perks",
+          "online revive",
+          "reset repair caps",
+          "roundTick0",
+          "load schedule"
+        ],
+        "events": [
+          "RoundStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-ROUND_START-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "ROUND_START"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "COUNTDOWN",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "eligible roster",
+          "world ready",
+          "intermission chest done"
+        ],
+        "input_fields": [
+          "nextRound"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: matchId round start",
+      "then": {
+        "atomic_changes": [
+          "clear DEAD perks",
+          "online revive",
+          "reset repair caps",
+          "roundTick0",
+          "load schedule"
+        ],
+        "events": [
+          "RoundStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SPAWN-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "SPAWN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "due",
+          "capacity",
+          "valid window or boss site"
+        ],
+        "input_fields": [
+          "spawnToken"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "create configure register",
+          "move token PENDING to ALIVE"
+        ],
+        "events": [
+          "MobSpawned"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SPAWN-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "SPAWN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "due",
+          "capacity",
+          "valid window or boss site"
+        ],
+        "input_fields": [
+          "spawnToken"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: spawn token",
+      "then": {
+        "atomic_changes": [
+          "create configure register",
+          "move token PENDING to ALIVE"
+        ],
+        "events": [
+          "MobSpawned"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-POWERUP_PICKUP-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "POWERUP_PICKUP"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "distance<=1.5",
+          "available",
+          "not expired"
+        ],
+        "input_fields": [
+          "dropId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "consume drop",
+          "apply team ammo or buff",
+          "cancel relevant reload"
+        ],
+        "events": [
+          "PowerupPickedUp"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-POWERUP_PICKUP-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "POWERUP_PICKUP"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "ALIVE",
+          "distance<=1.5",
+          "available",
+          "not expired"
+        ],
+        "input_fields": [
+          "dropId"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: dropId",
+      "then": {
+        "atomic_changes": [
+          "consume drop",
+          "apply team ammo or buff",
+          "cancel relevant reload"
+        ],
+        "events": [
+          "PowerupPickedUp"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SPECTATOR_TELEPORT-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "SPECTATOR_TELEPORT"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "viewer DEAD",
+          "target connected ALIVE",
+          "safe stand"
+        ],
+        "input_fields": [
+          "targetUuid",
+          "menuNonce"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "teleport spectator only"
+        ],
+        "events": [
+          "SpectatorMoved"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SPECTATOR_TELEPORT-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "SPECTATOR_TELEPORT"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "viewer DEAD",
+          "target connected ALIVE",
+          "safe stand"
+        ],
+        "input_fields": [
+          "targetUuid",
+          "menuNonce"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "teleport spectator only"
+        ],
+        "events": [
+          "SpectatorMoved"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SPECTATOR_SPEED-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "SPECTATOR_SPEED"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "DEAD",
+          "index1..4"
+        ],
+        "input_fields": [
+          "speedOption"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "set flySpeed .1 .2 .3 .4"
+        ],
+        "events": [
+          "SpectatorSettingChanged"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-SPECTATOR_SPEED-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "SPECTATOR_SPEED"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "DEAD",
+          "index1..4"
+        ],
+        "input_fields": [
+          "speedOption"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: commandId within match",
+      "then": {
+        "atomic_changes": [
+          "set flySpeed .1 .2 .3 .4"
+        ],
+        "events": [
+          "SpectatorSettingChanged"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TERMINATE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "TERMINATE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "PREPARING",
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE"
+        ],
+        "guards": [
+          "terminal null",
+          "priority resolution",
+          "before active match only administrative/technical cancellation; never a ranked loss"
+        ],
+        "input_fields": [
+          "reason"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "set terminal once",
+          "cancel tasks",
+          "cleanup",
+          "freeze result"
+        ],
+        "events": [
+          "MatchTerminated"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TERMINATE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "TERMINATE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "PREPARING",
+          "WAITING",
+          "COUNTDOWN",
+          "ROUND_ACTIVE",
+          "INTERMISSION",
+          "TECHNICAL_PAUSE"
+        ],
+        "guards": [
+          "terminal null",
+          "priority resolution",
+          "before active match only administrative/technical cancellation; never a ranked loss"
+        ],
+        "input_fields": [
+          "reason"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: matchId terminal",
+      "then": {
+        "atomic_changes": [
+          "set terminal once",
+          "cancel tasks",
+          "cleanup",
+          "freeze result"
+        ],
+        "events": [
+          "MatchTerminated"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DO_DOWN-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "DO_DOWN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "legal lethal HP"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "DOWNED HP1 bleed500 snapshot",
+          "cancel actions"
+        ],
+        "events": [
+          "PlayerDowned"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DO_DOWN-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "DO_DOWN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "legal lethal HP"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "DOWNED HP1 bleed500 snapshot",
+          "cancel actions"
+        ],
+        "events": [
+          "PlayerDowned"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-MOB_DEATH-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "MOB_DEATH"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "live generation combat lethal"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "reserve children before parent removal",
+          "record one kill"
+        ],
+        "events": [
+          "MobKilled"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-MOB_DEATH-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "MOB_DEATH"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "live generation combat lethal"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "reserve children before parent removal",
+          "record one kill"
+        ],
+        "events": [
+          "MobKilled"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHILD_EXPIRE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "CHILD_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "child now>=end"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "remove without reward or split"
+        ],
+        "events": [
+          "EntityRemoved"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CHILD_EXPIRE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "CHILD_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "child now>=end"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "remove without reward or split"
+        ],
+        "events": [
+          "EntityRemoved"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REPAIR_CANCEL-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "REPAIR_CANCEL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "current owner"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "progress0 owner null"
+        ],
+        "events": [
+          "RepairCancelled"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-REPAIR_CANCEL-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "REPAIR_CANCEL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "current owner"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "progress0 owner null"
+        ],
+        "events": [
+          "RepairCancelled"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BREAK_CANCEL-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BREAK_CANCEL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "breaker dead or invalid reach"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "breakProgress0 owner null"
+        ],
+        "events": [
+          "BreakCancelled"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BREAK_CANCEL-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BREAK_CANCEL"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "breaker dead or invalid reach"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "breakProgress0 owner null"
+        ],
+        "events": [
+          "BreakCancelled"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-VAULT_BEGIN-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "VAULT_BEGIN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "all boards absent and destination safe"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "VAULT timed12 arc"
+        ],
+        "events": [
+          "VaultStarted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-VAULT_BEGIN-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "VAULT_BEGIN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "all boards absent and destination safe"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "VAULT timed12 arc"
+        ],
+        "events": [
+          "VaultStarted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-VAULT_END-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "VAULT_END"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "12tick complete and landing safe"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "INSIDE and normal movement"
+        ],
+        "events": [
+          "VaultCompleted"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-VAULT_END-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "VAULT_END"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "12tick complete and landing safe"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "INSIDE and normal movement"
+        ],
+        "events": [
+          "VaultCompleted"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUFF_EXPIRE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "BUFF_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "now>=endTick"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "remove effect and update HUD"
+        ],
+        "events": [
+          "BuffExpired"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-BUFF_EXPIRE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "BUFF_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "now>=endTick"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "remove effect and update HUD"
+        ],
+        "events": [
+          "BuffExpired"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DROP_EXPIRE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "DROP_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "now>=endTick or Boss boundary"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "remove pickup visual no reward"
+        ],
+        "events": [
+          "DropExpired"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-DROP_EXPIRE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "DROP_EXPIRE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "now>=endTick or Boss boundary"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "remove pickup visual no reward"
+        ],
+        "events": [
+          "DropExpired"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-ROUND_CLEAR-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "ROUND_CLEAR"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "full predicate and round<30"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "stats once",
+          "INTERMISSION",
+          "request migration"
+        ],
+        "events": [
+          "RoundCleared"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-ROUND_CLEAR-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "ROUND_CLEAR"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE"
+        ],
+        "guards": [
+          "full predicate and round<30"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "stats once",
+          "INTERMISSION",
+          "request migration"
+        ],
+        "events": [
+          "RoundCleared"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-MIGRATION_COMPLETE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "MIGRATION_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "INTERMISSION"
+        ],
+        "guards": [
+          "migration due20"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "active site target",
+          "IDLE",
+          "clear round request"
+        ],
+        "events": [
+          "ChestMoved"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-MIGRATION_COMPLETE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "MIGRATION_COMPLETE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "INTERMISSION"
+        ],
+        "guards": [
+          "migration due20"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "active site target",
+          "IDLE",
+          "clear round request"
+        ],
+        "events": [
+          "ChestMoved"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TECH_PAUSE-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "TECH_PAUSE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "recoverable fault"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "freeze sim preserve prior state"
+        ],
+        "events": [
+          "MatchPaused"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TECH_PAUSE-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "TECH_PAUSE"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "ROUND_ACTIVE",
+          "INTERMISSION"
+        ],
+        "guards": [
+          "recoverable fault"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "freeze sim preserve prior state"
+        ],
+        "events": [
+          "MatchPaused"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TECH_RESUME-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "TECH_RESUME"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "TECHNICAL_PAUSE"
+        ],
+        "guards": [
+          "resources recovered"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "restore exact previous clocks and input guards"
+        ],
+        "events": [
+          "MatchResumed"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-TECH_RESUME-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "TECH_RESUME"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "TECHNICAL_PAUSE"
+        ],
+        "guards": [
+          "resources recovered"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "restore exact previous clocks and input guards"
+        ],
+        "events": [
+          "MatchResumed"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESULT_RETURN-SUCCESS",
+      "kind": "success",
+      "actions": [
+        "RESULT_RETURN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WON",
+          "LOST",
+          "ABORTED"
+        ],
+        "guards": [
+          "result due or abort"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute typed intent once",
+      "then": {
+        "atomic_changes": [
+          "restore players then dispose"
+        ],
+        "events": [
+          "RestoreRequested"
+        ],
+        "duplicate_rule": "one logical commit; inline children finish before return"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-RESULT_RETURN-DUPLICATE",
+      "kind": "duplicate",
+      "actions": [
+        "RESULT_RETURN"
+      ],
+      "chapter": "appendices/operation-branches.md",
+      "given": {
+        "allowed_states": [
+          "WON",
+          "LOST",
+          "ABORTED"
+        ],
+        "guards": [
+          "result due or abort"
+        ],
+        "input_fields": [
+          "ownerId",
+          "generation"
+        ],
+        "fresh_owned_generations": true
+      },
+      "when": "Execute committed logical action again using exactly its idempotency key: ownerId generation plus action",
+      "then": {
+        "atomic_changes": [
+          "restore players then dispose"
+        ],
+        "events": [
+          "RestoreRequested"
+        ],
+        "duplicate_rule": "no second committed debit, reward, life transition or resource creation"
+      },
+      "assertions": [
+        "state before/after",
+        "wallet delta",
+        "event IDs and multiplicity",
+        "owner/generation validity",
+        "resources and scheduled tasks"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-01",
+      "kind": "cross_module",
+      "actions": [
+        "JOIN",
+        "DISCONNECT",
+        "REJOIN"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "join捕获后玩家试图移动库存，durable回执前断线，再Join：原restoreId资产完整，不把临时库存存成原状。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-02",
+      "kind": "cross_module",
+      "actions": [
+        "JOIN",
+        "START",
+        "LEAVE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "四ready自动倒数中一人leave，取消回WAITING；再手动1人开局，seed与难度只锁一次。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-03",
+      "kind": "cross_module",
+      "actions": [
+        "BUY_DOOR",
+        "FIRE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "同tick开门和枪击：用固定输入序号体现方块真实变化，不能使用旧缓存射线穿过闭门；导航revision同步更新。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-04",
+      "kind": "cross_module",
+      "actions": [
+        "DAMAGE",
+        "MOB_DEATH"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "同tick两枪打同低血怪：首次致死一次MobKilled，后续无奖励；分裂token先于清场。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-05",
+      "kind": "cross_module",
+      "actions": [
+        "FIRE",
+        "SELECT_SLOT",
+        "DO_DOWN"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "Pistol首发后切枪/倒地/替换：第二发取消，不重复消耗；已射火箭保留但终局后失效。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-06",
+      "kind": "cross_module",
+      "actions": [
+        "RELOAD_COMPLETE",
+        "FIRE",
+        "TEAM_AMMO"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "装填due与右键同tick：P4先搬弹，P5合法开火；团队补弹取消旧reload，未来回调无二次搬弹。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-07",
+      "kind": "cross_module",
+      "actions": [
+        "DAMAGE",
+        "RESCUE_CANCEL",
+        "BLEED_EXPIRE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "玩家临救完被敌弹正伤害：P6撤owner，P7progress0并恢复bleed；无敌拒绝伤害不取消。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-08",
+      "kind": "cross_module",
+      "actions": [
+        "ROUND_START",
+        "TEAM_REVIVE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "下回合边界与Full Revive点击同tick：P3先清DEAD技能，P5机器按新状态；队友DOWNED保留技能。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-09",
+      "kind": "cross_module",
+      "actions": [
+        "BLEED_EXPIRE",
+        "TEAM_REVIVE",
+        "REJOIN"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "完全死亡本回合机器救起保留全部技能；原玩家随后重连则DEAD清技能，包括删除第三枪。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-10",
+      "kind": "cross_module",
+      "actions": [
+        "CHEST_ROLL",
+        "ROUND_CLEAR",
+        "CHEST_MIGRATE",
+        "CHEST_CLAIM"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "清场前开箱、R间歇延长、领取截止前后、无其他候选箱区：已付交易不删、不延期、不重抽，无候选完成原位迁移请求。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-11",
+      "kind": "cross_module",
+      "actions": [
+        "CHEST_CLAIM",
+        "RELOAD_COMPLETE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "同枪箱奖遇强化枪/正在装填：保级补满、取消旧reload；无槽保持奖品与deadline，原owner以外不能领取。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-12",
+      "kind": "cross_module",
+      "actions": [
+        "TEAM_WRATH",
+        "DO_DOWN",
+        "WRATH_RESOLVE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "Wrath购买后买家倒地/离线：任务仍以原点执行；分裂可使剩敌增加；终局取消无额外伤害或退款。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-13",
+      "kind": "cross_module",
+      "actions": [
+        "SPAWN",
+        "MOB_DEATH",
+        "ROUND_CLEAR"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "主怪cap128/子怪cap96同tick分裂和派发：pending不减配额，预留计容量，总<=224，清场不早判。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-14",
+      "kind": "cross_module",
+      "actions": [
+        "CHILD_EXPIRE",
+        "MOB_DEATH",
+        "TERMINATE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "子怪过期/自爆/cleanup：均无击杀金币或分裂；正式战斗死亡按对应条件。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-15",
+      "kind": "cross_module",
+      "actions": [
+        "MOB_DEATH",
+        "POWERUP_PICKUP",
+        "ROUND_START"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "道具和最后一怪死亡同tick：drop一场每合格round至多一次；Boss round开始清drop不清持有buff。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-16",
+      "kind": "cross_module",
+      "actions": [
+        "BUY_WEAPON",
+        "SET_LOCALE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "两viewer不同语言同时看相同墙枪：拥有者显示补弹价、未拥有者显示购买价，不串颜色/名称/价格。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-17",
+      "kind": "cross_module",
+      "actions": [
+        "DO_DOWN",
+        "RESCUE_COMPLETE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "两尸体虚拟床引用冲突、真实床下块发生变化、救起一个：另一个床不清，最后释放还原live块。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-18",
+      "kind": "cross_module",
+      "actions": [
+        "TECH_PAUSE",
+        "LEAVE",
+        "TECH_RESUME"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "技术暂停期间箱奖/无敌/火毒/救援/波次冻结，leave照常生效；恢复后的DoT末脉冲不漏不重放。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-19",
+      "kind": "cross_module",
+      "actions": [
+        "ROUND_CLEAR",
+        "DO_DOWN",
+        "TERMINATE"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "最后一活人退出且R30清场同时满足：WIPE优先，只有一次结果/龙音；不可恢复技术故障同时发生则ABORTED优先。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "INT-CROSS-20",
+      "kind": "cross_module",
+      "actions": [
+        "TERMINATE",
+        "RESULT_RETURN"
+      ],
+      "chapter": "details/20-integration-verification.md",
+      "given": "Build fresh fixed-profile arena and prerequisite state for this sequence.",
+      "when": "result已durable统计未提交时crash：重启一次汇总，pending原状恢复，旧场技术中止不补造第二个失败结果。",
+      "then": "All stated outcomes must hold; compare the full state/event/resource result.",
+      "assertions": [
+        "ordered phase trace",
+        "full read view",
+        "receipt/events",
+        "asset restoration safety",
+        "registry cleanup and recipients"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    }
+  ]
+}

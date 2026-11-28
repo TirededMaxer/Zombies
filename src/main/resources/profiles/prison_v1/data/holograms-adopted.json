@@ -1,0 +1,2109 @@
+{
+  "entries": [
+    {
+      "id": "perk_flame_bullets",
+      "region_id": "cafeteria",
+      "anchor": [
+        112.5,
+        72.7,
+        35.7
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "flame_bullets",
+        "goldValue": 750
+      },
+      "icon": "BLAZE_POWDER",
+      "icon_anchor": [
+        112.5,
+        72.9,
+        35.7
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_frozen_bullets",
+      "region_id": "kitchen",
+      "anchor": [
+        132.7,
+        72.7,
+        34.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "frozen_bullets",
+        "goldValue": 1000
+      },
+      "icon": "GHAST_TEAR",
+      "icon_anchor": [
+        132.7,
+        72.9,
+        34.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "weapon_black_hole_gun",
+      "region_id": "secret_room",
+      "anchor": [
+        99.5,
+        61.85,
+        -36.7
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "black_hole_gun",
+        "goldValue": 2150
+      },
+      "icon": "FLINT",
+      "icon_anchor": [
+        99.5,
+        63.050000000000004,
+        -36.7
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review. Half-block panel offset compensated by0.5block after its price intersected the HUD in the horizontal-view check.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "power_switch",
+      "region_id": "the_deep",
+      "anchor": [
+        94.7,
+        61.7,
+        -1.5
+      ],
+      "line_keys": [
+        "PowerSwitch/HologramHeader",
+        "PowerSwitch/ActiveHologramFooter"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "icon": null,
+      "icon_anchor": [
+        94.7,
+        62.4,
+        -1.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified.",
+      "state_sets": {
+        "off": [
+          "PowerSwitch/HologramHeader",
+          "PowerSwitch/InactiveHologramFooter"
+        ],
+        "on": [
+          "PowerSwitch/HologramHeader",
+          "PowerSwitch/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "weapon_rifle",
+      "region_id": "cell_block",
+      "anchor": [
+        55.3,
+        78.85000000000001,
+        5.0
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "rifle",
+        "goldValue": 500
+      },
+      "icon": "STONE_HOE",
+      "icon_anchor": [
+        55.3,
+        80.05000000000001,
+        5.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "weapon_shotgun_corridors",
+      "region_id": "corridors",
+      "anchor": [
+        125.5,
+        64.85000000000001,
+        8.3
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "shotgun",
+        "goldValue": 500
+      },
+      "icon": "IRON_HOE",
+      "icon_anchor": [
+        125.5,
+        66.05000000000001,
+        8.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "weapon_sniper",
+      "region_id": "corridors",
+      "anchor": [
+        132.7,
+        78.85000000000001,
+        10.0
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "sniper",
+        "goldValue": 800
+      },
+      "icon": "WOOD_SPADE",
+      "icon_anchor": [
+        132.7,
+        80.05000000000001,
+        10.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "armor_leather_chest_and_boots",
+      "region_id": "corridors",
+      "anchor": [
+        110.0,
+        71.85000000000001,
+        -0.7
+      ],
+      "line_keys": [
+        "armor.LEATHER.CHEST_AND_BOOTS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 300
+      },
+      "icon": "LEATHER_CHESTPLATE",
+      "icon_anchor": [
+        110.0,
+        73.05000000000001,
+        -0.7
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "armor.LEATHER.CHEST_AND_BOOTS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.LEATHER.CHEST_AND_BOOTS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_leather_helmet_and_leggings",
+      "region_id": "cafeteria",
+      "anchor": [
+        107.0,
+        71.85000000000001,
+        16.3
+      ],
+      "line_keys": [
+        "armor.LEATHER.HELMET_AND_LEGGINGS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 300
+      },
+      "icon": "LEATHER_HELMET",
+      "icon_anchor": [
+        107.0,
+        72.80000000000001,
+        16.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review. Head equipment lowered another0.25block after native horizontal-view clipping review.",
+      "state_sets": {
+        "unowned": [
+          "armor.LEATHER.HELMET_AND_LEGGINGS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.LEATHER.HELMET_AND_LEGGINGS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "weapon_shotgun_shower_room",
+      "region_id": "shower_room",
+      "anchor": [
+        50.7,
+        71.85000000000001,
+        -10.0
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "shotgun",
+        "goldValue": 500
+      },
+      "icon": "IRON_HOE",
+      "icon_anchor": [
+        50.7,
+        73.05000000000001,
+        -10.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "armor_chainmail_chest_and_boots",
+      "region_id": "library",
+      "anchor": [
+        123.3,
+        78.85000000000001,
+        -14.0
+      ],
+      "line_keys": [
+        "armor.CHAINMAIL.CHEST_AND_BOOTS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 550
+      },
+      "icon": "CHAINMAIL_CHESTPLATE",
+      "icon_anchor": [
+        123.3,
+        80.05000000000001,
+        -14.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "armor.CHAINMAIL.CHEST_AND_BOOTS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.CHAINMAIL.CHEST_AND_BOOTS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "weapon_nail_gun",
+      "region_id": "medical_bay",
+      "anchor": [
+        108.0,
+        78.85000000000001,
+        16.3
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "nail_gun",
+        "goldValue": 820
+      },
+      "icon": "WOOD_HOE",
+      "icon_anchor": [
+        108.0,
+        80.05000000000001,
+        16.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "weapon_rocket_launcher",
+      "region_id": "yard",
+      "anchor": [
+        47.0,
+        71.85000000000001,
+        15.3
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "rocket_launcher",
+        "goldValue": 900
+      },
+      "icon": "STONE_SPADE",
+      "icon_anchor": [
+        47.0,
+        73.05000000000001,
+        15.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "armor_chainmail_helmet_and_leggings",
+      "region_id": "yard",
+      "anchor": [
+        93.0,
+        71.85000000000001,
+        16.3
+      ],
+      "line_keys": [
+        "armor.CHAINMAIL.HELMET_AND_LEGGINGS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 450
+      },
+      "icon": "CHAINMAIL_HELMET",
+      "icon_anchor": [
+        93.0,
+        72.80000000000001,
+        16.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review. Head equipment lowered another0.25block after native horizontal-view clipping review.",
+      "state_sets": {
+        "unowned": [
+          "armor.CHAINMAIL.HELMET_AND_LEGGINGS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.CHAINMAIL.HELMET_AND_LEGGINGS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "weapon_double_barrel_shotgun",
+      "region_id": "the_courts",
+      "anchor": [
+        99.0,
+        71.85000000000001,
+        40.3
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "double_barrel_shotgun",
+        "goldValue": 1330
+      },
+      "icon": "IRON_BARDING",
+      "icon_anchor": [
+        99.0,
+        73.05000000000001,
+        40.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "weapon_the_baller",
+      "region_id": "the_courts",
+      "anchor": [
+        130.7,
+        71.85000000000001,
+        59.0
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "the_baller",
+        "goldValue": 1200
+      },
+      "icon": "GOLD_AXE",
+      "icon_anchor": [
+        130.7,
+        73.05000000000001,
+        59.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 0
+    },
+    {
+      "id": "weapon_rail_gun",
+      "region_id": "basement_corridor",
+      "anchor": [
+        99.3,
+        64.85000000000001,
+        10.0
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "rail_gun",
+        "goldValue": 820
+      },
+      "icon": "DIAMOND_HOE",
+      "icon_anchor": [
+        99.3,
+        66.05000000000001,
+        10.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    },
+    {
+      "id": "armor_diamond_boots",
+      "region_id": "the_deep",
+      "anchor": [
+        75.0,
+        62.85,
+        10.7
+      ],
+      "line_keys": [
+        "armor.DIAMOND.BOOTS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 1800
+      },
+      "icon": "DIAMOND_BOOTS",
+      "icon_anchor": [
+        75.0,
+        64.05000000000001,
+        10.7
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "armor.DIAMOND.BOOTS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.DIAMOND.BOOTS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_diamond_helmet",
+      "region_id": "guards_gunroom",
+      "anchor": [
+        23.7,
+        71.85000000000001,
+        21.0
+      ],
+      "line_keys": [
+        "armor.DIAMOND.HELMET",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 1800
+      },
+      "icon": "DIAMOND_HELMET",
+      "icon_anchor": [
+        23.7,
+        72.80000000000001,
+        21.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review. Head equipment lowered another0.25block after native horizontal-view clipping review.",
+      "state_sets": {
+        "unowned": [
+          "armor.DIAMOND.HELMET",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.DIAMOND.HELMET",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "skill_deployable_turret",
+      "region_id": "guards_gunroom",
+      "anchor": [
+        33.3,
+        62.85,
+        10.5
+      ],
+      "line_keys": [
+        "skill.deployable_turret.name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 1450
+      },
+      "icon": "TRIPWIRE_HOOK",
+      "icon_anchor": [
+        33.3,
+        63.1,
+        10.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review. Hand-held turret icon lowered another0.45block after native horizontal-view review.",
+      "state_sets": {
+        "unowned": [
+          "skill.deployable_turret.name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "skill.deployable_turret.name",
+          "Shop/Armor/Unlocked"
+        ]
+      },
+      "owned_price": 0
+    },
+    {
+      "id": "armor_iron_chest_and_boots",
+      "region_id": "guards_quarters",
+      "anchor": [
+        38.0,
+        73.85000000000001,
+        17.3
+      ],
+      "line_keys": [
+        "armor.IRON.CHEST_AND_BOOTS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 1150
+      },
+      "icon": "IRON_CHESTPLATE",
+      "icon_anchor": [
+        38.0,
+        75.05000000000001,
+        17.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "armor.IRON.CHEST_AND_BOOTS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.IRON.CHEST_AND_BOOTS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_iron_helmet_and_leggings",
+      "region_id": "isolation",
+      "anchor": [
+        18.3,
+        71.85000000000001,
+        53.0
+      ],
+      "line_keys": [
+        "armor.IRON.HELMET_AND_LEGGINGS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 1050
+      },
+      "icon": "IRON_HELMET",
+      "icon_anchor": [
+        18.3,
+        72.80000000000001,
+        53.0
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review. Head equipment lowered another0.25block after native horizontal-view clipping review.",
+      "state_sets": {
+        "unowned": [
+          "armor.IRON.HELMET_AND_LEGGINGS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.IRON.HELMET_AND_LEGGINGS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_diamond_leggings",
+      "region_id": "offices",
+      "anchor": [
+        83.0,
+        71.85000000000001,
+        81.3
+      ],
+      "line_keys": [
+        "armor.DIAMOND.LEGGINGS",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 2250
+      },
+      "icon": "DIAMOND_LEGGINGS",
+      "icon_anchor": [
+        83.0,
+        73.05000000000001,
+        81.3
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "armor.DIAMOND.LEGGINGS",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.DIAMOND.LEGGINGS",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_diamond_chestplate",
+      "region_id": "offices",
+      "anchor": [
+        64.0,
+        71.85000000000001,
+        77.7
+      ],
+      "line_keys": [
+        "armor.DIAMOND.CHESTPLATE",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 2500
+      },
+      "icon": "DIAMOND_CHESTPLATE",
+      "icon_anchor": [
+        64.0,
+        73.05000000000001,
+        77.7
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and item lowered together1.35blocks after the user normal-eye-height review.",
+      "state_sets": {
+        "unowned": [
+          "armor.DIAMOND.CHESTPLATE",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.DIAMOND.CHESTPLATE",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_fast_revive",
+      "region_id": "cell_block",
+      "anchor": [
+        91.7,
+        72.0,
+        -5.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "fast_revive",
+        "goldValue": 500
+      },
+      "icon": "COOKIE",
+      "icon_anchor": [
+        91.7,
+        72.2,
+        -5.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Text and icon are raised0.3block to clear the protruding white base at the English off footer. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_quick_fire",
+      "region_id": "visitors_room",
+      "anchor": [
+        131.5,
+        72.7,
+        -18.7
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "quick_fire",
+        "goldValue": 1000
+      },
+      "icon": "REDSTONE",
+      "icon_anchor": [
+        131.5,
+        72.9,
+        -18.7
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_extra_weapon",
+      "region_id": "monitor_room",
+      "anchor": [
+        109.5,
+        79.7,
+        11.7
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "extra_weapon",
+        "goldValue": 1500
+      },
+      "icon": "IRON_INGOT",
+      "icon_anchor": [
+        109.5,
+        79.9,
+        11.7
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_extra_health",
+      "region_id": "medical_bay",
+      "anchor": [
+        115.5,
+        79.7,
+        26.7
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "extra_health",
+        "goldValue": 500
+      },
+      "icon": "GOLD_NUGGET",
+      "icon_anchor": [
+        115.5,
+        79.9,
+        26.7
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_mega_critical_bullets",
+      "region_id": "yard",
+      "anchor": [
+        61.5,
+        72.7,
+        57.7
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "mega_critical_bullets",
+        "goldValue": 2500
+      },
+      "icon": "GOLD_INGOT",
+      "icon_anchor": [
+        61.5,
+        72.9,
+        57.7
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_golden_bullets",
+      "region_id": "the_courts",
+      "anchor": [
+        114.3,
+        72.7,
+        76.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "golden_bullets",
+        "goldValue": 1000
+      },
+      "icon": "GOLD_ORE",
+      "icon_anchor": [
+        114.3,
+        72.9,
+        76.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified. Icon lowered0.5block in the native horizontal-view review to compensate the shared raised hand pose.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "ultimate_machine",
+      "region_id": "shower_room",
+      "anchor": [
+        37.5,
+        72.7,
+        10.7
+      ],
+      "line_keys": [
+        "UltimateMachine/HologramHeader",
+        "UltimateMachine/ActiveHologramFooter"
+      ],
+      "params": {
+        "goldValue": 1500
+      },
+      "icon": null,
+      "icon_anchor": [
+        37.5,
+        73.4,
+        10.7
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified.",
+      "state_sets": {
+        "off": [
+          "UltimateMachine/HologramHeader",
+          "UltimateMachine/InactiveHologramFooter"
+        ],
+        "on": [
+          "UltimateMachine/HologramHeader",
+          "UltimateMachine/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "team_machine",
+      "region_id": "alleyway",
+      "anchor": [
+        61.5,
+        72.7,
+        62.3
+      ],
+      "line_keys": [
+        "TeamMachine/HologramHeader",
+        "TeamMachine/ActiveHologramFooter"
+      ],
+      "params": {},
+      "icon": null,
+      "icon_anchor": [
+        61.5,
+        73.4,
+        62.3
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Derived Prison panel center plus0.8block outward along the measured panel normal; project display placement, original entity coordinates unverified.",
+      "state_sets": {
+        "off": [
+          "TeamMachine/HologramHeader",
+          "TeamMachine/InactiveHologramFooter"
+        ],
+        "on": [
+          "TeamMachine/HologramHeader",
+          "TeamMachine/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "door_guards_gunroom_guards_quarters",
+      "anchor": [
+        26.5,
+        73.85,
+        37.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "guards_quarters",
+        "goldValue": 1250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_guards_quarters_yard",
+      "anchor": [
+        42.5,
+        73.85,
+        22.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "yard",
+        "goldValue": 1250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_yard_isolation",
+      "anchor": [
+        47.5,
+        71.85,
+        40.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "isolation",
+        "goldValue": 1250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_shower_room_cell_block",
+      "anchor": [
+        52.5,
+        71.85,
+        -3.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "cell_block",
+        "goldValue": 500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_guards_gunroom_boiler_room",
+      "anchor": [
+        53.5,
+        62.85,
+        7.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "boiler_room",
+        "goldValue": 1250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_offices_head_managers_office",
+      "anchor": [
+        64.5,
+        78.85,
+        79.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "head_managers_office",
+        "goldValue": 1500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_boiler_room_the_deep",
+      "anchor": [
+        70.5,
+        62.85,
+        1.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "the_deep",
+        "goldValue": 1250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_offices_the_courts",
+      "anchor": [
+        91.5,
+        72.85,
+        87.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "the_courts",
+        "goldValue": 1500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_the_deep_basement_corridor",
+      "anchor": [
+        96.5,
+        64.85,
+        -11.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "basement_corridor",
+        "goldValue": 1000
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_yard_cafeteria",
+      "anchor": [
+        96.5,
+        71.85,
+        32.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "cafeteria",
+        "goldValue": 1000
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_cell_block_corridors",
+      "anchor": [
+        102.5,
+        71.85,
+        0.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "corridors",
+        "goldValue": 500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_monitor_room_corridors",
+      "anchor": [
+        112.5,
+        78.85,
+        8.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "corridors",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_stockage_basement_corridor",
+      "anchor": [
+        114.5,
+        64.85,
+        5.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "basement_corridor",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_corridors_cafeteria",
+      "anchor": [
+        116.5,
+        71.85,
+        13.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "cafeteria",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_corridors_visitors_room",
+      "anchor": [
+        120.5,
+        71.85,
+        -4.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "visitors_room",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_corridors_library",
+      "anchor": [
+        120.5,
+        78.85,
+        -3.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "library",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_basement_corridor_corridors",
+      "anchor": [
+        122.5,
+        64.85,
+        11.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "corridors",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_cafeteria_kitchen",
+      "anchor": [
+        122.5,
+        71.85,
+        32.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "kitchen",
+        "goldValue": 500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_medical_bay_corridors",
+      "anchor": [
+        126.5,
+        78.85,
+        30.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "corridors",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_medical_yard_north",
+      "anchor": [
+        97.0,
+        79.35,
+        20.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "yard",
+        "goldValue": 250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_medical_yard_south",
+      "anchor": [
+        97.0,
+        79.35,
+        31.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "yard",
+        "goldValue": 250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_medical_courts",
+      "anchor": [
+        121.0,
+        79.35,
+        38.0
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "the_courts",
+        "goldValue": 250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_yard_courts",
+      "anchor": [
+        93.0,
+        72.85,
+        50.0
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "the_courts",
+        "goldValue": 1250
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "door_alley_courts",
+      "anchor": [
+        91.0,
+        72.35,
+        66.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "the_courts",
+        "goldValue": 500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "anchor_origin": "Fixed shutter-center text, lowered1.15blocks after native eye-level review. The label does not follow the viewer."
+    },
+    {
+      "id": "chest_cell_block",
+      "anchor": [
+        93.5,
+        73.1,
+        6.0
+      ],
+      "region_id": "cell_block",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_shower_room",
+      "anchor": [
+        34.0,
+        73.1,
+        -9.5
+      ],
+      "region_id": "shower_room",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_library",
+      "anchor": [
+        124.0,
+        80.1,
+        -8.5
+      ],
+      "region_id": "library",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_yard",
+      "anchor": [
+        46.0,
+        73.1,
+        30.5
+      ],
+      "region_id": "yard",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_offices",
+      "anchor": [
+        47.0,
+        73.1,
+        76.5
+      ],
+      "region_id": "offices",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_stockage",
+      "anchor": [
+        98.5,
+        66.1,
+        -18.0
+      ],
+      "region_id": "stockage",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_the_deep",
+      "anchor": [
+        74.0,
+        64.1,
+        -14.5
+      ],
+      "region_id": "the_deep",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Double chest horizontal center with the shared accepted2.1block text height above its base. Prison site coordinates remain adopted candidates.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "teleporter_shower_room",
+      "region_id": "shower_room",
+      "anchor": [
+        51.5,
+        73.2,
+        9.5
+      ],
+      "line_keys": [
+        "prison.teleporter.name",
+        "prison.teleporter.use"
+      ],
+      "state_sets": {
+        "on": [
+          "prison.teleporter.name",
+          "prison.teleporter.use"
+        ],
+        "off": [
+          "prison.teleporter.name",
+          "prison.teleporter.off"
+        ]
+      },
+      "params": {}
+    },
+    {
+      "id": "teleporter_yard",
+      "region_id": "yard",
+      "anchor": [
+        55.5,
+        73.2,
+        22.5
+      ],
+      "line_keys": [
+        "prison.teleporter.name",
+        "prison.teleporter.use"
+      ],
+      "state_sets": {
+        "on": [
+          "prison.teleporter.name",
+          "prison.teleporter.use"
+        ],
+        "off": [
+          "prison.teleporter.name",
+          "prison.teleporter.off"
+        ]
+      },
+      "params": {}
+    },
+    {
+      "id": "teleporter_the_courts",
+      "region_id": "the_courts",
+      "anchor": [
+        97.5,
+        73.2,
+        66.5
+      ],
+      "line_keys": [
+        "prison.teleporter.name",
+        "prison.teleporter.use"
+      ],
+      "state_sets": {
+        "on": [
+          "prison.teleporter.name",
+          "prison.teleporter.use"
+        ],
+        "off": [
+          "prison.teleporter.name",
+          "prison.teleporter.off"
+        ]
+      },
+      "params": {}
+    },
+    {
+      "id": "teleporter_basement_corridor",
+      "region_id": "basement_corridor",
+      "anchor": [
+        119.5,
+        66.2,
+        8.5
+      ],
+      "line_keys": [
+        "prison.teleporter.name",
+        "prison.teleporter.use"
+      ],
+      "state_sets": {
+        "on": [
+          "prison.teleporter.name",
+          "prison.teleporter.use"
+        ],
+        "off": [
+          "prison.teleporter.name",
+          "prison.teleporter.off"
+        ]
+      },
+      "params": {}
+    },
+    {
+      "id": "teleporter_corridors",
+      "region_id": "corridors",
+      "anchor": [
+        122.5,
+        80.2,
+        11.5
+      ],
+      "line_keys": [
+        "prison.teleporter.name",
+        "prison.teleporter.use"
+      ],
+      "state_sets": {
+        "on": [
+          "prison.teleporter.name",
+          "prison.teleporter.use"
+        ],
+        "off": [
+          "prison.teleporter.name",
+          "prison.teleporter.off"
+        ]
+      },
+      "params": {}
+    },
+    {
+      "id": "teleporter_the_deep",
+      "region_id": "the_deep",
+      "anchor": [
+        93.5,
+        64.2,
+        -17.5
+      ],
+      "line_keys": [
+        "prison.teleporter.name",
+        "prison.teleporter.use"
+      ],
+      "state_sets": {
+        "on": [
+          "prison.teleporter.name",
+          "prison.teleporter.use"
+        ],
+        "off": [
+          "prison.teleporter.name",
+          "prison.teleporter.off"
+        ]
+      },
+      "params": {}
+    },
+    {
+      "id": "perk_speed",
+      "region_id": "corridors",
+      "anchor": [
+        117.7,
+        72.7,
+        1.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "speed",
+        "goldValue": 500
+      },
+      "icon": "SUGAR",
+      "icon_anchor": [
+        117.7,
+        72.9,
+        1.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Retained Speed machine matched to original film2466s. Existing perk template on its button-facing side. Icon lowered0.5block after native inspection of the shared raised-hand model above the slab cap.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    }
+  ],
+  "line_spacing": 0.25,
+  "render": "per-viewer packet armor stands; NoGravity,Invisible,Marker,CustomNameVisible; icons are packet item/stand models, no pickup",
+  "icon_rotation_degrees_per_tick": 3,
+  "icon_bob_amplitude": 0.08,
+  "icon_bob_period_ticks": 60,
+  "view_distance": 32,
+  "update_ticks": 5,
+  "static_display_refresh": "only on purchase/power/locale/region/box state change",
+  "name_substitutions": "resolve region/weapon/perk IDs to current locale before formatting",
+  "model_dedup": "disable/remove source template label entities within adopted interactive spots before spawning dynamic labels; retain unrelated decoration; model catalog IDs used for restoration",
+  "remaining": "vanilla1.8.9 image comparison for offsets, icon orientation and glyph wrapping",
+  "chest_prize_render": {
+    "visible_stages": [
+      "ROLLING",
+      "CLAIMABLE"
+    ],
+    "weapon": "RenderView.displayWeapon only",
+    "model": "small invisible armed armor stand, native hand item",
+    "position": "actual paired chest mean x/z, chest base y+.45; bob amplitude.04",
+    "count": 1,
+    "retire_on": [
+      "claim",
+      "expire",
+      "migrate",
+      "leave"
+    ]
+  }
+}

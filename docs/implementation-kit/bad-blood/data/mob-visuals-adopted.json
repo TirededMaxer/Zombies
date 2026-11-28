@@ -1,0 +1,4329 @@
+{
+  "status": "recorded stage equipment with community head and selected RGB; visual acceptance pending",
+  "variants": [
+    {
+      "id": "bb_adam_normal_1_1",
+      "mob": "Adam",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3949738
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_adam_hard_1_1",
+      "mob": "Adam",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3949738
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_adam_rip_1_1",
+      "mob": "Adam",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 3949738
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_cave_spider_normal_1_1",
+      "mob": "Cave Spider",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "CAVE_SPIDER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_cave_spider_hard_1_1",
+      "mob": "Cave Spider",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "CAVE_SPIDER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_cave_spider_rip_1_1",
+      "mob": "Cave Spider",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "CAVE_SPIDER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_charged_creeper_normal_22_1",
+      "mob": "Charged Creeper",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 22,
+      "entity_type_1_8": "CREEPER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": true,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_charged_creeper_hard_22_1",
+      "mob": "Charged Creeper",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 22,
+      "entity_type_1_8": "CREEPER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": true,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_charged_creeper_rip_22_1",
+      "mob": "Charged Creeper",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 22,
+      "entity_type_1_8": "CREEPER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": true,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_clarence_normal_1_1",
+      "mob": "Clarence",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8991416
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 16701501
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "zippie007"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_clarence_hard_1_1",
+      "mob": "Clarence",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8991416
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 16701501
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 16701501
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "zippie007"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_clarence_rip_1_1",
+      "mob": "Clarence",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8991416
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 16701501
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 16701501
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "zippie007"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_creeper_normal_22_1",
+      "mob": "Creeper",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 22,
+      "entity_type_1_8": "CREEPER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_creeper_hard_22_1",
+      "mob": "Creeper",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 22,
+      "entity_type_1_8": "CREEPER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_creeper_rip_22_1",
+      "mob": "Creeper",
+      "from_round": 22,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 22,
+      "entity_type_1_8": "CREEPER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_ellie_normal_5_3",
+      "mob": "Ellie",
+      "from_round": 5,
+      "from_wave": 3,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": true,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_ellie_hard_5_3",
+      "mob": "Ellie",
+      "from_round": 5,
+      "from_wave": 3,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": true,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_ellie_rip_5_3",
+      "mob": "Ellie",
+      "from_round": 5,
+      "from_wave": 3,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": true,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_empowered_zombie_hard_8_1",
+      "mob": "Empowered Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_empowered_zombie_hard_18_1",
+      "mob": "Empowered Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_empowered_zombie_hard_28_1",
+      "mob": "Empowered Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_empowered_zombie_rip_8_1",
+      "mob": "Empowered Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_empowered_zombie_rip_18_1",
+      "mob": "Empowered Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_empowered_zombie_rip_28_1",
+      "mob": "Empowered Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 11546150
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 11546150
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_gertrude_normal_1_1",
+      "mob": "Gertrude",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers11"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_gertrude_hard_1_1",
+      "mob": "Gertrude",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers11"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_gertrude_rip_1_1",
+      "mob": "Gertrude",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers11"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_herobrine_normal_30_2",
+      "mob": "Herobrine",
+      "from_round": 30,
+      "from_wave": 2,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 30,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Herobrine"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_herobrine_hard_30_2",
+      "mob": "Herobrine",
+      "from_round": 30,
+      "from_wave": 2,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 30,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Herobrine"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_herobrine_rip_30_1",
+      "mob": "Herobrine",
+      "from_round": 30,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 30,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Herobrine"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_herobrine_s_minion_normal_24_1",
+      "mob": "Herobrine's Minion",
+      "from_round": 24,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 24,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Herobrine"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_herobrine_s_minion_hard_24_1",
+      "mob": "Herobrine's Minion",
+      "from_round": 24,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 24,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Herobrine"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_herobrine_s_minion_rip_24_1",
+      "mob": "Herobrine's Minion",
+      "from_round": 24,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 24,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Herobrine"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_invisible_zombie_normal_21_1",
+      "mob": "Invisible Zombie",
+      "from_round": 21,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 21,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_Invisible_Ghost"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": true,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_invisible_zombie_hard_21_1",
+      "mob": "Invisible Zombie",
+      "from_round": 21,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 21,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_Invisible_Ghost"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": true,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_invisible_zombie_rip_21_1",
+      "mob": "Invisible Zombie",
+      "from_round": 21,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 21,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_Invisible_Ghost"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": true,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_king_slime_normal_10_3",
+      "mob": "King Slime",
+      "from_round": 10,
+      "from_wave": 3,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 10,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_KingSlime_Crowned"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_king_slime_hard_10_3",
+      "mob": "King Slime",
+      "from_round": 10,
+      "from_wave": 3,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 10,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_KingSlime_Crowned"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_king_slime_rip_10_3",
+      "mob": "King Slime",
+      "from_round": 10,
+      "from_wave": 3,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 10,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_KingSlime_Crowned"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_king_slime_rip_15_1",
+      "mob": "King Slime",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 10,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_KingSlime_Crowned"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_king_slime_rip_25_3",
+      "mob": "King Slime",
+      "from_round": 25,
+      "from_wave": 3,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 10,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "BB_KingSlime_Crowned"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_lily_normal_5_3",
+      "mob": "Lily",
+      "from_round": 5,
+      "from_wave": 3,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_lily_hard_5_3",
+      "mob": "Lily",
+      "from_round": 5,
+      "from_wave": 3,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_lily_rip_5_3",
+      "mob": "Lily",
+      "from_round": 5,
+      "from_wave": 3,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_normal_8_1",
+      "mob": "Pig Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_normal_18_1",
+      "mob": "Pig Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_normal_28_1",
+      "mob": "Pig Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_hard_8_1",
+      "mob": "Pig Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_hard_18_1",
+      "mob": "Pig Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_hard_28_1",
+      "mob": "Pig Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_rip_8_1",
+      "mob": "Pig Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_rip_18_1",
+      "mob": "Pig Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_pig_zombie_rip_28_1",
+      "mob": "Pig Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 8,
+      "entity_type_1_8": "PIG_ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "GOLD_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "GOLD_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "GOLD_CHESTPLATE"
+        }
+      },
+      "main_hand": "GOLD_SWORD",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_normal_3_1",
+      "mob": "Slime",
+      "from_round": 3,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 2,
+      "entity_type_1_8": "SLIME",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_hard_2_1",
+      "mob": "Slime",
+      "from_round": 2,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "SLIME",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_hard_6_2",
+      "mob": "Slime",
+      "from_round": 6,
+      "from_wave": 2,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "SLIME",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_rip_1_1",
+      "mob": "Slime",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "SLIME",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_normal_2_1",
+      "mob": "Slime Zombie",
+      "from_round": 2,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 2,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_normal_7_1",
+      "mob": "Slime Zombie",
+      "from_round": 7,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 2,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_normal_9_1",
+      "mob": "Slime Zombie",
+      "from_round": 9,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 2,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_normal_10_1",
+      "mob": "Slime Zombie",
+      "from_round": 10,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 2,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_hard_1_1",
+      "mob": "Slime Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_hard_4_1",
+      "mob": "Slime Zombie",
+      "from_round": 4,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_hard_10_1",
+      "mob": "Slime Zombie",
+      "from_round": 10,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_rip_1_1",
+      "mob": "Slime Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_rip_4_1",
+      "mob": "Slime Zombie",
+      "from_round": 4,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_slime_zombie_rip_7_1",
+      "mob": "Slime Zombie",
+      "from_round": 7,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8439583
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8439583
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8439583
+        }
+      },
+      "main_hand": "SLIME_BALL",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Slime"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_steve_normal_1_1",
+      "mob": "Steve",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": null,
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_steve_hard_1_1",
+      "mob": "Steve",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_steve_rip_1_1",
+      "mob": "Steve",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 11546150
+        }
+      },
+      "main_hand": "IRON_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "scraftbrothers9"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_normal_5_1",
+      "mob": "Werewolf",
+      "from_round": 5,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_normal_15_1",
+      "mob": "Werewolf",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_normal_25_1",
+      "mob": "Werewolf",
+      "from_round": 25,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_hard_5_1",
+      "mob": "Werewolf",
+      "from_round": 5,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_hard_15_1",
+      "mob": "Werewolf",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_hard_25_1",
+      "mob": "Werewolf",
+      "from_round": 25,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_rip_5_1",
+      "mob": "Werewolf",
+      "from_round": 5,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_rip_15_1",
+      "mob": "Werewolf",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_werewolf_rip_25_1",
+      "mob": "Werewolf",
+      "from_round": 25,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 8421504
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 8421504
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 8421504
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 3,
+        "texture_ref": "MHF_Wolf"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_witch_normal_4_2",
+      "mob": "Witch",
+      "from_round": 4,
+      "from_wave": 2,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 4,
+      "entity_type_1_8": "WITCH",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_witch_normal_6_1",
+      "mob": "Witch",
+      "from_round": 6,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 4,
+      "entity_type_1_8": "WITCH",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_witch_hard_3_1",
+      "mob": "Witch",
+      "from_round": 3,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 3,
+      "entity_type_1_8": "WITCH",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_witch_hard_14_1",
+      "mob": "Witch",
+      "from_round": 14,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 3,
+      "entity_type_1_8": "WITCH",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_witch_rip_3_1",
+      "mob": "Witch",
+      "from_round": 3,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 3,
+      "entity_type_1_8": "WITCH",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_witch_rip_14_2",
+      "mob": "Witch",
+      "from_round": 14,
+      "from_wave": 2,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 3,
+      "entity_type_1_8": "WITCH",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_normal_20_2",
+      "mob": "Wither",
+      "from_round": 20,
+      "from_wave": 2,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 20,
+      "entity_type_1_8": "WITHER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_hard_20_2",
+      "mob": "Wither",
+      "from_round": 20,
+      "from_wave": 2,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 20,
+      "entity_type_1_8": "WITHER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_rip_20_1",
+      "mob": "Wither",
+      "from_round": 20,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 20,
+      "entity_type_1_8": "WITHER",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_skeleton_normal_12_1",
+      "mob": "Wither Skeleton",
+      "from_round": 12,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 12,
+      "entity_type_1_8": "WITHER_SKELETON",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "PUMPKIN"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_skeleton_normal_16_1",
+      "mob": "Wither Skeleton",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 12,
+      "entity_type_1_8": "WITHER_SKELETON",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "PUMPKIN"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_skeleton_hard_12_1",
+      "mob": "Wither Skeleton",
+      "from_round": 12,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 12,
+      "entity_type_1_8": "WITHER_SKELETON",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "PUMPKIN"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_skeleton_hard_16_1",
+      "mob": "Wither Skeleton",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 12,
+      "entity_type_1_8": "WITHER_SKELETON",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "PUMPKIN"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_skeleton_rip_12_1",
+      "mob": "Wither Skeleton",
+      "from_round": 12,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 12,
+      "entity_type_1_8": "WITHER_SKELETON",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_SWORD",
+      "head": {
+        "material": "PUMPKIN"
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_zombie_normal_11_1",
+      "mob": "Wither Zombie",
+      "from_round": 11,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 11,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 1
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_zombie_normal_16_1",
+      "mob": "Wither Zombie",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 11,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 1
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_zombie_hard_11_1",
+      "mob": "Wither Zombie",
+      "from_round": 11,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 11,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 1
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_zombie_hard_16_1",
+      "mob": "Wither Zombie",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 11,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 1
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_zombie_rip_11_1",
+      "mob": "Wither Zombie",
+      "from_round": 11,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 11,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 1
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_wither_zombie_rip_16_1",
+      "mob": "Wither Zombie",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 11,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "DIAMOND_SWORD",
+      "head": {
+        "material": "SKULL_ITEM",
+        "data": 1
+      },
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_1_1",
+      "mob": "Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_2_2",
+      "mob": "Zombie",
+      "from_round": 2,
+      "from_wave": 2,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_6_1",
+      "mob": "Zombie",
+      "from_round": 6,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_8_1",
+      "mob": "Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_10_1",
+      "mob": "Zombie",
+      "from_round": 10,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_11_1",
+      "mob": "Zombie",
+      "from_round": 11,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_12_1",
+      "mob": "Zombie",
+      "from_round": 12,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_16_1",
+      "mob": "Zombie",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_18_1",
+      "mob": "Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_20_1",
+      "mob": "Zombie",
+      "from_round": 20,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_24_1",
+      "mob": "Zombie",
+      "from_round": 24,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_28_1",
+      "mob": "Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_normal_30_1",
+      "mob": "Zombie",
+      "from_round": 30,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_1_1",
+      "mob": "Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_2_2",
+      "mob": "Zombie",
+      "from_round": 2,
+      "from_wave": 2,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_4_1",
+      "mob": "Zombie",
+      "from_round": 4,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_6_1",
+      "mob": "Zombie",
+      "from_round": 6,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_8_1",
+      "mob": "Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_10_1",
+      "mob": "Zombie",
+      "from_round": 10,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_11_1",
+      "mob": "Zombie",
+      "from_round": 11,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_12_1",
+      "mob": "Zombie",
+      "from_round": 12,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_16_1",
+      "mob": "Zombie",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_18_1",
+      "mob": "Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_20_1",
+      "mob": "Zombie",
+      "from_round": 20,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_21_1",
+      "mob": "Zombie",
+      "from_round": 21,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_24_1",
+      "mob": "Zombie",
+      "from_round": 24,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_28_1",
+      "mob": "Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_hard_30_1",
+      "mob": "Zombie",
+      "from_round": 30,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_1_1",
+      "mob": "Zombie",
+      "from_round": 1,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_2_2",
+      "mob": "Zombie",
+      "from_round": 2,
+      "from_wave": 2,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_4_1",
+      "mob": "Zombie",
+      "from_round": 4,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_6_1",
+      "mob": "Zombie",
+      "from_round": 6,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_8_1",
+      "mob": "Zombie",
+      "from_round": 8,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "WOOD_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_10_1",
+      "mob": "Zombie",
+      "from_round": 10,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "LEATHER_CHESTPLATE",
+          "display_color_rgb": 0
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_11_1",
+      "mob": "Zombie",
+      "from_round": 11,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "STONE_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_12_1",
+      "mob": "Zombie",
+      "from_round": 12,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "LEATHER_BOOTS",
+          "display_color_rgb": 0
+        },
+        "LEGGINGS": {
+          "material": "LEATHER_LEGGINGS",
+          "display_color_rgb": 0
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_16_1",
+      "mob": "Zombie",
+      "from_round": 16,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "CHAINMAIL_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_18_1",
+      "mob": "Zombie",
+      "from_round": 18,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "CHAINMAIL_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "CHAINMAIL_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_20_1",
+      "mob": "Zombie",
+      "from_round": 20,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_21_1",
+      "mob": "Zombie",
+      "from_round": 21,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_24_1",
+      "mob": "Zombie",
+      "from_round": 24,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_28_1",
+      "mob": "Zombie",
+      "from_round": 28,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_rip_30_1",
+      "mob": "Zombie",
+      "from_round": 30,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 1,
+      "entity_type_1_8": "ZOMBIE",
+      "equipment": {
+        "BOOTS": {
+          "material": "IRON_BOOTS"
+        },
+        "LEGGINGS": {
+          "material": "IRON_LEGGINGS"
+        },
+        "CHESTPLATE": {
+          "material": "IRON_CHESTPLATE"
+        }
+      },
+      "main_hand": "IRON_AXE",
+      "head": null,
+      "baby": false,
+      "angry": false,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_normal_5_1",
+      "mob": "Zombie Wolf",
+      "from_round": 5,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_normal_15_1",
+      "mob": "Zombie Wolf",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_normal_25_1",
+      "mob": "Zombie Wolf",
+      "from_round": 25,
+      "from_wave": 1,
+      "difficulties": [
+        "normal"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_hard_5_1",
+      "mob": "Zombie Wolf",
+      "from_round": 5,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_hard_15_1",
+      "mob": "Zombie Wolf",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_hard_25_1",
+      "mob": "Zombie Wolf",
+      "from_round": 25,
+      "from_wave": 1,
+      "difficulties": [
+        "hard"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_rip_5_1",
+      "mob": "Zombie Wolf",
+      "from_round": 5,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_rip_15_1",
+      "mob": "Zombie Wolf",
+      "from_round": 15,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    },
+    {
+      "id": "bb_zombie_wolf_rip_25_1",
+      "mob": "Zombie Wolf",
+      "from_round": 25,
+      "from_wave": 1,
+      "difficulties": [
+        "rip"
+      ],
+      "available_from_round": 5,
+      "entity_type_1_8": "WOLF",
+      "equipment": {},
+      "main_hand": null,
+      "head": null,
+      "baby": false,
+      "angry": true,
+      "invisible": false,
+      "charged": false,
+      "origin": "edcr1 equipment text; community named head references; dye RGB working choice"
+    }
+  ]
+}

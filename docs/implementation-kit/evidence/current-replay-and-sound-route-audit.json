@@ -1,0 +1,184 @@
+{
+  "accessed": "2026-10-04",
+  "raw_replay_route": {
+    "forum_url": "https://hypixel.net/threads/new-hypixel-zombies-trailer.1225372/",
+    "forum_date": "2017-07-12",
+    "author": "YilunGaming",
+    "claim": "Author says trailer was made using ReplayMod, not a downloaded map.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=5lSf8JV75-c",
+      "title": "Unofficial Hypixel Zombies Trailer",
+      "uploader": "Vurdo",
+      "publication_date": "2017-07-11",
+      "visibility": "unlisted but publicly linked by author",
+      "description_boundary": "Description lists production software, a music credit and social links; no raw replay or map download.",
+      "not_admitted_as_original_audio": "External cinematic music is explicitly credited.",
+      "full_video_audited": false
+    },
+    "files": [
+      "sources/yilun-replay-forum-visible.txt",
+      "sources/yilun-trailer-visible.txt"
+    ],
+    "raw_file_obtained": false,
+    "world_or_packet_data_obtained": false,
+    "contact_sent": false,
+    "boundary": "Historical evidence that the creator used ReplayMod does not grant possession of the recording or establish its surviving availability."
+  },
+  "custom_resource_pack_routes": [
+    {
+      "url": "https://hypixel.net/threads/hypixel-zombies-custom-resource-pack-with-sounds.5381117/",
+      "author": "Cowmunism",
+      "post_date": "2023-05-31",
+      "last_edited": "2023-06-01",
+      "target": "1.19+ OptiFine",
+      "paraphrase": "Author describes replacing sounds, including round/instakill/zapper/game-over audio, and adjusting replacement audio to compensate for game pitch/speed. Flint-and-steel and wither-death sounds are informal examples.",
+      "mapping_status": "Informal descriptions are not exact sound IDs or unambiguous event assignments; do not replace round-start candidates with wither-death.",
+      "download_link": "https://drive.google.com/file/d/1dnKFkZRdYof4i7fS7e8N9TPjOZ752Ybp/view?usp=share_link",
+      "zip_downloaded": false,
+      "zip_checksum": null,
+      "preview_observed_path": "assets/minecraft",
+      "preview_children": [
+        "models",
+        "optifine"
+      ],
+      "preview_count_displayed": 2,
+      "sounds_json_obtained": false,
+      "audio_files_obtained": false,
+      "preview_boundary": "Drive preview lists only these two directories here. This alone does not prove full ZIP inventory or original2023 contents.",
+      "screenshot": "images/cowmunism-drive-minecraft-directory.jpg",
+      "admission": "Replacement textures/audio/5-slot GUI are not original Hypixel UI or sounds."
+    },
+    {
+      "url": "https://hypixel.net/threads/hypixel-zombies-survivor-resource-pack-3d-weapons-sounds-and-more-3500-downloads.1225056/page-3",
+      "author": "SirYe",
+      "reply_number": 51,
+      "reply_date": "2017-07-24",
+      "paraphrase": "Author says some guns share sounds and considers creating original custom sounds later.",
+      "boundary": "No exact weapon-to-sound table, pitches or volumes supplied. A thread title mentioning sounds does not establish that this historical release already contained them."
+    }
+  ],
+  "recorder_mod_route": {
+    "url": "https://github.com/hahaha98757/zombies-addon/blob/main/docs/en_US/README.md",
+    "file": "sources/addon-recorder-readme-visible.txt",
+    "ref": "main, captured current visible documentation",
+    "recorder_scope": "Per-round personal best and segment time records, UTF-16 .times and .seg files.",
+    "not_packet_capture": true,
+    "client_sound_boundary": "Wave Delays supports user-configured sound name/pitch/timing; these beeps are client-created notifications, not original Hypixel wave sounds.",
+    "no_local_mc_paths_read": true,
+    "boundary": "Only public documentation inspected here; no source implementation, data files or installed mod executed."
+  },
+  "sound_rendering_boundary": {
+    "source_url": "https://github.com/Marcelektro/MavenMCP-1.8.9/blob/077911526c083b5c6eefcef67db064dfa59ba04b/src/main/java/net/minecraft/client/audio/SoundManager.java#L419",
+    "source_class": "community-published MCP1.8.9 decompiled source mirror, not Hypixel source or current local binary",
+    "last_file_commit": "077911526c083b5c6eefcef67db064dfa59ba04b",
+    "extract": "sources/mcp189-sound-rendering-excerpt.json",
+    "method_line": 419,
+    "formula_line": 421,
+    "formula": "rendered_pitch = clamp(input_pitch * selected_resource_entry_pitch, 0.5, 2.0)",
+    "volume_method_line": 427,
+    "volume_paraphrase": "Input volume is multiplied by selected resource volume, clamped to0..1, then multiplied by category volume; playback also considers master volume and attenuation.",
+    "conditional_example": {
+      "input_pitch": 2.5,
+      "resource_entry_pitch": 1.0,
+      "rendered_pitch": 2.0,
+      "kind": "formula example only, not observed Hypixel packet or measured recording"
+    },
+    "conclusion": "SST recognizer constants cannot be treated as directly heard pitch; recorded audio also depends on resource selection and client settings.",
+    "packet_quantization": "Not promoted in this report. Direct S29 source retrieval via web returned restricted-URL failure; no bypass attempted.",
+    "original_client_binary_validated": false,
+    "original_hypixel_parameters_verified": false
+  },
+  "candidate_sound_inventory": {
+    "weapon_rows": 12,
+    "distinct_weapon_name_candidates": 10,
+    "by_sound_name": {
+      "mob.irongolem.hit": [
+        {
+          "weapon": "Pistol",
+          "recognizer_pitch": 2.5,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "random.explode": [
+        {
+          "weapon": "Shotgun",
+          "recognizer_pitch": 2.5,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "fireworks.blast_far": [
+        {
+          "weapon": "Sniper",
+          "recognizer_pitch": 0.5,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "fireworks.largeBlast": [
+        {
+          "weapon": "Rifle",
+          "recognizer_pitch": 2.5,
+          "dead_end_scope": "candidate"
+        },
+        {
+          "weapon": "RainbowRifle",
+          "recognizer_pitch": 2.5,
+          "dead_end_scope": "other_map_excluded"
+        },
+        {
+          "weapon": "DoubleBarrelShotgun",
+          "recognizer_pitch": 0.8,
+          "dead_end_scope": "other_map_excluded"
+        }
+      ],
+      "fire.ignite": [
+        {
+          "weapon": "ZombieZapper",
+          "recognizer_pitch": 0.5,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "ambient.weather.thunder": [
+        {
+          "weapon": "ElderGun",
+          "recognizer_pitch": 2.0,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "fire.fire": [
+        {
+          "weapon": "FlameThrower",
+          "recognizer_pitch": 2.0,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "random.bow": [
+        {
+          "weapon": "BlowDart",
+          "recognizer_pitch": 0.5,
+          "dead_end_scope": "historically_observed_2020_01_05"
+        }
+      ],
+      "mob.slime.attack": [
+        {
+          "weapon": "ZombieSoaker",
+          "recognizer_pitch": 2.0,
+          "dead_end_scope": "candidate"
+        }
+      ],
+      "dig.stone": [
+        {
+          "weapon": "GoldDigger",
+          "recognizer_pitch": 2.0,
+          "dead_end_scope": "candidate"
+        }
+      ]
+    },
+    "nonweapon_name_candidates": 6,
+    "original_game_sound_count": null,
+    "boundary": "12weapon recognizer rows collapse to10names; some rows are other maps. Six nonweapon names are separate recognizer/mapping candidates. Neither16 nor18 is a certified total of original DeadEnd sound events; reload/hit/empty/knife/rocket/windows/machines/death remain incomplete."
+  },
+  "outcome": "No downloadable original DeadEnd packet replay obtained; new source and rendering boundaries prevent false promotion of custom/derived audio.",
+  "minecraft_used": false,
+  "crowdin_application_sent": false,
+  "all_nine_requirements_complete": false
+}

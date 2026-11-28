@@ -1,0 +1,141 @@
+{
+  "status": "shared_compartment_cross_outlet_native_geometry_verified_dynamic_routing_pending",
+  "source_url": "https://hypixel.net/threads/zombies-prison-revamp.6065354/",
+  "source_date": "2026-02-22",
+  "source_type": "Player-authored first-hand bug report within a revamp proposal",
+  "source_observation": "The author describes a shared Corridors/Cafeteria spawn area and enemies favoring an already broken outlet. This is separate from proposed balance changes.",
+  "current_map_candidates": [
+    {
+      "id": "window_36",
+      "region_id": "corridors",
+      "spawn": [
+        94.5,
+        72.0,
+        10.5
+      ],
+      "approach": [
+        99.5,
+        72.0,
+        10.5
+      ],
+      "inside_landing": [
+        100.0,
+        71.0,
+        8.0
+      ],
+      "spawn_yaw": 180,
+      "spawn_pitch": 0,
+      "board_blocks": [
+        {
+          "position": [
+            99,
+            73,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            99,
+            74,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            73,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            74,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.5
+      }
+    },
+    {
+      "id": "window_37",
+      "region_id": "cafeteria",
+      "spawn": [
+        94.5,
+        72.0,
+        12.5
+      ],
+      "approach": [
+        99.5,
+        72.0,
+        12.5
+      ],
+      "inside_landing": [
+        100.0,
+        71.0,
+        16.0
+      ],
+      "spawn_yaw": 0,
+      "spawn_pitch": 0,
+      "board_blocks": [
+        {
+          "position": [
+            99,
+            73,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            99,
+            74,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            73,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            100,
+            74,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.5
+      }
+    }
+  ],
+  "current_adopted_scope": "Two outlet-specific controllers and safe spawn/approach/landing anchors. Their native routes are checked separately. Shared dynamic outlet selection is not established by those route checks.",
+  "fire_split_observation": "The same author reports fire/environment kills suppressing R10 children. Existing death quotas follow the retained 2024 intended split description. Original bug scope and version remain unverified.",
+  "source_geometry_sha256": "3e7309b80d9da2a2093cc0c4dfb0684a8cc27e44941d3d7631ec3132aafdb491",
+  "native_cross_outlet_evidence": "docs/research/prison/extracted/native-shared-window-motion-result.json",
+  "source_rechecked_on": "2026-11-04",
+  "source_evidence_scope": "The author explicitly groups this observation among bugs without records/replays. It remains a first-hand report, with no independent video demonstration found in the targeted search."
+}

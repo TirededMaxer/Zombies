@@ -1,0 +1,110 @@
+{
+  "status": "user_rules_with_explicit_engineering_choices",
+  "original_verified": false,
+  "runtime_integrated": false,
+  "user_fixed": {
+    "radius_blocks": 2,
+    "radius_squared": 4,
+    "metric": "3D Euclidean; boundary inclusive",
+    "center": "victim downed foot XYZ snapshot",
+    "rescuer_anchor": "feet XYZ",
+    "line_of_sight_required": false,
+    "facing_required": false,
+    "ownership": "first valid sneak-start attempt; single rescuer; no acceleration by others",
+    "reset_to_zero_on": [
+      "release_sneak",
+      "outside_sphere",
+      "positive_applied_damage_to_rescuer",
+      "rescuer_downed",
+      "rescuer_disconnect"
+    ],
+    "bleedout_during_rescue": "pause_remaining_ticks",
+    "bleedout_on_cancel": "resume_remaining_ticks_without_reset",
+    "fast_revive_always_effective": true,
+    "repeated_down_penalty": false,
+    "revived_health": "current_effective_max_health",
+    "invulnerability_ticks": 60,
+    "restore_from_down_snapshot": [
+      "movement_speed",
+      "magazine_ammo",
+      "reserve_ammo",
+      "perks"
+    ],
+    "perks_on_full_death": "retain_for_remainder_of_current_round",
+    "perks_on_same_round_machine_revive": "retain_current_perks",
+    "perks_on_next_round_respawn": "clear_all_before_max_health_recalculation",
+    "perks_on_reconnect": "clear_all",
+    "rescue_sound": null
+  },
+  "engineering_choices": {
+    "owner_tie_break": "server event sequence, then UUID lexical order",
+    "attempt_definition": "sneak begins in sphere OR enters sphere while sneaking; no automatic takeover by an already-waiting rescuer; new attempt required after release",
+    "one_rescuer_one_target": true,
+    "target_selection": "nearest downed snapshot, tie UUID; target stays locked until cancel or completion",
+    "target_change": "cancel previous attempt and reset progress; new valid attempt required",
+    "progress_tick": "validate owner and target first; then increment one tick; completion occurs at required duration",
+    "bleedout_tick": "decrement only if downed and no valid owner; at zero become fully dead; cancellation resumes in that same tick",
+    "damage_filter": "only uncancelled positive applied damage interrupts; blocked/invulnerable damage does not",
+    "completion_at_deadline": "valid rescue completion precedes bleedout evaluation; no owner means expiry wins over a later attempt",
+    "snapshot_ammo": "capture exact clip/reserve; cancel pending reload without moving ammo; no frozen reload task resumes",
+    "armor_and_absorption": "retain armor; do not invent absorption on rescue; exact historical absorption behavior remains unverified",
+    "machine_round_boundary": "round-start transaction runs atomically first; afterward no same-round perk retention for a player respawned at the boundary",
+    "machine_after_reconnect": "do not restore perks already cleared by reconnect",
+    "fully_dead_no_active_perk_effects": "keep owned perk IDs, disable active effects while spectating; machine revival reactivates retained perks",
+    "next_round_scope": "only fully dead players respawning; living and successfully rescued players keep perks",
+    "team_wipe_order": [
+      "apply queued player damage/disconnect state changes",
+      "if no connected living combat players, mark match terminal once",
+      "cancel rescues and future waves",
+      "remove corpses and mobs without loot/split callbacks",
+      "emit defeat UI and sound once"
+    ],
+    "simultaneous_last_enemy_and_last_player": "team wipe takes priority over round clear",
+    "corpse_cleanup": "persist after full death and disconnect; remove on any successful revival, next-round cleanup, or match teardown",
+    "downed_damage": "cancel all subsequent combat/environment damage while DOWNED; countdown alone expires state unless match terminal; no accelerating bleedout on hits",
+    "lethal_damage": "intercept lethal damage before vanilla death; set server health1; close menus; snapshot equipment/held item/ammo; transition ALIVE->DOWNED once",
+    "down_movement": "feet fixed at original downed anchor; allow look direction only; reject movement/jump/use/drop/attack; cancel fire and fall accumulation",
+    "absorption": "0; no active approved mechanic grants absorption after optional content removal",
+    "invulnerability_scope": "all damage for60ticks after rescue or other revival; attacks remain allowed",
+    "rescue_hologram_offset": [
+      0,
+      1.65,
+      0
+    ],
+    "bleedout_display": "ceil(remaining_ticks/2)/10 seconds; refresh2ticks",
+    "revive_paths": [
+      "DOWNED->ALIVE by valid teammate rescue",
+      "DOWNED or DEAD->ALIVE by Full Revive machine",
+      "DOWNED or DEAD->ALIVE at next round start"
+    ],
+    "machine_targets": "all connected DOWNED and DEAD teammates; ALIVE unchanged; offline excluded; empty target set => no charge",
+    "round_targets": "all connected DOWNED and DEAD; DOWNED keeps perks, DEAD clears perks; offline DEAD clears perks at boundary but does not get an ALIVE state",
+    "disconnect": "immediately DEAD; cancel owned rescue/progress; no return to prior ALIVE/DOWNED state",
+    "reconnect": "remain DEAD spectator; clear perks; eligible for machine or next boundary after reconnect; no automatic revival",
+    "rejoin_admission": "same UUID and same match until terminal; reserve roster slot; no replacement joins during match",
+    "revival_inventory": "all three legal revival paths preserve owned weapons/upgrade levels/armor/gold; ammo preserves current magazine and reserve; cancel unfinished reload without granting rounds; exception Extra Weapon clearing removes slot3 weapon",
+    "extra_weapon_loss": "when perk actually clears at next-round DEAD respawn or reconnect, remove slot3 weapon; preserve slots1/2 and melee; same-round Full Revive retains slot3",
+    "revive_destination": "teammate rescue: original downed XYZ/yaw; machine: buyer safe XYZ/yaw snapshot at purchase; round: fixed safe Alley slots; exact placement contracts in spatial-adopted",
+    "machine_health": "revived targets maxHP after effective perks; existing living players unchanged",
+    "downed_red_tint": {
+      "method": "per-viewer WorldBorder warning overlay only; preserve real border",
+      "warning_distance": 2147483647,
+      "warning_time": 0,
+      "size": 60000000,
+      "center": "player downed anchor",
+      "interpolation": false,
+      "restore": "on every revival/rejoin/arena leave/terminal restore actual world border; no shared world border mutation",
+      "visual_strength": "legacy client-dependent; runtime comparison required"
+    }
+  },
+  "not_fixed_by_user": {},
+  "selected_durations": {
+    "bleedout_ticks": 500,
+    "normal_rescue_ticks": 30,
+    "fast_rescue_ticks": 6,
+    "fast_owner": "rescuer",
+    "source": "Phloxz Revive.Time25/SneakTime1.5 and existing ZAP500/30; Fast6ticks chosen from Japanese/Fandom community0.3s candidate",
+    "confidence": "working adopted values; Fast0.3/0.5 conflicts preserved; not user-confirmed duration",
+    "user_override": "Fast Revive never suppressed"
+  }
+}

@@ -1,0 +1,1997 @@
+{
+  "difficulty": "normal",
+  "status": "project_designed_not_original_quotas",
+  "runtime_integrated": true,
+  "source_schedule": "data/rounds-normal.json",
+  "normal_species_source": "evidence/current-atwiki-wave-source-audit.json; normalized project interpretation reused for Hard/RIP",
+  "rounds": [
+    {
+      "round": 1,
+      "scheduled_count_sum": 8,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Zombie": 4
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/0/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_01"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Zombie": 4
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/0/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_01"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 8
+      }
+    },
+    {
+      "round": 2,
+      "scheduled_count_sum": 10,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/1/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_02",
+            "Pig Zombie": "mob_visual_09"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/1/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_02",
+            "Pig Zombie": "mob_visual_09"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 8,
+        "Pig Zombie": 2
+      }
+    },
+    {
+      "round": 3,
+      "scheduled_count_sum": 12,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/2/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_02",
+            "Pig Zombie": "mob_visual_09"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Zombie": 3,
+            "Pig Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/2/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_02",
+            "Pig Zombie": "mob_visual_09"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 3,
+          "mob_quotas": {
+            "Zombie": 2,
+            "Pig Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/2/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_02",
+            "Pig Zombie": "mob_visual_09"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 9,
+        "Pig Zombie": 3
+      }
+    },
+    {
+      "round": 4,
+      "scheduled_count_sum": 14,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/3/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_03",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Zombie": 3,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/3/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_03",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Zombie": 3,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/3/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_03",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 11,
+        "Zombie Wolf": 3
+      }
+    },
+    {
+      "round": 5,
+      "scheduled_count_sum": 18,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Zombie Wolf": 1,
+            "Lil Bombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/4/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_03",
+            "Zombie Wolf": "mob_visual_10",
+            "Lil Bombie": "mob_visual_11"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Zombie": 3,
+            "Zombie Wolf": 1,
+            "Lil Bombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/4/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_03",
+            "Zombie Wolf": "mob_visual_10",
+            "Lil Bombie": "mob_visual_11"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Zombie Wolf": 1,
+            "Lil Bombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/4/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_03",
+            "Zombie Wolf": "mob_visual_10",
+            "Lil Bombie": "mob_visual_11"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 11,
+        "Zombie Wolf": 3,
+        "Lil Bombie": 4
+      }
+    },
+    {
+      "round": 6,
+      "scheduled_count_sum": 18,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/5/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_04",
+            "Pig Zombie": "mob_visual_09",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/5/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_04",
+            "Pig Zombie": "mob_visual_09",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 880,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/5/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_04",
+            "Pig Zombie": "mob_visual_09",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 12,
+        "Pig Zombie": 3,
+        "Zombie Wolf": 3
+      }
+    },
+    {
+      "round": 7,
+      "scheduled_count_sum": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1,
+            "Empowered Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/6/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_04",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Zombie": 3,
+            "Pig Zombie": 1,
+            "Empowered Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/6/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_04",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Zombie": 3,
+            "Pig Zombie": 1,
+            "Empowered Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/6/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_04",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 10,
+        "Pig Zombie": 3,
+        "Empowered Zombie": 3
+      }
+    },
+    {
+      "round": 8,
+      "scheduled_count_sum": 20,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Empowered Zombie": 2,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/7/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Empowered Zombie": "mob_visual_12",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Empowered Zombie": 2,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/7/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Empowered Zombie": "mob_visual_12",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Empowered Zombie": 1,
+            "Zombie Wolf": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/7/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Empowered Zombie": "mob_visual_12",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 12,
+        "Empowered Zombie": 5,
+        "Zombie Wolf": 3
+      }
+    },
+    {
+      "round": 9,
+      "scheduled_count_sum": 26,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Zombie": 8,
+            "Zombie Wolf": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/8/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 6,
+            "Zombie Wolf": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/8/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 6,
+            "Zombie Wolf": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/8/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Zombie Wolf": "mob_visual_10"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 20,
+        "Zombie Wolf": 6
+      }
+    },
+    {
+      "round": 10,
+      "scheduled_count_sum": 26,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1,
+            "Zombie Wolf": 1,
+            "Lil Bombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/9/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Pig Zombie": "mob_visual_09",
+            "Zombie Wolf": "mob_visual_10",
+            "Lil Bombie": "mob_visual_11"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 2,
+            "Zombie Wolf": 1,
+            "Lil Bombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/9/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Pig Zombie": "mob_visual_09",
+            "Zombie Wolf": "mob_visual_10",
+            "Lil Bombie": "mob_visual_11"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 1,
+            "Zombie Wolf": 1,
+            "Lil Bombie": 2,
+            "Bombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/9/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_05",
+            "Pig Zombie": "mob_visual_09",
+            "Zombie Wolf": "mob_visual_10",
+            "Lil Bombie": "mob_visual_11",
+            "Bombie": "mob_visual_22"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 12,
+        "Pig Zombie": 4,
+        "Zombie Wolf": 3,
+        "Lil Bombie": 6,
+        "Bombie": 1
+      }
+    },
+    {
+      "round": 11,
+      "scheduled_count_sum": 26,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Zombie": 6,
+            "Empowered Zombie": 2,
+            "Fire Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/10/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_06",
+            "Empowered Zombie": "mob_visual_12",
+            "Fire Zombie": "mob_visual_13"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Empowered Zombie": 2,
+            "Fire Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/10/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_06",
+            "Empowered Zombie": "mob_visual_12",
+            "Fire Zombie": "mob_visual_13"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 960,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Empowered Zombie": 2,
+            "Fire Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/10/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_06",
+            "Empowered Zombie": "mob_visual_12",
+            "Fire Zombie": "mob_visual_13"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 15,
+        "Empowered Zombie": 6,
+        "Fire Zombie": 5
+      }
+    },
+    {
+      "round": 12,
+      "scheduled_count_sum": 30,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Zombie": 9,
+            "Empowered Zombie": 3,
+            "Magma Zombie": 3
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/11/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_06",
+            "Empowered Zombie": "mob_visual_12",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Empowered Zombie": 2,
+            "Magma Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/11/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_06",
+            "Empowered Zombie": "mob_visual_12",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Empowered Zombie": 2,
+            "Magma Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/11/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_06",
+            "Empowered Zombie": "mob_visual_12",
+            "Magma Zombie": "mob_visual_14"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 18,
+        "Empowered Zombie": 7,
+        "Magma Zombie": 5
+      }
+    },
+    {
+      "round": 13,
+      "scheduled_count_sum": 32,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Zombie": 9,
+            "Pig Zombie": 3,
+            "Empowered Zombie": 3
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/12/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Pig Zombie": 2,
+            "Empowered Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/12/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Pig Zombie": 1,
+            "Empowered Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/12/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 19,
+        "Pig Zombie": 6,
+        "Empowered Zombie": 7
+      }
+    },
+    {
+      "round": 14,
+      "scheduled_count_sum": 35,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 18,
+          "mob_quotas": {
+            "Zombie": 11,
+            "Fire Zombie": 4,
+            "Magma Zombie": 3
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/13/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Fire Zombie": 2,
+            "Magma Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/13/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Fire Zombie": 2,
+            "Magma Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/13/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 21,
+        "Fire Zombie": 8,
+        "Magma Zombie": 6
+      }
+    },
+    {
+      "round": 15,
+      "scheduled_count_sum": 38,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ],
+          "scheduled_count": 20,
+          "mob_quotas": {
+            "Zombie": 10,
+            "Lil Bombie": 3,
+            "Fire Zombie": 3,
+            "Blaze": 4
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/14/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Lil Bombie": "mob_visual_11",
+            "Fire Zombie": "mob_visual_13",
+            "Blaze": "mob_visual_16"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Lil Bombie": 1,
+            "Fire Zombie": 2,
+            "Blaze": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/14/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Lil Bombie": "mob_visual_11",
+            "Fire Zombie": "mob_visual_13",
+            "Blaze": "mob_visual_16"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 920,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Zombie": 4,
+            "Lil Bombie": 1,
+            "Fire Zombie": 1,
+            "Blaze": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/14/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_07",
+            "Lil Bombie": "mob_visual_11",
+            "Fire Zombie": "mob_visual_13",
+            "Blaze": "mob_visual_16"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 19,
+        "Lil Bombie": 5,
+        "Fire Zombie": 6,
+        "Blaze": 8
+      }
+    },
+    {
+      "round": 16,
+      "scheduled_count_sum": 37,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 2,
+            "Empowered Zombie": 2,
+            "Fire Zombie": 2,
+            "Magma Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/15/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Pig Zombie": 1,
+            "Empowered Zombie": 2,
+            "Fire Zombie": 2,
+            "Magma Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/15/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Zombie": 5,
+            "Pig Zombie": 1,
+            "Empowered Zombie": 2,
+            "Fire Zombie": 2,
+            "Magma Zombie": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/15/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Pig Zombie": "mob_visual_09",
+            "Empowered Zombie": "mob_visual_12",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 17,
+        "Pig Zombie": 4,
+        "Empowered Zombie": 6,
+        "Fire Zombie": 6,
+        "Magma Zombie": 4
+      }
+    },
+    {
+      "round": 17,
+      "scheduled_count_sum": 41,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 17,
+          "mob_quotas": {
+            "Zombie": 8,
+            "Empowered Zombie": 3,
+            "Zombie Wolf": 3,
+            "Fire Zombie": 3
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/16/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Empowered Zombie": "mob_visual_12",
+            "Zombie Wolf": "mob_visual_10",
+            "Fire Zombie": "mob_visual_13"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Zombie": 6,
+            "Empowered Zombie": 2,
+            "Zombie Wolf": 2,
+            "Fire Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/16/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Empowered Zombie": "mob_visual_12",
+            "Zombie Wolf": "mob_visual_10",
+            "Fire Zombie": "mob_visual_13"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Zombie": 6,
+            "Empowered Zombie": 2,
+            "Zombie Wolf": 2,
+            "Fire Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/16/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Empowered Zombie": "mob_visual_12",
+            "Zombie Wolf": "mob_visual_10",
+            "Fire Zombie": "mob_visual_13"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 20,
+        "Empowered Zombie": 7,
+        "Zombie Wolf": 7,
+        "Fire Zombie": 7
+      }
+    },
+    {
+      "round": 18,
+      "scheduled_count_sum": 37,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ],
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Zombie": 9,
+            "Magma Zombie": 3,
+            "Blaze": 3
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/17/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Magma Zombie": "mob_visual_14",
+            "Blaze": "mob_visual_16"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Zombie": 7,
+            "Magma Zombie": 2,
+            "Blaze": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/17/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Magma Zombie": "mob_visual_14",
+            "Blaze": "mob_visual_16"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Zombie": 7,
+            "Magma Zombie": 2,
+            "Blaze": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/17/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Magma Zombie": "mob_visual_14",
+            "Blaze": "mob_visual_16"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 23,
+        "Magma Zombie": 7,
+        "Blaze": 7
+      }
+    },
+    {
+      "round": 19,
+      "scheduled_count_sum": 42,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 2,
+            "Fire Zombie": 3,
+            "Magma Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/18/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Pig Zombie": "mob_visual_09",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 2,
+            "Fire Zombie": 3,
+            "Magma Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/18/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Pig Zombie": "mob_visual_09",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 940,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 2,
+            "Fire Zombie": 3,
+            "Magma Zombie": 2
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/18/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Pig Zombie": "mob_visual_09",
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 21,
+        "Pig Zombie": 6,
+        "Fire Zombie": 9,
+        "Magma Zombie": 6
+      }
+    },
+    {
+      "round": 20,
+      "scheduled_count_sum": 50,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 17,
+          "mob_quotas": {
+            "Fire Zombie": 9,
+            "Magma Zombie": 8
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/19/waves/0",
+          "equipment_variants": {
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 17,
+          "mob_quotas": {
+            "Fire Zombie": 9,
+            "Magma Zombie": 8
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/19/waves/1",
+          "equipment_variants": {
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 980,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Fire Zombie": 8,
+            "Magma Zombie": 7,
+            "Inferno": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/19/waves/2",
+          "equipment_variants": {
+            "Fire Zombie": "mob_visual_13",
+            "Magma Zombie": "mob_visual_14",
+            "Inferno": "mob_visual_23"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Fire Zombie": 26,
+        "Magma Zombie": 23,
+        "Inferno": 1
+      }
+    },
+    {
+      "round": 21,
+      "scheduled_count_sum": 61,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 23,
+          "mob_quotas": {
+            "Zombie": 14,
+            "Zombie Wolf": 4,
+            "Skelefish": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/20/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Zombie Wolf": "mob_visual_10",
+            "Skelefish": "mob_visual_17"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Zombie": 11,
+            "Zombie Wolf": 4,
+            "Skelefish": 4
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/20/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Zombie Wolf": "mob_visual_10",
+            "Skelefish": "mob_visual_17"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 880,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Zombie": 11,
+            "Zombie Wolf": 4,
+            "Skelefish": 4
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/20/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Zombie Wolf": "mob_visual_10",
+            "Skelefish": "mob_visual_17"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 36,
+        "Zombie Wolf": 12,
+        "Skelefish": 13
+      }
+    },
+    {
+      "round": 22,
+      "scheduled_count_sum": 65,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 22,
+          "mob_quotas": {
+            "Guardian Zombie": 22
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/21/waves/0",
+          "equipment_variants": {
+            "Guardian Zombie": "mob_visual_19"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 22,
+          "mob_quotas": {
+            "Guardian Zombie": 22
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/21/waves/1",
+          "equipment_variants": {
+            "Guardian Zombie": "mob_visual_19"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 21,
+          "mob_quotas": {
+            "Guardian Zombie": 21
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/21/waves/2",
+          "equipment_variants": {
+            "Guardian Zombie": "mob_visual_19"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Guardian Zombie": 65
+      }
+    },
+    {
+      "round": 23,
+      "scheduled_count_sum": 55,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Zombie": 14,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/22/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 18,
+          "mob_quotas": {
+            "Zombie": 13,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/22/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 18,
+          "mob_quotas": {
+            "Zombie": 13,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/22/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 40,
+        "Enderman Zombie": 15
+      }
+    },
+    {
+      "round": 24,
+      "scheduled_count_sum": 68,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Zombie": 14,
+            "Skelefish": 5,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/23/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Skelefish": "mob_visual_17",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 22,
+          "mob_quotas": {
+            "Zombie": 13,
+            "Skelefish": 4,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/23/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Skelefish": "mob_visual_17",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 860,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 22,
+          "mob_quotas": {
+            "Zombie": 13,
+            "Skelefish": 4,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/23/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Skelefish": "mob_visual_17",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 40,
+        "Skelefish": 13,
+        "Enderman Zombie": 15
+      }
+    },
+    {
+      "round": 25,
+      "scheduled_count_sum": 69,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 23,
+          "mob_quotas": {
+            "Zombie": 14,
+            "Lil Bombie": 4,
+            "Guardian Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/24/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Lil Bombie": "mob_visual_11",
+            "Guardian Zombie": "mob_visual_19"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 23,
+          "mob_quotas": {
+            "Zombie": 14,
+            "Lil Bombie": 4,
+            "Guardian Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/24/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Lil Bombie": "mob_visual_11",
+            "Guardian Zombie": "mob_visual_19"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 860,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 23,
+          "mob_quotas": {
+            "Zombie": 14,
+            "Lil Bombie": 4,
+            "Guardian Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/24/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Lil Bombie": "mob_visual_11",
+            "Guardian Zombie": "mob_visual_19"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 42,
+        "Lil Bombie": 12,
+        "Guardian Zombie": 15
+      }
+    },
+    {
+      "round": 26,
+      "scheduled_count_sum": 78,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Zombie Wolf": 26
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/25/waves/0",
+          "equipment_variants": {
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 460,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Zombie Wolf": 26
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/25/waves/1",
+          "equipment_variants": {
+            "Zombie Wolf": "mob_visual_10"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 720,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Zombie Wolf": 26
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/25/waves/2",
+          "equipment_variants": {
+            "Zombie Wolf": "mob_visual_10"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie Wolf": 78
+      }
+    },
+    {
+      "round": 27,
+      "scheduled_count_sum": 76,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Zombie": 16,
+            "Guardian Zombie": 5,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/26/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 25,
+          "mob_quotas": {
+            "Zombie": 15,
+            "Guardian Zombie": 5,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/26/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 880,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 25,
+          "mob_quotas": {
+            "Zombie": 15,
+            "Guardian Zombie": 5,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/26/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 46,
+        "Guardian Zombie": 15,
+        "Enderman Zombie": 15
+      }
+    },
+    {
+      "round": 28,
+      "scheduled_count_sum": 86,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 32,
+          "mob_quotas": {
+            "Zombie": 16,
+            "Skelefish": 5,
+            "Guardian Zombie": 5,
+            "Enderman Zombie": 6
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/27/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Skelefish": "mob_visual_17",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Zombie": 13,
+            "Skelefish": 4,
+            "Guardian Zombie": 5,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/27/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Skelefish": "mob_visual_17",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Zombie": 13,
+            "Skelefish": 4,
+            "Guardian Zombie": 5,
+            "Enderman Zombie": 5
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/27/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Skelefish": "mob_visual_17",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 42,
+        "Skelefish": 13,
+        "Guardian Zombie": 15,
+        "Enderman Zombie": 16
+      }
+    },
+    {
+      "round": 29,
+      "scheduled_count_sum": 94,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 33,
+          "mob_quotas": {
+            "Zombie": 20,
+            "Zombie Wolf": 6,
+            "Guardian Zombie": 7
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/28/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Zombie Wolf": "mob_visual_10",
+            "Guardian Zombie": "mob_visual_19"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 31,
+          "mob_quotas": {
+            "Zombie": 19,
+            "Zombie Wolf": 6,
+            "Guardian Zombie": 6
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/28/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Zombie Wolf": "mob_visual_10",
+            "Guardian Zombie": "mob_visual_19"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 30,
+          "mob_quotas": {
+            "Zombie": 18,
+            "Zombie Wolf": 6,
+            "Guardian Zombie": 6
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/28/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Zombie Wolf": "mob_visual_10",
+            "Guardian Zombie": "mob_visual_19"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 57,
+        "Zombie Wolf": 18,
+        "Guardian Zombie": 19
+      }
+    },
+    {
+      "round": 30,
+      "scheduled_count_sum": 100,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 35,
+          "mob_quotas": {
+            "Zombie": 21,
+            "Guardian Zombie": 7,
+            "Enderman Zombie": 7
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/29/waves/0",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "scheduled_count": 32,
+          "mob_quotas": {
+            "Zombie": 19,
+            "Guardian Zombie": 6,
+            "Enderman Zombie": 7
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/29/waves/1",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20"
+          }
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "scheduled_count": 33,
+          "mob_quotas": {
+            "Zombie": 19,
+            "Guardian Zombie": 6,
+            "Enderman Zombie": 7,
+            "The Broodmother": 1
+          },
+          "source_pointer": "data/rounds-normal.json#/rounds/29/waves/2",
+          "equipment_variants": {
+            "Zombie": "mob_visual_08",
+            "Guardian Zombie": "mob_visual_19",
+            "Enderman Zombie": "mob_visual_20",
+            "The Broodmother": "mob_visual_24"
+          }
+        }
+      ],
+      "round_mob_quotas": {
+        "Zombie": 59,
+        "Guardian Zombie": 19,
+        "Enderman Zombie": 21,
+        "The Broodmother": 1
+      }
+    }
+  ],
+  "health_and_boss_update": "2026-10-21: absolute Wiki HP and verified boss species; total counts unchanged; per-species allocation remains authored."
+}

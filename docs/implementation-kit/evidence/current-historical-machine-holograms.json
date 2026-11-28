@@ -1,0 +1,291 @@
+{
+  "source_thread": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+  "author": "TechGamerZ",
+  "thread_start": "2017-07-08",
+  "first_post_last_edited_visible": "2017-08-31",
+  "source_dom": "sources/forum-1218161-visible.txt",
+  "scope": "Dead End early public guide screenshot candidates",
+  "entries": [
+    {
+      "attachment_id": "632552",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_10-17-58-png.632552/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-team-machine-632552.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Team Machine",
+      "visible_lines": [
+        {
+          "text": "Team Machine",
+          "color": "green",
+          "style": "bold appearance"
+        },
+        {
+          "text": "RIGHT-CLICK TO OPEN!",
+          "color": "yellow",
+          "style": "regular appearance"
+        }
+      ],
+      "state_observed": "open_prompt",
+      "price_displayed": null,
+      "currency_word_visible": null,
+      "room_claim_from_post": "Rooftop",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "634006",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_09-57-31-png.634006/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-634006.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Power Switch",
+      "visible_lines": [
+        {
+          "text": "Power Switch",
+          "color": "gold-orange",
+          "style": "bold appearance"
+        },
+        {
+          "text": "1000 Coins",
+          "color": "gold-orange",
+          "style": "regular appearance"
+        }
+      ],
+      "state_observed": "price_visible",
+      "price_displayed": 1000,
+      "currency_word_visible": "Coins",
+      "room_claim_from_post": "Power Station",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "631567",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_16-07-22-png.631567/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-631567.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Quick Fire",
+      "visible_lines": [
+        {
+          "text": "Quick Fire",
+          "color": "aqua",
+          "style": "bold appearance"
+        },
+        {
+          "text": "1000 Coins",
+          "color": "gold-orange",
+          "style": "regular appearance"
+        }
+      ],
+      "state_observed": "price_visible",
+      "price_displayed": 1000,
+      "currency_word_visible": "Coins",
+      "room_claim_from_post": "Apartments",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "631677",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_18-21-56-png.631677/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-631677.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Flame Bullets",
+      "visible_lines": [
+        {
+          "text": "Flame Bullets",
+          "color": "aqua",
+          "style": "bold appearance"
+        },
+        {
+          "text": "Requires Power!",
+          "color": "gray italic",
+          "style": "italic"
+        }
+      ],
+      "state_observed": "requires_power",
+      "price_displayed": null,
+      "currency_word_visible": null,
+      "room_claim_from_post": "Hotel",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "631676",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_18-22-49-png.631676/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-631676.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Frozen Bullets",
+      "visible_lines": [
+        {
+          "text": "Frozen Bullets",
+          "color": "aqua",
+          "style": "bold appearance"
+        },
+        {
+          "text": "Requires Power!",
+          "color": "gray italic",
+          "style": "italic"
+        }
+      ],
+      "state_observed": "requires_power",
+      "price_displayed": null,
+      "currency_word_visible": null,
+      "room_claim_from_post": "Apartments",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "631660",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_17-46-58-png.631660/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-631660.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Extra Weapon",
+      "visible_lines": [
+        {
+          "text": "Extra Weapon",
+          "color": "aqua",
+          "style": "bold appearance"
+        },
+        {
+          "text": "Requires Power!",
+          "color": "gray italic",
+          "style": "italic"
+        }
+      ],
+      "state_observed": "requires_power",
+      "price_displayed": null,
+      "currency_word_visible": null,
+      "room_claim_from_post": "Office",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "631616",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_17-06-26-png.631616/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-631616.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Speed",
+      "visible_lines": [
+        {
+          "text": "Speed",
+          "color": "aqua",
+          "style": "bold appearance"
+        },
+        {
+          "text": "500 Coins",
+          "color": "gold-orange",
+          "style": "regular appearance"
+        }
+      ],
+      "state_observed": "price_visible",
+      "price_displayed": 500,
+      "currency_word_visible": "Coins",
+      "room_claim_from_post": "Gallery (post says Art Gallary)",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "attachment_id": "631788",
+      "source_url": "https://hypixel.net/attachments/2017-07-08_17-07-23-png.631788/",
+      "filename_date_claim": "2017-07-08",
+      "screenshot_file": "sources/forum-machine-631788.png",
+      "original_image_dimensions": [
+        1920,
+        986
+      ],
+      "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+      "name_visible": "Fast Revive",
+      "visible_lines": [
+        {
+          "text": "Fast Revive",
+          "color": "aqua",
+          "style": "bold appearance"
+        },
+        {
+          "text": "500 Coins",
+          "color": "gold-orange",
+          "style": "regular appearance"
+        }
+      ],
+      "state_observed": "price_visible",
+      "price_displayed": 500,
+      "currency_word_visible": "Coins",
+      "room_claim_from_post": "Alleyway",
+      "room_world_coordinates": null,
+      "hologram_world_coordinates": null,
+      "precise_format_codes": null,
+      "client_version": null,
+      "server_build": null,
+      "difficulty": null
+    }
+  ],
+  "limitations": [
+    "Dates in attachment filenames are author-side filename claims, not authenticated game-server build timestamps.",
+    "Forum text may have been edited after image capture; prose prices are not copied into missing screenshot prices.",
+    "Seven perk/power images plus Team Machine exterior; no Full Revive or Dragon's Wrath tooltip shown.",
+    "Images omit normal HUD; exact client version, modifications and resource-pack settings are unknown.",
+    "Visible Coins is preserved. Do not normalize to Gold or combine the images with 2021/2022 into a single version.",
+    "Only foreground machine text is transcribed; dim through-wall labels are not relied on.",
+    "No exact entity positions, NBT, formatting codes, clickable hitboxes, or 1.8.9 pixel fidelity proved."
+  ]
+}

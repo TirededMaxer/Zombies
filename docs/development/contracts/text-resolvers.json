@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "missing_context_policy": "Reject invalid definition at compile time; missing runtime required field suppresses this message and logs structured error, never show raw token or replace with empty text",
+  "formatting": "Only trusted_style/styled_player and registered localized_name style spans may carry formatting; all external text escaped; use Locale.ROOT",
+  "resolvers": [
+    {
+      "token": "area",
+      "type": "plain_string",
+      "rule": "Current floor-aware RegionGraph region name, localized for viewer; em dash outside known floor regions"
+    },
+    {
+      "token": "arena",
+      "type": "plain_string",
+      "rule": "Validated configured arena display name; escape formatting"
+    },
+    {
+      "token": "armorName",
+      "type": "localized_name",
+      "rule": "Purchased armor set display name"
+    },
+    {
+      "token": "capacity",
+      "type": "nonnegative_integer",
+      "rule": "Configured MatchStateMachine capacity"
+    },
+    {
+      "token": "claimDuration",
+      "type": "decimal",
+      "rule": "200 tick claim duration /20 = 10; never remaining time or roll duration"
+    },
+    {
+      "token": "count",
+      "type": "nonnegative_integer",
+      "rule": "Counter specified by template: score.zombies uses undispatched planned quota + pending primary spawns + live primary and child hostiles + queued children; damaging projectiles block clear but do not add to count"
+    },
+    {
+      "token": "date",
+      "type": "plain_string",
+      "rule": "Match HUD captures server-local MM/dd/yy once; never use the reference recording date"
+    },
+    {
+      "token": "difficulty",
+      "type": "localized_name",
+      "rule": "Selected NORMAL/HARD/RIP label from adopted catalog"
+    },
+    {
+      "token": "displayName",
+      "type": "styled_player",
+      "rule": "Event actor by default; explicit overrides below; roster entries use the row player. Only renderer-assigned rank colors are trusted. Sidebar only: shorten the row display at complete legacy tokens and Unicode code points with ellipsis until exact16+16 budget fits; preserve trusted styles and never shorten gold/state."
+    },
+    {
+      "token": "doorName",
+      "type": "localized_name",
+      "rule": "Target region display name"
+    },
+    {
+      "token": "duration",
+      "type": "decimal",
+      "rule": "Relevant adopted effect duration in seconds, trailing zeros trimmed"
+    },
+    {
+      "token": "effectName",
+      "type": "trusted_style",
+      "rule": "Selected powerup label; DoubleGold &6, MaxAmmo &9, InstaKill &c"
+    },
+    {
+      "token": "gold",
+      "type": "nonnegative_integer",
+      "rule": "EarnGold uses committed reward delta; wallet/sidebar uses current balance"
+    },
+    {
+      "token": "goldValue",
+      "type": "nonnegative_integer",
+      "rule": "Validated quoted price from definition or current dynamic price"
+    },
+    {
+      "token": "health_bar",
+      "type": "trusted_style",
+      "rule": "20 pipe glyphs: red live fraction and dark gray remainder; renderer-created boss HP only"
+    },
+    {
+      "token": "hostiles",
+      "type": "nonnegative_integer",
+      "rule": "Live primary and child mob count"
+    },
+    {
+      "token": "killedEnemies",
+      "type": "nonnegative_integer",
+      "rule": "Actual eligible enemies killed by this committed Wrath resolution"
+    },
+    {
+      "token": "kills",
+      "type": "nonnegative_integer",
+      "rule": "Current viewer combat kills from MobLifecycleService; no practice or technical removals"
+    },
+    {
+      "token": "label",
+      "type": "localized_name",
+      "rule": "Weapon statistic label in currently rendered locale"
+    },
+    {
+      "token": "language",
+      "type": "plain_string",
+      "rule": "Selected locale self-name: 简体中文 or English"
+    },
+    {
+      "token": "name",
+      "type": "localized_name",
+      "rule": "Boss or mob definition display name; downed broadcast uses captured attacker name or localized environment cause"
+    },
+    {
+      "token": "new",
+      "type": "formatted_stat",
+      "rule": "Target upgrade stat in same unit as old"
+    },
+    {
+      "token": "old",
+      "type": "formatted_stat",
+      "rule": "Current weapon stat with unit declared by row"
+    },
+    {
+      "token": "pending",
+      "type": "nonnegative_integer",
+      "rule": "Primary quota pending spawn plus deferred child spawns"
+    },
+    {
+      "token": "perkName",
+      "type": "localized_name",
+      "rule": "Purchased perk display name"
+    },
+    {
+      "token": "player",
+      "type": "plain_string",
+      "rule": "Statistic row player name; escaped"
+    },
+    {
+      "token": "players",
+      "type": "nonnegative_integer",
+      "rule": "Current reserved roster size in waiting/countdown; no count from rendered names"
+    },
+    {
+      "token": "prefix",
+      "type": "trusted_style",
+      "rule": "Always empty string for this project"
+    },
+    {
+      "token": "purchasedType",
+      "type": "localized_name",
+      "rule": "Committed team-machine action label"
+    },
+    {
+      "token": "rank",
+      "type": "positive_integer",
+      "rule": "One-based leaderboard row index"
+    },
+    {
+      "token": "reportId",
+      "type": "plain_string",
+      "rule": "Generated diagnostic report basename, without absolute path or personal data"
+    },
+    {
+      "token": "revision",
+      "type": "plain_string",
+      "rule": "Compiled definition revision SHA-256"
+    },
+    {
+      "token": "revivedDisplayName",
+      "type": "styled_player",
+      "rule": "Successfully rescued target"
+    },
+    {
+      "token": "round",
+      "type": "nonnegative_integer",
+      "rule": "Round displayed by event snapshot; final subtitle uses terminal reached round"
+    },
+    {
+      "token": "seconds",
+      "type": "nonnegative_integer",
+      "rule": "Ceil remaining authoritative countdown service ticks /20; never decrement a presentation-local timer"
+    },
+    {
+      "token": "slotNumber",
+      "type": "positive_integer",
+      "rule": "Human-facing weapon/perk slot ordinal, not raw inventory index"
+    },
+    {
+      "token": "speed",
+      "type": "decimal",
+      "rule": "Selected spectator speed multiplier from fixture; not raw Bukkit walkSpeed"
+    },
+    {
+      "token": "stat",
+      "type": "localized_name",
+      "rule": "Selected statistic label for leaderboard output"
+    },
+    {
+      "token": "state",
+      "type": "localized_name",
+      "rule": "Stable roster row: ALIVE authoritative gold amount in &6; DOWNED localized ReviveState, DEAD DeadState, disconnected/permanently left QuitState. Preserve adopted state colors; do not truncate numbers."
+    },
+    {
+      "token": "status_color",
+      "type": "trusted_style",
+      "rule": "Renderer-assigned trusted player display style from color-contract.dynamic_tokens; plain-name fallback gray &7. State color is rendered separately; no client-supplied style."
+    },
+    {
+      "token": "tick",
+      "type": "nonnegative_integer",
+      "rule": "Current arena simulationTick"
+    },
+    {
+      "token": "time",
+      "type": "context_time",
+      "rule": "Downed/rescue countdown ceil(ticks/2)/10 with exactly one decimal; lobby/intermission/restart ceil(ticks/20) integer seconds; survival stats minutes:two-digit seconds"
+    },
+    {
+      "token": "usage",
+      "type": "plain_string",
+      "rule": "Registered command usage literal"
+    },
+    {
+      "token": "value",
+      "type": "formatted_stat",
+      "rule": "Relevant row numeric value/unit; authoritative runtime definition"
+    },
+    {
+      "token": "weaponName",
+      "type": "localized_name",
+      "rule": "Exact awarded/purchased weapon level; item title uses plain localized label and outer template color, prize prose preserves weapon name style"
+    },
+    {
+      "token": "mapName",
+      "type": "plain_string",
+      "rule": "Localized GameMap label for the current frozen arena profile; escape formatting"
+    }
+  ],
+  "event_overrides": {
+    "player.downed": {
+      "displayName": "downed victim"
+    },
+    "player.downed.broadcast": {
+      "displayName": "downed victim",
+      "name": "captured damage source localized mob/environment label",
+      "time": "remaining down ticks formatted to one decimal"
+    },
+    "rescue.progress": {
+      "displayName": "downed target",
+      "time": "remaining required rescue ticks formatted to one decimal"
+    },
+    "rescue.broadcast": {
+      "displayName": "successful rescuer",
+      "revivedDisplayName": "revived target"
+    },
+    "gold.earned": {
+      "gold": "sum of this player committed reward deltas in this tick"
+    }
+  }
+}

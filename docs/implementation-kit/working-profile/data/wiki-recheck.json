@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-08",
+  "url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "dead_end": "Normal table: round / listed species / total; no per-wave species quantities; no DE Hard/RIP quota tables found on this page",
+  "example": {
+    "round": 3,
+    "species": [
+      "Zombie",
+      "Pig Zombie"
+    ],
+    "total": 12,
+    "zombie_count": null,
+    "pig_count": null,
+    "per_wave": null
+  },
+  "detailed_wave_table_map": "Prison Normal",
+  "existing_data": "Normal/Hard/RIP wave times and total counts are retained separately from the missing species quotas",
+  "partial_derivation": "DE Normal rounds with exactly one listed non-splitting species can form conditional candidates, but cannot certify mixed rounds or all three difficulties."
+}

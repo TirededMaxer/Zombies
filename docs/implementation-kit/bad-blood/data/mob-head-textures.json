@@ -1,0 +1,100 @@
+[
+  {
+    "name": "MHF_Slime",
+    "uuid": "870aba9340e848b389c532ece00d6630",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjU4NjMzMjgyNiwKICAicHJvZmlsZUlkIiA6ICI4NzBhYmE5MzQwZTg0OGIzODljNTMyZWNlMDBkNjYzMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfU2xpbWUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZjMjdiMDEzZjFiZjMzNDQ4NjllODFlNWM2MTAwMjdiYzQ1ZWM1Yjc5NTE0ZmRjOTZlMDFkZjFiN2UzYTM4NyIKICAgIH0KICB9Cn0=",
+      "signature": "BOa4BZu5FS6l+f3GCjXmzbo8LTPxqVVTn9pf3rVylk96hKQCFqilIh1niPTPhpyMjwOmecwh2xrpksAPnapzEWA5FJnku00vgFko14eDp+S0ntFr/tLwaEjqBhsVpH7bFMqiJvccCMsYoomcsgGLaPtOX9WYgDF69BabpADBGZLNk9jjLy5TMgvCIIp0DWbb2gx6BXiyHiP5ofsnvP91x0YT2mv/bhfh2rtv65k5yxiD9Qu3lDwx98mLEfbA7zN0SkFKKONFmO3dAfnpB6CZYeRPeqRglwkL+whLCpOPA6xdFcMWksO+FQpq/jDcChOkfeb02C3Flm3rRCX272xEStMn5UzK5sGybo3IJNtMmWNFgW9dS7O6pFwbRFRNn6/G+7IHbT0jk1a7X+tbAdTTHAOuoP3CnYnttF2PRDn3kDSWvU5oX+Io06ucLBjr5zDWm+2So8skJOImX2CJJL9w3dflocVELHMXiF27gPxQUkhz8N1zI06ZlmzLQaK4hqTIj4VzBMwLIjyOdAZv8YdqtARegwvaDcU4FHdfLOzGOHjc21GPOlejW3k4BPqwduE6d8SgZGXe5z1TAkjZR+gp9gN3BbDcB4uBTbV/fmJfHSajUdC1c6g4imttXoLza38vFOPEb8tdih8JMhfyqhrqMlI79XJuCDJgSe3Qzoqi44E="
+    }
+  },
+  {
+    "name": "MHF_Wolf",
+    "uuid": "8d2d1d6d80344c89bd86809a31fd5193",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjU4NjYxMDM3NCwKICAicHJvZmlsZUlkIiA6ICI4ZDJkMWQ2ZDgwMzQ0Yzg5YmQ4NjgwOWEzMWZkNTE5MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfV29sZiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82OTZhNTM3YTgxM2ExYzE3YWI0YzkwZDIxMmI4MGQwM2IxYmFmMWUzY2YxNzJmNWZmZTAyYWZkMDUzMmZjY2VmIgogICAgfQogIH0KfQ==",
+      "signature": "x8tfYoGQKkLeYcpRt5FTZwWWpvcu9cDLHEKEbnTAixV5QGhIjtzfYGRXkmLhRlfbLm9tGsrMxWMLN7RJFzTZgjRugbPSCBFt097UHAeQfufWP6KQi6D8nZjia35fG8Z5V532vTReTZ73TPFCylMHI4SyXjWQqnONTYSiuMSO4/BF4NxaxdScvRjbCR2P1+6kZdy4Ar2YWqudBSVTcczhw5nF1o5dcuakbDmvBtKsfvlFmurqYLynH5Ijhln3E+wgkIBc0gQ/QEc+iIfIqTQ6SlDsJcMdP1JKYhgu6t+0rIhufE2WwVQnegTaVxRtY8qKU2YpuGM5K7G/jXLv4CknTwDJExjZ2t9RNH9lz/MLDwNb8MgD/JAQiOZpim7e3vQLqp6B/7/PTLm5p5T2YB9jL6Q9BL4WYxMGOkilAMjjyf8ZHJBLSWTX+RGcVI2ncih2PumCIXVlQrw0ccctKhKpq5CRh5Tv5Q+j/iUyfDHdAW0zdAU441xN000RYJdP8VKZXTU4cbXZ5Dk7NCTQALg1xyO0Kax064ono4XU60TkB+nRfvo+P7lwknpc6wM60nUr/aRxQ6brfZFmuclmTF11sHNiIp1W4Eb2l7+NBbsiuOUnH8D5M9Fgn86FhpzWp19kCEUkSZMlanxia4gPGEhthoBZIbMVY13HK92cC0CVWe0="
+    }
+  },
+  {
+    "name": "MHF_Herobrine",
+    "uuid": "9586e5ab157a4658ad80b07552a9ca63",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjY0OTEyMTM0MCwKICAicHJvZmlsZUlkIiA6ICI5NTg2ZTVhYjE1N2E0NjU4YWQ4MGIwNzU1MmE5Y2E2MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfSGVyb2JyaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjNjVlZDI4MjljODNlMTE5YTgwZGZiMjIyMTY0NDNlODc4ZWYxMDY0OWM0YTM1NGY3NGJmNDVhZDA2YmMxYTciCiAgICB9CiAgfQp9",
+      "signature": "w2dDUCKZW8N4P4FhVH9XA9BpeJWH4jtBo5ZGFUAEsNXRfZwjsP4FvriUP3EBe6xYepmK4ovq0hGexQk2t00J/6kBJBh8D4jQzy9CkN+69r7xLWQiXxD1CE71AuF76RnSMFz7HYTnLo/avSMwR0jYCB+pUAivgB/nFs/MVF70Xbu168GSEtZMx7K7V2WLkW0p8jbPJNV0+p2AVc3zqHYMwKHet6aiKLyDbdf2LHgOgBtt9Mj5qVN4iRVdb2aGSu4tnmDEo2cd9Upq+TpWE/wIdHtdJRAkyeswW9jYjAjDIaBPa5kULPl2wxbFrzvMtEpYUfnuksXJNeKdqGUBPtmVmaxQydleJsCAWDCMWQ8930Hpx+TacCIBgW+k9/ACNd2Q1XiIGs9JPCcJkwgtRpSYUp94dntKmc0cfLjIm6DBqBiisxFxZ1RNOC/njoTrgFWYeSzrvoFN10HZ5g0XyHJ5G3309Hl2reqdIi7YIG8S5DXUQ5SBmsuUgvbWfPwZyvPRl/80qO6KGVaCiSSbjkDiFX1xZ2TeKCGBoAqJ2Q8xFZjRNz37NbwT2CjElZBAmJgvOnTZI+oKmy80nuFWFMgZx092lzqcUf8VP6iGsH5r47SMikUBJaDUc+p5BYwtcMnWh2NEdHr7AJevvEMAZ2lrbOvogmOiF2m4v5HLsHs/CKo="
+    },
+    "origin": "community map named account; current public account skin, original Hypixel identity unverified"
+  },
+  {
+    "name": "MHF_Wither",
+    "uuid": "39af684468094d2f8ba47e92d087be18",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjY0OTEyMTM4NSwKICAicHJvZmlsZUlkIiA6ICIzOWFmNjg0NDY4MDk0ZDJmOGJhNDdlOTJkMDg3YmUxOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfV2l0aGVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIyNmM2MTdmZGU1YjFiYTU2OWFhMDhiZDJjYjZmZDg0YzkzMzM3NTMyYTg3MmIzZWI3YmY2NmJkZDViMzk1ZjgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+      "signature": "Y7NciUaoRToZ4/OQwcHJUm1hRg9TOYJgy+cLueWtImP2xQh3EG4zGAptE45N/3JPTpIm678+sO1IHYVKFw2Cx/HRMxaTxkPUGypGwSn/Lf6m+0+biSH729xWcDzL2iUzH5oyI8BJWNH78xMnpz9tJUAXUFLRTllqwqAwhZkTC1KJaB1+b91MSYX8EfE4B1HL/e1o/7NBuKTDWPFjXf+/z4HMsBCIdvu2qxbkGRyaHKug8HWcF92odG6kYWs+2JZk9hqJ7g2ZTxzCspZmsAuemGyMS0YpkRpSn0g43VpoyQJ7r+j8CkeBGxBttmAI3g3ASCDbOpxPRa02+045HTfub592tbOvfxtjtX2wTuZLEMV8LfDoykdFEEPrPyLb48lzgdwUwC85TASKvKMamDS3v2Axo4BeNVIaymqRuQNx7cMPEcGAlKHWzBgOKgYSnYz4NynBtAd8UTrySYfO1dc0ChG5/FSWf8+PFZrqIG2f5XH1TSl65u+Vus7/sjYTM/Y92cyjNKp0ovjMSlADhL4H6m1IChOUsTrxxSRs7jYhgp8I8v6UAqE9Nqptkxjk3MMhfAoX6DzDGH/AeUuPgSsod+gQURMqLdWj5aj3eDfnobVoexfgcHBStMIJWkYP6r02sPC1bD9kmK3zrMhexBLXj9gNGhP+0M4bVgrn5UVv2dM="
+    },
+    "origin": "community map named account; current public account skin, original Hypixel identity unverified"
+  },
+  {
+    "name": "MHF_LavaSlime",
+    "uuid": "0972bdd14b8649fb9ecca353f8491a51",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjY0OTEyMTg0OCwKICAicHJvZmlsZUlkIiA6ICIwOTcyYmRkMTRiODY0OWZiOWVjY2EzNTNmODQ5MWE1MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfTGF2YVNsaW1lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q5MGQ2MWU4Y2U5NTExYTBhMmI1ZWEyNzQyY2IxZWYzNjEzMTM4MGVkNDEyOWUxYjE2M2NlOGZmMDAwZGU4ZWEiCiAgICB9CiAgfQp9",
+      "signature": "ZWXxMc45EsxAvSkMPFEV4WlHiao0Ha1Jy3lobT1UtlXrzW95mNMWJ73IiIwyNCgm6CCPYSp0etj0c3upeCxiMhvLQlo+Du3b8RcHdMmolilebGk7jV7Ps6t+IlMbzGneVZx+xaPo8D/vQIVl6qWhOROt1EUq9xI1cRz0LgaBSSU7OWTctDurplq4rEROC85yal/IQ2j8ncSWgSiTa7G9lswuFtNe0AesOBt8EdHcETqSTeVkXp59WSuwtKZuFeSbMwFAlN0mJdqcZNqWewEZ13nsfo5L/faqxJdB1csFkYyugm/u5Wei1GPFz7sWoSEIPu6Kp75uVzsRI+1stwKtwgEh4nGh0NMflmql1geBhtH8dEuhNHrU5rvQSsQGhHj6PTfU+RkDhDrpHEqO0wil2dv8oeZDT80BFRISUPw4Oi3vHFQ9GUY1Rk8f4ZsXG06SBpo4z9+A6fRTTHbhwdcnylXu3OVrap69J6eNzKXdTovruc4bXkXruL0wtGkdV9eCzIPHMZweXzN84NiOKeuJdwF+AbJvKVpYJd4NN0cqUwjN+j0hw+RyrpVuf6lTQf5g3TkjgZRlAx2DCQihifigM3YaVe2oaq8jmIBChKvfVdj/usFIj5YIgy8Sf1H1FpHihHrB5eSDozgJUMtGk35XxYJX08Va/hvHoGo4O18b5SM="
+    },
+    "origin": "community map named account; current public account skin, original Hypixel identity unverified"
+  },
+  {
+    "name": "scraftbrothers9",
+    "uuid": "76b1436102444dc590acc67f6a404b55",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjY0OTEyMjAwNywKICAicHJvZmlsZUlkIiA6ICI3NmIxNDM2MTAyNDQ0ZGM1OTBhY2M2N2Y2YTQwNGI1NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzY3JhZnRicm90aGVyczkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDcxNjY3NzMxNmZjMGFkNTVjNjBlODhiOWZkYjJlZGY3MDQyZDZlZTBmMTdlNGFmZDkxOWIxNDU0YTM1ODZmOSIKICAgIH0KICB9Cn0=",
+      "signature": "olwFNjr6O3WQ4o0yk8QtQhLnOkS88YYpt9oa2yJoKKS2CBrRGTcYxqxNiJbKgfAJC4/a//9mBW7QNJF3Ih7qPQzorGsFmmqGJR+mf+E1Wm61n0HDZVIbXHPV4GaQOClGCeqSN051kAl2B2vdNOwsrKl6bJ0cnSAPsBSv9wR998Kiuh0Ny7Kp+05HgboIRxHE4sIk2XbWkDQSqThgyxcrqcYEVeZQ6E/WC3Zp8ulkAgDWMxa6feD2hXQFEO0yMsbOrlmdTbIoVXlSypRewaPDz5m+u/0wQ0JqtODFe3bzsEbwnNpgFQ9PCwifIz6UtJP906kAPYbU0p2XfNuf18Bek66tIsE0/6kXhMtffT0CcnQXhbWDp701KaTMtRDSA180iDthKBKRa8UJZJqK28BMTVSjBE+JoAyOD2zal0E68Kc5wvUAWPkfl2fVfJ8Ln5s+M399saSESvN7TR57vFbQm1zOg7zqxGXlrwU5+Cb4hPPxeAlK5P+VSe93QM2dc432lxCBdzyFDB4RBenbrFiT4NOJu+Uc+XBpvLM9WiS9mlj1ydken1Yca9xbeLj8BTpporYsk3DZJ+FZc9gke02+aDwJmOyW8kUG4Foq+CaozsvL0Uni0NzkeayfNTVmPVTByYybbe5+PighK0Gv0UKbFmjxoqChy31Q8DomGW4rXFM="
+    },
+    "origin": "community map named account; current public account skin, original Hypixel identity unverified"
+  },
+  {
+    "name": "scraftbrothers11",
+    "uuid": "88f7139e6b4549b4962f4f641e58adf0",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjY0OTEyNTY1NSwKICAicHJvZmlsZUlkIiA6ICI4OGY3MTM5ZTZiNDU0OWI0OTYyZjRmNjQxZTU4YWRmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzY3JhZnRicm90aGVyczExIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVjYjMzMjJkYjg1NjZmN2Y3NWViNGJlZWE3NTA5ZDRmZDE2YThiMTBiZDI4YmFlYzY5YWQzNTMzYmRkODAzMWEiCiAgICB9CiAgfQp9",
+      "signature": "cwi0b1Ns6ttv16VA0DmkvchDKanRFjSKoovg+fkmD7qBvPMHS78PI6hR7BxPyTM1QaA3a+g6zv4Rebc3PQgZNDS4R0QYUEdOylz47hIqYql7m8/MX1uXZmzHXYeax50YQQUaYW4EssHzuD/Lxj6X1kg2WcUE+eHggDLsGgQlDLcrarUFSehmdr5z/TX+OdFOJkGfr4GImhdl6RdjnidRUhbrtNu6l3As0zd9pFxUq47iRn05zYONkZs0GP1QjaZPrKcKnI+g4mhrmawrDuqsS0xOtPzqAqYErt3qNJkFeqzPQ8wZHYix7/S2v9Qju93cawuk+rJqVaCAwi/y0DORgh0ZmDmPL9QRNtP7tEyrI1cOZRH1zhLdTYtn9r1uo4AbwKgfhAztRUBO0R34tmnGE5UqJhaPz8GJ1JB7nONwzgQFq4YnWJ7eZXXbGU6CHHtjlwQpOGRrbKEu6Jz+OV81ZsFmtDLDALdgJzMA/vC+rDhK0eUZYzEu3vlpJyeXZqaggjDtgEcydu+SQMxjBAGroKuehbTgqYoB9fMdKCqQo7/mhn82Yuu7xBZjO1QX72sUMG3HHf0yrHX3ieTrA5o2mgH4ubjQKXc/7no/BQVww9/5YE//Gp7/U23ZgUs8egL6A2r1t3opwIrXsUNQlEviM1ujLRm8/cSyUqVuGnFZsR4="
+    },
+    "origin": "community map named account; current public account skin, original Hypixel identity unverified"
+  },
+  {
+    "name": "zippie007",
+    "uuid": "cc9191698ed34d37b8b4a936eb01e429",
+    "textures_property": {
+      "name": "textures",
+      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MjY0OTEyNDExNCwKICAicHJvZmlsZUlkIiA6ICJjYzkxOTE2OThlZDM0ZDM3YjhiNGE5MzZlYjAxZTQyOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6aXBwaWUwMDciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTcxZDA5MzkxNGQ4MzM0ZWRlMTE0NzM0ZTlkMzIxNWVmMjg5OTk5NTFkNjQyNGVjMmE1MGQyYTI5YTY2ZGViZCIKICAgIH0KICB9Cn0=",
+      "signature": "rkYkJRQ3ENNn5d66rJN8BZp5ilZYP77I3Dm+Uz35g1bvM4V7dVXUBXWF2itIENOWuUgoYzH+SdwSf7HZTURHyg8FcEIXRWaWmcFsuUIF3wx5zC6k0BMkMlxF5/C8fZk56OdBNFfQ3SquiIq8hB/cMLR/xg9xw+ylOZyTn+BiqT6ah3RmHXDpWXfLkCHOWoN3Q6VeuA22M/bReZ7BdI54MJbwNr6bSwVeyaUZ8jl7FcDuAe/Saxf4qoBzQ6aQl2ZZ9trRm8BEgy+0pkHvhC7HJ3v6rFu/vX13if5mu5O3J8cqcYHA9v4Q6l1LjT1HmAorlpCkx6yDglKAqmePJ5yzbtznQGCRNNfsiAYa25PLH0TlnzV6SKEh5xtqOaNI2qtjgzVjrLn+Vk8xRwoK6IN5ZgZUnZ1GcOXTvbVKIbSNPuOwWl61FD1oP0eWVPhRfOIZad+C39sEsYOvO3nLi0L1MACxXdpGe7b5Y/3rE31urHN5M94/DYDCaCbqzuqj2gPtdbQhoB9OHr1fMxzVw92DuN+SvWHw/7bVHIhOZJXh88I5kmIUGJaX1qRciCde6UsuysZJI6m7YosIS1wD9yGCLpCgeMICI0chkiGtrUYGCZAVZS6tWoniDQyTISuL/t2PG2wx7Dg2oU0ipY37t0jk7mVTz5ljCsN5lMC80xp+dgM="
+    },
+    "origin": "community map named account; current public account skin, original Hypixel identity unverified"
+  },
+  {
+    "name": "BB_KingSlime_Crowned",
+    "uuid": "568637df3a1fd85d004134872763d89e",
+    "unsigned_skull": true,
+    "textures_property": {
+      "name": "textures",
+      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTEyMTdkZTFhZGYxM2M5OTQ1MDRhNDZmM2Q3NGJhMTJjZmY4MjNkMDFkYzc5YzJkZWJiMzhmNDMwY2FhYWQwOSJ9fX0="
+    },
+    "origin": "Crowned green slime reconstruction resource, https://mcheads.ru/en/monsters/envb (84228); original Hypixel texture identity unverified"
+  },
+  {
+    "name": "BB_Invisible_Ghost",
+    "uuid": "8c1cd5cbf9eb3bec8d1f8cf4d038b3ac",
+    "unsigned_skull": true,
+    "textures_property": {
+      "name": "textures",
+      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzcwYzdlN2U0OTMyZTdmOGJlZGFlNmZlYTkwZDhlMzFhZTdjMWYyNWVlZjZhYzVlOTJhOTRkN2VjMWM3NTNhZiJ9fX0="
+    },
+    "origin": "Gray ghost substitute authorized by user on 2026-10-27; https://mcheads.ru/en/humanoid/ufqm; similar appearance, not the original Hypixel texture"
+  }
+]

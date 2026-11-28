@@ -1,0 +1,260 @@
+{
+  "evidence_class": "community_client_recognizer",
+  "callsite": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/mixins/MixinWorldClient.java#L55",
+  "limitations": [
+    "监听 WorldClient.playSound 的实际声音调用，不是模组自创提示音；映射与容差仍由模组作者编写。",
+    "未证明服务端版本、原音量、距离衰减或精确音高；不能直接作原服配置。",
+    "金币和伤害是识别器假设，非测量结果；WeaponInfo 罗马数字层级检测须另审。",
+    "缺火箭筒、近战以及装填、空弹、命中、机器、破窗、回合等完整事件。"
+  ],
+  "entries": [
+    {
+      "weapon": "Pistol",
+      "dead_end_scope": "candidate",
+      "sound_id": "mob.irongolem.hit",
+      "recognizer_pitch": 2.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 10,
+      "recognizer_critical_gold": 15,
+      "recognizer_item": "minecraft:wooden_hoe",
+      "recognizer_damage_sequence": [
+        6.0,
+        6.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L25",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Shotgun",
+      "dead_end_scope": "candidate",
+      "sound_id": "random.explode",
+      "recognizer_pitch": 2.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 8,
+      "recognizer_critical_gold": 12,
+      "recognizer_item": "minecraft:iron_hoe",
+      "recognizer_damage_sequence": [
+        4.5,
+        4.5
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L26",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Sniper",
+      "dead_end_scope": "candidate",
+      "sound_id": "fireworks.blast_far",
+      "recognizer_pitch": 0.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 30,
+      "recognizer_critical_gold": 45,
+      "recognizer_item": "minecraft:wooden_shovel",
+      "recognizer_damage_sequence": [
+        30.0,
+        40.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L27",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Rifle",
+      "dead_end_scope": "candidate",
+      "sound_id": "fireworks.largeBlast",
+      "recognizer_pitch": 2.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 7,
+      "recognizer_critical_gold": 10,
+      "recognizer_item": "minecraft:stone_hoe",
+      "recognizer_damage_sequence": [
+        6.0,
+        8.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L28",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "ZombieZapper",
+      "dead_end_scope": "candidate",
+      "sound_id": "fire.ignite",
+      "recognizer_pitch": 0.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 15,
+      "recognizer_critical_gold": 20,
+      "recognizer_item": "minecraft:diamond_pickaxe",
+      "recognizer_damage_sequence": [
+        12.0,
+        18.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L29",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "ElderGun",
+      "dead_end_scope": "candidate",
+      "sound_id": "ambient.weather.thunder",
+      "recognizer_pitch": 2.0,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 20,
+      "recognizer_critical_gold": 30,
+      "recognizer_item": "minecraft:shears",
+      "recognizer_damage_sequence": [
+        15.0,
+        20.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L30",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "FlameThrower",
+      "dead_end_scope": "candidate",
+      "sound_id": "fire.fire",
+      "recognizer_pitch": 2.0,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 4,
+      "recognizer_critical_gold": 6,
+      "recognizer_item": "minecraft:golden_hoe",
+      "recognizer_damage_sequence": [
+        2.0,
+        2.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L31",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "BlowDart",
+      "dead_end_scope": "historically_observed_2020_01_05",
+      "sound_id": "random.bow",
+      "recognizer_pitch": 0.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 20,
+      "recognizer_critical_gold": 30,
+      "recognizer_item": "minecraft:iron_shovel",
+      "recognizer_damage_sequence": [
+        10.0,
+        10.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L32",
+      "scope_evidence": "images/BV1CE411W7c4-0123.763.png",
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "ZombieSoaker",
+      "dead_end_scope": "candidate",
+      "sound_id": "mob.slime.attack",
+      "recognizer_pitch": 2.0,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 5,
+      "recognizer_critical_gold": 10,
+      "recognizer_item": "minecraft:diamond_hoe",
+      "recognizer_damage_sequence": [
+        5.0,
+        8.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L33",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "RainbowRifle",
+      "dead_end_scope": "other_map_excluded",
+      "sound_id": "fireworks.largeBlast",
+      "recognizer_pitch": 2.5,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 5,
+      "recognizer_critical_gold": 7,
+      "recognizer_item": "minecraft:golden_shovel",
+      "recognizer_damage_sequence": [
+        5.0,
+        6.0,
+        6.5,
+        7.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L34",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "DoubleBarrelShotgun",
+      "dead_end_scope": "other_map_excluded",
+      "sound_id": "fireworks.largeBlast",
+      "recognizer_pitch": 0.8,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 8,
+      "recognizer_critical_gold": 12,
+      "recognizer_item": "minecraft:flint_and_steel",
+      "recognizer_damage_sequence": [
+        7.0,
+        7.0,
+        8.0,
+        8.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L35",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    },
+    {
+      "weapon": "GoldDigger",
+      "dead_end_scope": "candidate",
+      "sound_id": "dig.stone",
+      "recognizer_pitch": 2.0,
+      "pitch_match_tolerance_exclusive": 0.1,
+      "recognizer_body_gold": 10,
+      "recognizer_critical_gold": 15,
+      "recognizer_item": "minecraft:golden_pickaxe",
+      "recognizer_damage_sequence": [
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        15.0,
+        20.0
+      ],
+      "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/java/com/seosean/showspawntime/features/dpscounter/DPSCounter.java#L36",
+      "scope_evidence": null,
+      "server_version": null,
+      "original_volume": null,
+      "original_pitch_verified": false,
+      "original_mechanical_damage_verified": false
+    }
+  ]
+}

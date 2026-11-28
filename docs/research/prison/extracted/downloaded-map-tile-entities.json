@@ -1,0 +1,8164 @@
+[
+  {
+    "TransferCooldown": -1,
+    "x": 31,
+    "y": 71,
+    "z": 11,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 27,
+    "y": 71,
+    "z": 11,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 44,
+    "y": 71,
+    "z": 11,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 39,
+    "y": 62,
+    "z": 10,
+    "id": "Music"
+  },
+  {
+    "x": 46,
+    "y": 71,
+    "z": 14,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 36,
+    "y": 71,
+    "z": 10,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 40,
+    "y": 71,
+    "z": 11,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "x": 44,
+    "y": 77,
+    "z": 14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 32,
+    "y": 62,
+    "z": 11,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 45,
+    "y": 77,
+    "z": 14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 53,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 31,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 10,
+    "Text2": "{\"italic\":false,\"extra\":[\"basement 3\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"corridor\"],\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": 5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": 5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": 6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": 6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": 7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": 7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": 8,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": 8,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": 9,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": 9,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 7,
+    "x": 53,
+    "y": 83,
+    "z": 15,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 48,
+    "y": 77,
+    "z": 14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 49,
+    "y": 77,
+    "z": 14,
+    "id": "DLDetector"
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": 5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": 5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": 6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": 6,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 3,
+    "x": 54,
+    "y": 84,
+    "z": 5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": 7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": 7,
+    "id": "Music"
+  },
+  {
+    "x": 54,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": 8,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": 8,
+    "id": "Music"
+  },
+  {
+    "x": 55,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": 9,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": 9,
+    "id": "Music"
+  },
+  {
+    "x": 56,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 57,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 58,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 54,
+    "y": 78,
+    "z": 5,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 59,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 60,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 61,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 63,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 52,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 12,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"shower room\"],\"text\":\"\"}"
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": 0,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 63,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 67,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 78,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 68,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 79,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 69,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 69,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 31,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"boiler room\"],\"text\":\"\"}"
+  },
+  {
+    "x": 75,
+    "y": 62,
+    "z": 11,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 72,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 73,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 74,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 75,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": 0,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 76,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 64,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 65,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 66,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 67,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 68,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 69,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 70,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 71,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 72,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 73,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 74,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 64,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 75,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 65,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 76,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 66,
+    "y": 68,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 81,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 92,
+    "y": 71,
+    "z": 15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 82,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 83,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 84,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 85,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 86,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 87,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 88,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 89,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 90,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 91,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 92,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 93,
+    "y": 84,
+    "z": 6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 66,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 64,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 62,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 60,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 95,
+    "y": 72,
+    "z": 4,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 95,
+    "y": 82,
+    "z": 15,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 95,
+    "y": 72,
+    "z": 5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 95,
+    "y": 72,
+    "z": 6,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 95,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"cells\"],\"text\":\"\"}"
+  },
+  {
+    "x": 95,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 31,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"fuse room\"],\"text\":\"\"}"
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": 0,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": 1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": 2,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 65,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 93,
+    "y": 89,
+    "z": 15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 80,
+    "y": 63,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 61,
+    "z": 3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 14,
+    "x": 93,
+    "y": 75,
+    "z": 5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 97,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 6,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 98,
+    "y": 75,
+    "z": 15,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 106,
+    "y": 71,
+    "z": 15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 80,
+    "z": 4,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 80,
+    "z": 5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 80,
+    "z": 6,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 80,
+    "z": 7,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 80,
+    "z": 8,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 102,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 4,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 80,
+    "z": 9,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 102,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 6,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 102,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 7,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 1,
+    "x": 96,
+    "y": 72,
+    "z": 8,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 102,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 9,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 98,
+    "y": 64,
+    "z": 10,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 107,
+    "y": 78,
+    "z": 15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 111,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 47,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"monitoring room 2\"],\"text\":\"\"}"
+  },
+  {
+    "x": 111,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"monitoring room 1\"],\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 81,
+    "z": 4,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 81,
+    "z": 5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 81,
+    "z": 6,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 81,
+    "z": 7,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 100,
+    "y": 79,
+    "z": 5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 81,
+    "z": 8,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 100,
+    "y": 81,
+    "z": 9,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa35508",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I5MDRlOGY2ZDk3NjhjZTZhYWNmNjViYWFiZDQ2ODMzNzRkYjM0NjQ5Y2UxZjM2MDc1NzBiMTZlY2FkZDM4NCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 100,
+    "y": 79,
+    "z": 8,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 97,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 4,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 2,
+    "x": 104,
+    "y": 75,
+    "z": 2,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 2,
+    "x": 113,
+    "y": 75,
+    "z": 11,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 122,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 0,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 124,
+    "y": 64,
+    "z": 7,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 122,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 2,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 123,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 3,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 126,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 0,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 125,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 3,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 126,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 2,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 117,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 31,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 4,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"stockage\"],\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 1,
+    "x": 114,
+    "y": 82,
+    "z": 12,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 126,
+    "Text4": "{\"italic\":false,\"extra\":[\"\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003e\"],\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"extra\":[\"ROOM\"],\"text\":\"\"}",
+    "z": 7,
+    "Text2": "{\"italic\":false,\"extra\":[\"FUSE\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003d\\u003e\"],\"text\":\"\"}"
+  },
+  {
+    "x": 133,
+    "y": 78,
+    "z": 9,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 133,
+    "y": 75,
+    "z": 7,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 134,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 6,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"visitor room\"],\"text\":\"\"}"
+  },
+  {
+    "x": 134,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"extra\":[\"ground floor\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"corridor\"],\"text\":\"\"}"
+  },
+  {
+    "x": 134,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 31,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 13,
+    "Text2": "{\"italic\":false,\"extra\":[\"basement 1\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"corridor\"],\"text\":\"\"}"
+  },
+  {
+    "x": 128,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 0,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 9,
+    "x": 133,
+    "y": 82,
+    "z": 7,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 128,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 2,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 129,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 3,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 134,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 47,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 6,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"library\"],\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 0,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 2,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 131,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 3,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 28,
+    "y": 77,
+    "z": 20,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 24,
+    "y": 71,
+    "z": 20,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 17,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 18,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 24,
+    "y": 76,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 73,
+    "z": 16,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa34231",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE3ZWQwMzY2NzE1YmZlZWFkYjM5MjJiNGFmNjIzMDE0OTJhNmQxOTc0NGI4YzVhM2M2ZmE2YTc1NWYwMGUyNSJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 13,
+    "x": 37,
+    "y": 65,
+    "z": 19,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa34231",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE3ZWQwMzY2NzE1YmZlZWFkYjM5MjJiNGFmNjIzMDE0OTJhNmQxOTc0NGI4YzVhM2M2ZmE2YTc1NWYwMGUyNSJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 14,
+    "x": 37,
+    "y": 63,
+    "z": 18,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 18,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 19,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 20,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 31,
+    "id": "DLDetector"
+  },
+  {
+    "x": 94,
+    "y": 89,
+    "z": 16,
+    "id": "DLDetector"
+  },
+  {
+    "x": 95,
+    "y": 89,
+    "z": 17,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa34169",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ1M2FlNWI3OTFkZWRjZWY3NTYyZjhkYjcyN2U4NWRmOGM2OTQyMzgxZjgxMmU0ODA1NTlmZGNjMmQwMDZlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 101,
+    "y": 79,
+    "z": 22,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "Item": "minecraft:deadbush",
+    "x": 102,
+    "y": 79,
+    "z": 22,
+    "Data": 0,
+    "id": "FlowerPot"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 98,
+    "y": 71,
+    "z": 21,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 20,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 22,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 20,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 24,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 22,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 26,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 24,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 28,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 26,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 30,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 28,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 30,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 112,
+    "y": 78,
+    "z": 23,
+    "id": "Music"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 19,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 21,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 19,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 21,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 25,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 27,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 25,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 29,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 27,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 31,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 29,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 31,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": 22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": 23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": 24,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": 28,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": 29,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": 30,
+    "id": "DLDetector"
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 131,
+    "y": 71,
+    "z": 18,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 132,
+    "y": 71,
+    "z": 18,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 133,
+    "y": 71,
+    "z": 18,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "x": 132,
+    "y": 71,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 71,
+    "z": 23,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 132,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 24,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 133,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 24,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 132,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 25,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 133,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 25,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "x": 132,
+    "y": 71,
+    "z": 26,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 71,
+    "z": 26,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 132,
+    "y": 71,
+    "z": 29,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 71,
+    "z": 29,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 132,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 30,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 133,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 30,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 132,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 31,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "CookTime": 0,
+    "x": 133,
+    "BurnTime": 0,
+    "y": 71,
+    "z": 31,
+    "Items": [],
+    "id": "Furnace",
+    "CookTimeTotal": 0,
+    "Lock": ""
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 25,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 43,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"guards gunroom\"],\"text\":\"\"}"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 41,
+    "y": 72,
+    "z": 45,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 42,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 43,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"guards quarters\"],\"text\":\"\"}"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 40,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 41,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 42,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa38104",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzU3YjE1YmM1OGMwNDU1NTg2OWY4ZGJmYjUwZDg0NTZjOWJlMDc5MGZhYmI2NTBlZmEzYmU5YzJjOTU4NGUxIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 2,
+    "x": 60,
+    "y": 73,
+    "z": 45,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Rot": 3,
+    "x": 63,
+    "y": 71,
+    "z": 43,
+    "id": "Skull",
+    "SkullType": 0
+  },
+  {
+    "x": 52,
+    "y": 71,
+    "z": 46,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41292",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UyZmJhZWYzMzFlOTA1ZDRiMmM1ZTY5MzVkZWY5NGM4ZTRjMzJlY2EwMzE3ZDE0M2E0NDExOTNhZThmODI0ZSJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 1,
+    "x": 66,
+    "y": 71,
+    "z": 45,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 98,
+    "y": 71,
+    "z": 39,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 96,
+    "y": 82,
+    "z": 39,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 32,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 123,
+    "y": 75,
+    "z": 33,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 126,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 47,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 37,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"medic room\"],\"text\":\"\"}"
+  },
+  {
+    "x": 120,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 37,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"cafeteria\"],\"text\":\"\"}"
+  },
+  {
+    "x": 127,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 112,
+    "Text4": "{\"italic\":false,\"extra\":[\"\\u003d\\u003d\\u003d\\u003d\"],\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"extra\":[\"PERK\"],\"text\":\"\"}",
+    "z": 35,
+    "Text2": "{\"italic\":false,\"extra\":[\"Flame Bullets\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"\\u003d\\u003d\\u003d\\u003d\"],\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 15,
+    "x": 113,
+    "y": 75,
+    "z": 36,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 32,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 120,
+    "y": 75,
+    "z": 33,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa1075",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjFhZjQ2ZmViZDQ1YzBmNGQ4MWU4ZmExYjY2YjI3NWQ4OWUyNzJiMmFkNTVjOTc4NTUzYTk5YzczM2UxZmYifX19"
+          }
+        ]
+      }
+    },
+    "Rot": 12,
+    "x": 133,
+    "y": 72,
+    "z": 35,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 133,
+    "y": 73,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 140,
+    "y": 91,
+    "z": 47,
+    "id": "DLDetector"
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 133,
+    "y": 71,
+    "z": 35,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 72,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 71,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 134,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 37,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"kitchen\"],\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 1,
+    "x": 128,
+    "y": 82,
+    "z": 36,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 128,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 129,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 130,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 134,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 47,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 37,
+    "Text2": "{\"italic\":false,\"extra\":[\"1st floor\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"corridor\"],\"text\":\"\"}"
+  },
+  {
+    "x": 131,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"extra\":[\"\\u003d\\u003d\\u003d\\u003d\"],\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"extra\":[\"PERK\"],\"text\":\"\"}",
+    "z": 34,
+    "Text2": "{\"italic\":false,\"extra\":[\"Frozen Bullets\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"\\u003d\\u003d\\u003d\\u003d\"],\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "y": 71,
+    "z": 32,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 132,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 71,
+    "z": 32,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 133,
+    "y": 75,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 139,
+    "y": 91,
+    "z": 46,
+    "id": "DLDetector"
+  },
+  {
+    "x": 133,
+    "y": 74,
+    "z": 36,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 18,
+    "y": 82,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 19,
+    "y": 82,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "y": 83,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 21,
+    "y": 83,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 22,
+    "y": 84,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 84,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 17,
+    "y": 71,
+    "z": 53,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 35,
+    "y": 84,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 36,
+    "y": 84,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 39,
+    "y": 82,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 40,
+    "y": 82,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "note": 0,
+    "x": 44,
+    "y": 72,
+    "z": 48,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 72,
+    "z": 48,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 44,
+    "y": 72,
+    "z": 49,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 72,
+    "z": 49,
+    "id": "Music"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 51,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 52,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 83,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 38,
+    "y": 83,
+    "z": 53,
+    "id": "DLDetector"
+  },
+  {
+    "x": 37,
+    "y": 75,
+    "z": 50,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 37,
+    "y": 75,
+    "z": 51,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 37,
+    "y": 75,
+    "z": 52,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 37,
+    "y": 75,
+    "z": 53,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 37,
+    "y": 75,
+    "z": 54,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 42,
+    "y": 75,
+    "z": 50,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 37,
+    "y": 75,
+    "z": 55,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 42,
+    "y": 75,
+    "z": 51,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 44,
+    "y": 73,
+    "z": 48,
+    "id": "Music"
+  },
+  {
+    "x": 42,
+    "y": 75,
+    "z": 52,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 73,
+    "z": 48,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 44,
+    "y": 73,
+    "z": 49,
+    "id": "Music"
+  },
+  {
+    "x": 42,
+    "y": 75,
+    "z": 53,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 44,
+    "y": 71,
+    "z": 48,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 73,
+    "z": 49,
+    "id": "Music"
+  },
+  {
+    "x": 42,
+    "y": 75,
+    "z": 54,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 71,
+    "z": 48,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 44,
+    "y": 71,
+    "z": 49,
+    "id": "Music"
+  },
+  {
+    "x": 42,
+    "y": 75,
+    "z": 55,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 71,
+    "z": 49,
+    "id": "Music"
+  },
+  {
+    "x": 50,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 56,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"isolation room\"],\"text\":\"\"}"
+  },
+  {
+    "Rot": 10,
+    "x": 57,
+    "y": 71,
+    "z": 51,
+    "id": "Skull",
+    "SkullType": 0
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa38104",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzU3YjE1YmM1OGMwNDU1NTg2OWY4ZGJmYjUwZDg0NTZjOWJlMDc5MGZhYmI2NTBlZmEzYmU5YzJjOTU4NGUxIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 62,
+    "y": 71,
+    "z": 53,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 61,
+    "y": 72,
+    "z": 58,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 73,
+    "z": 61,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 72,
+    "z": 61,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 67,
+    "y": 73,
+    "z": 61,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 73,
+    "z": 62,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 67,
+    "y": 72,
+    "z": 61,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 72,
+    "z": 62,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 67,
+    "y": 73,
+    "z": 62,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 67,
+    "y": 72,
+    "z": 62,
+    "id": "Music"
+  },
+  {
+    "x": 86,
+    "y": 71,
+    "z": 51,
+    "Items": [],
+    "id": "Dropper",
+    "Lock": ""
+  },
+  {
+    "x": 92,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 58,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"yard\"],\"text\":\"\"}"
+  },
+  {
+    "x": 141,
+    "y": 91,
+    "z": 48,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"extra\":[\"done using.\"],\"text\":\"\"}",
+    "z": 60,
+    "Text2": "{\"italic\":false,\"extra\":[\"basketballs when\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"Please return\"],\"text\":\"\"}"
+  },
+  {
+    "x": 44,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 47,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 46,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 46,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 45,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 38,
+    "y": 82,
+    "z": 73,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 46,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 61,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 81,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 60,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 59,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 59,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 51,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 61,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 63,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 50,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 58,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 76,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 78,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 81,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 77,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 81,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 72,
+    "y": 74,
+    "z": 73,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 64,
+    "y": 71,
+    "z": 78,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 14,
+    "x": 67,
+    "y": 75,
+    "z": 78,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 75,
+    "y": 75,
+    "z": 73,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 77,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 76,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 78,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 77,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 67,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 81,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 68,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 81,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 69,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 68,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 64,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 70,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 65,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 64,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 81,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 83,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 82,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 80,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 83,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 82,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 66,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 65,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 66,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 72,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 65,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 88,
+    "y": 72,
+    "z": 69,
+    "id": "Music"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 74,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 67,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 89,
+    "y": 72,
+    "z": 70,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 14,
+    "x": 90,
+    "y": 82,
+    "z": 78,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "note": 0,
+    "x": 89,
+    "y": 72,
+    "z": 69,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 88,
+    "y": 72,
+    "z": 70,
+    "id": "Music"
+  },
+  {
+    "x": 84,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 83,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 79,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 82,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 81,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 70,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 64,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 75,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 69,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 89,
+    "y": 73,
+    "z": 69,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 88,
+    "y": 73,
+    "z": 70,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 88,
+    "y": 73,
+    "z": 69,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 89,
+    "y": 73,
+    "z": 70,
+    "id": "Music"
+  },
+  {
+    "x": 113,
+    "y": 73,
+    "z": 76,
+    "Items": [],
+    "id": "Cauldron",
+    "BrewTime": 0,
+    "Lock": ""
+  },
+  {
+    "x": 15,
+    "y": 91,
+    "z": 83,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 91,
+    "z": 91,
+    "id": "DLDetector"
+  },
+  {
+    "x": 16,
+    "y": 91,
+    "z": 84,
+    "id": "DLDetector"
+  },
+  {
+    "x": 24,
+    "y": 91,
+    "z": 92,
+    "id": "DLDetector"
+  },
+  {
+    "x": 17,
+    "y": 91,
+    "z": 85,
+    "id": "DLDetector"
+  },
+  {
+    "x": 25,
+    "y": 91,
+    "z": 93,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 12,
+    "x": 41,
+    "y": 72,
+    "z": 82,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 39,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 83,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 46,
+    "y": 80,
+    "z": 87,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 80,
+    "z": 88,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 79,
+    "z": 87,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 80,
+    "z": 87,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 45,
+    "y": 72,
+    "z": 82,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Item": "minecraft:tallgrass",
+    "x": 38,
+    "y": 72,
+    "z": 89,
+    "Data": 2,
+    "id": "FlowerPot"
+  },
+  {
+    "note": 0,
+    "x": 46,
+    "y": 79,
+    "z": 88,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 2,
+    "x": 38,
+    "y": 75,
+    "z": 91,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "note": 0,
+    "x": 46,
+    "y": 80,
+    "z": 88,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 46,
+    "y": 79,
+    "z": 87,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 45,
+    "y": 79,
+    "z": 88,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 38,
+    "y": 72,
+    "z": 90,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 47,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 83,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 40,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 89,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 4,
+    "x": 43,
+    "y": 72,
+    "z": 90,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 45,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 89,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 56,
+    "y": 79,
+    "z": 87,
+    "id": "Music"
+  },
+  {
+    "x": 56,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 89,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 56,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 88,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 56,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 91,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 56,
+    "y": 80,
+    "z": 93,
+    "id": "Music"
+  },
+  {
+    "x": 56,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 90,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 56,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 92,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 56,
+    "y": 79,
+    "z": 93,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 2,
+    "x": 63,
+    "y": 75,
+    "z": 91,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Item": "minecraft:cactus",
+    "x": 62,
+    "y": 79,
+    "z": 95,
+    "Data": 0,
+    "id": "FlowerPot"
+  },
+  {
+    "x": 63,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 88,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 63,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 94,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 51,
+    "y": 79,
+    "z": 86,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 50,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 88,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 56,
+    "y": 80,
+    "z": 87,
+    "id": "Music"
+  },
+  {
+    "x": 52,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 88,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa46874",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhmNzdiMmVmZWZjZjMxYzMzMTUwYzAxNWRlNTMwMzg1MDk1NjMyY2RkNmIyNDZkMzFmOWY3NjY4NmMwZDBmOSJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 64,
+    "y": 79,
+    "z": 95,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 70,
+    "y": 79,
+    "z": 89,
+    "Items": [],
+    "id": "Cauldron",
+    "BrewTime": 0,
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 77,
+    "y": 79,
+    "z": 86,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 76,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 88,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 78,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 88,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 65,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 94,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 72,
+    "y": 79,
+    "z": 95,
+    "Items": [],
+    "id": "Cauldron",
+    "BrewTime": 0,
+    "Lock": ""
+  },
+  {
+    "x": 91,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 92,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"offices\"],\"text\":\"\"}"
+  },
+  {
+    "x": 82,
+    "y": 71,
+    "z": 80,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 1,
+    "x": 93,
+    "y": 76,
+    "z": 89,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa6334",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 9,
+    "x": 89,
+    "y": 75,
+    "z": 81,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 141,
+    "y": 91,
+    "z": 83,
+    "id": "DLDetector"
+  },
+  {
+    "x": 140,
+    "y": 91,
+    "z": 84,
+    "id": "DLDetector"
+  },
+  {
+    "x": 139,
+    "y": 91,
+    "z": 85,
+    "id": "DLDetector"
+  },
+  {
+    "x": 133,
+    "y": 91,
+    "z": 91,
+    "id": "DLDetector"
+  },
+  {
+    "x": 132,
+    "y": 91,
+    "z": 92,
+    "id": "DLDetector"
+  },
+  {
+    "x": 131,
+    "y": 91,
+    "z": 93,
+    "id": "DLDetector"
+  },
+  {
+    "x": 131,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 39,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 83,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"basketball yard\"],\"text\":\"\"}"
+  },
+  {
+    "Item": "minecraft:cactus",
+    "x": 61,
+    "y": 72,
+    "z": 96,
+    "Data": 0,
+    "id": "FlowerPot"
+  },
+  {
+    "x": 63,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 101,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 57,
+    "y": 78,
+    "z": 96,
+    "id": "Music"
+  },
+  {
+    "x": 63,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 101,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa20744",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2U4NTJjMzljMjUyZTczMzM5OGJjOTAzYWViNTE0OTU0ZWRlYTIzMzFlYTVkMTRlOTQyZjY1ZDI1MGZkZWY4YyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 14,
+    "x": 57,
+    "y": 81,
+    "z": 101,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "note": 0,
+    "x": 57,
+    "y": 78,
+    "z": 97,
+    "id": "Music"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa1161",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTJmZWJhMWYzMDVmOTU4NDc2ZGYxOWNjZDg5Mzc3OGM2ZTM0YWExN2U4ZmZlZGU0MTMzYjNhNWYzNDRmZDhlIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 58,
+    "y": 81,
+    "z": 101,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 73,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 47,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 102,
+    "Text2": "{\"italic\":false,\"extra\":[\"office\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"head manager\"],\"text\":\"\"}"
+  },
+  {
+    "x": 64,
+    "y": 79,
+    "z": 97,
+    "id": "Banner",
+    "Patterns": [],
+    "Base": 14
+  },
+  {
+    "x": 72,
+    "y": 79,
+    "z": 96,
+    "Items": [],
+    "id": "Cauldron",
+    "BrewTime": 0,
+    "Lock": ""
+  },
+  {
+    "x": 64,
+    "y": 106,
+    "z": 99,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Item": "",
+    "x": 71,
+    "y": 79,
+    "z": 96,
+    "Data": 0,
+    "id": "FlowerPot"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa28004",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTlhM2I3ZjY3ZjY4YmMxMmFjOWVkYzRlYzI3ZTBhYjE4OWY5ZWQ4ZTI1NjczNGJmYTJhYmI1ZjUwZmNmZjFmYiJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 0,
+    "x": 64,
+    "y": 72,
+    "z": 96,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 72,
+    "y": 79,
+    "z": 98,
+    "Items": [],
+    "id": "Cauldron",
+    "BrewTime": 0,
+    "Lock": ""
+  },
+  {
+    "Item": "",
+    "x": 72,
+    "y": 79,
+    "z": 97,
+    "Data": 0,
+    "id": "FlowerPot"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-00000aaa1281",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzA1YzZjZmU2Yzc2Y2RhN2YxM2FmNDc3YWVhNDc5NjNjN2ZkMzVlNjk3MzY5ZWI5MTFjNDEyMWQ4ZmNjNCJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 14,
+    "x": 70,
+    "y": 79,
+    "z": 101,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 64,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 73,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": 101,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 98,
+    "y": 61,
+    "z": -38,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 12,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 56,
+    "Text3": "{\"italic\":false,\"extra\":[\"turret\"],\"text\":\"\"}",
+    "z": -23,
+    "Text2": "{\"italic\":false,\"extra\":[\"shooting\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 4,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 56,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -23,
+    "Text2": "{\"italic\":false,\"extra\":[\"Teleporter\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 28,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 56,
+    "Text3": "{\"italic\":false,\"extra\":[\"turret\"],\"text\":\"\"}",
+    "z": -23,
+    "Text2": "{\"italic\":false,\"extra\":[\"quantum\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 25,
+    "y": 91,
+    "z": -23,
+    "id": "DLDetector"
+  },
+  {
+    "x": 24,
+    "y": 91,
+    "z": -22,
+    "id": "DLDetector"
+  },
+  {
+    "x": 23,
+    "y": 91,
+    "z": -21,
+    "id": "DLDetector"
+  },
+  {
+    "x": 20,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 56,
+    "Text3": "{\"italic\":false,\"extra\":[\"v2\"],\"text\":\"\"}",
+    "z": -23,
+    "Text2": "{\"italic\":false,\"extra\":[\"zombie egg\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Rot": 8,
+    "x": 20,
+    "y": 57,
+    "z": -25,
+    "id": "Skull",
+    "SkullType": 0
+  },
+  {
+    "x": 60,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 59,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 58,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 57,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 56,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 73,
+    "y": 64,
+    "z": -19,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 73,
+    "y": 64,
+    "z": -20,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 72,
+    "y": 64,
+    "z": -19,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 73,
+    "y": 65,
+    "z": -19,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 72,
+    "y": 64,
+    "z": -20,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 73,
+    "y": 65,
+    "z": -20,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 72,
+    "y": 65,
+    "z": -19,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 72,
+    "y": 65,
+    "z": -20,
+    "id": "Music"
+  },
+  {
+    "x": 68,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 67,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 66,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 65,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 64,
+    "y": 69,
+    "z": -18,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 103,
+    "y": 65,
+    "z": -19,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 9,
+    "x": 117,
+    "y": 68,
+    "z": -19,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 114,
+    "y": 66,
+    "z": -19,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 124,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -18,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 9,
+    "x": 116,
+    "y": 65,
+    "z": -17,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 130,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -17,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 128,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -17,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 15,
+    "y": 91,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 31,
+    "y": 71,
+    "z": -13,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "x": 17,
+    "y": 91,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 16,
+    "y": 91,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 26,
+    "y": 71,
+    "z": -13,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 46,
+    "y": 71,
+    "z": -13,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 41,
+    "y": 71,
+    "z": -13,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "TransferCooldown": -1,
+    "x": 36,
+    "y": 71,
+    "z": -13,
+    "Items": [],
+    "id": "Hopper",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": -7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": -7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": -8,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": -8,
+    "id": "Music"
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 49,
+    "y": 81,
+    "z": -9,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 51,
+    "y": 83,
+    "z": -9,
+    "id": "Music"
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -4,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -5,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -7,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -8,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -9,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -10,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -11,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -12,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -13,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -14,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -16,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 63,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 61,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 60,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 59,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 58,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 57,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 56,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 55,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 54,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": -7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": -7,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": -8,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": -8,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 48,
+    "y": 80,
+    "z": -9,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 50,
+    "y": 82,
+    "z": -9,
+    "id": "Music"
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -2,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 62,
+    "y": 68,
+    "z": -1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 51,
+    "y": 71,
+    "z": -11,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 65,
+    "y": 62,
+    "z": -2,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 62,
+    "z": -2,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 65,
+    "y": 62,
+    "z": -1,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 62,
+    "z": -1,
+    "id": "Music"
+  },
+  {
+    "x": 79,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 78,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 76,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 75,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 74,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 73,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 72,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 71,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 70,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 69,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 68,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 67,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 66,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 65,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -4,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 64,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -5,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -7,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -8,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -9,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -10,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -11,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 65,
+    "y": 63,
+    "z": -2,
+    "id": "Music"
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -12,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 63,
+    "z": -2,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 65,
+    "y": 63,
+    "z": -1,
+    "id": "Music"
+  },
+  {
+    "x": 79,
+    "y": 67,
+    "z": -15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -13,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "note": 0,
+    "x": 66,
+    "y": 63,
+    "z": -1,
+    "id": "Music"
+  },
+  {
+    "x": 78,
+    "y": 67,
+    "z": -15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -14,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -2,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 77,
+    "y": 67,
+    "z": -1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 89,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 88,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 95,
+    "y": 63,
+    "z": -3,
+    "id": "DLDetector"
+  },
+  {
+    "x": 87,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 86,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 85,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 84,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 83,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 82,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 81,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 91,
+    "y": 71,
+    "z": -5,
+    "id": "Banner",
+    "Patterns": [],
+    "Base": 15
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -3,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -4,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -5,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -7,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -8,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -9,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -10,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -11,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -12,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -15,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 95,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 31,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -11,
+    "Text2": "{\"italic\":false,\"extra\":[\"basement 2\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"extra\":[\"corridor\"],\"text\":\"\"}"
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -2,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 80,
+    "y": 67,
+    "z": -1,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 11,
+    "x": 93,
+    "y": 84,
+    "z": -5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 93,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 92,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 91,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 90,
+    "y": 84,
+    "z": -6,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 109,
+    "y": 71,
+    "z": -2,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 110,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 109,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 100,
+    "y": 74,
+    "z": -2,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 106,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 105,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 6,
+    "x": 107,
+    "y": 66,
+    "z": -6,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 102,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 111,
+    "y": 64,
+    "z": -14,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 101,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 5,
+    "x": 106,
+    "y": 65,
+    "z": -4,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 5,
+    "x": 106,
+    "y": 67,
+    "z": -5,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 2,
+    "x": 107,
+    "y": 65,
+    "z": -9,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa31861",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA4MDBjMWJhMGJmYzVmODBlN2YzNjcwOTViNTNjMDE0NzEyZDNlZDIyNjg2ZTFjZjI2OTQwYzA4YjM3OTlkZSJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 123,
+    "y": 79,
+    "z": -2,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa31861",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA4MDBjMWJhMGJmYzVmODBlN2YzNjcwOTViNTNjMDE0NzEyZDNlZDIyNjg2ZTFjZjI2OTQwYzA4YjM3OTlkZSJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 8,
+    "x": 126,
+    "y": 79,
+    "z": -2,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "note": 0,
+    "x": 117,
+    "y": 64,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "note": 0,
+    "x": 113,
+    "y": 64,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 112,
+    "y": 64,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "x": 122,
+    "y": 78,
+    "z": -14,
+    "Items": [],
+    "id": "Trap",
+    "Lock": ""
+  },
+  {
+    "x": 122,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 124,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 125,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 127,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 78,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 117,
+    "y": 65,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 113,
+    "y": 65,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 112,
+    "y": 65,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 122,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 121,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 118,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 117,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 7,
+    "x": 114,
+    "y": 67,
+    "z": -1,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "note": 0,
+    "x": 117,
+    "y": 64,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "x": 114,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 10,
+    "x": 117,
+    "y": 67,
+    "z": -1,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 113,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 123,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 113,
+    "y": 64,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "x": 125,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 112,
+    "y": 64,
+    "z": -6,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 117,
+    "y": 65,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "note": 0,
+    "x": 113,
+    "y": 65,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "x": 123,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -10,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "note": 0,
+    "x": 112,
+    "y": 65,
+    "z": -5,
+    "id": "Music"
+  },
+  {
+    "x": 122,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -12,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "Owner": {
+      "Id": "04049c90-d3e9-4621-9caf-0000aaa41725",
+      "Properties": {
+        "textures": [
+          {
+            "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAzYTUyNTE3YTgxNDMwMzViZTVjOGI4MWZkMjAxOTI4ZDY0MDc2Zjk2YjVkMjc2MDRjY2NjMzcwODVmMTdlNyJ9fX0="
+          }
+        ]
+      }
+    },
+    "Rot": 3,
+    "x": 112,
+    "y": 65,
+    "z": -11,
+    "id": "Skull",
+    "SkullType": 3
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 125,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 126,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": -14,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": -15,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 131,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -1,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -3,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -5,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 133,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -8,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 131,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -9,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -10,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 129,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -9,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 132,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -12,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 128,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -10,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 131,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 129,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -13,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 128,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 71,
+    "Text3": "{\"italic\":false,\"text\":\"\"}",
+    "z": -12,
+    "Text2": "{\"italic\":false,\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": -7,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": -8,
+    "id": "DLDetector"
+  },
+  {
+    "x": 129,
+    "y": 85,
+    "z": -9,
+    "id": "DLDetector"
+  },
+  {
+    "x": 130,
+    "y": 85,
+    "z": -13,
+    "id": "DLDetector"
+  },
+  {
+    "x": -4,
+    "Text4": "{\"italic\":false,\"text\":\"\"}",
+    "y": 56,
+    "Text3": "{\"italic\":false,\"extra\":[\"v1\"],\"text\":\"\"}",
+    "z": -23,
+    "Text2": "{\"italic\":false,\"extra\":[\"zombie egg\"],\"text\":\"\"}",
+    "id": "Sign",
+    "Text1": "{\"italic\":false,\"text\":\"\"}"
+  }
+]

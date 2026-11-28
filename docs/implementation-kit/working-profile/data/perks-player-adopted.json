@@ -1,0 +1,231 @@
+{
+  "status": "evidence_first_with_marked_missing_edge_defaults",
+  "perks": [
+    {
+      "id": "speed",
+      "material": "SUGAR",
+      "effect": {
+        "potion": "SPEED",
+        "amplifier": 0,
+        "scope": "ALIVE only",
+        "stack": "unique perk modifier"
+      },
+      "source": "source lore Speed I; vanilla equivalent +20% movement",
+      "price": 500,
+      "original_verified": false
+    },
+    {
+      "id": "extra_health",
+      "material": "GOLD_NUGGET",
+      "effect": {
+        "max_health_add": 10,
+        "purchase_current_health": "add10 capped to new max; authored edge rule",
+        "removal": "clamp current to reduced max, never reduce below1"
+      },
+      "source": "DE source+10HP",
+      "price": 1000,
+      "original_verified": false
+    },
+    {
+      "id": "fast_revive",
+      "material": "COOKIE",
+      "effect": {
+        "normal_ticks": 30,
+        "fast_ticks": 6,
+        "owner": "rescuer",
+        "repeat_suppression": false
+      },
+      "source": "source candidate0.3s, user no suppression",
+      "price": 500,
+      "original_verified": false
+    },
+    {
+      "id": "flame_bullets",
+      "material": "BLAZE_POWDER",
+      "effect": {
+        "chance": 1,
+        "fire_ticks": 40,
+        "refresh": "max(current,40), no stacking",
+        "damage": "vanilla1.8 burn ticker, no extra immediate damage",
+        "immune_targets": "do not override explicit fire immunity"
+      },
+      "source": "lore ignition;40ticks selected from replica fire behavior, not original measurement",
+      "price": 750,
+      "original_verified": false
+    },
+    {
+      "id": "frozen_bullets",
+      "material": "GHAST_TEAR",
+      "effect": {
+        "chance": 1,
+        "speed_multiplier": 0.75,
+        "duration_ticks": 20,
+        "refresh": "reset to20, one modifier",
+        "boss_multiplier": 1,
+        "immune_targets": [
+          "Blaze"
+        ]
+      },
+      "source": "source slow effect; exact duration/immunity authored fallback",
+      "price": 1000,
+      "original_verified": false
+    },
+    {
+      "id": "extra_weapon",
+      "material": "IRON_INGOT",
+      "effect": {
+        "slot": 3,
+        "on_loss": "remove gun in slot3 when perk clears, no automatic replacement of slots1/2"
+      },
+      "source": "Japanese guide third-slot loss; user defers clearing until round boundary",
+      "price": 1500,
+      "original_verified": false
+    },
+    {
+      "id": "quick_fire",
+      "material": "REDSTONE",
+      "effect": {
+        "interval_multiplier": 0.75,
+        "rounding": "ceil(base_fire_ticks*.75), minimum1",
+        "reload_multiplier": 1,
+        "change_weapon": "each gun independent cooldown; no reset on switching"
+      },
+      "source": "source25% fire rate wording; chooses25% shorter interval explicitly, source ambiguity retained; redstone from source icon rather than replica blaze rod",
+      "price": 1000,
+      "original_verified": false
+    }
+  ],
+  "perk_limit": 3,
+  "replace": "hold active perk slot6/7/8 and right-click different perk machine; charge new price, no refund; same perk no charge",
+  "power_required": true,
+  "player": {
+    "base_max_health": 20,
+    "absorption_sources": [],
+    "walk_speed_bukkit": 0.2,
+    "sprint": "vanilla",
+    "sneak": "vanilla while alive",
+    "held_gun_speed_modifier": 1,
+    "hunger": 20,
+    "saturation": 20,
+    "food_depletion": false,
+    "natural_regen": false,
+    "regeneration": {
+      "delay_after_applied_damage_ticks": 0,
+      "heal_hp": 1,
+      "interval_ticks": 12,
+      "source": "Permanent Regeneration III: 1 HP every 12 simulation ticks (native 1.8.8 50 >> 2); no post-damage delay and damage does not reset the independent healing cadence. Native healing remains cancelled to avoid duplicate healing."
+    },
+    "environment_damage": {
+      "fall": false,
+      "drowning": false,
+      "suffocation": false,
+      "fire": "combat-applied fire only",
+      "lava": false,
+      "void": "safe-position recovery"
+    },
+    "friendly_fire": false,
+    "self_explosion_damage": false,
+    "spawn_invulnerability_ticks": 60,
+    "death_effect_cleanup": "stop damage/regen/reload tasks, remove fire and temporary debuffs; retain owned perks according to user timing",
+    "default_potions": {
+      "mining_fatigue_amplifier": 4,
+      "regeneration_amplifier": 2,
+      "sources": [
+        "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+        "https://hypixel.net/threads/max-gold-digger.1297730/"
+      ],
+      "melee_pacing": "native 1.8 swing cycle, one accepted melee attack per swing; no weapon attack CD",
+      "mining_fatigue_adoption": "Mining Fatigue V (amplifier 4), following recorded cast-downed-805.893 video HUD and replica tier 5. Historical forum claim of level I conflicts; V adopted for this implementation."
+    }
+  },
+  "source_precedence": "observed icon/lore > legacy replica disagreement; all fallback edge values tagged here, not claimed official",
+  "armor": {
+    "shops": [
+      {
+        "source": {
+          "position": {
+            "x": -3,
+            "y": 76,
+            "z": -2
+          },
+          "price": 50,
+          "part": "UPPER_BODY",
+          "quality": "LEATHER"
+        },
+        "slots": [
+          "HELMET",
+          "CHESTPLATE"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": -5,
+            "y": 76,
+            "z": 58
+          },
+          "price": 700,
+          "part": "LOWER_BODY",
+          "quality": "IRON"
+        },
+        "slots": [
+          "LEGGINGS",
+          "BOOTS"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": -45,
+            "y": 83,
+            "z": 44
+          },
+          "price": 800,
+          "part": "UPPER_BODY",
+          "quality": "IRON"
+        },
+        "slots": [
+          "HELMET",
+          "CHESTPLATE"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 36,
+            "y": 76,
+            "z": 73
+          },
+          "price": 500,
+          "part": "UPPER_BODY",
+          "quality": "GOLD"
+        },
+        "slots": [
+          "HELMET",
+          "CHESTPLATE"
+        ]
+      },
+      {
+        "source": {
+          "position": {
+            "x": 56,
+            "y": 76,
+            "z": 41
+          },
+          "price": 75,
+          "part": "LOWER_BODY",
+          "quality": "LEATHER"
+        },
+        "slots": [
+          "LEGGINGS",
+          "BOOTS"
+        ]
+      }
+    ],
+    "durability_loss": false,
+    "allow_downgrade": false,
+    "mix": "each purchased pair replaces only its two slots",
+    "protection": "vanilla1.8 armor points, no hidden enchantments",
+    "purchase_full_price": true
+  }
+}

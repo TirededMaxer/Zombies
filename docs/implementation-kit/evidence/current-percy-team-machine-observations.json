@@ -1,0 +1,211 @@
+{
+  "source": {
+    "id": "20d6YjS1abs",
+    "url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+    "uploader": "Percy84",
+    "publication_date": "2018-11-18",
+    "scoreboard_date_visible": "11/16/18",
+    "map": "Dead End",
+    "difficulty_claim": null,
+    "duration_seconds": 767.181,
+    "language": "English; client locale/version not observed",
+    "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+    "mods": "客户端高级物品提示已启用；其他模组配置未核实。",
+    "video_downloaded": false,
+    "audio_extracted": false,
+    "observations": [
+      {
+        "file": "images/20d6YjS1abs-722.956-full-revive-result.png",
+        "video_time_seconds": 722.955885,
+        "state": "round_30_team_machine",
+        "observations": [
+          "首个Full Revive结果：倒地消息随后出现激活消息及You revived 2 players!；此帧余额仍16,997，不能拿它当即时扣款后余额。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-722.887-full-revive-chat.png",
+        "video_time_seconds": 722.887497,
+        "state": "round_30_team_machine",
+        "observations": [
+          "本地被Guardian Zombie击倒的提示、Full Revive激活消息和救起2人提示。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-724.365-dragon-wrath-chat.png",
+        "video_time_seconds": 724.365438,
+        "state": "round_30_team_machine",
+        "observations": [
+          "余额14,997；Sangab79触发Dragon's Wrath的聊天；不能据队友购买认定本地购买或扣款。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-724.721-team-machine.png",
+        "video_time_seconds": 724.720875,
+        "state": "round_30_team_machine",
+        "observations": [
+          "27格Team Machine菜单，11箭、13自定义蓝色苹果、15黑色蛋形物、22屏障；玩家主背包27格为空。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-725.073-close-tooltip.png",
+        "video_time_seconds": 725.073381,
+        "state": "round_30_team_machine",
+        "observations": [
+          "Close为红色；#0166、minecraft:barrier、NBT: 2 tag(s)属于客户端高级提示。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-725.209-full-revive-tooltip.png",
+        "video_time_seconds": 725.208794,
+        "state": "round_30_team_machine",
+        "observations": [
+          "Full Revive完整英文悬停；物品是golden_apple，普通数据值0。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-725.663-full-revive-tooltip.png",
+        "video_time_seconds": 725.663232,
+        "state": "round_30_team_machine",
+        "observations": [
+          "更清晰的Full Revive完整英文悬停，标价2000 Gold。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/20d6YjS1abs-726.246-full-revive-result.png",
+        "video_time_seconds": 726.246333,
+        "state": "round_30_team_machine",
+        "observations": [
+          "本地余额12,997；第二次Full Revive激活及You revived 1 players!；保留原文单复数。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      }
+    ],
+    "limitations": [
+      "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+      "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+      "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+    ]
+  },
+  "tooltip": {
+    "source_frame": "images/20d6YjS1abs-725.663-full-revive-tooltip.png",
+    "menu_title": "Team Machine",
+    "slot_zero_based": 13,
+    "item": "minecraft:golden_apple",
+    "data_value": 0,
+    "lines": [
+      {
+        "text": "Full Revive",
+        "visible_color": "green"
+      },
+      {
+        "text": "Revives all downed and dead",
+        "visible_color": "gray"
+      },
+      {
+        "text": "teammates.",
+        "visible_color": "gray"
+      },
+      {
+        "text": "",
+        "visible_color": null
+      },
+      {
+        "text": "Cost: ",
+        "visible_color": "gray",
+        "suffix": {
+          "text": "2000 Gold",
+          "visible_color": "gold"
+        }
+      },
+      {
+        "text": "",
+        "visible_color": null
+      },
+      {
+        "text": "Click to purchase!",
+        "visible_color": "yellow"
+      }
+    ],
+    "client_debug_only": [
+      "(#0322/0)",
+      "minecraft:golden_apple",
+      "NBT: 2 tag(s)"
+    ],
+    "exact_format_codes": null,
+    "chinese_translation": null
+  },
+  "chat": [
+    {
+      "text": "Percy84 was knocked down by Guardian Zombie in Roof Top! You have 25s to get revived!",
+      "scope": "local-player downed wording",
+      "colors": "player aqua; mob aqua; room green bold; 25s red; body yellow"
+    },
+    {
+      "text": "Percy84 activated Full Revive from the Team Machine!",
+      "colors": "player aqua; activated/from the gray; Full Revive green bold; Team Machine green"
+    },
+    {
+      "text": "You revived 2 players!",
+      "colors": "yellow, count green"
+    },
+    {
+      "text": "You revived 1 players!",
+      "colors": "yellow, count green",
+      "preserve_grammar": true
+    },
+    {
+      "text": "Sangab79 activated Dragon's Wrath from the Team Machine!",
+      "colors": "player green; activated/from the gray; ability green bold; Team Machine green"
+    }
+  ],
+  "economy": {
+    "observed_balances": [
+      16997,
+      14997,
+      12997
+    ],
+    "tooltip_cost": 2000,
+    "interpretation": "两次Full Revive前后余额各减少2000，与悬停标价相符；第一条结果消息出现时计分板尚未更新，不能假设同帧同步。"
+  },
+  "state_order": {
+    "observed": "机器菜单已开→本地倒地提示→本地激活Full Revive→You revived 2 players!",
+    "not_proven": [
+      "死亡后也能购买",
+      "从倒地状态重新打开菜单",
+      "目前版本仍允许此操作",
+      "服务器处理事件精确顺序/延迟"
+    ]
+  },
+  "layout": {
+    "container_slots": 27,
+    "visible_item_slots_zero_based": [
+      11,
+      13,
+      15,
+      22
+    ],
+    "main_inventory": "27 visible empty slots",
+    "hotbar": "0 sword, 1 blue pickaxe-like gun, 2 axe-like gun, 3–5 empty, 6 sugar-like white item, 7 yellow nugget-like item, 8 gray item; modified textures, IDs except tooltip-backed item unknown"
+  },
+  "unresolved": [
+    "Dragon's Wrath完整悬停/价格增长规则/伤害中心与半径",
+    "英/简中全菜单状态分支",
+    "复活后的物品/护甲/弹药/增益完整保留矩阵",
+    "准确颜色代码、样式与版本统一基准"
+  ]
+}

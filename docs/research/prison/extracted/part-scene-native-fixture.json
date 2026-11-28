@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "source_status": "two_synthetic_process_sites_plus_one_video_indicated_support_candidate",
+  "pickup_reach": 4.5,
+  "pickup_input": "BOTH",
+  "parts": [
+    {
+      "id": "green_key_pass",
+      "material": "GREEN_RECORD",
+      "data": 0,
+      "display_name": "§aGreen Key Pass",
+      "sites": [
+        {
+          "id": "cell_fixture_01",
+          "region_id": "cell_block",
+          "origin": [
+            55.5,
+            71.2,
+            -5.5
+          ],
+          "stand": [
+            56.5,
+            71,
+            -5.5
+          ],
+          "yaw": 0
+        }
+      ],
+      "source_status": "synthetic_process_fixture_not_original_site"
+    },
+    {
+      "id": "faded_yellow_key_pass",
+      "material": "WHITE_RECORD",
+      "data": 0,
+      "display_name": "§eFaded Yellow Key Pass",
+      "sites": [
+        {
+          "id": "corridor_fixture_01",
+          "region_id": "corridors",
+          "origin": [
+            109.5,
+            71.2,
+            6.5
+          ],
+          "stand": [
+            109.5,
+            71,
+            6.5
+          ],
+          "yaw": 0
+        }
+      ],
+      "source_status": "synthetic_process_fixture_not_original_site"
+    },
+    {
+      "id": "broken_key_pass",
+      "material": "RECORD_11",
+      "data": 0,
+      "display_name": "§cBroken Key Pass",
+      "source_status": "video_indicated_support_render_origin_candidate",
+      "sites": [
+        {
+          "id": "yard_piston_video_164",
+          "region_id": "yard",
+          "origin": [
+            52.5,
+            72.15,
+            49.5
+          ],
+          "stand": [
+            53.5,
+            71,
+            49.5
+          ],
+          "yaw": 0
+        }
+      ]
+    }
+  ],
+  "notes": "Native renderer/collection fixture: two synthetic process sites and one candidate above a video-indicated piston in the downloaded Yard. Exact display pose and pickup input remain unverified. Complete production profiles require all 19 part definitions."
+}

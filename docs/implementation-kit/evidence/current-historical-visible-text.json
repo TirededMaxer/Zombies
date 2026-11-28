@@ -1,0 +1,529 @@
+{
+  "status": "historical_visual_transcription_not_single_version",
+  "rows": [
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-067.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-4_10-58-44-png.978647/",
+      "source_image_label": "upload_2018-8-4_10-58-44.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Fast Revive",
+        "500 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-069.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-7-41-png.978655/",
+      "source_image_label": "upload_2018-8-4_11-7-41.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Quick Fire",
+        "1,000 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-071.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-9-7-png.978657/",
+      "source_image_label": "upload_2018-8-4_11-9-7.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Extra Weapon",
+        "1,500 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-073.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-5-3-png.978653/",
+      "source_image_label": "upload_2018-8-4_11-5-3.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Speed",
+        "500 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-075.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-7-25_23-50-36-png.969871/",
+      "source_image_label": "upload_2018-7-25_23-50-36.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Frozen Bullets",
+        "1,000 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-077.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-4_10-59-38-png.978650/",
+      "source_image_label": "upload_2018-8-4_10-59-38.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Flame Bullets",
+        "750 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-079.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-2-19-png.978651/",
+      "source_image_label": "upload_2018-8-4_11-2-19.png",
+      "kind": "perk_hologram",
+      "visible_lines": [
+        "Extra Health",
+        "1,000 Gold"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "截图表现为名称加粗；精确格式代码未取到。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-00.png",
+      "source_url": "https://i.imgur.com/WINWPef.png",
+      "source_image_label": "WINWPef.png",
+      "kind": "downed_hologram",
+      "visible_lines": [
+        "HOLD SNEAK TO REVIVE!",
+        "14.6s"
+      ],
+      "visible_colors": [
+        "yellow",
+        "red"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "上下有黄色点状装饰。此瞬时倒计时不证明初始倒地期限。玩家模型平躺且持物。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-02.png",
+      "source_url": "https://i.imgur.com/6XxoTgk.png",
+      "source_image_label": "6XxoTgk.png",
+      "kind": "perk_no_power",
+      "visible_lines": [
+        "Frozen Bullets",
+        "Requires Power!"
+      ],
+      "visible_colors": [
+        "aqua/cyan",
+        "gray italic"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": []
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-03.png",
+      "source_url": "https://i.imgur.com/dF7JisC.png",
+      "source_image_label": "dF7JisC.png",
+      "kind": "power_switch",
+      "visible_lines": [
+        "Power Switch",
+        "1000 Coins"
+      ],
+      "visible_colors": [
+        "gold",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "逐字保留 Coins；不擅自改为 Gold。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-04.png",
+      "source_url": "https://i.imgur.com/8sDqTtv.png",
+      "source_image_label": "8sDqTtv.png",
+      "kind": "armor_wall",
+      "visible_lines": [
+        "Leather Helmet & Chestplate",
+        "150 Gold"
+      ],
+      "visible_colors": [
+        "green",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "价格为画面读数150，与某些Wiki50不一致；不统一成现服值。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-05.png",
+      "source_url": "https://i.imgur.com/8xJ6g2P.png",
+      "source_image_label": "8xJ6g2P.png",
+      "kind": "weapon_wall",
+      "visible_lines": [
+        "Rifle",
+        "500 Gold"
+      ],
+      "visible_colors": [
+        "green",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": []
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-06.png",
+      "source_url": "https://i.imgur.com/Irf1VqY.png",
+      "source_image_label": "Irf1VqY.png",
+      "kind": "weapons_chest",
+      "visible_lines": [
+        "Weapons Chest",
+        "1000 Coins"
+      ],
+      "visible_colors": [
+        "purple",
+        "yellow bold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "逐字保留 Coins；非菜单内部证据。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-07.png",
+      "source_url": "https://i.imgur.com/4VICf9o.png",
+      "source_image_label": "4VICf9o.png",
+      "kind": "powerup",
+      "visible_lines": [
+        "MAX AMMO"
+      ],
+      "visible_colors": [
+        "blue"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "下方悬浮箭形物品；精确实体和物品ID未证明。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-08.png",
+      "source_url": "https://i.imgur.com/FUFpDlP.png",
+      "source_image_label": "FUFpDlP.png",
+      "kind": "powerup",
+      "visible_lines": [
+        "INSTA KILL"
+      ],
+      "visible_colors": [
+        "red"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "下方悬浮剑形物品；纹理受材质包影响。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-09.png",
+      "source_url": "https://i.imgur.com/fMr4VqD.png",
+      "source_image_label": "fMr4VqD.png",
+      "kind": "powerup",
+      "visible_lines": [
+        "DOUBLE GOLD"
+      ],
+      "visible_colors": [
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "下方悬浮黄色物品；精确原版物品ID未证明。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-10.png",
+      "source_url": "https://i.imgur.com/jPIBFNI.png",
+      "source_image_label": "jPIBFNI.png",
+      "kind": "door",
+      "visible_lines": [
+        "Gallery",
+        "750 Gold"
+      ],
+      "visible_colors": [
+        "green",
+        "gold"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": []
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-004.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-9_14-11-28-png.1006567/",
+      "source_image_label": "upload_2018-9-9_14-11-28.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Rifle Ultimate",
+        "Shoots with a high rate of fire."
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-011.png",
+      "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-2-48-png.783207/",
+      "source_image_label": "upload_2017-12-21_12-2-48.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Sniper Ultimate",
+        "Deals high damage from long",
+        "distances. Bullets can penetrate",
+        "multiple enemies."
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-012.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-30_22-12-8-png.1018527/",
+      "source_image_label": "upload_2018-9-30_22-12-8.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Flamethrower Ultimate",
+        "Sprays fire on enemies. Less",
+        "effective on fire zombies."
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-013.png",
+      "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-4-56-png.783213/",
+      "source_image_label": "upload_2017-12-21_12-4-56.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Zombie Soaker Ultimate",
+        "Deals bonus damage to fire",
+        "zombies!"
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。",
+        "末行异常字形原样保留于图，Bonus Damage 数值不能可靠转录。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-014.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-8-8_20-49-18-png.982391/",
+      "source_image_label": "upload_2018-8-8_20-49-18.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Zombie Zapper Ultimate",
+        "When you shoot an enemy, nearby",
+        "enemies are electrified."
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-015.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-35-0-png.1007449/",
+      "source_image_label": "upload_2018-9-10_20-35-0.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "The Puncher Ultimate",
+        "Damages enemies within a small",
+        "radius, knocking them back when",
+        "not cooling down."
+      ],
+      "visible_colors": [
+        "green bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-016.png",
+      "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-3-35-png.783209/",
+      "source_image_label": "upload_2017-12-21_12-3-35.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Elder Gun Ultimate",
+        "Shoots a long beam that can",
+        "penetrate multiple enemies,",
+        "stunning them."
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    },
+    {
+      "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-017.png",
+      "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-36-6-png.1007451/",
+      "source_image_label": "upload_2018-9-10_20-36-6.png",
+      "kind": "ultimate_tooltip_title_description",
+      "visible_lines": [
+        "Gold Digger Ultimate",
+        "This gun craves Gold. Can be",
+        "upgraded many times!"
+      ],
+      "visible_colors": [
+        "gold bold",
+        "gray"
+      ],
+      "format_codes": null,
+      "world_coordinates": null,
+      "locale": "en",
+      "server_version": null,
+      "notes": [
+        "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+      ]
+    }
+  ]
+}

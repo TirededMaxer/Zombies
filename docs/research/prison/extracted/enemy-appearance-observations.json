@@ -1,0 +1,71 @@
+{
+  "status": "source_native_body_and_equipment_candidates_with_original_head_gaps",
+  "source_urls": [
+    "https://w.atwiki.jp/hypixeljp/pages/225.html",
+    "https://www.namu.moe/w/Prison(%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies)",
+    "https://www.bilibili.com/video/BV1U4421S71a/"
+  ],
+  "video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "observed_frames": [
+    {
+      "frame": {
+        "ordinal": 1,
+        "source_frame": 1800,
+        "seconds": 60.0,
+        "requested_seconds": [
+          60.0
+        ],
+        "file": "build/prison/normal-enemy-overview/frame-0001.png",
+        "sha256": "a7320d4abf8e8fd16ffffc373986dcb6995b1697f104ee1f5511674d1c8593bd"
+      },
+      "observation": "Round2 orange-clothed humanoid in Cell Block; too distant to recover exact head pixels."
+    },
+    {
+      "frame": {
+        "ordinal": 7,
+        "source_frame": 45000,
+        "seconds": 1500.0,
+        "requested_seconds": [
+          1500.0
+        ],
+        "file": "build/prison/normal-enemy-overview/frame-0007.png",
+        "sha256": "ecf2dc265a1b969d6313b2ea59cfecb52d73734158999a9cfe1700e8fa445b06"
+      },
+      "observation": "Round20 close attacker with diamond lower gear and a custom disfigured face; supports retaining an unresolved original head rather than using an inferred generic pigman texture."
+    },
+    {
+      "frame": {
+        "ordinal": 11,
+        "source_frame": 81000,
+        "seconds": 2700.0,
+        "requested_seconds": [
+          2700.0
+        ],
+        "file": "build/prison/normal-enemy-overview/frame-0011.png",
+        "sha256": "d796331eb7f613494ff174b6b49d6f77f119147b87effebd2ce1589e19f28086"
+      },
+      "observation": "Round29 interior battle; custom enemy models and particles present, original skins cannot be recovered exactly from this view."
+    }
+  ],
+  "source_body_choices": [
+    "JP explicitly describes Celled Prisoner Pigman Follower as a Zombie carrying a pigman head.",
+    "JP describes Inferno Pigman and Corrupeted Pigman as pigman-headed Zombies; Inferno body wording differs from KR. ZOMBIE is the working JP choice.",
+    "Drowned-family carriers are ZOMBIE on1.8; never use a modern DROWNED type.",
+    "Baby Prisoner Pigman uses PIG_ZOMBIE baby; Angry Prisoner Zombie Follower uses baby ZOMBIE."
+  ],
+  "equipment_choices": [
+    "Normal91wave binding preserves1220primary count and8mixed equipment groups.",
+    "Four omitted parenthetical notes carry the most recent subgroup wardrobe; these remain explicitly inferred.",
+    "Leather RGB/unstated garment slots are working choices; original custom faces remain absent and unresolved.",
+    "Held basketball uses the existing part282 texture candidate, not an authenticated enemy texture.",
+    "Headless black wool and default Steve player head are explicit model substitutes, not source original skins.",
+    "Escape Prisoner Zombie diamond sword/boots and iron leggings are explicitly stated by KR and use a separate encounter visual at any current round."
+  ],
+  "appearance_families": 35,
+  "appearance_states": 46,
+  "original_heads_certified": false,
+  "full_profile_compiled": false,
+  "native_enemy_combat_validated": false,
+  "released": false
+}

@@ -1,0 +1,1730 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "independent_working_enemy_definitions_with_explicit_remaining_behaviors",
+  "inputs": [
+    {
+      "path": "docs/implementation-kit/prison/data/prison-enemies.json",
+      "sha256": "111cf66fc7f8389bb3d9be2c41d39f4a8834500cff7c3d7af89f82090fa74265"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/mob-visuals-candidate.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/spatial-survey.json",
+      "sha256": "2e28f8cc72bf29808bb07286b1552f67a10d0fd3ed89df185095a316dcd1faf6"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-boiler-candidate.json",
+      "sha256": "646ee0f72b53b40164f01012a02dd7a44c31eb0b71b6a2ddbb8d4581f3898520"
+    },
+    {
+      "path": "docs/research/prison/extracted/region-floor-samples.json",
+      "sha256": "8c5488f1e555876f653677f43fd21bfaad0adc54f16f2bcb99df76a294a10789"
+    },
+    {
+      "path": "docs/research/prison/extracted/prepared-native-floor.csv.gz",
+      "sha256": "fd60a33f58646f138aadb72dd3191f5b9187b99f2ec783bcf0f56e4c662eca9e"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    }
+  ],
+  "full_profile_compiled": false,
+  "native_complete_combat_validated": false,
+  "released": false,
+  "families": [
+    {
+      "name": "Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 2,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Prisoner Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Celled Prisoner Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Prisoner Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Celled Prisoner Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Guard Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 27,
+            "movement_attribute": 0.27,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 27
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 32
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 37
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 42
+          }
+        ]
+      },
+      "child_attribute_deltas": {
+        "Warden": {
+          "hard": [
+            {
+              "round": 30,
+              "wave": 1,
+              "fields": {
+                "health": 37
+              }
+            }
+          ],
+          "rip": [
+            {
+              "round": 30,
+              "wave": 1,
+              "fields": {
+                "health": 47
+              }
+            }
+          ]
+        }
+      },
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Baby Prisoner Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.34,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Zombie Wolf",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 16,
+            "movement_attribute": 0.3,
+            "armor_points": 0,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 16
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 21
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 26
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Celled Prisoner Pigman Follower",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.12,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Tank Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 50,
+            "movement_attribute": 0.18,
+            "armor_points": 14,
+            "follow_range": 40
+          }
+        },
+        {
+          "round_as_stated": 11,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 50,
+            "movement_attribute": 0.25,
+            "armor_points": 14,
+            "follow_range": 40
+          }
+        },
+        {
+          "round_as_stated": 19,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 50,
+            "movement_attribute": 0.28,
+            "armor_points": 14,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 58
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 60
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 65
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 70
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Prisoner Skeleton",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 5,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Shady Skeleton",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.27,
+            "armor_points": 0,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Bomb",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Human Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 2,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Murder Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 9,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Murder Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 12,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Inferno Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "King Drowned",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.27,
+            "armor_points": 12,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Tank Drowned",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 13,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 23,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 23,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Basketball Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.3,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Frost Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Drowned",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.27,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Scuba Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Drowned Wolf",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 30,
+            "movement_attribute": 0.34,
+            "armor_points": 0,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Knight Drowned",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Fly Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 9,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Fly Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.28,
+            "armor_points": 9,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Nurse Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 20,
+            "movement_attribute": 0.25,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Blaze",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 40,
+            "movement_attribute": 0.23,
+            "armor_points": 0,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 45
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 48
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 50
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 53
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 55
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Angry Prisoner Zombie",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 300,
+            "movement_attribute": 0.32,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 300,
+            "melee_damage_hp": 10
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Angry Prisoner Zombie Minion",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 200,
+            "movement_attribute": 0.3,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 200
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 205
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 210
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Angry Prisoner Zombie Follower",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 50,
+            "movement_attribute": 0.36,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 55
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 60
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Corrupeted Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 450,
+            "movement_attribute": 0.32,
+            "armor_points": 11,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 450
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Headless Pigman",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 150,
+            "movement_attribute": 0.32,
+            "armor_points": 7,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 150
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 158
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 165
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    },
+    {
+      "name": "Warden",
+      "changes": [
+        {
+          "round_as_stated": 1,
+          "wave_as_stated": 1,
+          "source_default_wave": 1,
+          "changed_fields_only": {
+            "health": 2000,
+            "movement_attribute": 0.34,
+            "armor_points": 2,
+            "follow_range": 40
+          }
+        }
+      ],
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 2000
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "armor_origin": "Base wardrobe fallback only; selected appearance computes ItemArmor plus native Zombie2 at spawn.",
+      "movement_origin": "Source relative speeds adopted as numeric working values; Tank recovery at R11/R19 is an engineering progression."
+    }
+  ],
+  "merge_rule": "Ordered working movement deltas; absolute per-difficulty source HP; selected appearance armor; parent-specific HP after difficulty.",
+  "source_health_stages": 139
+}

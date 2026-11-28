@@ -1,0 +1,215 @@
+{
+  "status": "additional_source_leads_and_reviewed_frames_geometry_binding_pending",
+  "reviewed_on": "2026-11-05",
+  "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "source_video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "source_url": "https://www.bilibili.com/video/BV1U4421S71a/",
+  "source_game_date": "2024-06-21",
+  "frames": [
+    {
+      "ordinal": 1,
+      "source_frame": 33210,
+      "seconds": 1107.0,
+      "requested_seconds": [
+        1107.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0001.png",
+      "sha256": "5d4df8af0bdb47343c8addbfc0ace6bba66694d3e73715bbace70e1eb84ca22d",
+      "region": "library",
+      "visually_inspected": true,
+      "observation": "Library aisle shown. No chest location established by this view."
+    },
+    {
+      "ordinal": 2,
+      "source_frame": 38070,
+      "seconds": 1269.0,
+      "requested_seconds": [
+        1269.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0002.png",
+      "sha256": "b6e230fb937f20a42233dc0a189ed878e38e380b8f17425416b67c8e72eaa43e",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "The1272s frame shows a chest beside the shower structures. The adopted location is not certified by this partial view."
+    },
+    {
+      "ordinal": 3,
+      "source_frame": 38160,
+      "seconds": 1272.0,
+      "requested_seconds": [
+        1272.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0003.png",
+      "sha256": "cc43f422c7a40d4ba97b7f50a206adf14f9dc6f56901a35c29f352192e72b0b1",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "The1272s frame shows a chest beside the shower structures. The adopted location is not certified by this partial view."
+    },
+    {
+      "ordinal": 4,
+      "source_frame": 38250,
+      "seconds": 1275.0,
+      "requested_seconds": [
+        1275.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0004.png",
+      "sha256": "e5b429b9822d5e406bfed687c339ca3b91029c9b6e57b59dfdf0b0f206249174",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "The1272s frame shows a chest beside the shower structures. The adopted location is not certified by this partial view."
+    },
+    {
+      "ordinal": 5,
+      "source_frame": 45180,
+      "seconds": 1506.0,
+      "requested_seconds": [
+        1506.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0005.png",
+      "sha256": "b3d85ba71649d8fd68f4aaea4840547101b251d11b392d2875d8df9aab3c13a0",
+      "region": "the_deep",
+      "visually_inspected": true,
+      "observation": "Brown chest-like objects are visible near the far ends. Perspective/landmark alignment remains pending."
+    },
+    {
+      "ordinal": 6,
+      "source_frame": 45270,
+      "seconds": 1509.0,
+      "requested_seconds": [
+        1509.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0006.png",
+      "sha256": "c669f8ba0dac312cdd99d87ac48c6fd2d21b4f5f5ede9e49e8afa2d0562b3d6c",
+      "region": "the_deep",
+      "visually_inspected": true,
+      "observation": "Brown chest-like objects are visible near the far ends. Perspective/landmark alignment remains pending."
+    },
+    {
+      "ordinal": 7,
+      "source_frame": 45360,
+      "seconds": 1512.0,
+      "requested_seconds": [
+        1512.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0007.png",
+      "sha256": "a12fc03779a1e036f10715bb81766e6ddb32d150a514d2be2ea09435524cf208",
+      "region": "the_deep",
+      "visually_inspected": true,
+      "observation": "Brown chest-like objects are visible near the far ends. Perspective/landmark alignment remains pending."
+    },
+    {
+      "ordinal": 8,
+      "source_frame": 45450,
+      "seconds": 1515.0,
+      "requested_seconds": [
+        1515.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0008.png",
+      "sha256": "f4d95a0ba1154d8ca67db9a7d8685ce781f54839214e447d1f7c8188f7c6c3ec",
+      "region": "the_deep",
+      "visually_inspected": true,
+      "observation": "Brown chest-like objects are visible near the far ends. Perspective/landmark alignment remains pending."
+    },
+    {
+      "ordinal": 9,
+      "source_frame": 92610,
+      "seconds": 3087.0,
+      "requested_seconds": [
+        3087.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0009.png",
+      "sha256": "884ab72715a436f6ae162f572ea8d639b51f7f5ff78f85460075e7a0b6788983",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "Teleporter and nearby machine button shown. These frames do not establish a chest site."
+    },
+    {
+      "ordinal": 10,
+      "source_frame": 92700,
+      "seconds": 3090.0,
+      "requested_seconds": [
+        3090.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0010.png",
+      "sha256": "5e0db3a9f0fb73367f1eeaaec635134177cd73652fee45223e256f6db6af0c7a",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "Teleporter and nearby machine button shown. These frames do not establish a chest site."
+    },
+    {
+      "ordinal": 11,
+      "source_frame": 92790,
+      "seconds": 3093.0,
+      "requested_seconds": [
+        3093.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0011.png",
+      "sha256": "30da362eeb2a28e5f83a8e8395a0f5d6acd4c98a13b0b4496a5f23233a237430",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "Teleporter and nearby machine button shown. These frames do not establish a chest site."
+    },
+    {
+      "ordinal": 12,
+      "source_frame": 92880,
+      "seconds": 3096.0,
+      "requested_seconds": [
+        3096.0
+      ],
+      "file": "build/prison/chest-reference-remaining-v1/frame-0012.png",
+      "sha256": "5029065107ced2cdc4df52f1fcfba0cdf550fd9abcf020547f208165f7927b2e",
+      "region": "shower_room",
+      "visually_inspected": true,
+      "observation": "Teleporter and nearby machine button shown. These frames do not establish a chest site."
+    }
+  ],
+  "first_hand_lead": {
+    "url": "https://hypixel.net/threads/tell-me-your-fav-unknown-facts-bout-hypickel.5974532/",
+    "post_number": 19,
+    "author": "JaidJule",
+    "post_date": "2025-08-19",
+    "paraphrase": "The player describes purple beacons moving with the Lucky Chest. They identify visible markers at Yard, Isolation, Guards Quarters and The Courts. These are location leads requiring direct footage and map alignment.",
+    "confirmed_original_block_coordinates": false
+  },
+  "archive_geometry": {
+    "input": "build/prison/native-map-survey/native-blocks.csv",
+    "sha256": "aa8812f761a86c360540d873abaa5a473f34e867210c085d19602fc512028483",
+    "source_archive_sha256": "43bbf131933d77096cf1ba624d75455d3248c5df03d0298be1187c74e2b0eb50",
+    "roof_structures": [
+      {
+        "column": [
+          29,
+          19
+        ],
+        "region_below": "guards_quarters",
+        "iron_layers": [
+          86,
+          87
+        ],
+        "center_iron_y": 88,
+        "surrounding_cap_id": 156
+      },
+      {
+        "column": [
+          29,
+          52
+        ],
+        "region_below": "isolation",
+        "iron_layers": [
+          86,
+          87
+        ],
+        "center_iron_y": 88,
+        "surrounding_cap_id": 156
+      }
+    ],
+    "scope": "Both have3x3 iron layers and a central iron block surrounded by quartz stairs. Their proximity to the reported rooms is a measured lead. No source beacon or chest block exists in this archive. No beacon/chest identity or exact original site is inferred from these structures alone."
+  },
+  "implementation_changed": false,
+  "source_site_count_certified": false,
+  "remaining": [
+    "Match the1272s Shower chest to unique archive landmarks.",
+    "Inspect Yard, Isolation, Guards Quarters and The Courts footage around the reported beacon locations.",
+    "Bind The Deep chest-like objects using additional nearby source frames."
+  ]
+}

@@ -1,0 +1,4735 @@
+{
+  "items": [
+    {
+      "gap_id": "VER-01",
+      "field": "同一场次与目标公告部署状态的对应关系",
+      "chapter": "00-scope.md",
+      "source_files": [
+        "production-scope.json"
+      ],
+      "acceptance_cases": [
+        "A-VER-01",
+        "A-VER-02",
+        "A-VER-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "VER-02",
+      "field": "原版1.8.9身份、GUI比例、分辨率、FOV、粒子/声音设置",
+      "chapter": "00-scope.md",
+      "source_files": [
+        "production-scope.json"
+      ],
+      "acceptance_cases": [
+        "A-VER-01",
+        "A-VER-02",
+        "A-VER-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "VER-03",
+      "field": "用于验收画面与录音是否原版资源，哪些为模组覆盖",
+      "chapter": "00-scope.md",
+      "source_files": [
+        "production-scope.json"
+      ],
+      "acceptance_cases": [
+        "A-VER-01",
+        "A-VER-02",
+        "A-VER-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "VER-05",
+      "field": "1/2/3/4人及中途离开是否改变波次、伤害、金币或刷怪",
+      "chapter": "00-scope.md",
+      "source_files": [
+        "production-scope.json"
+      ],
+      "acceptance_cases": [
+        "A-VER-01",
+        "A-VER-02",
+        "A-VER-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "VER-06",
+      "field": "19项工作值中旧公告沿用到主档的逐字段复核",
+      "chapter": "00-scope.md",
+      "source_files": [
+        "production-scope.json"
+      ],
+      "acceptance_cases": [
+        "A-VER-01",
+        "A-VER-02",
+        "A-VER-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "VER-07",
+      "field": "同一服务端版本对应的英文与官方简中资源版本",
+      "chapter": "00-scope.md",
+      "source_files": [
+        "production-scope.json"
+      ],
+      "acceptance_cases": [
+        "A-VER-01",
+        "A-VER-02",
+        "A-VER-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-01",
+      "field": "目标版每块ID/data及楼梯、半砖、门、栏杆等朝向/连接状态",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-02",
+      "field": "可通行与不可通行面、屏障、隐形阻挡和地图外边界",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-03",
+      "field": "光源、天空光、时间、天气、天空/视距效果",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-04",
+      "field": "隐藏房间入口、窗外通道、捷径的精确方块状态",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-05",
+      "field": "2017/2018漏洞修复涉及的具体方块坐标差分",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-06",
+      "field": "候选1.12.1/1.20.4到1.8.8世界格式、实体NBT的无损转换结果",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-07",
+      "field": "历史ZIP在Y=8的异常扩展ID原本是什么及是否影响目标地图",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-08",
+      "field": "54/69块牌中差异、新增商店牌的原服归属和精确样式",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MAP-09",
+      "field": "每局门/窗/机器/装饰/掉落如何恢复到初始地图状态",
+      "chapter": "03-world.md",
+      "source_files": [
+        "map-conversion-report.json",
+        "spatial-adopted.json",
+        "map-models-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MAP-01",
+        "A-MAP-02",
+        "A-MAP-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-01",
+      "field": "八区域完整三维边界和重叠/空隙优先级",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-02",
+      "field": "内部区域标识与所有可见英/简中名称对应",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-03",
+      "field": "候场→开局每名玩家出生坐标、yaw/pitch和分配规则",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-04",
+      "field": "完全死亡→下一回合重生坐标、朝向及多人分配",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-05",
+      "field": "就地救援后的精确位置偏移和朝向",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-06",
+      "field": "队伍机器传送到操作者的位置偏移、朝向与操作者移动时取值",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-07",
+      "field": "目标位置阻塞、越界或操作者断线时的安全落点",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-08",
+      "field": "每扇门关闭方块集合、材质与碰撞",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-09",
+      "field": "每扇门开启后方块集合及更新顺序",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AREA-10",
+      "field": "门的共享解锁、两侧价格/提示、重复/同时付款处理",
+      "chapter": "03-world.md",
+      "source_files": [
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AREA-01",
+        "A-AREA-02",
+        "A-AREA-03",
+        "A-AREA-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-01",
+      "field": "30个点中每个是否真正出生点；5个未对应地毯点的原服位置",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-02",
+      "field": "每窗板条方块、朝向、初始条数、破坏次序",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-03",
+      "field": "每块板的破坏耗时、怪种差异和首次等待",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-04",
+      "field": "多个怪同时破窗的计时合并与竞争",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-05",
+      "field": "怪物翻窗起点/终点、轨迹、时长、碰撞与无敌状态",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-06",
+      "field": "玩家修理半径、距离度量、视线、朝向与高度判定",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-07",
+      "field": "首块及后续修复间隔、松开潜行后的进度保留",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-08",
+      "field": "附近敌人是否阻断，检测范围与状态",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-09",
+      "field": "多人同时修窗奖励归属、每块收益和每回合/全局上限",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WIN-10",
+      "field": "回合或补给修复与怪物正在拆窗时的先后关系",
+      "chapter": "03-world.md",
+      "source_files": [
+        "windows-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WIN-01",
+        "A-WIN-02",
+        "A-WIN-03",
+        "A-WIN-04",
+        "A-WIN-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-01",
+      "field": "每组装饰盔甲架对应哪台机器/商店，不能把装饰头当怪物皮肤",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-02",
+      "field": "每个实体坐标/旋转/Pose、Small/Invisible/Marker/重力等标记",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-03",
+      "field": "模型各装备槽的物品ID/data/NBT/染色与头颅Properties",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-04",
+      "field": "点击实体类型、交互包目标、点击盒和可交互距离",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-05",
+      "field": "每个状态每行原文、顺序和占位符",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-06",
+      "field": "每行精确§颜色/粗体/斜体/重置和空格",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-07",
+      "field": "每行世界坐标、行距、锚点高度与移动关联",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-08",
+      "field": "显示距离、遮挡、观察方向及逐玩家可见性",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-09",
+      "field": "先扣款/换图标/改文字的时间顺序和客户端刷新",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DISPLAY-10",
+      "field": "悬浮武器等图标ID/data、附魔光效、数量、朝向、旋转/浮动周期",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "holograms-adopted.json",
+        "map-models-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-DISPLAY-01",
+        "A-DISPLAY-02",
+        "A-DISPLAY-03",
+        "A-DISPLAY-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-01",
+      "field": "Party Options全部36格物品、空格、名称/lore和选中状态",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-02",
+      "field": "队长/非队长、人数不足、进行中、解散队伍的界面和点击结果",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-03",
+      "field": "Ammo Supply同目标版英文/官方简中完整lore、物品NBT",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-04",
+      "field": "Full Revive同目标版英文/官方简中完整lore、物品NBT",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-05",
+      "field": "Dead End故事模式Dragon’s Wrath完整悬停、ID/data与价格；现有完整图为Endless且地图未确认",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-06",
+      "field": "团队与队伍菜单Close/返回物品的完整双语悬停、NBT",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-07",
+      "field": "Ultimate究竟直接作用手持物还是开菜单；如有菜单需完整布局",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-08",
+      "field": "空手、近战、不支持物品、无钱、满级、正在装填时的强化反馈",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-09",
+      "field": "无电、未开区域、余额不足、技能满、武器满级、冷却、倒地/死亡状态的显示和点击结果",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MENU-10",
+      "field": "左右键、Shift点击、数字键、双击、拖动、丢弃、关闭/距离过远时的处理",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-MENU-01",
+        "A-MENU-02",
+        "A-MENU-03",
+        "A-MENU-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-01",
+      "field": "候场/战斗/倒地/死亡/结算每个状态0–35格和护甲栏内容",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-02",
+      "field": "武器/刀/第三枪/技能/返回物固定槽及更换顺序",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-03",
+      "field": "Gun #3等占位物在购买/移除Extra Weapon/死亡后的ID、data、名称/lore",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-04",
+      "field": "每个物品数量、显示名、lore、附魔、HideFlags、Unbreakable、耐久数据",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-05",
+      "field": "换槽、拖放、丢弃、拾取、Q/数字键等操作的限制",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-06",
+      "field": "EXP条比例/经验等级数字/耐久条与弹匣、备弹、装填进度的映射",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-07",
+      "field": "目标版两页完整英/简中内容、组件/换行和coins→gold后的确切大小写",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-08",
+      "field": "HIDE完整悬停、点击后效果、隐藏状态何时恢复",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-09",
+      "field": "CONTROLS/GO BACK/Done/翻页按钮的目标版样式、点击事件",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "INV-10",
+      "field": "返回大厅床的完整双语名称/lore、延迟、取消方式及跨重生行为",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-layouts.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-INV-01",
+        "A-INV-02",
+        "A-INV-03",
+        "A-INV-04",
+        "A-INV-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-01",
+      "field": "每枪各等级伤害/总弹药/弹夹/射速/装填在目标版的同版确认",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-02",
+      "field": "单击、按住、连点射击的触发规律和客户端重复输入处理",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-03",
+      "field": "射击冷却tick精度、首次射击、换枪后共享或独立冷却",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-04",
+      "field": "手动/空弹装填，切枪、倒地、升级、补弹后的继续/取消规则",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-05",
+      "field": "Ammo是否包含Clip；部分弹夹装填是否消耗/回收剩弹",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-06",
+      "field": "射线或投射物从眼/枪口/身体哪个坐标发出",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-07",
+      "field": "每发弹丸数、散射角、随机分布、后坐力与是否共用随机数",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-08",
+      "field": "最大射程、步进/碰撞算法和边界处命中",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-09",
+      "field": "穿透目标上限、排序、墙体/玻璃/屏障规则及伤害衰减",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-10",
+      "field": "各实体头部判定盒、头盔/骑乘的影响",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-11",
+      "field": "爆头绕过护甲之外，护甲/药水/附魔/特殊抗性/取整的准确结算顺序",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-12",
+      "field": "同tick多弹、无敌帧、多人同时命中的伤害接收",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-13",
+      "field": "水平/垂直击退、各怪抗性、Boss是否免疫",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-14",
+      "field": "爆头/穿透/多弹显示与实际金币结算是否按弹丸或目标",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "GUN-15",
+      "field": "队友、倒地身体、浮空字、商店实体是否挡枪及处理优先级",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json",
+        "ai-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-GUN-01",
+        "A-GUN-02",
+        "A-GUN-03",
+        "A-GUN-04",
+        "A-GUN-05",
+        "A-GUN-06",
+        "A-GUN-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-01",
+      "field": "Pistol双发是否耗2发、两颗时序/散射/单颗伤害与弹药不足一对时行为",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-02",
+      "field": "Shotgun弹丸数量、散射分布、逐弹伤害/金币和同目标多弹结算",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-03",
+      "field": "Rifle4/5→6/6→8HP、256/288/280/315/320弹药及400/500价格的准确版本/显示语义",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-04",
+      "field": "Sniper20/30等旧伤害、900/700/候选750价格的切换；穿透和爆头规则",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-05",
+      "field": "Rocket20、13→18、10HP来源冲突；爆炸半径、衰减、直击叠加、飞行速度",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-06",
+      "field": "Flamethrower锥体/射程、点燃时长和DoT tick、刷新/叠加、火怪抗性",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-07",
+      "field": "Soaker0.2/0.25s显示与实际射速，3blockX/4blockX/3x语义，哪些怪算火怪",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-08",
+      "field": "Zombie Zapper链半径、目标上限、重复命中、主次目标伤害与对Boss规则",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-09",
+      "field": "Elder Gun贯穿人数、眩晕时长/刷新/免疫、光束粗细和命中顺序",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-10",
+      "field": "Blow Dart毒伤/减速等级、持续、tick、叠加/免疫和升级后变化",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-11",
+      "field": "Gold Digger五级各次价格、补弹价/补量、极小射速差是否仅显示舍入",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-12",
+      "field": "Knife基础实际伤害/冷却/范围，Smite II升级对各怪类的结算",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SPECW-13",
+      "field": "The Puncher半径、目标选择、实际伤害/击退向量，5→3s冷却的开始点",
+      "chapter": "06-weapons.md",
+      "source_files": [
+        "weapon-runtime-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SPECW-01",
+        "A-SPECW-02",
+        "A-SPECW-03",
+        "A-SPECW-04",
+        "A-SPECW-05",
+        "A-SPECW-06",
+        "A-SPECW-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-01",
+      "field": "每种武器/每等级身体命中Gold、每弹/每目标结算",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-02",
+      "field": "每种武器/每等级爆头Gold及与身体奖励叠加关系",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-03",
+      "field": "击杀、助攻、最后一击、DoT击杀、Boss和子怪分别是否另给钱",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-04",
+      "field": "每板修窗收益、多人归属、回合上限与重置",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-05",
+      "field": "回合结束/复活/胜利的局内Gold，不能与Arcade奖励混用",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-06",
+      "field": "双倍适用事件、倍率、取整顺序和开始/结束同tick处理",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-07",
+      "field": "所有小数伤害收益的floor/round/ceil、累计小数和负数保护",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-08",
+      "field": "团队共享触发条件、死亡/离线玩家是否分到收益",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-09",
+      "field": "各门/枪/护甲/Perk/补弹/强化在主档的完整价格表",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-10",
+      "field": "同tick多人点击、重复包、余额不足、满弹/满级是否扣款或退回",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "ECON-11",
+      "field": "团队机器连续使用涨价/冷却、按人/按局计价与重置",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "economy-adopted.json",
+        "spatial-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-ECON-01",
+        "A-ECON-02",
+        "A-ECON-03",
+        "A-ECON-04",
+        "A-ECON-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-01",
+      "field": "Extra Health增加生命量、购买时是否补血、死亡/替换后的当前血量处理",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-02",
+      "field": "Speed精确移速修饰、跑步/潜行/倒地恢复时叠加",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-03",
+      "field": "Quick Fire影响射击还是装填、各枪系数、tick取整与换枪边界",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-04",
+      "field": "Flame Bullets触发概率、点燃/伤害、持续/叠加及免疫",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-05",
+      "field": "Frozen Bullets触发概率、减速等级/时长、Boss免疫和刷新",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-06",
+      "field": "Extra Weapon第三槽选取、满枪替换、移除时留下哪两把及弹药保留",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-07",
+      "field": "Fast Revive加速归属于救援者还是倒地者、时长及重复倒地抑制",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-08",
+      "field": "七技能持有上限、满槽替换选择UI、是否退款和状态清理",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-09",
+      "field": "每处购买对应哪几个护甲槽、ID/data/NBT和各部位减伤",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PERK-10",
+      "field": "高低阶混搭、同级/更低护甲购买限制、换件价格和失败提示",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "perks-player-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PERK-01",
+        "A-PERK-02",
+        "A-PERK-03",
+        "A-PERK-04",
+        "A-PERK-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-01",
+      "field": "目标版完整武器池及各模式/难度可选项目",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-02",
+      "field": "每物品精确权重、保底/动态权重、玩家已有物品的过滤",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-03",
+      "field": "四候选点中初始箱位置和随机选择规律",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-04",
+      "field": "抽取时长、展示项目序列、更新间隔、音效时序",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-05",
+      "field": "谁可开箱、并发锁、离开/倒地/死亡/断线后的抽取归属",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-06",
+      "field": "领取期限起点、显示舍入、过期处理；识别器10s需同版确认",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-07",
+      "field": "领取与枪槽选择、重复武器、Extra Weapon、当前手持物之间的规则",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-08",
+      "field": "迁移阈值、概率、触发对象、是否退款、重新出现延迟",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-09",
+      "field": "目的地点抽样、未开区域、当前点排除和多人视角",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHEST-10",
+      "field": "空闲/抽取/可领取/超时/迁移/无钱/他人占用全部英简中文字和图标",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "chest-migration.json",
+        "holograms-adopted.json",
+        "ui-catalog.json"
+      ],
+      "acceptance_cases": [
+        "A-CHEST-01",
+        "A-CHEST-02",
+        "A-CHEST-03",
+        "A-CHEST-04",
+        "A-CHEST-05",
+        "A-CHEST-06",
+        "A-CHEST-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-01",
+      "field": "17类怪及子怪/Boss的原版实体类型、年龄/size、变种与骑乘关系",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-02",
+      "field": "各难度各回合HP、最大HP、护甲/抗性与装备减伤",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-03",
+      "field": "attack attribute/药水/武器作用后的玩家实际承伤，按玩家护甲分别记录",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-04",
+      "field": "基础移速attribute、药水等级、各回合变化及实际每秒速度",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-05",
+      "field": "头/胸/腿/脚/手持每槽ID/data/附魔/染色/NBT",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-06",
+      "field": "怪物头盔/头颅贴图和Properties；已有39张仅为地图装饰候选",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-07",
+      "field": "怪物名称、可见距离、是否常显、伤害/死亡时是否变化",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-08",
+      "field": "火/毒/冻/晕/击退/坠落/爆炸各类免疫与难度差异",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "MOB-09",
+      "field": "每类自身粒子、受击/攻击动画、火焰外观与音效",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-attributes-adopted.json",
+        "mob-combat-adopted.json",
+        "mob-visuals-adopted.json",
+        "mob-head-textures.json"
+      ],
+      "acceptance_cases": [
+        "A-MOB-01",
+        "A-MOB-02",
+        "A-MOB-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-01",
+      "field": "Normal/Hard/RIP各30回合每波每种怪数量，含装备变体",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-02",
+      "field": "tick从回合标题、回合开始事件还是第一只怪算起",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-03",
+      "field": "同波各只生成间隔、顺序、同时生成和随机打散规则",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-04",
+      "field": "RIP第10/20回合额外48/52秒波的具体怪种与计数",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-05",
+      "field": "Boss及召唤/死亡分裂是否含在mobCount/计分板剩余怪数中",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-06",
+      "field": "50格采用水平/三维/加权距离、Y轴、<或<=及坐标锚点",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-07",
+      "field": "活着/倒地/死亡/离线/观战/区域外玩家对启用窗口的影响",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-08",
+      "field": "先选人还是先选窗、距离权重、多人权重、区域锁定",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-09",
+      "field": "无有效窗、窗外堵塞、实体上限、区块未载入的重试/补偿",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "WAVE-10",
+      "field": "最后一怪死亡与未生成波/子怪/投射物的完成判定顺序",
+      "chapter": "04-match.md",
+      "source_files": [
+        "wave-design.json",
+        "rounds-designed-normal.json",
+        "rounds-designed-hard.json",
+        "rounds-designed-rip.json",
+        "mob-visuals-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-WAVE-01",
+        "A-WAVE-02",
+        "A-WAVE-03",
+        "A-WAVE-04",
+        "A-WAVE-05"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-01",
+      "field": "初始索敌距离、最近/随机/仇恨选择与平局规则",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-02",
+      "field": "重选频率、目标死亡/倒地/越区/断线后的切换",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-03",
+      "field": "墙体、门、玻璃、上下楼和窗内外的视线规则",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-04",
+      "field": "可走节点、门/楼梯/半砖/跳跃、路径重算频率",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-05",
+      "field": "卡住检测、重新寻路/传送/跳过/清怪策略",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-06",
+      "field": "各实体实际近战距离/高度/角度和碰撞判定",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-07",
+      "field": "攻击间隔、首次攻击延迟、动画与伤害时刻",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-08",
+      "field": "对玩家水平/垂直击退及连续攻击无敌帧",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-09",
+      "field": "箭/火球等数量、速度、散布、重力、碰撞和爆炸",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "AI-10",
+      "field": "远程蓄力、冷却、移动中能否发射、发射前怪死亡的处理",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "ai-combat-adopted.json",
+        "mob-combat-adopted.json",
+        "match-flow-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-AI-01",
+        "A-AI-02",
+        "A-AI-03",
+        "A-AI-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-01",
+      "field": "Bombie爆炸触发距离/蓄力/冷却/范围/伤害/击退/可否打断",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-02",
+      "field": "Inferno召唤种类数量、火球/火焰范围/伤害/周期与清理",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-03",
+      "field": "The Broodmother召唤与死亡产物种类、数量、时机、装备/年龄",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-04",
+      "field": "三Boss对头部、爆炸、毒、火、眩晕、减速、击退的免疫规则",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-05",
+      "field": "头顶红色字符血条的完整字符、段数、括号、颜色、血量映射与更新",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-06",
+      "field": "生成点、朝向、出场消息/标题/粒子/音效和首次行动",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "BOSS-07",
+      "field": "第30回合Boss与随从/子怪/投射物未清完时何时判胜",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "mob-combat-adopted.json",
+        "wave-design.json"
+      ],
+      "acceptance_cases": [
+        "A-BOSS-01",
+        "A-BOSS-02",
+        "A-BOSS-03",
+        "A-BOSS-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-01",
+      "field": "岩浆僵尸分裂数量、子怪size/位置、窗内死亡是否不分裂",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-02",
+      "field": "Skelefish每5秒生成或箭命中生成、两者是否并存",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-03",
+      "field": "Enderman Zombie生成末影螨条件、数量和冷却",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-04",
+      "field": "子怪是否30秒消失、起算点和失去目标时变化",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-05",
+      "field": "岩浆怪/蠹虫/末影螨实际伤害及0伤害/低伤害冲突",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-06",
+      "field": "子怪是否计剩余数、击杀数、金币、补给与回合结束",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "CHILD-07",
+      "field": "母体死亡、玩家倒地、回合结束或团灭后子怪去留",
+      "chapter": "05-mobs.md",
+      "source_files": [
+        "wave-design.json",
+        "mob-combat-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-CHILD-01",
+        "A-CHILD-02",
+        "A-CHILD-03",
+        "A-CHILD-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-01",
+      "field": "基础最大生命与各来源额外生命、吸收心的先后顺序",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-02",
+      "field": "脱战回血等待、每次回血量、频率及被击中重置",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-03",
+      "field": "饥饿/饱和度是否固定、冲刺限制与自然回血条件",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-04",
+      "field": "步行/疾跑/潜行基准速度、枪械持有是否影响",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-05",
+      "field": "坠落、着火、岩浆/水、窒息等伤害启用范围",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-06",
+      "field": "出生/重生/救起后无敌时间、动画与是否可攻击",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-07",
+      "field": "换回合、倒地、死亡、下局的药水/火焰/吸收清理",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PLAYER-08",
+      "field": "火箭/爆炸/范围技能是否伤自己或队友",
+      "chapter": "08-players.md",
+      "source_files": [
+        "perks-player-adopted.json",
+        "revive-death.json"
+      ],
+      "acceptance_cases": [
+        "A-PLAYER-01",
+        "A-PLAYER-02",
+        "A-PLAYER-03",
+        "A-PLAYER-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-01",
+      "field": "伤害到0与倒地事件触发顺序、致死余量处理",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-02",
+      "field": "25s在目标版/各难度是否一致，计时起点与舍入",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-03",
+      "field": "倒地身体实体/坐骑/姿态、皮肤/昵称、真实玩家位置和碰撞",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-04",
+      "field": "倒地能否移动/转向/跳跃/潜行及允许距离",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-05",
+      "field": "倒地装备/热栏隐藏方式、是否可射击/近战/使用已开菜单",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-06",
+      "field": "红屏强度、边界/插值、视角与客户端渲染方法",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-07",
+      "field": "REVIVE浮空字逐行格式、位置、剩余时间显示",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DOWN-08",
+      "field": "倒地到期、继续受击、全员倒地/断线时的死亡与失败顺序",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-DOWN-01",
+        "A-DOWN-02",
+        "A-DOWN-03",
+        "A-DOWN-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-01",
+      "field": "开始/继续救援距离、距离度量和Y轴限制",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-02",
+      "field": "是否需视线/朝向，隔墙、门、楼板可否救援",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-03",
+      "field": "普通救援完整耗时，非倒计时截图的剩余值",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-04",
+      "field": "Fast Revive生效的完整耗时与tick精度",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-05",
+      "field": "频繁倒地抑制阈值、计数归属与触发顺序",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-06",
+      "field": "抑制时间窗口、滑动/固定计算、重置与冷却",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-07",
+      "field": "多人救同一人是否加速，计分和完成消息归属",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-08",
+      "field": "松潜行、走远、换目标、受击、救援者倒地/掉线后的进度",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-09",
+      "field": "开始/取消/重启救援是否延长或重置倒地钟",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-10",
+      "field": "救起生命/吸收/护甲/弹药/技能/移速和无敌时间",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-11",
+      "field": "Full Revive对活着/倒地/完全死亡/离线队友的目标集与无目标扣款",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "REV-12",
+      "field": "Dragon’s Wrath在DE故事的伤害、范围、延迟、目标/墙体及Boss影响",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "economy-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-REV-01",
+        "A-REV-02",
+        "A-REV-03",
+        "A-REV-04",
+        "A-REV-05",
+        "A-REV-06",
+        "A-REV-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-01",
+      "field": "完全死亡、机器复活、回合复活、重连分别保留多少金币",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-02",
+      "field": "枪、升级层、第三枪、刀/击退棒在各路径的保留和槽位",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-03",
+      "field": "装填中死亡22→26的原因；各枪弹匣/备弹/装填进度如何保留",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-04",
+      "field": "各技能在倒地救起、完全死亡、重连和机器复活中的保留",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-05",
+      "field": "不同退出状态/跨回合/旁观重连的护甲保留，与补丁条件对应",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-06",
+      "field": "观战0/4/7/8等物品、槽7有纸/无纸差异、双语悬停和功能",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-07",
+      "field": "传送菜单所有格位、队友名字/头像/状态/点击效果与旁观设置",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-08",
+      "field": "旁观飞行速度、穿墙、边界、跟随目标与退出跟随",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-09",
+      "field": "重连期限、入口、队伍关系、场次结束/满人后的处理",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-10",
+      "field": "活着/倒地/死亡退出后回来位置、朝向、状态及倒地钟是否继续",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-11",
+      "field": "尸体何时删除、离线皮肤/昵称显示及多次死亡是否累积",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "DEATH-12",
+      "field": "最后活人离开、无人在线、团灭同时断线时的继续/失败/清理",
+      "chapter": "08-players.md",
+      "source_files": [
+        "revive-death.json",
+        "corpse-model.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-DEATH-01",
+        "A-DEATH-02",
+        "A-DEATH-03",
+        "A-DEATH-04",
+        "A-DEATH-05",
+        "A-DEATH-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-01",
+      "field": "Dead End目标版补给种类；不把AA的Carpenter/Shopping Spree等自动加入",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-02",
+      "field": "各30回合出现周期与可用效果列表",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-03",
+      "field": "按击杀数/随机概率/固定波次掉落，Boss/子怪是否触发",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-04",
+      "field": "落点、离地高度、与浮空字/墙/楼板碰撞",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-05",
+      "field": "每种物品ID/data、旋转/浮动、粒子和名称",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-06",
+      "field": "拾取半径、玩家状态、队伍广播范围、同tick多人触碰",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-07",
+      "field": "存活时间、闪烁起点/节奏、消失效果",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-08",
+      "field": "同种刷新/叠加、异种并存和同tick结束/开始",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-09",
+      "field": "是否补满弹匣、备弹、正在装填枪和死亡/离线玩家",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-10",
+      "field": "对Boss/子怪/护甲/DoT/多弹的秒杀与金币/击杀计数",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "POWER-11",
+      "field": "30s是否目标版固定；计时起点/剩余条舍入和结束提示",
+      "chapter": "07-economy.md",
+      "source_files": [
+        "powerups-adopted.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-POWER-01",
+        "A-POWER-02",
+        "A-POWER-03",
+        "A-POWER-04",
+        "A-POWER-05",
+        "A-POWER-06",
+        "A-POWER-07"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-01",
+      "field": "进入/离开/重连、购买/失败、修窗、强化、技能、箱子、补给、倒地/救援/死亡的全量消息",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-02",
+      "field": "每条完整§/组件格式、标点、空格、粗体、颜色、点击/悬停",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-03",
+      "field": "自己/队友、昵称/等级、怪名、房间、单复数和数字的替换规则",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-04",
+      "field": "仅自己、队友、全场、旁观者分别收到哪些提示与顺序",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-05",
+      "field": "重复操作是否限频，多久再提示，失败提示的优先级",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-06",
+      "field": "开局/每回合/Boss/补给/胜败标题副标题全部英简中内容",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-07",
+      "field": "每种标题淡入/停留/淡出和相互覆盖、Action Bar优先级",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-08",
+      "field": "标题、服务器/日期、时间/怪数/回合/区域、空行和分数列精确顺序",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-09",
+      "field": "队员排序、名字等级色、生命/金币/离线/倒地状态与长度截断",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "TEXT-10",
+      "field": "计分板刷新周期、扣款与怪数变动到显示的延迟及格式",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json",
+        "holograms-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-TEXT-01",
+        "A-TEXT-02",
+        "A-TEXT-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-01",
+      "field": "13武器组每等级射击/近战声音ID；Rocket/Knife/Puncher尤其缺",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-02",
+      "field": "装填开始/完成、空弹、命中/爆头、升级、补弹的声音序列",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-03",
+      "field": "开局、回合预告/开始/结束、Boss、胜利、失败的声音序列",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-04",
+      "field": "门/护甲/Perk/电源/团队机器/Ultimate成功、失败、无钱、冷却音",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-05",
+      "field": "抽取循环、出奖、领取、过期、迁移的音效和间隔",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-06",
+      "field": "受击、倒地、救援进度、成功、死亡、重生与重连音",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-07",
+      "field": "破窗、修窗、翻窗、各怪攻击/分裂/死亡音",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-08",
+      "field": "以上每个事件每个音层的1.8.9 ID、pitch、volume、位置、延迟、次数",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-09",
+      "field": "本人/队友/旁观者听众范围、衰减和并发叠加",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "SOUND-10",
+      "field": "识别器2.5等输入音高与资源随机音高/客户端clamp的关系，不能直接当听感",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-SOUND-01",
+        "A-SOUND-02",
+        "A-SOUND-03",
+        "A-SOUND-04"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PART-01",
+      "field": "每枪每等级子弹/火焰/水流/电链/光束的类型和颜色",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "particle-presets.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PART-01",
+        "A-PART-02",
+        "A-PART-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PART-02",
+      "field": "每种粒子的数量、起终点、偏移、方向、速度、RGB/data",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "particle-presets.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PART-01",
+        "A-PART-02",
+        "A-PART-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PART-03",
+      "field": "发射间隔、存活、命中/穿透/墙体后清理和可见距离",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "particle-presets.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PART-01",
+        "A-PART-02",
+        "A-PART-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PART-04",
+      "field": "怪物自身、蓄力、攻击、受击、死亡/分裂粒子",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "particle-presets.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PART-01",
+        "A-PART-02",
+        "A-PART-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PART-05",
+      "field": "机器/门/箱子/补给/修窗/救援的粒子",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "particle-presets.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PART-01",
+        "A-PART-02",
+        "A-PART-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "PART-06",
+      "field": "剥离玩家移动轨迹/胜利舞及资源包粒子，确认原服默认效果",
+      "chapter": "10-effects.md",
+      "source_files": [
+        "particle-presets.json",
+        "effects-adopted.json"
+      ],
+      "acceptance_cases": [
+        "A-PART-01",
+        "A-PART-02",
+        "A-PART-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-01",
+      "field": "最少/最大人数、自动开始条件、加入离开人数变化的提示",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-02",
+      "field": "满人/少人倒计时时长、取消/重启/加速和提示时点",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-03",
+      "field": "练习枪完整ID/NBT/lore、弹药/伤害/装填与结束清理",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-04",
+      "field": "假人实体、位置、碰撞、命中判定、目标反馈与限频",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-05",
+      "field": "最终怪、Boss/子怪、全员倒地、超时、退出同tick的胜败优先级",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-06",
+      "field": "胜/败完整双语标题、七项统计、按钮/热栏、点击结果",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-07",
+      "field": "击杀/死亡/倒地/救援/修窗/存活回合/用时各项计数起止",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-08",
+      "field": "排行榜完整布局、类别切换、无记录/平局、周期/时区和持久化",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-09",
+      "field": "结算等待、再开一局、回大厅、同服复用时属性/实体清理",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "FLOW-10",
+      "field": "Arcade币/经验/成就奖励的完整文案与数值；哪些全网功能需本插件仿真",
+      "chapter": "04-match.md",
+      "source_files": [
+        "match-flow-adopted.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-FLOW-01",
+        "A-FLOW-02",
+        "A-FLOW-03",
+        "A-FLOW-04",
+        "A-FLOW-05",
+        "A-FLOW-06"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "LANG-01",
+      "field": "所有物品/lore/机器/菜单/聊天/标题/书页的完整官方简中",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-LANG-01",
+        "A-LANG-02",
+        "A-LANG-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "LANG-02",
+      "field": "哪些未翻译词应保留英文，缺键回退规则",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-LANG-01",
+        "A-LANG-02",
+        "A-LANG-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "LANG-03",
+      "field": "语言选择入口、切换何时生效及已打开菜单/已生成浮空字更新",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-LANG-01",
+        "A-LANG-02",
+        "A-LANG-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "LANG-04",
+      "field": "同局不同语言玩家看到的公共浮空字/怪名/队友事件是否独立",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-LANG-01",
+        "A-LANG-02",
+        "A-LANG-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "LANG-05",
+      "field": "原版1.8.9中文字体/GUI缩放下的逐行换行与溢出",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-LANG-01",
+        "A-LANG-02",
+        "A-LANG-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    },
+    {
+      "gap_id": "LANG-06",
+      "field": "金币千分位、小数位、倒计时舍入、空格/全半角与单复数规则",
+      "chapter": "09-ui.md",
+      "source_files": [
+        "ui-catalog.json",
+        "ui-layouts.json"
+      ],
+      "acceptance_cases": [
+        "A-LANG-01",
+        "A-LANG-02",
+        "A-LANG-03"
+      ],
+      "original_verified": false,
+      "implementation_status": "specified_not_implemented"
+    }
+  ],
+  "meaning": "Each material field mapped to responsible specification and scenario family; mapping is not proof of semantic implementation."
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "codes": [
+    {
+      "code": "OK",
+      "default_text_key": "none",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "DEFERRED",
+      "default_text_key": "operation.preparing",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NOT_READY",
+      "default_text_key": "interaction.not_ready",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NO_PERMISSION",
+      "default_text_key": "operation.no_permission",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NOT_LEADER",
+      "default_text_key": "menu.leader_only",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "STALE_SESSION",
+      "default_text_key": "operation.invalid_state",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "STALE_VIEW",
+      "default_text_key": "detail.stale_view",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "WRONG_STATE",
+      "default_text_key": "interaction.state",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NOT_ALIVE",
+      "default_text_key": "transaction.alive_only",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NOT_ACCESSIBLE",
+      "default_text_key": "interaction.blocked",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "TOO_FAR",
+      "default_text_key": "transaction.too_far",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "OCCUPIED",
+      "default_text_key": "WeaponsChest/InUse",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "COOLDOWN",
+      "default_text_key": "WeaponCooldownInformation",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "INSUFFICIENT_GOLD",
+      "default_text_key": "NotEnoughGold",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NO_TARGETS",
+      "default_text_key": "transaction.no_targets",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NO_SAFE_POSITION",
+      "default_text_key": "interaction.blocked",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "INVALID_ITEM",
+      "default_text_key": "UltimateMachine/HoldingInvalidWeapon",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NEED_WEAPON_SLOT",
+      "default_text_key": "detail.select_gun_slot",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NEED_PERK_SLOT",
+      "default_text_key": "Shop/Perks/MaxPerks",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "ALREADY_OWNED",
+      "default_text_key": "Shop/Perks/AlreadyPurchased",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "FULL_AMMO",
+      "default_text_key": "Shop/Weapon/AlreadyMaxAmmo",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "MAX_LEVEL",
+      "default_text_key": "UltimateMachine/AlreadyUpgraded",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "POWER_OFF",
+      "default_text_key": "Shop/Perks/RequiresPower",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "DOWNGRADE",
+      "default_text_key": "Shop/Armor/Downgrade",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NOT_OWNER",
+      "default_text_key": "detail.not_owner",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "EXPIRED",
+      "default_text_key": "chest.expired",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NO_RESERVE",
+      "default_text_key": "none",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "NO_MISSING_BOARD",
+      "default_text_key": "none",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "REPAIR_BLOCKED",
+      "default_text_key": "WindowRepairFailed",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "INVALID_TARGET",
+      "default_text_key": "interaction.target",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "UNSUPPORTED_VERSION",
+      "default_text_key": "operation.validation_failed",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "CONFIG_ERROR",
+      "default_text_key": "operation.validation_failed",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "IO_FAILURE",
+      "default_text_key": "operation.recovery_failed",
+      "retry_after_state_change": true,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    },
+    {
+      "code": "TECHNICAL_ERROR",
+      "default_text_key": "transaction.failed",
+      "retry_after_state_change": false,
+      "charge_on_rejection": 0,
+      "default_audience": "actor_only",
+      "dedupe_ticks": 20
+    }
+  ]
+}

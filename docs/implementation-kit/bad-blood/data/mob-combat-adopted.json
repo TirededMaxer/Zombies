@@ -1,0 +1,1344 @@
+{
+  "status": "ZAP algorithm contracts + source attributes + authorized project skill defaults",
+  "mobs": [
+    {
+      "name": "Adam",
+      "melee_base_hp": 6,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Cave Spider",
+      "melee_base_hp": 4,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Charged Creeper",
+      "melee_base_hp": 0,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "self_explosion",
+        "trigger_radius": 3,
+        "windup_ticks": 20,
+        "cooldown_ticks": 40,
+        "radius": 5,
+        "damage_hp": 10,
+        "kill_self": true,
+        "trigger_on_damage": true
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Clarence",
+      "melee_base_hp": 9,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Creeper",
+      "melee_base_hp": 0,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "self_explosion",
+        "trigger_radius": 3,
+        "windup_ticks": 20,
+        "cooldown_ticks": 40,
+        "radius": 3,
+        "damage_hp": 6,
+        "kill_self": true,
+        "trigger_on_damage": false
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Ellie",
+      "melee_base_hp": 6,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Empowered Zombie",
+      "melee_base_hp": 7,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Gertrude",
+      "melee_base_hp": 8,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Herobrine",
+      "melee_base_hp": 9,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "summon",
+        "mob": "Herobrine's Minion",
+        "families": [
+          "Herobrine's Minion",
+          "Invisible Zombie"
+        ],
+        "count": 2,
+        "interval_ticks": 120,
+        "max_alive": 2
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": true,
+      "spawn_profile": "herobrine",
+      "traits": {
+        "teleport_damage_fraction": 0.1,
+        "repeat_teleport": true,
+        "teleport_sites": {
+          "kind": "SITES",
+          "sites": [
+            {
+              "region": "courtyard",
+              "position": [
+                16.5,
+                68,
+                0.5
+              ]
+            },
+            {
+              "region": "mansion",
+              "position": [
+                -7.5,
+                73,
+                0.5
+              ]
+            },
+            {
+              "region": "library",
+              "position": [
+                -8.5,
+                73,
+                -34.5
+              ]
+            },
+            {
+              "region": "crypts",
+              "position": [
+                -21.5,
+                67,
+                9.5
+              ]
+            },
+            {
+              "region": "dungeon",
+              "position": [
+                -18.5,
+                67,
+                -37.5
+              ]
+            },
+            {
+              "region": "balcony",
+              "position": [
+                -45.5,
+                73,
+                -5.5
+              ]
+            },
+            {
+              "region": "great_hall",
+              "position": [
+                -27.5,
+                73,
+                0.5
+              ]
+            }
+          ]
+        },
+        "age_movement_gain": 0.01,
+        "age_movement_cap": 2
+      }
+    },
+    {
+      "name": "Herobrine's Minion",
+      "melee_base_hp": 8,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "field",
+      "traits": {
+        "teleport_damage_fraction": 0.5,
+        "repeat_teleport": false,
+        "teleport_sites": {
+          "kind": "SITES",
+          "sites": [
+            {
+              "region": "courtyard",
+              "position": [
+                16.5,
+                68,
+                0.5
+              ]
+            },
+            {
+              "region": "mansion",
+              "position": [
+                -7.5,
+                73,
+                0.5
+              ]
+            },
+            {
+              "region": "library",
+              "position": [
+                -8.5,
+                73,
+                -34.5
+              ]
+            },
+            {
+              "region": "crypts",
+              "position": [
+                -21.5,
+                67,
+                9.5
+              ]
+            },
+            {
+              "region": "dungeon",
+              "position": [
+                -18.5,
+                67,
+                -37.5
+              ]
+            },
+            {
+              "region": "balcony",
+              "position": [
+                -45.5,
+                73,
+                -5.5
+              ]
+            },
+            {
+              "region": "great_hall",
+              "position": [
+                -27.5,
+                73,
+                0.5
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Invisible Zombie",
+      "melee_base_hp": 6,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "King Slime",
+      "melee_base_hp": 6,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "summon",
+        "mob": "Slime",
+        "count": 1,
+        "interval_ticks": 100,
+        "max_alive": 2
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": true,
+      "spawn_profile": "window",
+      "traits": {
+        "rain_movement": 1.25,
+        "rain_damage": 1.25
+      }
+    },
+    {
+      "name": "Lily",
+      "melee_base_hp": 5,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Pig Zombie",
+      "melee_base_hp": 5,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": true,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Slime",
+      "melee_base_hp": 0,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": 2,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "slime_field"
+    },
+    {
+      "name": "Slime Zombie",
+      "melee_base_hp": 3,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "melee_only",
+        "on_death": {
+          "mob": "Slime",
+          "count": 1
+        }
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window",
+      "traits": {
+        "rain_movement": 1.25,
+        "rain_damage": 1.25
+      }
+    },
+    {
+      "name": "Steve",
+      "melee_base_hp": 6,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Werewolf",
+      "melee_base_hp": 4,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Witch",
+      "melee_base_hp": 2,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "potion",
+        "range": 14,
+        "windup_ticks": 15,
+        "cooldown_ticks": 60,
+        "count": 1,
+        "speed": 1.0,
+        "gravity": 0.05,
+        "damage_hp": 6,
+        "blast_radius": 4
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window",
+      "traits": {
+        "heal_hp": 4,
+        "heal_ticks": 80,
+        "distant_haste_gain": 0.05,
+        "distant_haste_cap": 3,
+        "distant_haste_ticks": 40
+      }
+    },
+    {
+      "name": "Wither",
+      "melee_base_hp": 0,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": true,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "fireball_burst",
+        "range": 20,
+        "windup_ticks": 20,
+        "cooldown_ticks": 60,
+        "count": 1,
+        "speed": 0.55,
+        "gravity": 0,
+        "damage_hp": 3,
+        "blast_radius": 1.5
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": true,
+      "spawn_profile": "wither",
+      "traits": {
+        "heal_hp": 1,
+        "heal_ticks": 20
+      }
+    },
+    {
+      "name": "Wither Skeleton",
+      "melee_base_hp": 6,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": true,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "field",
+      "headshot_shield": true
+    },
+    {
+      "name": "Wither Zombie",
+      "melee_base_hp": 7,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Zombie",
+      "melee_base_hp": 3,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Zombie Wolf",
+      "melee_base_hp": 3,
+      "damage_origin": "Selected effective combat damage; source attack/Strength are retained separately. Growth/difficulty uses inherited combat pipeline pending native balancing.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "instant_kill": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    }
+  ],
+  "boss_bar": {
+    "segments": 20,
+    "format": "&8[&c%health_bar%&8]",
+    "filled_char": "|",
+    "empty_char": "|",
+    "filled_count": "ceil(20*hp/maxHP), min1 while alive",
+    "empty_color": "&8",
+    "update_ticks": 2,
+    "anchor": "actual native body top + .35",
+    "view_distance": 32
+  },
+  "ranged": {
+    "require_los": true,
+    "stop_moving_during_windup": true,
+    "projectile_lifetime_ticks": 100,
+    "can_hit_players": "connected ALIVE arena only",
+    "terrain_damage": false,
+    "projectile_collision": "swept sphere radius.15 against blocks and player AABBs; nearest collision; no through-wall blasts",
+    "damage": "specific skill damage * current difficulty factor once; no melee round growth",
+    "all_projectiles_cleanup": "emitter death cancels unlaunched burst; launched projectiles remain until hit/expiry unless match ends"
+  },
+  "children": {
+    "bindings": "wave-design child_spawn_project_defaults plus skill summon contracts",
+    "size_magma_cube": 2,
+    "positions": "golden-angle offsets radius.5 around parent; validate collision; queue before parent removal",
+    "parent_dead": "existing children persist; periodic summons stop",
+    "cap": "96 combined children; suppress new child attempts if cap reached; no reward; primary quotas untouched",
+    "scheduled_count": false,
+    "scoreboard": true,
+    "kill_stat": true,
+    "powerup_drop": false,
+    "lifetime_ticks": 600
+  },
+  "special_boundary": "Bad Blood: window, field and stationary Wither spawns; map-specific traits, encounters and boss abilities below. Numeric reconstruction choices are identified at their owning fields.",
+  "spawn_profiles": {
+    "window": {
+      "kind": "WINDOW"
+    },
+    "slime_field": {
+      "kind": "SITES",
+      "sites": [
+        {
+          "region": "courtyard",
+          "position": [
+            16.5,
+            68,
+            0.5
+          ]
+        }
+      ]
+    },
+    "field": {
+      "kind": "SITES",
+      "overflow_distance": 1.5,
+      "separation": 0.8,
+      "sites": [
+        {
+          "region": "courtyard",
+          "position": [
+            16.5,
+            68,
+            0.5
+          ]
+        },
+        {
+          "region": "mansion",
+          "position": [
+            -7.5,
+            73,
+            0.5
+          ]
+        },
+        {
+          "region": "library",
+          "position": [
+            -8.5,
+            73,
+            -34.5
+          ]
+        },
+        {
+          "region": "crypts",
+          "position": [
+            -21.5,
+            67,
+            9.5
+          ]
+        },
+        {
+          "region": "dungeon",
+          "position": [
+            -18.5,
+            67,
+            -37.5
+          ]
+        },
+        {
+          "region": "balcony",
+          "position": [
+            -45.5,
+            73,
+            -5.5
+          ]
+        },
+        {
+          "region": "great_hall",
+          "position": [
+            -27.5,
+            73,
+            0.5
+          ]
+        }
+      ]
+    },
+    "wither": {
+      "kind": "FIXED",
+      "stationary": true,
+      "airborne": true,
+      "sites": [
+        {
+          "region": "great_hall",
+          "position": [
+            -27.5,
+            73,
+            0.5
+          ],
+          "yaw": -90
+        }
+      ]
+    },
+    "herobrine": {
+      "kind": "FIXED",
+      "sites": [
+        {
+          "region": "great_hall",
+          "position": [
+            -29.5,
+            73,
+            0.5
+          ]
+        }
+      ]
+    }
+  },
+  "bad_blood": {
+    "rain_after_region": "mansion",
+    "hall_region": "great_hall",
+    "hall_round": 20,
+    "encounters": [
+      {
+        "id": "crypt_spiders",
+        "region": "crypts",
+        "power": false,
+        "spawns": [
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -20.5,
+              67,
+              10.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -19.5,
+              67,
+              10.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -18.5,
+              67,
+              10.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -20.5,
+              67,
+              10.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -19.5,
+              67,
+              11.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dungeon_spiders",
+        "region": "dungeon",
+        "power": false,
+        "spawns": [
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -17.5,
+              67,
+              -36.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -16.5,
+              67,
+              -36.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -15.5,
+              67,
+              -36.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -17.5,
+              67,
+              -35.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -16.5,
+              67,
+              -35.5
+            ]
+          },
+          {
+            "mob": "Cave Spider",
+            "position": [
+              -15.5,
+              67,
+              -35.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "library_undead",
+        "region": "library",
+        "power": false,
+        "spawns": [
+          {
+            "mob": "Adam",
+            "position": [
+              -7.5,
+              73,
+              -35.5
+            ]
+          },
+          {
+            "mob": "Steve",
+            "position": [
+              -10.5,
+              73,
+              -35.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "graveyard_undead",
+        "region": "graveyard",
+        "power": false,
+        "spawns": [
+          {
+            "mob": "Gertrude",
+            "position": [
+              -21.5,
+              67,
+              36.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "power_undead",
+        "region": "balcony",
+        "power": true,
+        "spawns": [
+          {
+            "mob": "Clarence",
+            "position": [
+              -44.5,
+              73,
+              -4.5
+            ]
+          }
+        ]
+      }
+    ],
+    "ellie_cocoa": {
+      "lifetime_ticks": 80,
+      "arming_ticks": 10,
+      "radius": 1.25,
+      "damage_hp": 2
+    },
+    "clarence_lightning": {
+      "interval_ticks": 100,
+      "damage_hp": 0.5
+    },
+    "special_parameter_origin": "mechanic types from source; cocoa timing/damage and Clarence interval/damage reconstruction choices",
+    "lily_companions": {
+      "normal": 1,
+      "hard": 2,
+      "rip": 3
+    },
+    "hero_lightning_hp": {
+      "normal": 8,
+      "hard": 15,
+      "rip": 25
+    },
+    "hero_lightning_origin": "50/25 percent thresholds and RIP 25HP from source; normal/hard effective damage reconstruction choices",
+    "wither": {
+      "first_ticks": 100,
+      "cooldown_ticks": 160,
+      "windup_ticks": 30,
+      "inferno_ticks": 60,
+      "lightning_hp": 3,
+      "inferno_hp": 2,
+      "quake_velocity_min": 0.42,
+      "quake_velocity_max": 1.0,
+      "parameter_origin": "attack types and regeneration from source; skill timing, damage and launch velocity are explicit reconstruction choices"
+    },
+    "placement_origin": "measured support cells; event anchors reconstruction choice pending native/video check",
+    "death_line_keys": {
+      "Lily": [
+        "bad_blood.death.lily.0"
+      ],
+      "Adam": [
+        "bad_blood.death.adam.0",
+        "bad_blood.death.adam.1"
+      ],
+      "Steve": [
+        "bad_blood.death.steve.0",
+        "bad_blood.death.steve.1"
+      ],
+      "Clarence": [
+        "bad_blood.death.clarence.0"
+      ],
+      "Gertrude": [
+        "bad_blood.death.gertrude.0"
+      ]
+    }
+  }
+}

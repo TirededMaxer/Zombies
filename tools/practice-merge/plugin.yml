@@ -1,0 +1,9 @@
+name: PracticeBridge
+version: '1.0.0'
+main: local.practicebridge.PracticeBridge
+softdepend: [Zombies]
+loadbefore: [Alley]
+commands:
+  hub:
+    aliases: [lobby, spawn]
+    description: Return from a game to the shared lobby.

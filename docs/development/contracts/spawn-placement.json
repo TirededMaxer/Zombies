@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "scope": "Project engineering placement, not verified Hypixel behavior",
+  "decision": "D55",
+  "dimensions": "actual unregistered controlled native entity width/length after baby/size setters",
+  "primary": {
+    "logical_id": "retained per pending token across retries",
+    "candidate_sort": "window id ascending",
+    "draw": "one windows-stream bounded draw on first nonempty eligible set",
+    "retry": "first current eligible id >= original preferred id, else first eligible id",
+    "attempts_per_call": 1,
+    "zero_candidates_draws": 0
+  },
+  "boss": {
+    "region": "alley",
+    "position_source": "mob-combat-adopted#/boss_spawn/position",
+    "avoid_alive_radius": 3,
+    "radius_boundary": "inclusive legal distance >=3",
+    "window_draws": 0
+  },
+  "child": {
+    "region_source": "captured parentAnchor",
+    "window_draws": 0,
+    "preferred": "golden angle offset, i from0, radius0.5",
+    "queue_deadline": "queuedTick+20 exclusive"
+  },
+  "registration": {
+    "position_squared_error_max": 1e-12,
+    "checks": [
+      "preflight actual support/body",
+      "configured preinsert body",
+      "postinsert actual position/body",
+      "lifecycle internal initialization before token commit"
+    ],
+    "rollback_failure": "fatal SpawnFault, orphan retained",
+    "rotation": "window adopted yaw/pitch; boss adopted yaw/pitch; child0/0"
+  },
+  "cases": [
+    {
+      "id": "PLACE-ZERO_CANDIDATES",
+      "topic": "ZERO_CANDIDATES",
+      "given": "无合法窗口，临时handle已为尺寸预检创建。",
+      "when": "尝试生成，再恢复一个安全窗口于后续tick重试。",
+      "then": "第一次零随机抽数/零active/配额pending/临时句柄清除；成功时沿用逻辑ID且bornTick为实际成功tick。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-RETRY_PREFERENCE",
+      "topic": "RETRY_PREFERENCE",
+      "given": "首次合法列表选择了窗口，实际注册失败且undo成功。",
+      "when": "同token后续重试。",
+      "then": "保留逻辑ID与原首选，不重抽；bornTick/阶段在实际生成时冻结。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-CANDIDATE_INVALIDATED",
+      "topic": "CANDIDATE_INVALIDATED",
+      "given": "已有首选窗口随后受阻或区域未开。",
+      "when": "按当前合法候选重验。",
+      "then": "按排序ID首个>=首选否则回环，零新抽数，不能在受阻窗口强行生成。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-REAL_DIMENSIONS",
+      "topic": "REAL_DIMENSIONS",
+      "given": "同一个窄安全空间，仅小实体身体可通过。",
+      "when": "分别提供实际大/小原生AABB预检与室内落点验证。",
+      "then": "大实体拒绝，小实体可选；不能以固定0.6×1.8估计替代真实尺寸。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-BOSS_SPHERE",
+      "topic": "BOSS_SPHERE",
+      "given": "alley开启，Boss固定点附近存在ALIVE玩家。",
+      "when": "Boss安全搜索，含三维距离恰好3及略小于3。",
+      "then": "仅alley合法点，距离>=3允许；零选窗抽数，未开alley不跨区出生。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-PREFLIGHT_ROLLBACK",
+      "topic": "PREFLIGHT_ROLLBACK",
+      "given": "尺寸/位置查询抛异常，临时句柄已登记。",
+      "when": "分别注入清理成功和清理失败。",
+      "then": "成功无泄漏且token保留；失败fatal SpawnFault保留orphan并终局再次清理。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-CHILD_PLAN",
+      "topic": "CHILD_PLAN",
+      "given": "越窗Magma战斗死亡且3子名额已预留。",
+      "when": "按父ID/childIndex尝试黄金角子位置。",
+      "then": "同parentAnchor区域、实际bornTick，零窗口随机数；cleanup不分裂。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-OWNER_LIFETIME",
+      "topic": "OWNER_LIFETIME",
+      "given": "placement绑定场次A且曾终止。",
+      "when": "提交场次B计划或关闭后计划。",
+      "then": "owner线程检查/foreign或closed拒绝，不能创建或消费另场资源。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-UNLOADED_CHUNK",
+      "topic": "UNLOADED_CHUNK",
+      "given": "候选窗口chunk未加载。",
+      "when": "尝试生成，随后经世界管理恢复已存chunk。",
+      "then": "未加载不当空气；失败临时handle清理/不抽数，恢复后可以重验。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-POST_INSERT_FAILURE",
+      "topic": "POST_INSERT_FAILURE",
+      "given": "实体已插入世界，但生命周期内部dueTick计算溢出或注册监听改变位置/尺寸。",
+      "when": "完成登记前触发后置验证。",
+      "then": "清实际实体且无active/成功事件；undo失败保留孤儿，不能留下仅世界存在的怪。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "PLACE-CHILD_NEIGHBOR",
+      "topic": "CHILD_NEIGHBOR",
+      "given": "父anchor在alley，黄金角preferred位于已开hotel邻区。",
+      "when": "子怪安全搜索。",
+      "then": "allowedRegions来自父anchor；只能回alley安全点或等候，不能出生hotel。",
+      "chapter": "details/23-rejection-placement.md",
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    }
+  ]
+}

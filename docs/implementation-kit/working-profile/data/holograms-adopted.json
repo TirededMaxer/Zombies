@@ -1,0 +1,1066 @@
+{
+  "entries": [
+    {
+      "id": "weapon_1",
+      "region_id": "apartments",
+      "anchor": [
+        1.5,
+        76.6,
+        24.88
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "sniper",
+        "goldValue": 700
+      },
+      "icon": "WOOD_SPADE",
+      "icon_anchor": [
+        1.5,
+        76.5,
+        24.88
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 200
+    },
+    {
+      "id": "weapon_2",
+      "region_id": "office",
+      "anchor": [
+        45.12,
+        76.6,
+        46.5
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "shotgun",
+        "goldValue": 500
+      },
+      "icon": "IRON_HOE",
+      "icon_anchor": [
+        45.12,
+        76.5,
+        46.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 250
+    },
+    {
+      "id": "weapon_3",
+      "region_id": "hotel",
+      "anchor": [
+        -10.879999999999999,
+        68.6,
+        30.5
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "rifle",
+        "goldValue": 500
+      },
+      "icon": "STONE_HOE",
+      "icon_anchor": [
+        -10.879999999999999,
+        68.5,
+        30.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 250
+    },
+    {
+      "id": "armor_1",
+      "region_id": "hotel",
+      "anchor": [
+        -2.88,
+        75.5,
+        -1.5
+      ],
+      "line_keys": [
+        "armor.LEATHER.UPPER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 50
+      },
+      "icon": "LEATHER_CHESTPLATE",
+      "icon_anchor": [
+        -2.88,
+        76.5,
+        -1.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "armor.LEATHER.UPPER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.LEATHER.UPPER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_2",
+      "region_id": "apartments",
+      "anchor": [
+        -4.5,
+        75.5,
+        58.88
+      ],
+      "line_keys": [
+        "armor.IRON.LOWER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 700
+      },
+      "icon": "IRON_LEGGINGS",
+      "icon_anchor": [
+        -4.5,
+        76.5,
+        58.88
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "armor.IRON.LOWER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.IRON.LOWER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_3",
+      "region_id": "rooftop",
+      "anchor": [
+        -44.88,
+        82.5,
+        44.5
+      ],
+      "line_keys": [
+        "armor.IRON.UPPER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 800
+      },
+      "icon": "IRON_CHESTPLATE",
+      "icon_anchor": [
+        -44.88,
+        83.5,
+        44.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "armor.IRON.UPPER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.IRON.UPPER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_4",
+      "region_id": "gallery",
+      "anchor": [
+        36.5,
+        75.5,
+        73.88
+      ],
+      "line_keys": [
+        "armor.GOLD.UPPER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 500
+      },
+      "icon": "GOLD_CHESTPLATE",
+      "icon_anchor": [
+        36.5,
+        76.5,
+        73.88
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "armor.GOLD.UPPER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.GOLD.UPPER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_5",
+      "region_id": "office",
+      "anchor": [
+        56.88,
+        75.5,
+        41.5
+      ],
+      "line_keys": [
+        "armor.LEATHER.LOWER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 75
+      },
+      "icon": "LEATHER_LEGGINGS",
+      "icon_anchor": [
+        56.88,
+        76.5,
+        41.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "armor.LEATHER.LOWER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.LEATHER.LOWER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_1",
+      "region_id": "hotel",
+      "anchor": [
+        16.88,
+        76.85,
+        -11.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "frozen_bullets",
+        "goldValue": 1000
+      },
+      "icon": "GHAST_TEAR",
+      "icon_anchor": [
+        16.88,
+        76.75,
+        -11.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_2",
+      "region_id": "gallery",
+      "anchor": [
+        15.12,
+        76.85,
+        48.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "speed",
+        "goldValue": 500
+      },
+      "icon": "SUGAR",
+      "icon_anchor": [
+        15.12,
+        76.75,
+        48.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_3",
+      "region_id": "rooftop",
+      "anchor": [
+        -15.12,
+        83.85,
+        45.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "extra_health",
+        "goldValue": 1000
+      },
+      "icon": "GOLD_NUGGET",
+      "icon_anchor": [
+        -15.12,
+        83.75,
+        45.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_4",
+      "region_id": "hotel",
+      "anchor": [
+        9.5,
+        69.85,
+        5.12
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "flame_bullets",
+        "goldValue": 750
+      },
+      "icon": "BLAZE_POWDER",
+      "icon_anchor": [
+        9.5,
+        69.75,
+        5.12
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_5",
+      "region_id": "office",
+      "anchor": [
+        41.88,
+        76.85,
+        45.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "extra_weapon",
+        "goldValue": 1500
+      },
+      "icon": "IRON_INGOT",
+      "icon_anchor": [
+        41.88,
+        76.75,
+        45.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_6",
+      "region_id": "apartments",
+      "anchor": [
+        -3.88,
+        77.85,
+        35.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "quick_fire",
+        "goldValue": 1000
+      },
+      "icon": "REDSTONE",
+      "icon_anchor": [
+        -3.88,
+        77.75,
+        35.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_7",
+      "region_id": "alley",
+      "anchor": [
+        12.12,
+        68.85,
+        33.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "fast_revive",
+        "goldValue": 500
+      },
+      "icon": "COOKIE",
+      "icon_anchor": [
+        12.12,
+        68.75,
+        33.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Actual mapped purchase button; Fast Revive button corrected to12/68/33.",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "power_switch",
+      "region_id": "power_station",
+      "anchor": [
+        6.5,
+        83.1,
+        43.5
+      ],
+      "line_keys": [
+        "PowerSwitch/HologramHeader",
+        "PowerSwitch/ActiveHologramFooter"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "icon": null,
+      "icon_anchor": [
+        6.5,
+        83.0,
+        43.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "2026-10-14 user image2: shop display group lowered1.5 blocks to panel center; marker label renders origin+.5, small hand icon above first line.",
+      "state_sets": {
+        "off": [
+          "PowerSwitch/HologramHeader",
+          "PowerSwitch/InactiveHologramFooter"
+        ],
+        "on": [
+          "PowerSwitch/HologramHeader",
+          "PowerSwitch/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "team_machine",
+      "region_id": "rooftop",
+      "anchor": [
+        -39.5,
+        83.1,
+        51.5
+      ],
+      "line_keys": [
+        "TeamMachine/HologramHeader",
+        "TeamMachine/ActiveHologramFooter"
+      ],
+      "params": {},
+      "icon": null,
+      "icon_anchor": [
+        -39.5,
+        83.0,
+        51.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "2026-10-14 user image2: shop display group lowered1.5 blocks to panel center; marker label renders origin+.5, small hand icon above first line.",
+      "state_sets": {
+        "off": [
+          "TeamMachine/HologramHeader",
+          "TeamMachine/InactiveHologramFooter"
+        ],
+        "on": [
+          "TeamMachine/HologramHeader",
+          "TeamMachine/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "ultimate_machine",
+      "region_id": "garden",
+      "anchor": [
+        17.5,
+        69.1,
+        -31.8
+      ],
+      "line_keys": [
+        "UltimateMachine/HologramHeader",
+        "UltimateMachine/ActiveHologramFooter"
+      ],
+      "params": {
+        "goldValue": 1500
+      },
+      "icon": null,
+      "icon_anchor": [
+        17.5,
+        69,
+        -31.8
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "2026-10-14 user image2: shop display group lowered1.5 blocks to panel center; marker label renders origin+.5, small hand icon above first line.",
+      "state_sets": {
+        "off": [
+          "UltimateMachine/HologramHeader",
+          "UltimateMachine/InactiveHologramFooter"
+        ],
+        "on": [
+          "UltimateMachine/HologramHeader",
+          "UltimateMachine/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "chest_hotel",
+      "anchor": [
+        -8.5,
+        69.1,
+        24.0
+      ],
+      "region_id": "hotel",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Exact double chest geometric center, not first block center.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_apartments",
+      "anchor": [
+        -7.5,
+        77.1,
+        50.0
+      ],
+      "region_id": "apartments",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Exact double chest geometric center, not first block center.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_office",
+      "anchor": [
+        34.5,
+        77.1,
+        48.0
+      ],
+      "region_id": "office",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Exact double chest geometric center, not first block center.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_gallery",
+      "anchor": [
+        39.5,
+        77.1,
+        66.0
+      ],
+      "region_id": "gallery",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Exact double chest geometric center, not first block center.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "chest_power_station",
+      "anchor": [
+        5.5,
+        84.1,
+        50.0
+      ],
+      "region_id": "power_station",
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "visibility": "active chest only",
+      "anchor_origin": "Exact double chest geometric center, not first block center.",
+      "idle_y_offset": -0.6
+    },
+    {
+      "id": "door_1",
+      "anchor": [
+        11.5,
+        71.0,
+        21.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "hotel",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_2",
+      "anchor": [
+        26.5,
+        71.0,
+        43.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "office",
+        "goldValue": 500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_3",
+      "anchor": [
+        17.5,
+        71.0,
+        -7.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "garden",
+        "goldValue": 500
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_4",
+      "anchor": [
+        7.5,
+        78.0,
+        3.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "apartments",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_5",
+      "anchor": [
+        -7.5,
+        79.0,
+        30.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "power_station",
+        "goldValue": 1000
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_6",
+      "anchor": [
+        14.5,
+        78.5,
+        54.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "gallery",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_7",
+      "anchor": [
+        36.5,
+        78.0,
+        57.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "gallery",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "door_8",
+      "anchor": [
+        -13.5,
+        85.0,
+        54.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "rooftop",
+        "goldValue": 750
+      },
+      "visibility": "closed door only; localized target region from querying side",
+      "color_evidence": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg"
+    },
+    {
+      "id": "weapon_4",
+      "region_id": "power_station",
+      "anchor": [
+        3.5,
+        83.6,
+        58.88
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "rocket_launcher",
+        "goldValue": 900
+      },
+      "icon": "STONE_SPADE",
+      "icon_anchor": [
+        3.5,
+        83.5,
+        58.88
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "anchor_origin": "Measured actual iron panel face center from converted map, 2026-10-14; native item-hand offset compensated in renderer.",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 400
+    }
+  ],
+  "line_spacing": 0.25,
+  "render": "per-viewer packet armor stands; NoGravity,Invisible,Marker,CustomNameVisible; icons are packet item/stand models, no pickup",
+  "icon_rotation_degrees_per_tick": 3,
+  "icon_bob_amplitude": 0.08,
+  "icon_bob_period_ticks": 60,
+  "view_distance": 32,
+  "update_ticks": 5,
+  "static_display_refresh": "only on purchase/power/locale/region/box state change",
+  "name_substitutions": "resolve region/weapon/perk IDs to current locale before formatting",
+  "model_dedup": "disable/remove source template label entities within adopted interactive spots before spawning dynamic labels; retain unrelated decoration; model catalog IDs used for restoration",
+  "remaining": "vanilla1.8.9 image comparison for offsets, icon orientation and glyph wrapping",
+  "chest_prize_render": {
+    "visible_stages": [
+      "ROLLING",
+      "CLAIMABLE"
+    ],
+    "weapon": "RenderView.displayWeapon only",
+    "model": "small invisible armed armor stand, native hand item",
+    "position": "actual paired chest mean x/z, chest base y+.45; bob amplitude.04",
+    "count": 1,
+    "retire_on": [
+      "claim",
+      "expire",
+      "migrate",
+      "leave"
+    ]
+  }
+}

@@ -1,0 +1,4208 @@
+{
+  "menus": {
+    "team": {
+      "size": 27,
+      "title_key": "TeamMachine/InventoryName",
+      "items": [
+        {
+          "id": "ammo_supply",
+          "slot": 11,
+          "material": "ARROW",
+          "data": 0,
+          "amount": 1,
+          "name_by_state": {
+            "enabled": "team.ammo_supply.enabled",
+            "insufficient_gold": "team.ammo_supply.insufficient_gold"
+          },
+          "lore": [
+            "team.ammo_supply.lore.0",
+            "blank",
+            "menu.cost",
+            "blank",
+            "menu.purchase"
+          ],
+          "cost_initial": 1000,
+          "action": "ammo_supply",
+          "disabled_reasons": [
+            "requires_power",
+            "insufficient_gold",
+            "no_targets",
+            "not_alive"
+          ],
+          "disabled_last_line": "corresponding error key",
+          "layout_origin": "27slot observed team machine, central golden apple confirmed; outer slots inherited source layout"
+        },
+        {
+          "id": "full_revive",
+          "slot": 13,
+          "material": "GOLDEN_APPLE",
+          "data": 0,
+          "amount": 1,
+          "name_by_state": {
+            "enabled": "team.full_revive.enabled",
+            "insufficient_gold": "team.full_revive.insufficient_gold"
+          },
+          "lore": [
+            "team.full_revive.lore.0",
+            "team.full_revive.lore.1",
+            "blank",
+            "menu.cost",
+            "blank",
+            "menu.purchase"
+          ],
+          "cost_initial": 2000,
+          "action": "full_revive",
+          "disabled_reasons": [
+            "requires_power",
+            "insufficient_gold",
+            "no_targets",
+            "not_alive"
+          ],
+          "disabled_last_line": "corresponding error key",
+          "layout_origin": "27slot observed team machine, central golden apple confirmed; outer slots inherited source layout"
+        },
+        {
+          "id": "dragons_wrath",
+          "slot": 15,
+          "material": "DRAGON_EGG",
+          "data": 0,
+          "amount": 1,
+          "name_by_state": {
+            "enabled": "team.dragons_wrath.enabled",
+            "insufficient_gold": "team.dragons_wrath.insufficient_gold"
+          },
+          "lore": [
+            "team.dragons_wrath.lore.0",
+            "team.dragons_wrath.lore.1",
+            "blank",
+            "menu.cost",
+            "blank",
+            "menu.purchase"
+          ],
+          "cost_initial": 3000,
+          "action": "dragons_wrath",
+          "disabled_reasons": [
+            "requires_power",
+            "insufficient_gold",
+            "no_targets",
+            "not_alive"
+          ],
+          "disabled_last_line": "corresponding error key",
+          "layout_origin": "27slot observed team machine, central golden apple confirmed; outer slots inherited source layout"
+        },
+        {
+          "slot": 22,
+          "material": "BARRIER",
+          "name_key": "TeamMachine/CloseItem/DisplayName",
+          "action": "close"
+        }
+      ],
+      "visual_evidence": "video-visual-audit.json#team_layout"
+    },
+    "difficulty": {
+      "size": 36,
+      "title_key": "menu.difficulty",
+      "items": [
+        {
+          "slot": 11,
+          "material": "SKULL_ITEM",
+          "data": 2,
+          "name_key": "menu.difficulty.normal.name",
+          "action": "select_normal",
+          "lore": [
+            "menu.select"
+          ]
+        },
+        {
+          "slot": 13,
+          "material": "SKULL_ITEM",
+          "data": 2,
+          "name_key": "menu.difficulty.hard.name",
+          "action": "select_hard",
+          "lore": [
+            "menu.select"
+          ]
+        },
+        {
+          "slot": 15,
+          "material": "SKULL_ITEM",
+          "data": 2,
+          "name_key": "menu.difficulty.rip.name",
+          "action": "select_rip",
+          "lore": [
+            "menu.select"
+          ]
+        },
+        {
+          "slot": 31,
+          "material": "BARRIER",
+          "name_key": "TeamMachine/CloseItem/DisplayName",
+          "action": "close"
+        }
+      ],
+      "slot_origin": "observed11/13/31 candidates;RIP15 chosen symmetry"
+    },
+    "teleport": {
+      "size": 27,
+      "title_key": "Spectator/Teleporter/InventoryName",
+      "dynamic_player_slots": [
+        10,
+        12,
+        14,
+        16
+      ],
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "skin": "target GameProfile",
+      "name_template": "score.player",
+      "action": "teleport to selected connected ALIVE teammate safe stand; remain spectator",
+      "close_slot": 22
+    },
+    "spectator_settings": {
+      "size": 9,
+      "title_key": "spectator.settings",
+      "items": [
+        {
+          "slot": 1,
+          "material": "FEATHER",
+          "name_key": "spectator.speed",
+          "speed": 1,
+          "fly_speed": 0.1,
+          "action": "set_fly_speed"
+        },
+        {
+          "slot": 3,
+          "material": "FEATHER",
+          "name_key": "spectator.speed",
+          "speed": 2,
+          "fly_speed": 0.2,
+          "action": "set_fly_speed"
+        },
+        {
+          "slot": 5,
+          "material": "FEATHER",
+          "name_key": "spectator.speed",
+          "speed": 3,
+          "fly_speed": 0.3,
+          "action": "set_fly_speed"
+        },
+        {
+          "slot": 7,
+          "material": "FEATHER",
+          "name_key": "spectator.speed",
+          "speed": 4,
+          "fly_speed": 0.4,
+          "action": "set_fly_speed"
+        }
+      ]
+    }
+  },
+  "inventory": {
+    "alive": [
+      {
+        "slot": 0,
+        "content": "owned_melee"
+      },
+      {
+        "slot": 1,
+        "content": "primary_gun"
+      },
+      {
+        "slot": 2,
+        "content": "secondary_gun_or_placeholder"
+      },
+      {
+        "slot": 3,
+        "content": "extra_weapon_or_air_until_unlocked"
+      },
+      {
+        "slot": 4,
+        "content": "SKILL"
+      },
+      {
+        "slot": 5,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 6,
+        "content": "perk0_or_placeholder"
+      },
+      {
+        "slot": 7,
+        "content": "perk1_or_placeholder"
+      },
+      {
+        "slot": 8,
+        "content": "perk2_or_placeholder"
+      },
+      {
+        "slot": 9,
+        "content": "BUILDABLE"
+      },
+      {
+        "slot": 10,
+        "content": "BUILDABLE"
+      },
+      {
+        "slot": 11,
+        "content": "BUILDABLE"
+      },
+      {
+        "slot": 12,
+        "content": "BUILDABLE"
+      },
+      {
+        "slot": 13,
+        "content": "BUILDABLE"
+      },
+      {
+        "slot": 14,
+        "content": "BUILDABLE"
+      },
+      {
+        "slot": 15,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 16,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 17,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 18,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 19,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 20,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 21,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 22,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 23,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 24,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 25,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 26,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 27,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 28,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 29,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 30,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 31,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 32,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 33,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 34,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 35,
+        "content": "EMPTY"
+      }
+    ],
+    "downed": [
+      {
+        "slot": 0,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 1,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 2,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 3,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 4,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 5,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 6,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 7,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 8,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 9,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 10,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 11,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 12,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 13,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 14,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 15,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 16,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 17,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 18,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 19,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 20,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 21,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 22,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 23,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 24,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 25,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 26,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 27,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 28,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 29,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 30,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 31,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 32,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 33,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 34,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 35,
+        "content": "EMPTY"
+      }
+    ],
+    "dead_spectator": [
+      {
+        "slot": 0,
+        "content": "COMPASS:teleporter"
+      },
+      {
+        "slot": 1,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 2,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 3,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 4,
+        "content": "REDSTONE:spectator_settings"
+      },
+      {
+        "slot": 5,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 6,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 7,
+        "content": "PAPER:play_again"
+      },
+      {
+        "slot": 8,
+        "content": "BED:return_lobby"
+      },
+      {
+        "slot": 9,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 10,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 11,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 12,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 13,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 14,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 15,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 16,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 17,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 18,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 19,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 20,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 21,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 22,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 23,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 24,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 25,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 26,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 27,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 28,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 29,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 30,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 31,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 32,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 33,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 34,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 35,
+        "content": "EMPTY"
+      }
+    ],
+    "waiting": [
+      {
+        "slot": 0,
+        "content": "WRITTEN_BOOK:how_to_play"
+      },
+      {
+        "slot": 1,
+        "content": "WOOD_HOE:practice_gun"
+      },
+      {
+        "slot": 2,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 3,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 4,
+        "content": "CHEST:difficulty"
+      },
+      {
+        "slot": 5,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 6,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 7,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 8,
+        "content": "BED:return_lobby"
+      },
+      {
+        "slot": 9,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 10,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 11,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 12,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 13,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 14,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 15,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 16,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 17,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 18,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 19,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 20,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 21,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 22,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 23,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 24,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 25,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 26,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 27,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 28,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 29,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 30,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 31,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 32,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 33,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 34,
+        "content": "EMPTY"
+      },
+      {
+        "slot": 35,
+        "content": "EMPTY"
+      }
+    ],
+    "placeholder": {
+      "by_role": {
+        "empty_gun": {
+          "material": "INK_SACK",
+          "data": 7,
+          "name_key": "inventory.empty_gun",
+          "slotNumber": "2 or3"
+        },
+        "empty_perk": {
+          "material": "INK_SACK",
+          "data": 8,
+          "name_key": "inventory.empty_perk"
+        },
+        "locked_gun": {
+          "material": "AIR",
+          "data": 0
+        },
+        "empty_skill": {
+          "material": "INK_SACK",
+          "data": 8,
+          "name_key": "inventory.empty_skill",
+          "description_keys": [
+            "inventory.empty_skill.lore"
+          ]
+        }
+      },
+      "origin": "video silhouette + official vanilla sprite comparison; moderate confidence in item identity, no NBT proof"
+    },
+    "inventory_click": "cancel all vanilla move/drop/drag/number-key/double-click actions; route only declared menu actions",
+    "armor": "live purchased armor slots maintained outside hotbar; spectator equipment invisible but corpse snapshot retains it",
+    "slot_origin": "source layout candidates + explicit project filler/actions; practice and spectator options partly authored",
+    "buildables": [
+      {
+        "slot": 9,
+        "recipe": "green_key_pass"
+      },
+      {
+        "slot": 10,
+        "recipe": "yellow_key_pass"
+      },
+      {
+        "slot": 11,
+        "recipe": "red_key_pass"
+      },
+      {
+        "slot": 12,
+        "recipe": "black_key_pass"
+      },
+      {
+        "slot": 13,
+        "recipe": "deployable_turret"
+      },
+      {
+        "slot": 14,
+        "recipe": "the_baller"
+      }
+    ]
+  },
+  "weapon_item_fixtures": [
+    {
+      "id": "skyline-00",
+      "weapon_id": "rifle",
+      "state": "base",
+      "material": "STONE_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-00.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 5.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 5.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 256,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 256"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 32"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/0",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-01",
+      "weapon_id": "rifle",
+      "state": "ultimate",
+      "material": "STONE_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-01.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 6.0,
+          "base_or_previous_upgrade_display": 5.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 5.0 HP → 6.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 280,
+          "base_or_previous_upgrade_display": 256,
+          "arrow_present": true,
+          "source_literal": "Ammo: 256 → 280"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 35,
+          "base_or_previous_upgrade_display": 32,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 32 → 35"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/1",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-02",
+      "weapon_id": "sniper",
+      "state": "ultimate",
+      "material": "WOOD_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-02.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 40.0,
+          "base_or_previous_upgrade_display": 30.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 30.0 HP → 40.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 60,
+          "base_or_previous_upgrade_display": 40,
+          "arrow_present": true,
+          "source_literal": "Ammo: 40 → 60"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": 4,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 4 → 5"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 1.0s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": 2.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 2.0s → 1.5s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/2",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-03",
+      "weapon_id": "pistol",
+      "state": "base",
+      "material": "WOOD_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-03.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 6.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 6.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 300,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 300"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/3",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-04",
+      "weapon_id": "pistol",
+      "state": "ultimate",
+      "material": "WOOD_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-04.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 6.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 6.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 450,
+          "base_or_previous_upgrade_display": 300,
+          "arrow_present": true,
+          "source_literal": "Ammo: 300 → 450"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 15,
+          "base_or_previous_upgrade_display": 10,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 10 → 15"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.4,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.4s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/4",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-05",
+      "weapon_id": "shotgun",
+      "state": "base",
+      "material": "IRON_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-05.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 4.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 4.5 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 65,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 65"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 5"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 1.4s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/5",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-06",
+      "weapon_id": "shotgun",
+      "state": "ultimate",
+      "material": "IRON_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-06.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 4.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 4.5 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 80,
+          "base_or_previous_upgrade_display": 65,
+          "arrow_present": true,
+          "source_literal": "Ammo: 65 → 80"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 5"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.4,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 1.4s → 1.0s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/6",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-07",
+      "weapon_id": "knife",
+      "state": "base",
+      "material": "IRON_SWORD",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-07.name",
+      "display_stats": {},
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/7",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-08",
+      "weapon_id": "knife",
+      "state": "ultimate",
+      "material": "IRON_SWORD",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-08.name",
+      "display_stats": {},
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/8",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-09",
+      "weapon_id": "the_puncher",
+      "state": "base",
+      "material": "DIAMOND_AXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-09.name",
+      "display_stats": {
+        "enemies_affected_display": {
+          "unit": "targets_display",
+          "display_value": 3,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Enemies Affected: 3"
+        },
+        "knockback_cooldown_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 5.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Knockback Cooldown: 5.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/9",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-10",
+      "weapon_id": "the_puncher",
+      "state": "ultimate",
+      "material": "DIAMOND_AXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-10.name",
+      "display_stats": {
+        "enemies_affected_display": {
+          "unit": "targets_display",
+          "display_value": 5,
+          "base_or_previous_upgrade_display": 3,
+          "arrow_present": true,
+          "source_literal": "Enemies Affected: 3 → 5"
+        },
+        "knockback_cooldown_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": 5.0,
+          "arrow_present": true,
+          "source_literal": "Knockback Cooldown: 5.0s → 3.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/10",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-11",
+      "weapon_id": "rocket_launcher",
+      "state": "base",
+      "material": "STONE_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-11.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 13.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 13.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 20,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 20"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 2.0s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 3.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/11",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-12",
+      "weapon_id": "rocket_launcher",
+      "state": "ultimate",
+      "material": "STONE_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-12.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 18.0,
+          "base_or_previous_upgrade_display": 13.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 13.0 HP → 18.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": 20,
+          "arrow_present": true,
+          "source_literal": "Ammo: 20 → 32"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": 2.0,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 2.0s → 1.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": 3.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 3.0s → 2.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/12",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-13",
+      "weapon_id": "zombie_zapper",
+      "state": "base",
+      "material": "DIAMOND_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-13.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 12.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 12.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 2.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/13",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-14",
+      "weapon_id": "zombie_zapper",
+      "state": "ultimate",
+      "material": "DIAMOND_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-14.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 18.0,
+          "base_or_previous_upgrade_display": 12.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 12.0 HP → 18.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 120,
+          "base_or_previous_upgrade_display": 100,
+          "arrow_present": true,
+          "source_literal": "Ammo: 100 → 120"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": 2.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 2.0s → 1.5s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/14",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-15",
+      "weapon_id": "gold_digger",
+      "state": "ultimate_1",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-15.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 8.0,
+          "base_or_previous_upgrade_display": 6.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 6.0 HP → 8.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": 70,
+          "arrow_present": true,
+          "source_literal": "Ammo: 70 → 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": 7,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 7 → 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.4,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.4s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/15",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-16",
+      "weapon_id": "gold_digger",
+      "state": "ultimate_2",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-16.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 10.0,
+          "base_or_previous_upgrade_display": 8.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 8.0 HP → 10.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 130,
+          "base_or_previous_upgrade_display": 100,
+          "arrow_present": true,
+          "source_literal": "Ammo: 100 → 130"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 13,
+          "base_or_previous_upgrade_display": 10,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 10 → 13"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.4,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.4s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.3,
+          "base_or_previous_upgrade_display": 1.4,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.4s → 1.3s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/16",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-17",
+      "weapon_id": "gold_digger",
+      "state": "ultimate_3",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-17.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 12.0,
+          "base_or_previous_upgrade_display": 10.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 10.0 HP → 12.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 160,
+          "base_or_previous_upgrade_display": 130,
+          "arrow_present": true,
+          "source_literal": "Ammo: 130 → 160"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 16,
+          "base_or_previous_upgrade_display": 13,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 13 → 16"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.3,
+          "base_or_previous_upgrade_display": 0.4,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.4s → 0.3s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.2,
+          "base_or_previous_upgrade_display": 1.3,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.3s → 1.2s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/17",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-18",
+      "weapon_id": "gold_digger",
+      "state": "ultimate_4",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-18.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 15.0,
+          "base_or_previous_upgrade_display": 12.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 12.0 HP → 15.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 200,
+          "base_or_previous_upgrade_display": 160,
+          "arrow_present": true,
+          "source_literal": "Ammo: 160 → 200"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 20,
+          "base_or_previous_upgrade_display": 16,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 16 → 20"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.3,
+          "base_or_previous_upgrade_display": 0.3,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.3s → 0.3s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.1,
+          "base_or_previous_upgrade_display": 1.2,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.2s → 1.1s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/18",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-19",
+      "weapon_id": "gold_digger",
+      "state": "ultimate_5",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-19.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 20.0,
+          "base_or_previous_upgrade_display": 15.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 15.0 HP → 20.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 250,
+          "base_or_previous_upgrade_display": 200,
+          "arrow_present": true,
+          "source_literal": "Ammo: 200 → 250"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 25,
+          "base_or_previous_upgrade_display": 20,
+          "arrow_present": true,
+          "source_literal": "Clip Ammo: 20 → 25"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": 0.3,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.3s → 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.1,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.1s → 1.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/19",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-20",
+      "weapon_id": "elder_gun",
+      "state": "base",
+      "material": "SHEARS",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-20.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 15.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 15.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 60,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 60"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.9,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.9s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 2.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/20",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-21",
+      "weapon_id": "elder_gun",
+      "state": "ultimate",
+      "material": "SHEARS",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-21.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 20.0,
+          "base_or_previous_upgrade_display": 15.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 15.0 HP → 20.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": 60,
+          "arrow_present": true,
+          "source_literal": "Ammo: 60 → 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 4,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 4"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.8,
+          "base_or_previous_upgrade_display": 0.9,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.9s → 0.8s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 2.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/21",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-22",
+      "weapon_id": "blow_dart",
+      "state": "base",
+      "material": "STONE_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-22.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 10.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 10.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 100,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 100"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.5s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 3.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/22",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-23",
+      "weapon_id": "blow_dart",
+      "state": "ultimate",
+      "material": "STONE_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-23.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 10.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 10.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 150,
+          "base_or_previous_upgrade_display": 100,
+          "arrow_present": true,
+          "source_literal": "Ammo: 100 → 150"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 10,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 10"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.3,
+          "base_or_previous_upgrade_display": 0.5,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.5s → 0.3s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.8,
+          "base_or_previous_upgrade_display": 3.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 3.0s → 1.8s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/23",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-24",
+      "weapon_id": "flamethrower",
+      "state": "base",
+      "material": "GOLD_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-24.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 2.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 350,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 350"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 50,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 50"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.1,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.1s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 3.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 3.0s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/24",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-25",
+      "weapon_id": "flamethrower",
+      "state": "ultimate",
+      "material": "GOLD_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-25.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 2.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 2.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 500,
+          "base_or_previous_upgrade_display": 350,
+          "arrow_present": true,
+          "source_literal": "Ammo: 350 → 500"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 50,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 50"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.1,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.1s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.8,
+          "base_or_previous_upgrade_display": 3.0,
+          "arrow_present": true,
+          "source_literal": "Reload: 3.0s → 1.8s"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/25",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-26",
+      "weapon_id": "zombie_soaker",
+      "state": "base",
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-26.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 5.0,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Damage: 5.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 256,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Ammo: 256"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 32"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Fire Rate: 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.5,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Reload: 1.5s"
+        },
+        "bonus_damage_display": {
+          "unit": "raw",
+          "display_value": "3blockX",
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Bonus Damage: 3blockX"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/26",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "skyline-27",
+      "weapon_id": "zombie_soaker",
+      "state": "ultimate",
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.skyline-27.name",
+      "display_stats": {
+        "damage_hp_display": {
+          "unit": "HP",
+          "display_value": 8.0,
+          "base_or_previous_upgrade_display": 5.0,
+          "arrow_present": true,
+          "source_literal": "Damage: 5.0 HP → 8.0 HP"
+        },
+        "ammo_display": {
+          "unit": "display_count",
+          "display_value": 320,
+          "base_or_previous_upgrade_display": 256,
+          "arrow_present": true,
+          "source_literal": "Ammo: 256 → 320"
+        },
+        "clip_display": {
+          "unit": "display_count",
+          "display_value": 32,
+          "base_or_previous_upgrade_display": null,
+          "arrow_present": false,
+          "source_literal": "Clip Ammo: 32"
+        },
+        "fire_interval_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 0.2,
+          "base_or_previous_upgrade_display": 0.2,
+          "arrow_present": true,
+          "source_literal": "Fire Rate: 0.2s → 0.2s"
+        },
+        "reload_seconds_display": {
+          "unit": "seconds_display",
+          "display_value": 1.0,
+          "base_or_previous_upgrade_display": 1.5,
+          "arrow_present": true,
+          "source_literal": "Reload: 1.5s → 1.0s"
+        },
+        "bonus_damage_display": {
+          "unit": "raw",
+          "display_value": "4blockX",
+          "base_or_previous_upgrade_display": "3blockX",
+          "arrow_present": true,
+          "source_literal": "Bonus Damage: 3blockX → 4blockX"
+        }
+      },
+      "source": "evidence/current-skyline-weapon-tooltips.json/entries/27",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-00_base",
+      "weapon_id": "rifle",
+      "state": "base",
+      "material": "STONE_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-00_base.name",
+      "display_stats": {
+        "damage_hp_display": 6,
+        "ammo_display": 288,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.5
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/0",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-00_ultimate",
+      "weapon_id": "rifle",
+      "state": "ultimate",
+      "material": "STONE_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-00_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 8,
+        "ammo_display": 315,
+        "clip_display": 35,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/0",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-01_base",
+      "weapon_id": "sniper",
+      "state": "base",
+      "material": "WOOD_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-01_base.name",
+      "display_stats": {
+        "damage_hp_display": 30,
+        "ammo_display": 40,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 1.0,
+        "reload_seconds_display": 2.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/1",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-01_ultimate",
+      "weapon_id": "sniper",
+      "state": "ultimate",
+      "material": "WOOD_SPADE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-01_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 40,
+        "ammo_display": 60,
+        "clip_display": 5,
+        "fire_interval_seconds_display": 1.0,
+        "reload_seconds_display": 1.5
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/1",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-02_base",
+      "weapon_id": "flamethrower",
+      "state": "base",
+      "material": "GOLD_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-02_base.name",
+      "display_stats": {
+        "damage_hp_display": 2,
+        "ammo_display": 350,
+        "clip_display": 50,
+        "fire_interval_seconds_display": 0.1,
+        "reload_seconds_display": 3.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/2",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-02_ultimate",
+      "weapon_id": "flamethrower",
+      "state": "ultimate",
+      "material": "GOLD_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-02_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 2,
+        "ammo_display": 500,
+        "clip_display": 50,
+        "fire_interval_seconds_display": 0.1,
+        "reload_seconds_display": 1.8
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/2",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-03_base",
+      "weapon_id": "zombie_soaker",
+      "state": "base",
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-03_base.name",
+      "display_stats": {
+        "damage_hp_display": 5,
+        "ammo_display": 256,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.5
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/3",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-03_ultimate",
+      "weapon_id": "zombie_soaker",
+      "state": "ultimate",
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-03_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 8,
+        "ammo_display": 320,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/3",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-04_base",
+      "weapon_id": "zombie_zapper",
+      "state": "base",
+      "material": "DIAMOND_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-04_base.name",
+      "display_stats": {
+        "damage_hp_display": 12,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 2.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/4",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-04_ultimate",
+      "weapon_id": "zombie_zapper",
+      "state": "ultimate",
+      "material": "DIAMOND_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-04_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 18,
+        "ammo_display": 120,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.5
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/4",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-05_base",
+      "weapon_id": "elder_gun",
+      "state": "base",
+      "material": "SHEARS",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-05_base.name",
+      "display_stats": {
+        "damage_hp_display": 15,
+        "ammo_display": 60,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 0.9,
+        "reload_seconds_display": 2.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/5",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-05_ultimate",
+      "weapon_id": "elder_gun",
+      "state": "ultimate",
+      "material": "SHEARS",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-05_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 20,
+        "ammo_display": 100,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 0.8,
+        "reload_seconds_display": 2.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/5",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-06_base",
+      "weapon_id": "gold_digger",
+      "state": "base",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-06_base.name",
+      "display_stats": {
+        "damage_hp_display": 6,
+        "ammo_display": 70,
+        "clip_display": 7,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.5
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/6",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-06_ultimate",
+      "weapon_id": "gold_digger",
+      "state": "ultimate",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-06_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 8,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.4
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/6",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-07_base",
+      "weapon_id": "gold_digger",
+      "state": "base",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-07_base.name",
+      "display_stats": {
+        "damage_hp_display": 8,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.4
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/7",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-07_ultimate",
+      "weapon_id": "gold_digger",
+      "state": "ultimate",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-07_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 10,
+        "ammo_display": 130,
+        "clip_display": 13,
+        "fire_interval_seconds_display": 0.4,
+        "reload_seconds_display": 1.3
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/7",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-08_base",
+      "weapon_id": "gold_digger",
+      "state": "base",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-08_base.name",
+      "display_stats": {
+        "damage_hp_display": 10,
+        "ammo_display": 130,
+        "clip_display": 13,
+        "fire_interval_seconds_display": 0.4,
+        "reload_seconds_display": 1.3
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/8",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-08_ultimate",
+      "weapon_id": "gold_digger",
+      "state": "ultimate",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-08_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 12,
+        "ammo_display": 160,
+        "clip_display": 16,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.2
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/8",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-09_base",
+      "weapon_id": "gold_digger",
+      "state": "base",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-09_base.name",
+      "display_stats": {
+        "damage_hp_display": 12,
+        "ammo_display": 160,
+        "clip_display": 16,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.2
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/9",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-09_ultimate",
+      "weapon_id": "gold_digger",
+      "state": "ultimate",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-09_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 15,
+        "ammo_display": 200,
+        "clip_display": 20,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.1
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/9",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-10_base",
+      "weapon_id": "gold_digger",
+      "state": "base",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-10_base.name",
+      "display_stats": {
+        "damage_hp_display": 15,
+        "ammo_display": 200,
+        "clip_display": 20,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.1
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/10",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-10_ultimate",
+      "weapon_id": "gold_digger",
+      "state": "ultimate",
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-10_ultimate.name",
+      "display_stats": {
+        "damage_hp_display": 20,
+        "ammo_display": 250,
+        "clip_display": 25,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/10",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-11_base",
+      "weapon_id": "the_puncher",
+      "state": "base",
+      "material": "DIAMOND_AXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-11_base.name",
+      "display_stats": {
+        "enemies_affected_display": 3,
+        "knockback_cooldown_seconds_display": 5.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/11",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    },
+    {
+      "id": "littlephilip-11_ultimate",
+      "weapon_id": "the_puncher",
+      "state": "ultimate",
+      "material": "DIAMOND_AXE",
+      "data": 0,
+      "name_key": "weapon.fixture.littlephilip-11_ultimate.name",
+      "display_stats": {
+        "enemies_affected_display": 5,
+        "knockback_cooldown_seconds_display": 3.0
+      },
+      "source": "evidence/previous-historical-weapon-ui.json/entries/11",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "amount": "clip clamped1..64 for guns;1 for melee; true ammo tracked in server state",
+      "identity": "internal NBT stable weapon_id + upgrade_level; never use visible name",
+      "lore_order": [
+        "description",
+        "blank",
+        "damage",
+        "ammo",
+        "clip",
+        "fire_interval",
+        "reload",
+        "blank",
+        "controls"
+      ],
+      "attribute_modifiers": "suppress vanilla item attack attributes; authoritative weapon combat handler",
+      "runtime_stats": "must bind to combat parameters separately; fixtures can conflict by era"
+    }
+  ],
+  "active_weapon_items": [
+    {
+      "weapon_id": "knife",
+      "level": 0,
+      "material": "IRON_SWORD",
+      "data": 0,
+      "display_name_key": "weapon.active.knife.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/knife/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "knife",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "knife",
+      "level": 1,
+      "material": "IRON_SWORD",
+      "data": 0,
+      "display_name_key": "weapon.active.knife.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/knife/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "knife",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "the_puncher",
+      "level": 0,
+      "material": "DIAMOND_AXE",
+      "data": 0,
+      "display_name_key": "weapon.active.the_puncher.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/the_puncher/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "the_puncher",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "the_puncher",
+      "level": 1,
+      "material": "DIAMOND_AXE",
+      "data": 0,
+      "display_name_key": "weapon.active.the_puncher.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/the_puncher/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "the_puncher",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "the_baller",
+      "level": 0,
+      "material": "GOLD_AXE",
+      "data": 0,
+      "display_name_key": "weapon.active.the_baller.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/the_baller/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "the_baller",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "the_baller",
+      "level": 1,
+      "material": "GOLD_AXE",
+      "data": 0,
+      "display_name_key": "weapon.active.the_baller.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/the_baller/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "the_baller",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "pistol",
+      "level": 0,
+      "material": "WOOD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.pistol.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/pistol/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "pistol",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "pistol",
+      "level": 1,
+      "material": "WOOD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.pistol.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/pistol/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "pistol",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "shotgun",
+      "level": 0,
+      "material": "IRON_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.shotgun.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/shotgun/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "shotgun",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "shotgun",
+      "level": 1,
+      "material": "IRON_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.shotgun.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/shotgun/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "shotgun",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rifle",
+      "level": 0,
+      "material": "STONE_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.rifle.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rifle/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rifle",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rifle",
+      "level": 1,
+      "material": "STONE_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.rifle.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rifle/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rifle",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "sniper",
+      "level": 0,
+      "material": "WOOD_SPADE",
+      "data": 0,
+      "display_name_key": "weapon.active.sniper.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/sniper/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "sniper",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "sniper",
+      "level": 1,
+      "material": "WOOD_SPADE",
+      "data": 0,
+      "display_name_key": "weapon.active.sniper.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/sniper/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "sniper",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rocket_launcher",
+      "level": 0,
+      "material": "STONE_SPADE",
+      "data": 0,
+      "display_name_key": "weapon.active.rocket_launcher.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rocket_launcher/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rocket_launcher",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rocket_launcher",
+      "level": 1,
+      "material": "STONE_SPADE",
+      "data": 0,
+      "display_name_key": "weapon.active.rocket_launcher.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rocket_launcher/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rocket_launcher",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "nail_gun",
+      "level": 0,
+      "material": "WOOD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.nail_gun.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/nail_gun/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "nail_gun",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "nail_gun",
+      "level": 1,
+      "material": "WOOD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.nail_gun.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/nail_gun/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "nail_gun",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "nail_gun",
+      "level": 2,
+      "material": "WOOD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.nail_gun.2",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/nail_gun/levels/2",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "nail_gun",
+        "zombies.level": 2
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "nail_gun",
+      "level": 3,
+      "material": "WOOD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.nail_gun.3",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/nail_gun/levels/3",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "nail_gun",
+        "zombies.level": 3
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rail_gun",
+      "level": 0,
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.rail_gun.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rail_gun/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rail_gun",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rail_gun",
+      "level": 1,
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.rail_gun.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rail_gun/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rail_gun",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rail_gun",
+      "level": 2,
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.rail_gun.2",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rail_gun/levels/2",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rail_gun",
+        "zombies.level": 2
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "rail_gun",
+      "level": 3,
+      "material": "DIAMOND_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.rail_gun.3",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/rail_gun/levels/3",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "rail_gun",
+        "zombies.level": 3
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "black_hole_gun",
+      "level": 0,
+      "material": "FLINT",
+      "data": 0,
+      "display_name_key": "weapon.active.black_hole_gun.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/black_hole_gun/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "black_hole_gun",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "flamethrower",
+      "level": 0,
+      "material": "GOLD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.flamethrower.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/flamethrower/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "flamethrower",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "flamethrower",
+      "level": 1,
+      "material": "GOLD_HOE",
+      "data": 0,
+      "display_name_key": "weapon.active.flamethrower.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/flamethrower/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "flamethrower",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "zombie_zapper",
+      "level": 0,
+      "material": "DIAMOND_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.zombie_zapper.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/zombie_zapper/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "zombie_zapper",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "zombie_zapper",
+      "level": 1,
+      "material": "DIAMOND_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.zombie_zapper.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/zombie_zapper/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "zombie_zapper",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "gold_digger",
+      "level": 0,
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.gold_digger.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/gold_digger/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "gold_digger",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "gold_digger",
+      "level": 1,
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.gold_digger.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/gold_digger/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "gold_digger",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "gold_digger",
+      "level": 2,
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.gold_digger.2",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/gold_digger/levels/2",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "gold_digger",
+        "zombies.level": 2
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "gold_digger",
+      "level": 3,
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.gold_digger.3",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/gold_digger/levels/3",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "gold_digger",
+        "zombies.level": 3
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "gold_digger",
+      "level": 4,
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.gold_digger.4",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/gold_digger/levels/4",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "gold_digger",
+        "zombies.level": 4
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "gold_digger",
+      "level": 5,
+      "material": "GOLD_PICKAXE",
+      "data": 0,
+      "display_name_key": "weapon.active.gold_digger.5",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/gold_digger/levels/5",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "gold_digger",
+        "zombies.level": 5
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "double_barrel_shotgun",
+      "level": 0,
+      "material": "IRON_BARDING",
+      "data": 0,
+      "display_name_key": "weapon.active.double_barrel_shotgun.0",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/double_barrel_shotgun/levels/0",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "double_barrel_shotgun",
+        "zombies.level": 0
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "double_barrel_shotgun",
+      "level": 1,
+      "material": "IRON_BARDING",
+      "data": 0,
+      "display_name_key": "weapon.active.double_barrel_shotgun.1",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/double_barrel_shotgun/levels/1",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "double_barrel_shotgun",
+        "zombies.level": 1
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "double_barrel_shotgun",
+      "level": 2,
+      "material": "IRON_BARDING",
+      "data": 0,
+      "display_name_key": "weapon.active.double_barrel_shotgun.2",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/double_barrel_shotgun/levels/2",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "double_barrel_shotgun",
+        "zombies.level": 2
+      },
+      "origin": "adopted source material/name palette with working level values"
+    },
+    {
+      "weapon_id": "double_barrel_shotgun",
+      "level": 3,
+      "material": "IRON_BARDING",
+      "data": 0,
+      "display_name_key": "weapon.active.double_barrel_shotgun.3",
+      "description_keys": [],
+      "runtime_stats_ref": "weapon-runtime-adopted.json#/weapons/double_barrel_shotgun/levels/3",
+      "numeric_lore": "render adopted level damage, magazine/reserve and tick/20 seconds; Puncher target count/cooldown instead of ammo; no stats from alternate fixtures",
+      "unbreakable": true,
+      "hide_flags": 63,
+      "enchantments": {},
+      "identity_nbt": {
+        "zombies.weapon": "double_barrel_shotgun",
+        "zombies.level": 3
+      },
+      "origin": "adopted source material/name palette with working level values"
+    }
+  ],
+  "weapon_default_selection": "weapon-runtime-adopted.json is authoritative for active items; these52 historical fixtures are research/render references only",
+  "perk_lore": {
+    "speed": [
+      "Gain Speed I.",
+      "获得速度I。"
+    ],
+    "extra_health": [
+      "Gain 4 maximum HP per tier, up to 7 tiers.",
+      "每级增加4点最大生命值，最多7级。"
+    ],
+    "fast_revive": [
+      "Revive teammates in 0.3 seconds.",
+      "在0.3秒内救起队友。"
+    ],
+    "flame_bullets": [
+      "Bullets ignite vulnerable enemies.",
+      "子弹点燃可燃烧的敌人。"
+    ],
+    "frozen_bullets": [
+      "Bullets briefly slow enemies.",
+      "子弹使敌人短暂减速。"
+    ],
+    "extra_weapon": [
+      "Adds one weapon slot.",
+      "增加一个武器槽位。"
+    ],
+    "quick_fire": [
+      "Reduces time between shots by 25%.",
+      "缩短25%的射击间隔。"
+    ]
+  },
+  "book": {
+    "title_key": "lobby.book",
+    "author": "Zombies",
+    "page_keys": [
+      [
+        "book.0",
+        "book.1",
+        "book.2"
+      ],
+      [
+        "book.3",
+        "book.4"
+      ]
+    ],
+    "pagination": "vanilla written book2pages",
+    "hide_controls": "project fallback: HIDE toggles waiting instructional holograms for viewer until match starts; CONTROLS opens page2; GO BACK returns page1; Done closes vanilla book; exact original component style unverified",
+    "component_keys": {
+      "book.heading": "book.heading",
+      "book.controls": "book.controls",
+      "book.hide": "book.hide",
+      "book.back": "book.back",
+      "book.controls_button": "book.controls_button",
+      "book.controls_hover": "book.controls_hover",
+      "book.back_hover": "book.back_hover"
+    }
+  },
+  "scoreboard": {
+    "title": "score.title",
+    "lines": [
+      "score.date",
+      "blank",
+      "Round",
+      "score.zombies",
+      "blank",
+      "score.player:0",
+      "score.player:1",
+      "score.player:2",
+      "score.player:3",
+      "blank",
+      "score.mode",
+      "score.time_kills",
+      "score.area",
+      "blank",
+      "score.footer"
+    ],
+    "refresh_ticks": 10,
+    "legacy_protocol": "15 entries max; split team prefix/suffix each<=16chars without splitting color tokens or surrogate pairs; unique invisible score entries; shorten long player labels only",
+    "historical_2023_observation": {
+      "order": [
+        "date/server",
+        "Round",
+        "Zombies Left",
+        "blank",
+        "four player gold/state lines",
+        "blank",
+        "Zombie Kills",
+        "Time",
+        "Map",
+        "blank",
+        "footer"
+      ],
+      "source": "video-visual-audit.json#sidebar",
+      "note": "Reference retained separately; active project scoreboard remains authored because current template has different fields."
+    },
+    "waiting_lines": [
+      "score.date",
+      "blank",
+      "score.map",
+      "score.players",
+      "blank",
+      "score.waiting_state",
+      "blank",
+      "score.footer"
+    ],
+    "waiting_evidence": "https://www.youtube.com/watch?v=46p5Cv_nwhA&t=5s",
+    "waiting_date": "MM/dd/yy using current server local date; refreshes across midnight"
+  },
+  "title_timing": {
+    "fade_in": 5,
+    "stay": 40,
+    "fade_out": 10,
+    "round_stay": 40,
+    "win_lose_stay": 100
+  },
+  "actionbar_priority": [
+    "downed countdown",
+    "rescue progress",
+    "reload/cooldown",
+    "ammo"
+  ],
+  "results": {
+    "title_keys": [
+      "TitleWin",
+      "TitleLoose"
+    ],
+    "subtitle_keys": [
+      "SubTitleWin",
+      "SubTitleLoose"
+    ],
+    "chat_keys": [
+      "result.0",
+      "result.1",
+      "result.2",
+      "result.3",
+      "result.4",
+      "result.5",
+      "result.6"
+    ]
+  },
+  "practice": {
+    "weapon": "PracticeGun legacy config",
+    "damage_to_living_players": false,
+    "positions": "One stationary bare adult practice zombie on measured Cell Block floor, facing the waiting spawn.",
+    "count": 1,
+    "entity_type": "ZOMBIE",
+    "position": [
+      88.5,
+      71.0,
+      0.5
+    ],
+    "yaw": 90.0,
+    "equipment": [
+      "AIR",
+      "AIR",
+      "AIR",
+      "AIR",
+      "AIR"
+    ],
+    "no_ai": true,
+    "position_origin": "Independent Prison candidate from downloaded native block/floor survey; original Prison training position unverified.",
+    "entity_origin": "Shared project practice target type retained; original Prison pregame target appearance unverified.",
+    "position_exact_original_proven": false,
+    "shared_type_reference": {
+      "source_url": "https://www.youtube.com/watch?v=46p5Cv_nwhA&t=5s",
+      "source_time_seconds": 5,
+      "source_game_date": "02/03/24"
+    }
+  },
+  "menu_state_logic": "ALIVE required for purchases; team menu stays open and refreshes on success; close if player downs/moves>3blocks/power unavailable; cancel all unauthorized moves; no implicit vanilla chest inventory",
+  "downed_display": {
+    "actionbar": "ReviveActionBar",
+    "rescuer_actionbar": "revive.progress",
+    "dead_actionbar": "death.actionbar",
+    "corpse_hologram": [
+      "corpse.decoration",
+      "corpse.prompt",
+      "corpse.decoration",
+      "corpse.timer"
+    ]
+  },
+  "leaderboards": {
+    "rounds_anchor": [
+      72.5,
+      76.8,
+      -2.5
+    ],
+    "winspeed_anchor": [
+      78.5,
+      77.35,
+      3.5
+    ],
+    "line_spacing": 0.28,
+    "placement": "Independent Prison Cell Block candidates on measured clear native columns. Original pregame board positions are unverified; no Dead End Alley coordinates or building edits.",
+    "rounds_rows": 10,
+    "winspeed_rows": 12,
+    "display_states": [
+      "WAITING",
+      "COUNTDOWN"
+    ],
+    "periods": [
+      "lifetime",
+      "week",
+      "month"
+    ],
+    "week_start": "Monday; server local calendar; result completion date",
+    "ranking": "committed ranked matches only; exclude admin interventions and aborted games; own rank below top rows",
+    "below_name_health": "native INTEGER below-name objective with red heart, ceil current HP; owned by per-viewer scoreboard epoch"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "downloaded_public_verified_run_povs_independent_of_2024_version_anchor",
+  "run_page": "https://www.speedrun.com/hypixel_zombies/runs/yl2rpg3z",
+  "run_category": "Prison Normal escape Quartet Standard",
+  "visible_run_date": "2026-03-31",
+  "povs": [
+    {
+      "url": "https://www.youtube.com/watch?v=etPFIoMaux4",
+      "uploader": "boots",
+      "upload_date": "20260401",
+      "scope": "Parts/escape room perspective; electricity/boiler announcements by teammate are not own actions."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=n6Vd-bv_5E0",
+      "uploader": "Keanu",
+      "upload_date": "20260331",
+      "scope": "Actual boiler activation, return to electrified water, draining and power activation; modern1.21.1 client shown."
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/research/prison/video/escape-power-20260401.mp4",
+      "sha256": "d3ea4e6e333fd9f8a71c43dcd657f77e8a0f7a555f1e4978ded304dcdb6a8882",
+      "bytes": 139172055
+    },
+    {
+      "path": "docs/research/prison/video/escape-power-20260401.info.json",
+      "sha256": "271c2d7d9b9feb8725289cd797a0ce85c7c5f063b8b4680e55450c47b6328aca",
+      "bytes": 52883
+    },
+    {
+      "path": "docs/research/prison/video/escape-boiler-keanu-20260331.mp4",
+      "sha256": "2888cbb37a4460c2d39c703d2d71e59edc317a141aa161a76e3ee55b05a44fbf",
+      "bytes": 123446046
+    },
+    {
+      "path": "docs/research/prison/video/escape-boiler-keanu-20260331.info.json",
+      "sha256": "748432f2358bfcbc2ae512737e66540cd4b3e049229e542a30af603a0ae71deb",
+      "bytes": 588815
+    }
+  ],
+  "frame_manifests": [
+    "build/prison/escape-power-20260401-overview/manifest.json",
+    "build/prison/escape-activation-and-finish/manifest.json",
+    "build/prison/escape-boiler-keanu-overview/manifest.json",
+    "build/prison/boiler-water-activation-detail/manifest.json",
+    "build/prison/boiler-drain-boundaries/manifest.json"
+  ],
+  "limits": [
+    "2026 footage supports current geometry/behavior observations, not automatic identity with2024 gameplay or1.8.9 client visuals.",
+    "Container average FPS differs from nominal60 in Keanu POV. Exact decoded indices and PTS are retained, without fps resampling.",
+    "No complete original-server or client acceptance is asserted."
+  ],
+  "released": false
+}

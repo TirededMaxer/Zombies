@@ -1,0 +1,1002 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "difficulty": "normal",
+  "bindings": [
+    {
+      "round": 1,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 1,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_base",
+        "Prisoner Pigman": "prison_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 2,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_base",
+        "Prisoner Pigman": "prison_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 2,
+      "wave": 2,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 2,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_base",
+        "Prisoner Pigman": "prison_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 3,
+      "wave": 1,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 3,
+      "wave": 2,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 3,
+      "wave": 3,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 3,
+      "wave": 4,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 4,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_wood",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 4,
+      "wave": 2,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 4,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 4,
+      "wave": 4,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 5,
+      "wave": 1,
+      "equipment_variants": {
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Zombie Wolf": "prison_zombie_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 5,
+      "wave": 2,
+      "equipment_variants": {
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Zombie Wolf": "prison_zombie_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 5,
+      "wave": 3,
+      "equipment_variants": {
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Zombie Wolf": "prison_zombie_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 6,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_wood",
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_wood",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 6,
+      "wave": 2,
+      "equipment_variants": {},
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_base": 3,
+          "prison_prisoner_zombie_wood": 2
+        }
+      }
+    },
+    {
+      "round": 6,
+      "wave": 3,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_wood",
+        "Celled Prisoner Pigman Follower": "prison_celled_prisoner_pigman_follower_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 7,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_wood",
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 7,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_wood",
+        "Prisoner Pigman": "prison_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 7,
+      "wave": 3,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+        "Zombie Wolf": "prison_zombie_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 8,
+      "wave": 1,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 8,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_stone_chain_boots": 2,
+          "prison_prisoner_zombie_wood": 3
+        }
+      }
+    },
+    {
+      "round": 8,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_stone_chain_boots": 1,
+          "prison_prisoner_zombie_wood": 3
+        }
+      }
+    },
+    {
+      "round": 9,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_stone_chain_boots": 2,
+          "prison_prisoner_zombie_wood": 3
+        }
+      }
+    },
+    {
+      "round": 9,
+      "wave": 2,
+      "equipment_variants": {
+        "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 9,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_stone_chain_boots": 2,
+          "prison_prisoner_zombie_wood": 3
+        }
+      }
+    },
+    {
+      "round": 10,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Guard Zombie": "prison_guard_zombie_base"
+      },
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_stone_chain_boots": 2,
+          "prison_prisoner_zombie_wood": 3
+        }
+      }
+    },
+    {
+      "round": 10,
+      "wave": 2,
+      "equipment_variants": {
+        "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+      },
+      "equipment_variant_quotas": {
+        "Celled Prisoner Zombie": {
+          "prison_celled_prisoner_zombie_wood": 2,
+          "prison_celled_prisoner_zombie_base": 1
+        }
+      }
+    },
+    {
+      "round": 10,
+      "wave": 3,
+      "equipment_variants": {
+        "Angry Prisoner Zombie": "prison_angry_prisoner_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 11,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+        "Tank Zombie": "prison_tank_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 11,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+        "Tank Zombie": "prison_tank_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 11,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+        "Tank Zombie": "prison_tank_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 12,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 12,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 12,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+        "Guard Zombie": "prison_guard_zombie_base",
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 13,
+      "wave": 1,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 13,
+      "wave": 2,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_base",
+        "Bomb": "prison_bomb_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 13,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 14,
+      "wave": 1,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_base",
+        "Bomb": "prison_bomb_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 14,
+      "wave": 2,
+      "equipment_variants": {
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_base",
+        "Bomb": "prison_bomb_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 14,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_stone_chain_chest",
+        "Bomb": "prison_bomb_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 15,
+      "wave": 1,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Murder Zombie": "prison_murder_zombie_base",
+        "Murder Pigman": "prison_murder_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 15,
+      "wave": 2,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Murder Zombie": "prison_murder_zombie_base",
+        "Murder Pigman": "prison_murder_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 15,
+      "wave": 3,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Murder Zombie": "prison_murder_zombie_base",
+        "Murder Pigman": "prison_murder_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 16,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_wood",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+        "Tank Zombie": "prison_tank_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 16,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_stone",
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 16,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 17,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Tank Zombie": "prison_tank_zombie_base"
+      },
+      "equipment_variant_quotas": {
+        "Prisoner Zombie": {
+          "prison_prisoner_zombie_stone_chain_boots": 2,
+          "prison_prisoner_zombie_iron_chain_boots": 6
+        }
+      }
+    },
+    {
+      "round": 17,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base",
+        "Murder Pigman": "prison_murder_pigman_base",
+        "Inferno Pigman": "prison_inferno_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 17,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_stone_chain_chest",
+        "Bomb": "prison_bomb_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 18,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+        "Prisoner Pigman": "prison_prisoner_pigman_base",
+        "Tank Zombie": "prison_tank_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 18,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Skeleton": "prison_prisoner_skeleton_base",
+        "Murder Pigman": "prison_murder_pigman_base",
+        "Inferno Pigman": "prison_inferno_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 18,
+      "wave": 3,
+      "equipment_variants": {
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Human Zombie": "prison_human_zombie_base",
+        "Bomb": "prison_bomb_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 19,
+      "wave": 1,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Murder Pigman": "prison_murder_pigman_base",
+        "King Drowned": "prison_king_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 19,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Bomb": "prison_bomb_base",
+        "Inferno Pigman": "prison_inferno_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 19,
+      "wave": 3,
+      "equipment_variants": {
+        "Human Zombie": "prison_human_zombie_base",
+        "Basketball Zombie": "prison_basketball_zombie_base",
+        "Tank Drowned": "prison_tank_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 20,
+      "wave": 1,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Murder Pigman": "prison_murder_pigman_base",
+        "King Drowned": "prison_king_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 20,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Bomb": "prison_bomb_base",
+        "Inferno Pigman": "prison_inferno_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 20,
+      "wave": 3,
+      "equipment_variants": {
+        "Corrupeted Pigman": "prison_corrupeted_pigman_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 21,
+      "wave": 1,
+      "equipment_variants": {
+        "Frost Zombie": "prison_frost_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 21,
+      "wave": 2,
+      "equipment_variants": {
+        "Frost Zombie": "prison_frost_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 21,
+      "wave": 3,
+      "equipment_variants": {
+        "Frost Zombie": "prison_frost_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 21,
+      "wave": 4,
+      "equipment_variants": {
+        "Frost Zombie": "prison_frost_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 21,
+      "wave": 5,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Frost Zombie": "prison_frost_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 22,
+      "wave": 1,
+      "equipment_variants": {
+        "King Drowned": "prison_king_drowned_base",
+        "Drowned": "prison_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 22,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+        "King Drowned": "prison_king_drowned_base",
+        "Drowned": "prison_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 22,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+        "King Drowned": "prison_king_drowned_base",
+        "Drowned": "prison_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 23,
+      "wave": 1,
+      "equipment_variants": {
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 23,
+      "wave": 2,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 23,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 24,
+      "wave": 1,
+      "equipment_variants": {
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Frost Zombie": "prison_frost_zombie_stone",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 24,
+      "wave": 2,
+      "equipment_variants": {
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 24,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 25,
+      "wave": 1,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Knight Drowned": "prison_knight_drowned_base",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 25,
+      "wave": 2,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Bomb": "prison_bomb_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 25,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Knight Drowned": "prison_knight_drowned_base",
+        "Fly Pigman": "prison_fly_pigman_base",
+        "Nurse Zombie": "prison_nurse_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 26,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+        "Human Zombie": "prison_human_zombie_stone_chain_chest",
+        "Basketball Zombie": "prison_basketball_zombie_base",
+        "Knight Drowned": "prison_knight_drowned_base",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 26,
+      "wave": 2,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 26,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Drowned": "prison_tank_drowned_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Fly Pigman": "prison_fly_pigman_base",
+        "Nurse Zombie": "prison_nurse_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 27,
+      "wave": 1,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+        "Frost Zombie": "prison_frost_zombie_stone",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 27,
+      "wave": 2,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Frost Zombie": "prison_frost_zombie_stone",
+        "Knight Drowned": "prison_knight_drowned_base",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 27,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 28,
+      "wave": 1,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Frost Zombie": "prison_frost_zombie_stone",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 28,
+      "wave": 2,
+      "equipment_variants": {
+        "Frost Zombie": "prison_frost_zombie_stone",
+        "Knight Drowned": "prison_knight_drowned_base",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 28,
+      "wave": 3,
+      "equipment_variants": {
+        "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 29,
+      "wave": 1,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Frost Zombie": "prison_frost_zombie_diamond"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 29,
+      "wave": 2,
+      "equipment_variants": {
+        "Bomb": "prison_bomb_base",
+        "Frost Zombie": "prison_frost_zombie_diamond",
+        "Knight Drowned": "prison_knight_drowned_base",
+        "Fly Zombie": "prison_fly_zombie_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 29,
+      "wave": 3,
+      "equipment_variants": {
+        "Tank Zombie": "prison_tank_zombie_base",
+        "Shady Skeleton": "prison_shady_skeleton_base",
+        "Bomb": "prison_bomb_base",
+        "Scuba Zombie": "prison_scuba_zombie_base",
+        "Drowned Wolf": "prison_drowned_wolf_base",
+        "Knight Drowned": "prison_knight_drowned_base"
+      },
+      "equipment_variant_quotas": {}
+    },
+    {
+      "round": 30,
+      "wave": 1,
+      "equipment_variants": {
+        "Warden": "prison_warden_base"
+      },
+      "equipment_variant_quotas": {}
+    }
+  ],
+  "source_equipment_subsets_bound": 8,
+  "source_equipment_subsets_unresolved": [
+    {
+      "round": 8,
+      "wave": 3,
+      "mob": "Prisoner Zombie",
+      "subset": 1,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    },
+    {
+      "round": 9,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    },
+    {
+      "round": 9,
+      "wave": 3,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    },
+    {
+      "round": 10,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    }
+  ],
+  "source_files": [
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    },
+    {
+      "path": "docs/research/prison/extracted/normal-wave-candidates.json",
+      "sha256": "9bd7dd544e695c557c27c71f3ac049e3323658829e5a144071feb499f392fd8c"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-parts-candidate.json",
+      "sha256": "bcf13e3fb4bb20a3c3e73ff59622db9b4a5ad899c806c3825c71fd15f11f6794"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-enemies.json",
+      "sha256": "111cf66fc7f8389bb3d9be2c41d39f4a8834500cff7c3d7af89f82090fa74265"
+    }
+  ],
+  "full_profile_compiled": false,
+  "released": false
+}

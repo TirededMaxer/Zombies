@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "maps": [
+    {
+      "id": "dead_end_v1",
+      "manifest": "profile-manifest.json",
+      "templatePath": "templates/dead_end",
+      "templateManifest": "template-manifest.json"
+    },
+    {
+      "id": "bad_blood_v1",
+      "manifest": "profiles/bad_blood_v1/profile-manifest.json",
+      "templatePath": "templates/bad_blood",
+      "templateManifest": "profiles/bad_blood_v1/template-manifest.json"
+    },
+    {
+      "id": "prison_v1",
+      "manifest": "profiles/prison_v1/profile-manifest.json",
+      "templatePath": "templates/prison",
+      "templateManifest": "profiles/prison_v1/template-manifest.json"
+    }
+  ]
+}

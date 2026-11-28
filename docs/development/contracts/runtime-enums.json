@@ -1,0 +1,255 @@
+{
+  "ArenaState": [
+    "PREPARING",
+    "WAITING",
+    "COUNTDOWN",
+    "ROUND_ACTIVE",
+    "INTERMISSION",
+    "TECHNICAL_PAUSE",
+    "WON",
+    "LOST",
+    "ABORTED",
+    "DISPOSING",
+    "DISPOSED"
+  ],
+  "LifeState": [
+    "ALIVE",
+    "DOWNED",
+    "DEAD"
+  ],
+  "Difficulty": [
+    "normal",
+    "hard",
+    "rip"
+  ],
+  "Locale": [
+    "zh_cn",
+    "en_us"
+  ],
+  "MobOrigin": [
+    "PRIMARY",
+    "CHILD"
+  ],
+  "WindowPhase": [
+    "APPROACH",
+    "BREAK",
+    "VAULT",
+    "VAULT_PENDING",
+    "INSIDE"
+  ],
+  "SpawnStatus": [
+    "UNRELEASED",
+    "PENDING",
+    "ALIVE",
+    "REMOVED"
+  ],
+  "SkillPhase": [
+    "READY",
+    "WINDUP",
+    "EMITTING",
+    "COOLDOWN"
+  ],
+  "StatusKind": [
+    "fire",
+    "poison",
+    "slow",
+    "stun"
+  ],
+  "DamageKind": [
+    "DIRECT",
+    "MELEE",
+    "PROJECTILE",
+    "FIRE",
+    "POISON",
+    "WRATH"
+  ],
+  "RemovalReason": [
+    "COMBAT",
+    "CLEANUP",
+    "EXPIRY",
+    "SELF_EXPLOSION",
+    "SPAWN_ROLLBACK"
+  ],
+  "ChestStage": [
+    "ROLLING",
+    "CLAIMABLE",
+    "CLAIMED",
+    "EXPIRED",
+    "ABORTED"
+  ],
+  "MessageState": [
+    "NONE",
+    "QUEUED",
+    "DELIVERED",
+    "DISCARDED"
+  ],
+  "ChestControllerStage": [
+    "IDLE",
+    "ROLLING",
+    "CLAIMABLE",
+    "MIGRATING"
+  ],
+  "PowerupKind": [
+    "max_ammo",
+    "insta_kill",
+    "double_gold"
+  ],
+  "DropStage": [
+    "AVAILABLE",
+    "CLAIMED",
+    "EXPIRED",
+    "DESTROYED"
+  ],
+  "Outcome": [
+    "WON",
+    "LOST",
+    "ABORTED"
+  ],
+  "TerminalReason": [
+    "CLEAR30",
+    "WIPE",
+    "TIMEOUT",
+    "TECHNICAL",
+    "ADMIN_STOP",
+    "SHUTDOWN"
+  ],
+  "GameMode": [
+    "SURVIVAL",
+    "CREATIVE",
+    "ADVENTURE",
+    "SPECTATOR"
+  ],
+  "ClockType": [
+    "SERVICE",
+    "STATE_AGE",
+    "SIMULATION",
+    "ROUND"
+  ],
+  "RestoreStage": [
+    "SNAPSHOT_PREPARING",
+    "SNAPSHOT_DURABLE",
+    "ARENA_BOUND",
+    "RESTORE_PENDING",
+    "RESTORE_APPLIED",
+    "PLAYERDATA_SAVED",
+    "RESTORED_DURABLE",
+    "RELEASED"
+  ],
+  "PresentationKind": [
+    "CHAT",
+    "ACTIONBAR",
+    "TITLE",
+    "INVENTORY",
+    "SCOREBOARD",
+    "HOLOGRAM",
+    "CORPSE",
+    "BLOCK",
+    "SOUND",
+    "PARTICLE",
+    "BORDER",
+    "BOSSBAR",
+    "ENTITY_DESTROY"
+  ],
+  "Action": [
+    "JOIN",
+    "REJOIN",
+    "LEAVE",
+    "DISCONNECT",
+    "START",
+    "SELECT_DIFFICULTY",
+    "SET_LOCALE",
+    "SELECT_SLOT",
+    "FIRE",
+    "MELEE",
+    "RELOAD",
+    "RELOAD_COMPLETE",
+    "DAMAGE",
+    "BUY_DOOR",
+    "BUY_WEAPON",
+    "REFILL",
+    "BUY_ARMOR",
+    "BUY_PERK",
+    "POWER_ON",
+    "UPGRADE",
+    "TEAM_AMMO",
+    "TEAM_REVIVE",
+    "TEAM_WRATH",
+    "WRATH_RESOLVE",
+    "CHEST_ROLL",
+    "CHEST_AWARD",
+    "CHEST_CLAIM",
+    "CHEST_EXPIRE",
+    "CHEST_MIGRATE",
+    "REPAIR_START",
+    "REPAIR_COMPLETE",
+    "BREAK_BOARD",
+    "RESCUE_START",
+    "RESCUE_CANCEL",
+    "RESCUE_COMPLETE",
+    "BLEED_EXPIRE",
+    "ROUND_START",
+    "SPAWN",
+    "POWERUP_PICKUP",
+    "SPECTATOR_TELEPORT",
+    "SPECTATOR_SPEED",
+    "TERMINATE",
+    "DO_DOWN",
+    "MOB_DEATH",
+    "CHILD_EXPIRE",
+    "REPAIR_CANCEL",
+    "BREAK_CANCEL",
+    "VAULT_BEGIN",
+    "VAULT_END",
+    "BUFF_EXPIRE",
+    "DROP_EXPIRE",
+    "ROUND_CLEAR",
+    "MIGRATION_COMPLETE",
+    "TECH_PAUSE",
+    "TECH_RESUME",
+    "RESULT_RETURN"
+  ],
+  "ReasonCode": [
+    "OK",
+    "DEFERRED",
+    "NOT_READY",
+    "NO_PERMISSION",
+    "NOT_LEADER",
+    "STALE_SESSION",
+    "STALE_VIEW",
+    "WRONG_STATE",
+    "NOT_ALIVE",
+    "NOT_ACCESSIBLE",
+    "TOO_FAR",
+    "OCCUPIED",
+    "COOLDOWN",
+    "INSUFFICIENT_GOLD",
+    "NO_TARGETS",
+    "NO_SAFE_POSITION",
+    "INVALID_ITEM",
+    "NEED_WEAPON_SLOT",
+    "NEED_PERK_SLOT",
+    "ALREADY_OWNED",
+    "FULL_AMMO",
+    "MAX_LEVEL",
+    "POWER_OFF",
+    "DOWNGRADE",
+    "NOT_OWNER",
+    "EXPIRED",
+    "NO_RESERVE",
+    "NO_MISSING_BOARD",
+    "REPAIR_BLOCKED",
+    "INVALID_TARGET",
+    "UNSUPPORTED_VERSION",
+    "CONFIG_ERROR",
+    "IO_FAILURE",
+    "TECHNICAL_ERROR"
+  ],
+  "BootstrapState": [
+    "STARTING",
+    "RECOVERY_ONLY",
+    "SETUP_ONLY",
+    "READY",
+    "DISABLED",
+    "STOPPING"
+  ]
+}

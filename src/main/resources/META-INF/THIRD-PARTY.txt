@@ -1,0 +1,12 @@
+Bundled library: Gson 2.10.1
+Upstream: https://github.com/google/gson/tree/gson-parent-2.10.1
+License: Apache License 2.0 (see licenses/gson-LICENSE.txt in this META-INF directory)
+License source: https://raw.githubusercontent.com/google/gson/gson-parent-2.10.1/LICENSE
+Packaging change: com.google.gson is relocated to
+io.github.tirededmaxer.zombies.internal.gson by Maven Shade. Gson source code is
+otherwise unchanged.
+
+Spigot 1.8.8 and ProtocolLib 4.8.0 are server-provided dependencies and are not
+included in this JAR. Exact artifacts, source locations and license metadata
+are recorded in build/dependency-lock.json and build/compatibility-sources.json
+in the project source checkout.

@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "scope": "Planned AI/enemy boundary requirements; no runtime result inferred",
+  "cases": [
+    {
+      "id": "E-ENEMY-01",
+      "topic": "免疫拒绝",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "玩家救援中、revive=T，敌攻T+59",
+      "when": "P6正伤害管线",
+      "then": "HP/救援/修窗/火/事件均不变；T+60可伤",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-02",
+      "topic": "受击冷却",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "T正伤害且玩家仍ALIVE",
+      "when": "T+9/T+10再次攻",
+      "then": "前者拒绝，后者接受；拒绝不重置回血",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-03",
+      "topic": "护甲封顶",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "raw6、armor10、HP2",
+      "when": "敌方技能命中",
+      "then": "理论3.6、applied2、DOWNED一次，无附火/击退",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-04",
+      "topic": "近战首攻",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "born=T、实际范围/LOS合法",
+      "when": "AI T至T+10",
+      "then": "T+9前无近战，T+10一次；拒绝无敌仍消耗攻击冷却",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-05",
+      "topic": "Blaze时间",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "技能T蓄力且目标全程合法",
+      "when": "逐tick推进至T+112",
+      "then": "T+20/26/32三发，T+112可再技能",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-06",
+      "topic": "Inferno时间",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "技能T蓄力且目标全程合法",
+      "when": "逐tick推进至T+130",
+      "then": "T+20/25/30三发，T+130可再技能",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-07",
+      "topic": "Skelefish时间",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "T蓄力、合法目标",
+      "when": "逐tick推进至T+50",
+      "then": "T+10一箭，T+50可再技能；重力位置后应用",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-08",
+      "topic": "锁定失效",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "第一发后锁定玩家DOWNED且另一活人近旁",
+      "when": "后续发射due",
+      "then": "取消未发、冷却从取消tick起，不把蓄力转给另人",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-09",
+      "topic": "LOS中断",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "蓄力期间门前有真实碰撞墙",
+      "when": "到期AI帧",
+      "then": "取消，不穿墙、不生成弹体；当前帧不新目标近战",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-10",
+      "topic": "眩晕取消",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "breaker/蓄力、已有一弹在飞",
+      "when": "应用stun后P6",
+      "then": "释放拆板owner/未发技能；已发弹继续，真实实体停止",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-11",
+      "topic": "散布隔离",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "相同seed/输入，观众与粒子预算不同",
+      "when": "发相同3敌弹",
+      "then": "enemy_spread相同；玩家combat_spread与箱子流不变",
+      "verification_levels": [
+        "domain"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-12",
+      "topic": "球扫掠",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "高速敌弹跨过窄玩家盒/半砖边",
+      "when": "一飞行帧",
+      "then": "最早精确球接触；圆角外不误命中，不穿透玩家",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-13",
+      "topic": "墙同距",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "墙与玩家同一首次接触距离",
+      "when": "敌弹扫掠",
+      "then": "墙优先，玩家不吃墙后直击",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-14",
+      "topic": "玩家同距",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "两ALIVE AABB接触距离相同",
+      "when": "敌弹扫掠",
+      "then": "UUID字符串稳定次序；单直击，不依赖map迭代",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-15",
+      "topic": "射手亡",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "发弹后源COMBAT移除",
+      "when": "后续飞行命中",
+      "then": "弹仍用冻结rawHP/source；不要求源Entry仍在",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-16",
+      "topic": "弹截止",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "born=T且T+99仍飞",
+      "when": "T+100飞行阶段",
+      "then": "静默移除，无飞行/末次爆炸，P9计数减少",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-17",
+      "topic": "火球直击去重",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "Inferno直击者脚在半径内，邻人也在",
+      "when": "弹命中",
+      "then": "直击者一次；邻人一次全额范围rawHP，各护甲一次",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-18",
+      "topic": "脚在圈外直击",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "玩家AABB先触球但脚不在爆炸圈",
+      "when": "Inferno命中",
+      "then": "直击仍有效；不额外范围伤害",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-19",
+      "topic": "墙爆遮挡",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "火球撞墙，玩家分站前后",
+      "when": "爆点回退0.0001后LOS",
+      "then": "前方合格者受伤、墙后拒绝；不破坏方块",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-20",
+      "topic": "自爆归属",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "Lil蓄力且目标无敌",
+      "when": "T+20爆炸",
+      "then": "SELF_EXPLOSION移除；无玩家击杀金币/分裂，不能卡主配额",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-21",
+      "topic": "Boss爆炸",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "Bombie位于实际地板，圈内目标",
+      "when": "蓄力完成",
+      "then": "眼点LOS可伤不被脚下地板全挡；Bombie仍存活",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-22",
+      "topic": "火尾脉冲",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "T正点燃40且无后续冷却冲突",
+      "when": "T+20/T+40",
+      "then": "各尝试1HP、无护甲/击退；T+40后清火",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-23",
+      "topic": "火刷新",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "T火、T+10有效续火40",
+      "when": "逐tick至T+50",
+      "then": "next仍T+20；end延至T+50；不无限延后首脉冲",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-24",
+      "topic": "火复活隔离",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "旧火尚在，DOWNED后机器救起",
+      "when": "同tick随后敌伤维护",
+      "then": "旧generation/epoch火清；60tick无敌不带旧火重伤",
+      "verification_levels": [
+        "domain"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-25",
+      "topic": "间歇火",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "已清敌弹后进入INTERMISSION但玩家已有火",
+      "when": "火due帧",
+      "then": "已有火照常1HP；无新AI/敌弹，正伤害仍取消救援",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-26",
+      "topic": "绝对减速",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "base movement、两个不同slow与到期",
+      "when": "P4到期/P6投影",
+      "then": "取最强slow且只乘一次；结束恢复冻结base",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-27",
+      "topic": "翻窗落点",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "全板缺、怪在spawn .5内，末落点受阻",
+      "when": "12步弧线及后续重试",
+      "then": "真实位置逐步；末帧VAULT_PENDING，20重试，未everExited",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-28",
+      "topic": "落点端口真实性",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "landing返回合法盒但原生未移动",
+      "when": "实际adapter探针",
+      "then": "必须失败；不能用伪Geometry宣告INSIDE",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-29",
+      "topic": "卡住宽限",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "600tick无位移/正伤害",
+      "when": "重算路径，20tick后仍卡住",
+      "then": "一次恢复计数；同安全区域真实退让，HP/status/token不变",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-30",
+      "topic": "卡住进展",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "宽限内移动.25或造成/收到正伤害",
+      "when": "当帧AI监控",
+      "then": "清recoveryDue、重设参考，不清历史恢复次数",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-31",
+      "topic": "持续安全脱困",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "实体累计3次恢复后仍600tick卡住",
+      "when": "第4次触发并经过20tick重寻路宽限",
+      "then": "继续安全恢复，保留实体、HP与配额；击杀和金币只来自战斗",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    },
+    {
+      "id": "E-ENEMY-32",
+      "topic": "暂停与终局",
+      "chapter": "details/21-enemy-combat.md",
+      "given": "敌弹/火/蓄力/翻窗各有due，技术暂停",
+      "when": "多serviceTick后resume/terminate",
+      "then": "暂停pin且due冻结；resume不补射；终局清所有业务飞弹/火",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "status": "planned",
+      "actual": null,
+      "evidence": []
+    }
+  ]
+}

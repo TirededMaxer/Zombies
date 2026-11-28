@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "files": [
+    {
+      "path": "profiles/prison_v1/data/spatial-adopted.json",
+      "sha256": "769e8ca679c33dac5818c2b112212db88f527ab35e80da3505b0ff579ebf5406"
+    },
+    {
+      "path": "profiles/prison_v1/data/map-models-adopted.json",
+      "sha256": "20a60bc9ea0ca103daa72c669ae752a355f8a2e607366b5b8fc6d62c2c1bddfa"
+    },
+    {
+      "path": "profiles/prison_v1/data/map-conversion-report.json",
+      "sha256": "b748a4fa7da48207908e3058c36a758d8a7f75a3ce37c9bbcafcf67dac3fedd0"
+    },
+    {
+      "path": "profiles/prison_v1/data/rounds-designed-normal.json",
+      "sha256": "f38aa96b854295ffe8641c28ec38db2b109916ee15643418cf8b255123e9faaf"
+    },
+    {
+      "path": "profiles/prison_v1/data/rounds-designed-hard.json",
+      "sha256": "406dd9c729af65eb366b25b9f0e169541a458bf22492f29a821dcf28fb4df451"
+    },
+    {
+      "path": "profiles/prison_v1/data/rounds-designed-rip.json",
+      "sha256": "ef4c3117da616bff1bce4db7c8b6e411f73532d522ffdc425913f6cfff55bc93"
+    },
+    {
+      "path": "profiles/prison_v1/data/wave-design.json",
+      "sha256": "21e0b1df11079ea72df17eef59243cbe207388572c5c1102267725e59f2383b7"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-attributes-adopted.json",
+      "sha256": "4be9fe16ae472168b1c7525156699554875f6ff192a4889bc55c8894ad422e09"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-combat-adopted.json",
+      "sha256": "72e8a58f84e91e97fa34b2929feb92bcd5f1e9c427337764170338b466c98075"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-visuals-adopted.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-head-textures.json",
+      "sha256": "d9ed1938d8a531a98182576d8973a0f59b3fdf4f5515560325fde68f02a7cea5"
+    },
+    {
+      "path": "profile/data/ai-combat-adopted.json",
+      "sha256": "4ee8215157fb94f93425b52e6e0f0de944a959a412c30c5ab51946399e7d0f7c"
+    },
+    {
+      "path": "profiles/prison_v1/data/weapon-runtime-adopted.json",
+      "sha256": "f8bd28a41e46768481cd9b81be881a5bbc4baa06c2833b7bbda6519bc0b10bd9"
+    },
+    {
+      "path": "profiles/prison_v1/data/economy-adopted.json",
+      "sha256": "1b9d3e961b51b2e4f22fce1838a39f82afce1bb4b72f152014e905a37e45551d"
+    },
+    {
+      "path": "profiles/prison_v1/data/perks-player-adopted.json",
+      "sha256": "259badea4203fbe0190ad9893bcbc94661ae42e797775ba80bd14eaef4df4d78"
+    },
+    {
+      "path": "profiles/prison_v1/data/powerups-adopted.json",
+      "sha256": "5ac66b5871159f9a5183d180f89d6086b9acb42511693f86d86e7185c7dbce94"
+    },
+    {
+      "path": "profile/data/revive-death.json",
+      "sha256": "3c1ba98778b6dcad9fae6ec7e76e800e0bc24fea2a78e2c7203a6d85eb7827df"
+    },
+    {
+      "path": "profile/data/corpse-model.json",
+      "sha256": "81fa567872917f0ef8c43039d771f1ebdf78769af3ff4443ef37561f8742d54e"
+    },
+    {
+      "path": "profiles/prison_v1/data/chest-migration.json",
+      "sha256": "de4b077ddd5738a37be93d1acbd35c7ea2784d787c4bf78315c0e187ff35510c"
+    },
+    {
+      "path": "profile/data/windows-adopted.json",
+      "sha256": "01556b55133b8e84efaaab1498d6227a9a76ac0ee3d15626126f3891b70f0e6a"
+    },
+    {
+      "path": "profile/data/match-flow-adopted.json",
+      "sha256": "999d1052344af04b8c93a1cd4e8c90abd5e725219e9de549c093f5a6fc7d246e"
+    },
+    {
+      "path": "profiles/prison_v1/data/ui-catalog.json",
+      "sha256": "f2ec776d2bd1388840e34f3e17733686f1870b07962cc4f426914971b54121a7"
+    },
+    {
+      "path": "profiles/prison_v1/data/ui-layouts.json",
+      "sha256": "0f790338dc4421f9c10234c2399eba7da5258f1dec0cdb4bc3dfe072c4fa1886"
+    },
+    {
+      "path": "profiles/prison_v1/data/holograms-adopted.json",
+      "sha256": "6d829a64f6b022fdf7dc64fb15ffa61c83e01bb7c4531ff3801820c96b98a5dc"
+    },
+    {
+      "path": "profile/data/color-contract.json",
+      "sha256": "8dabb3ae64a1d045fbda0638db77857814e267656c1d8a8dc6ce6fc08d4f40e2"
+    },
+    {
+      "path": "profiles/prison_v1/data/effects-adopted.json",
+      "sha256": "0aec9e0c6cee70659293a477cada7f4b9e382d13b0ca4732e681daad304d6abe"
+    },
+    {
+      "path": "profiles/prison_v1/data/particle-presets.json",
+      "sha256": "9521704dc92cc8aa956b69e1a8899d89c44d5ef72ccd170d8fa4cf4393651c11"
+    },
+    {
+      "path": "profile/contracts/engineering-messages.json",
+      "sha256": "1e29a149b6429a570c3d4fcf3f7e9df874d27c6312faa49fc2d217bdd0b1e738"
+    },
+    {
+      "path": "profiles/prison_v1/data/event-bindings.json",
+      "sha256": "ae56a246f83e43eb8f23cb3698fa6c16c2b21ba44b649b5501fc56a7d86e35cc"
+    },
+    {
+      "path": "profile/contracts/text-resolvers.json",
+      "sha256": "cf04ac44c976bb3bd4f5a335bd980362c02c7a2a572771ee92bba403f11bf142"
+    },
+    {
+      "path": "profile/contracts/reason-codes.json",
+      "sha256": "75a5b0a3a7c3cd5b2cea49aaa92c89ab9f56f9cda0f01fef10930d4e97972ca8"
+    },
+    {
+      "path": "profile/contracts/config.schema.json",
+      "sha256": "955e6502f530b65c74b1e890a21dc378fe201ada69ce16c5ac0a3822b06c4ad3"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-enemies.json",
+      "sha256": "c539ddd17104da931402b891a921f25c97a634841e7ff0d800406103196d8afb"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-buildables.json",
+      "sha256": "449e715c762f9828002ff49eed0fae9aef3e8867252e6e23647227df1b21a531"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-skills.json",
+      "sha256": "44c9a692f67366588a7b0c49c7c3513f84a0eeda6f1ed0460496b88b1b3194e6"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-turret.json",
+      "sha256": "86b022eb54befd903340525c4754e5edfc9b34c0023b97466ca972d9027cc49f"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-workbenches.json",
+      "sha256": "a670509a98b862dc78732eb4e602a9a7fa13969c021bf3b7b19f6ca5c1a11cb5"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-crafting-ui.json",
+      "sha256": "d44a3e7c3823fd4a385e5620963839664e310e83307fe9dc2c6a33edc44d03fa"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-parts.json",
+      "sha256": "7352359201bcdf41de68b68ebdeb2e51f82829424f34eaf777394e1468d1f47d"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-warden.json",
+      "sha256": "cf92eab660496465366cd5611887f55a6c6c5906720f9c4e13eca8f196094b6f"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-boiler.json",
+      "sha256": "48cf5b716223a7477f7cd82b6c6f7e177f3bdfd01700f50288c2080d13f825a3"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-escape.json",
+      "sha256": "7401608b356057153682eeec2ef870c35a73db21c629448ceaf63af70abb5d91"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-teleporters.json",
+      "sha256": "699a1f99ad3b3d869c37aff14fa10fb70632ed70149d8f8047bd4e9e7df56fd3"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-skill-runtime.json",
+      "sha256": "ccb2915a7538a8a33819471cc994741742c59ce0e78667dbfe6f77669c7f46e9"
+    }
+  ],
+  "expectedCounts": {
+    "documents": 44,
+    "weaponFamilies": 15,
+    "weaponLevels": 39,
+    "mobFamilies": 35,
+    "visuals": 46,
+    "roundsPerDifficulty": 30,
+    "waves": 273,
+    "scheduledTotals": {
+      "normal": 1220,
+      "hard": 1343,
+      "rip": 1583
+    },
+    "spatial": {
+      "regions": 22,
+      "doors": 25,
+      "windows": 62,
+      "chest_sites": 7,
+      "interactions": 33
+    },
+    "chestPool": 6,
+    "effectEvents": 56,
+    "particlePresets": 29,
+    "skillFamilies": 3
+  }
+}

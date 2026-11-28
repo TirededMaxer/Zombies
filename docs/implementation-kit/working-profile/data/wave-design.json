@@ -1,0 +1,173 @@
+{
+  "status": "project_design_user_authorized",
+  "summary": [
+    {
+      "difficulty": "normal",
+      "rounds": 30,
+      "waves": 88,
+      "scheduled": 1288
+    },
+    {
+      "difficulty": "hard",
+      "rounds": 30,
+      "waves": 88,
+      "scheduled": 1469
+    },
+    {
+      "difficulty": "rip",
+      "rounds": 30,
+      "waves": 90,
+      "scheduled": 1696
+    }
+  ],
+  "source_schedule_preserved": true,
+  "attribute_disambiguation": [
+    {
+      "mob": "Fire Zombie",
+      "round": 19,
+      "field": "movement_attribute",
+      "source_value": "0.35/0.34",
+      "project_value": 0.34,
+      "reason": "select conservative candidate explicitly; not source correction"
+    }
+  ],
+  "allocation": {
+    "formula": "weight=(3 if Zombie else 1)*threat**difficulty_bias; largest remainder integer allocation",
+    "difficulty_bias": {
+      "normal": 0,
+      "hard": 0.6,
+      "rip": 1.2
+    },
+    "threat_formula": "health/20*(1+armor/25)*(movement/.25)*(1+attack_attribute/10)*special_bonus",
+    "special_bonus": {
+      "factor": 1.3,
+      "mobs": [
+        "Magma Zombie",
+        "Skelefish",
+        "Enderman Zombie",
+        "Blaze",
+        "Guardian Zombie"
+      ]
+    },
+    "meaning": "heuristic composition strength only; attack_attribute is NOT final player damage",
+    "boss": "one boss per BOSS-tagged wave, included in scheduled_count; BOSS-only wave is only boss",
+    "early_boss_attributes": "Earliest verified difficulty appearance may reuse the first source attribute/model baseline: Pig/Empowered R1, Bombie R5, Inferno R15, Broodmother R25; absolute Wiki HP still applies.",
+    "primary_children": "Magma Cube/Silverfish/Endermite excluded from scheduled primary quotas; generated through lifecycle",
+    "skeleton_alias": "Wiki Skeleton/Skelefish collapsed into the Skelefish skeleton parent; not two separate primary species",
+    "round13_14": "missing punctuation normalized explicitly through roster list",
+    "boss_family_by_difficulty_round_wave": {
+      "normal": {
+        "10:3": "Bombie",
+        "20:3": "Inferno",
+        "30:3": "The Broodmother"
+      },
+      "hard": {
+        "10:3": "Bombie",
+        "15:2": "Bombie",
+        "20:3": "Inferno",
+        "25:3": "Bombie",
+        "30:2": "The Broodmother",
+        "30:3": "The Broodmother"
+      },
+      "rip": {
+        "5:3": "Bombie",
+        "10:3": "Bombie",
+        "10:4": "Bombie",
+        "15:2": "Bombie",
+        "15:3": "Inferno",
+        "20:3": "Inferno",
+        "20:4": "Inferno",
+        "25:1": "Bombie",
+        "25:2": "Bombie",
+        "25:3": "The Broodmother",
+        "30:1": "The Broodmother",
+        "30:2": "The Broodmother",
+        "30:3": "The Broodmother"
+      }
+    }
+  },
+  "scheduler_choices": {
+    "tick_zero": "round_start transaction after dead-player respawn",
+    "spawn_order": "seeded shuffle of expanded quotas; save seed for replay",
+    "spawn_rate": "one planned primary per 5 simulation ticks; table tick is first attempt, remaining entries stay in FIFO order",
+    "boss_spawn": "boss tagged entries use configured boss sites; WINDOW-tagged nonbosses use eligible windows",
+    "window_eligible": "open region, loaded chunk, squared 3D distance from window spawn to at least one connected living player feet <=2500",
+    "window_choice": "uniform over unique eligible windows, not over players",
+    "no_window": "keep pending; retry every20ticks; never decrement quota as if spawned",
+    "blocked_position": "try other eligible window; keep pending if none",
+    "round_clear": "all scheduled waves dispatched AND pending_spawn=0 AND active_hostiles=0 AND queued_child_spawns=0 AND damaging_projectiles=0",
+    "projectiles": "expire at configured projectile lifetime; no indefinite round-clear blocker",
+    "counter": "unspawned planned + active hostiles + queued child spawns; child generation can increase display count",
+    "split_atomicity": "queue children before removing parent from active count; no split on cleanup",
+    "primary_alive_cap": 128,
+    "primary_cap_counts": "all scheduled live enemies including bosses; excludes child mobs, corpses, holograms and projectiles",
+    "child_alive_cap": 96,
+    "total_hostile_cap": 224,
+    "cap_policy": "keep planned entities in FIFO spawn queue; retry every20ticks; never reduce quota; same caps for1..4 players",
+    "chunk_policy": "preload only chunks intersecting selected gameplay bounds plus1 chunk margin before countdown; require disk chunk, forbid terrain generation; cancel unload for active arena chunks",
+    "load_budget_chunks_per_tick": 2,
+    "preload_timeout_ticks": 1200,
+    "missing_chunk": "abort before start as CONFIG_ERROR; return players safely; no match failure statistic",
+    "during_match_chunk_failure": "freeze simulation timers and input transactions; retry load every20ticks up to200ticks; resume on success; otherwise technical abort without victory/defeat credit",
+    "spawn_exception": "rollback entity registration; preserve exact pending entry; retry max10 attempts; persistent exception => technical abort",
+    "no_window_watchdog_ticks": 600,
+    "no_window_recovery": "find a loaded valid window in an unlocked region; revalidate <=50 rule. If none, technical abort; do not silently spawn inside players or reduce count",
+    "max_spawns_per_tick": 1,
+    "primary_spawn_interval_ticks": 5
+  },
+  "provisional_difficulty_modifiers": {
+    "normal": {
+      "health": 1,
+      "final_attack_damage": 1,
+      "movement": 1
+    },
+    "hard": {
+      "health": 1,
+      "final_attack_damage": 1.15,
+      "movement": 1.1
+    },
+    "rip": {
+      "health": 1,
+      "final_attack_damage": 1.3,
+      "movement": 1.2
+    }
+  },
+  "modifier_boundary": "HP comes from health_by_difficulty absolute staged values, never multiplied again. Movement uses source stage times user1/1.1/1.2 once; final damage uses user1/1.15/1.30 once. Equipment attributes never add another damage or armor pass.",
+  "lifecycle": [
+    {
+      "parent": "Magma Zombie",
+      "child": "Magma Cube",
+      "trigger": "death_after_window_exit",
+      "count": 2,
+      "before_window_exit_count": 0
+    },
+    {
+      "parent": "Skelefish",
+      "child": "Silverfish",
+      "trigger": "every100ticks_after_window_exit_while_parent_alive",
+      "count": 1,
+      "max_live_children_per_parent": 3,
+      "source_conflict": "periodic vs arrow-hit unresolved; periodic is project choice"
+    },
+    {
+      "parent": "Enderman Zombie",
+      "child": "Endermite",
+      "trigger": "death_after_window_exit",
+      "count": 2,
+      "source_count_unknown": true
+    }
+  ],
+  "child_defaults": {
+    "lifetime_ticks": 600,
+    "counts_for_round_clear": true,
+    "counts_in_scheduled_quota": false,
+    "spawn_cap_per_arena": 96,
+    "on_cap": "drop_new_child_spawn_without_reward",
+    "on_lifetime_expire": "remove_without_kill_reward",
+    "magma_cube_vanilla_split": false,
+    "gold_on_magma_cube_kill": 0
+  },
+  "remaining": [
+    "Java adapter integration and real1.8.9 verification; parameters are now selected"
+  ]
+}

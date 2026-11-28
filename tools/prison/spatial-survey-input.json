@@ -1,0 +1,941 @@
+{
+  "source_archive_sha256": "43bbf131933d77096cf1ba624d75455d3248c5df03d0298be1187c74e2b0eb50",
+  "scope": "Measured closed-world components; Wiki names, connections and prices. Wall opening extents remain candidates pending native and video checks.",
+  "regions": [
+    {
+      "id": "cell_block",
+      "en": "Cell Block",
+      "zh": "牢房区",
+      "seed": [
+        76,
+        71,
+        0
+      ]
+    },
+    {
+      "id": "corridors",
+      "en": "Corridors",
+      "zh": "走廊",
+      "seed": [
+        122,
+        79,
+        11
+      ]
+    },
+    {
+      "id": "shower_room",
+      "en": "Shower Room",
+      "zh": "淋浴室",
+      "seed": [
+        51,
+        72,
+        9
+      ]
+    },
+    {
+      "id": "yard",
+      "en": "Yard",
+      "zh": "中庭",
+      "seed": [
+        55,
+        72,
+        22
+      ]
+    },
+    {
+      "id": "the_courts",
+      "en": "The Courts",
+      "zh": "球场",
+      "seed": [
+        97,
+        72,
+        66
+      ]
+    },
+    {
+      "id": "basement_corridor",
+      "en": "Basement Corridor",
+      "zh": "地下走廊",
+      "seed": [
+        119,
+        65,
+        8
+      ]
+    },
+    {
+      "id": "the_deep",
+      "en": "The Deep",
+      "zh": "深渊",
+      "seed": [
+        93,
+        63,
+        -18
+      ]
+    },
+    {
+      "id": "boiler_room",
+      "en": "Boiler Room",
+      "zh": "锅炉房",
+      "seed": [
+        54,
+        62,
+        6
+      ]
+    },
+    {
+      "id": "guards_gunroom",
+      "en": "Guard's Gunroom",
+      "zh": "狱警枪械室",
+      "seed": [
+        17,
+        73,
+        40
+      ]
+    },
+    {
+      "id": "guards_quarters",
+      "en": "Guard's Quarters",
+      "zh": "狱警宿舍",
+      "seed": [
+        27,
+        73,
+        38
+      ]
+    },
+    {
+      "id": "isolation",
+      "en": "Isolation",
+      "zh": "隔离区",
+      "seed": [
+        17,
+        71,
+        45
+      ]
+    },
+    {
+      "id": "offices",
+      "en": "Offices",
+      "zh": "办公室",
+      "seed": [
+        38,
+        71,
+        82
+      ]
+    },
+    {
+      "id": "head_managers_office",
+      "en": "Head Manager's Office",
+      "zh": "总管办公室",
+      "seed": [
+        42,
+        78,
+        81
+      ]
+    },
+    {
+      "id": "alleyway",
+      "en": "Alleyway",
+      "zh": "巷道",
+      "seed": [
+        56,
+        71,
+        63
+      ]
+    },
+    {
+      "id": "stockage",
+      "en": "Stockage",
+      "zh": "储藏室",
+      "seed": [
+        98,
+        64,
+        -20
+      ]
+    },
+    {
+      "id": "library",
+      "en": "Library",
+      "zh": "图书馆",
+      "seed": [
+        121,
+        78,
+        -5
+      ]
+    },
+    {
+      "id": "visitors_room",
+      "en": "Visitor's Room",
+      "zh": "会客室",
+      "seed": [
+        121,
+        71,
+        -11
+      ]
+    },
+    {
+      "id": "kitchen",
+      "en": "Kitchen",
+      "zh": "厨房",
+      "seed": [
+        123,
+        71,
+        18
+      ]
+    },
+    {
+      "id": "cafeteria",
+      "en": "Cafeteria",
+      "zh": "食堂",
+      "seed": [
+        97,
+        71,
+        31
+      ]
+    },
+    {
+      "id": "medical_bay",
+      "en": "Medical Bay",
+      "zh": "医疗区",
+      "seed": [
+        98,
+        78,
+        15
+      ]
+    },
+    {
+      "id": "monitor_room",
+      "en": "Monitor Room",
+      "zh": "监控室",
+      "seed": [
+        101,
+        78,
+        -3
+      ]
+    },
+    {
+      "id": "secret_room",
+      "en": "???",
+      "zh": "???",
+      "seed": [
+        98,
+        61,
+        -37
+      ]
+    }
+  ],
+  "key_doors": [
+    {
+      "glass_lo": [
+        26,
+        74,
+        36
+      ],
+      "regions": [
+        "guards_gunroom",
+        "guards_quarters"
+      ],
+      "key": "red_key_pass",
+      "price": 1250
+    },
+    {
+      "glass_lo": [
+        42,
+        74,
+        21
+      ],
+      "regions": [
+        "guards_quarters",
+        "yard"
+      ],
+      "key": "red_key_pass",
+      "price": 1250
+    },
+    {
+      "glass_lo": [
+        46,
+        72,
+        40
+      ],
+      "regions": [
+        "yard",
+        "isolation"
+      ],
+      "key": "red_key_pass",
+      "price": 1250
+    },
+    {
+      "glass_lo": [
+        52,
+        72,
+        -5
+      ],
+      "regions": [
+        "shower_room",
+        "cell_block"
+      ],
+      "key": "yellow_key_pass",
+      "price": 500
+    },
+    {
+      "glass_lo": [
+        53,
+        63,
+        6
+      ],
+      "regions": [
+        "guards_gunroom",
+        "boiler_room"
+      ],
+      "key": "red_key_pass",
+      "price": 1250
+    },
+    {
+      "glass_lo": [
+        63,
+        79,
+        79
+      ],
+      "regions": [
+        "offices",
+        "head_managers_office"
+      ],
+      "key": "black_key_pass",
+      "price": 1500
+    },
+    {
+      "glass_lo": [
+        70,
+        63,
+        0
+      ],
+      "regions": [
+        "boiler_room",
+        "the_deep"
+      ],
+      "key": "red_key_pass",
+      "price": 1250
+    },
+    {
+      "glass_lo": [
+        91,
+        73,
+        86
+      ],
+      "regions": [
+        "offices",
+        "the_courts"
+      ],
+      "key": "red_key_pass",
+      "price": 1500
+    },
+    {
+      "glass_lo": [
+        96,
+        65,
+        -13
+      ],
+      "regions": [
+        "the_deep",
+        "basement_corridor"
+      ],
+      "key": "red_key_pass",
+      "price": 1000
+    },
+    {
+      "glass_lo": [
+        96,
+        72,
+        31
+      ],
+      "regions": [
+        "yard",
+        "cafeteria"
+      ],
+      "key": "yellow_key_pass",
+      "price": 1000
+    },
+    {
+      "glass_lo": [
+        102,
+        72,
+        -1
+      ],
+      "regions": [
+        "cell_block",
+        "corridors"
+      ],
+      "key": "green_key_pass",
+      "price": 500
+    },
+    {
+      "glass_lo": [
+        112,
+        79,
+        7
+      ],
+      "regions": [
+        "monitor_room",
+        "corridors"
+      ],
+      "key": "yellow_key_pass",
+      "price": 750
+    },
+    {
+      "glass_lo": [
+        113,
+        65,
+        5
+      ],
+      "regions": [
+        "stockage",
+        "basement_corridor"
+      ],
+      "key": "red_key_pass",
+      "price": 750
+    },
+    {
+      "glass_lo": [
+        115,
+        72,
+        13
+      ],
+      "regions": [
+        "corridors",
+        "cafeteria"
+      ],
+      "key": "green_key_pass",
+      "price": 750
+    },
+    {
+      "glass_lo": [
+        120,
+        72,
+        -6
+      ],
+      "regions": [
+        "corridors",
+        "visitors_room"
+      ],
+      "key": "green_key_pass",
+      "price": 750
+    },
+    {
+      "glass_lo": [
+        120,
+        79,
+        -5
+      ],
+      "regions": [
+        "corridors",
+        "library"
+      ],
+      "key": "yellow_key_pass",
+      "price": 750
+    },
+    {
+      "glass_lo": [
+        122,
+        65,
+        10
+      ],
+      "regions": [
+        "basement_corridor",
+        "corridors"
+      ],
+      "key": "yellow_key_pass",
+      "price": 750
+    },
+    {
+      "glass_lo": [
+        122,
+        72,
+        31
+      ],
+      "regions": [
+        "cafeteria",
+        "kitchen"
+      ],
+      "key": "green_key_pass",
+      "price": 500
+    },
+    {
+      "glass_lo": [
+        126,
+        79,
+        29
+      ],
+      "regions": [
+        "medical_bay",
+        "corridors"
+      ],
+      "key": "yellow_key_pass",
+      "price": 750
+    }
+  ],
+  "wall_doors": [
+    {
+      "id": "medical_yard_north",
+      "regions": [
+        "medical_bay",
+        "yard"
+      ],
+      "price": 250,
+      "lo": [
+        96,
+        79,
+        19
+      ],
+      "hi": [
+        97,
+        81,
+        21
+      ],
+      "one_way_from": "medical_bay",
+      "normal_axis": 0,
+      "navigation_targets": {
+        "yard": [
+          94.5,
+          71,
+          20.5
+        ]
+      }
+    },
+    {
+      "id": "medical_yard_south",
+      "regions": [
+        "medical_bay",
+        "yard"
+      ],
+      "price": 250,
+      "lo": [
+        96,
+        79,
+        30
+      ],
+      "hi": [
+        97,
+        81,
+        32
+      ],
+      "one_way_from": "medical_bay",
+      "normal_axis": 0,
+      "navigation_targets": {
+        "yard": [
+          94.5,
+          71,
+          31.5
+        ]
+      }
+    },
+    {
+      "id": "medical_courts",
+      "regions": [
+        "medical_bay",
+        "the_courts"
+      ],
+      "price": 250,
+      "lo": [
+        120,
+        79,
+        37
+      ],
+      "hi": [
+        121,
+        81,
+        38
+      ],
+      "normal_axis": 2
+    },
+    {
+      "id": "yard_courts",
+      "regions": [
+        "yard",
+        "the_courts"
+      ],
+      "price": 1250,
+      "lo": [
+        92,
+        72,
+        48
+      ],
+      "hi": [
+        93,
+        75,
+        51
+      ],
+      "normal_axis": 0
+    },
+    {
+      "id": "alley_courts",
+      "regions": [
+        "alleyway",
+        "the_courts"
+      ],
+      "price": 500,
+      "lo": [
+        90,
+        72,
+        65
+      ],
+      "hi": [
+        91,
+        74,
+        67
+      ],
+      "normal_axis": 0
+    }
+  ],
+  "secret_wall": {
+    "id": "stockage_secret",
+    "regions": [
+      "stockage",
+      "secret_room"
+    ],
+    "price": 0,
+    "lo": [
+      98,
+      64,
+      -21
+    ],
+    "hi": [
+      100,
+      67,
+      -21
+    ],
+    "purchase_enabled": false
+  },
+  "player_spawn_candidates": [
+    [
+      75.5,
+      71,
+      0.5
+    ],
+    [
+      76.5,
+      71,
+      0.5
+    ],
+    [
+      75.5,
+      71,
+      1.5
+    ],
+    [
+      76.5,
+      71,
+      1.5
+    ]
+  ],
+  "window_approach_candidates": {
+    "window_01": [
+      14.5,
+      72.0,
+      25.5
+    ],
+    "window_02": [
+      14.5,
+      72.0,
+      46.5
+    ],
+    "window_03": [
+      14.5,
+      74.0,
+      40.5
+    ],
+    "window_04": [
+      18.5,
+      72.0,
+      -4.5
+    ],
+    "window_05": [
+      18.5,
+      72.0,
+      8.5
+    ],
+    "window_06": [
+      32.5,
+      74.0,
+      17.5
+    ],
+    "window_07": [
+      34.5,
+      63.0,
+      2.5
+    ],
+    "window_08": [
+      37.5,
+      74,
+      41.5
+    ],
+    "window_09": [
+      35.5,
+      72.0,
+      85.5
+    ],
+    "window_10": [
+      37.5,
+      72.0,
+      47.5
+    ],
+    "window_11": [
+      39.5,
+      79.0,
+      82.5
+    ],
+    "window_12": [
+      39.5,
+      79.0,
+      90.5
+    ],
+    "window_13": [
+      53.5,
+      72.0,
+      90.5
+    ],
+    "window_14": [
+      53.5,
+      63.0,
+      -3.5
+    ],
+    "window_15": [
+      54.5,
+      72.0,
+      59.5
+    ],
+    "window_16": [
+      55.5,
+      72.0,
+      -8.5
+    ],
+    "window_17": [
+      55.5,
+      72.0,
+      9.5
+    ],
+    "window_18": [
+      53.5,
+      72.0,
+      66.5
+    ],
+    "window_19": [
+      57.5,
+      72.0,
+      81.5
+    ],
+    "window_20": [
+      57.5,
+      65.0,
+      -22.5
+    ],
+    "window_21": [
+      66.5,
+      63.0,
+      12.5
+    ],
+    "window_22": [
+      66.5,
+      65.0,
+      -22.5
+    ],
+    "window_23": [
+      73.5,
+      72.0,
+      60.5
+    ],
+    "window_24": [
+      75.5,
+      72.0,
+      99.5
+    ],
+    "window_25": [
+      78.5,
+      72.0,
+      80.5
+    ],
+    "window_26": [
+      81.5,
+      63.0,
+      -22.5
+    ],
+    "window_27": [
+      83.5,
+      61.0,
+      6.5
+    ],
+    "window_28": [
+      89.5,
+      79.0,
+      82.5
+    ],
+    "window_29": [
+      89.5,
+      79.0,
+      90.5
+    ],
+    "window_30": [
+      92.5,
+      72.0,
+      40.5
+    ],
+    "window_31": [
+      92.5,
+      72.0,
+      59.5
+    ],
+    "window_32": [
+      93.5,
+      61,
+      6.5
+    ],
+    "window_33": [
+      96.5,
+      79.0,
+      -4.5
+    ],
+    "window_34": [
+      96.5,
+      79.0,
+      5.5
+    ],
+    "window_35": [
+      95.5,
+      63.0,
+      -30.5
+    ],
+    "window_36": [
+      99.5,
+      72.0,
+      10.5
+    ],
+    "window_37": [
+      99.5,
+      72.0,
+      12.5
+    ],
+    "window_38": [
+      100.5,
+      65.0,
+      15.5
+    ],
+    "window_39": [
+      98.5,
+      79.0,
+      -1.5
+    ],
+    "window_40": [
+      103.5,
+      63.0,
+      -30.5
+    ],
+    "window_41": [
+      104.5,
+      79.0,
+      12.5
+    ],
+    "window_42": [
+      106.5,
+      79.0,
+      26.5
+    ],
+    "window_43": [
+      109.5,
+      72.0,
+      78.5
+    ],
+    "window_44": [
+      111.5,
+      65.0,
+      -22.5
+    ],
+    "window_45": [
+      110.5,
+      72.0,
+      -6.5
+    ],
+    "window_46": [
+      110.5,
+      79.0,
+      -6.5
+    ],
+    "window_47": [
+      114.5,
+      65,
+      15.5
+    ],
+    "window_48": [
+      116.5,
+      72.0,
+      -22.5
+    ],
+    "window_49": [
+      120.5,
+      65.0,
+      -11.5
+    ],
+    "window_50": [
+      120.5,
+      72,
+      36.5
+    ],
+    "window_51": [
+      122.5,
+      72,
+      15.5
+    ],
+    "window_52": [
+      123.5,
+      79.0,
+      4.5
+    ],
+    "window_53": [
+      124.5,
+      79.0,
+      19.5
+    ],
+    "window_54": [
+      125.5,
+      72.0,
+      78.5
+    ],
+    "window_55": [
+      128.5,
+      72.0,
+      -22.5
+    ],
+    "window_56": [
+      129.5,
+      72,
+      16.5
+    ],
+    "window_57": [
+      132.5,
+      79.0,
+      0.5
+    ],
+    "window_58": [
+      131.5,
+      79.0,
+      -22.5
+    ],
+    "window_59": [
+      136.5,
+      72.0,
+      3.5
+    ],
+    "window_60": [
+      135.5,
+      72.0,
+      21.5
+    ],
+    "window_61": [
+      136.5,
+      79.0,
+      21.5
+    ],
+    "window_62": [
+      138.5,
+      72.0,
+      40.5
+    ]
+  }
+}

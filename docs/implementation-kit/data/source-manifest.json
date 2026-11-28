@@ -1,0 +1,2681 @@
+{
+  "sources": [
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-map-object-candidates.json",
+      "file": "evidence/current-historical-map-object-candidates.json",
+      "sha256": "7c7d00b4aa91ead5a9672e80e83bfa4455ce7ae64592e32258e5180a004a43c7"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-map-summary.json",
+      "file": "evidence/current-historical-map-summary.json",
+      "sha256": "86bd72b227a768b6243fcc0439612ab1d24cff14e3661f68431d4fa73ca28c0b"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-map-block-registry-audit.json",
+      "file": "evidence/current-historical-map-block-registry-audit.json",
+      "sha256": "6599964b2c25f20699f24f3ad7eb8f4509e7984d660e302e39aabece1da113c8"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-map-extended-block-ids.json",
+      "file": "evidence/current-historical-map-extended-block-ids.json",
+      "sha256": "ee72653e6899b815ad2f4e407c1bc76e71fb4508b21aee5accf673ee181101d6"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-window-marker-comparison.json",
+      "file": "evidence/current-historical-window-marker-comparison.json",
+      "sha256": "b295f534496e1af542650268842fc3e4367b8362cacf956634e5b4475b9a7868"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-map-texture-downloads.json",
+      "file": "evidence/current-historical-map-texture-downloads.json",
+      "sha256": "edbb30d0fb22fdf4022f4edc7da0f055494928442186e42c5c04938f1d45753a"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/map-sign-text-comparison.json",
+      "file": "evidence/current-map-sign-text-comparison.json",
+      "sha256": "5e17c34ba8244950d278c6a49e02a7d2be399ca0295f6d80fa406d7fd406560b"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/map-candidate-spatial-comparison.json",
+      "file": "evidence/current-map-candidate-spatial-comparison.json",
+      "sha256": "af69ad96564133a8f1dd725f3c6b6e9829044b2d54774338876db7b5babf2a40"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/easter-map-point-candidates.json",
+      "file": "evidence/current-easter-map-point-candidates.json",
+      "sha256": "d8669f726a4446e118ef64cba285e5f038f0c0d0b601477a21b2c14705c17859"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/skyline-weapon-tooltips.json",
+      "file": "evidence/current-skyline-weapon-tooltips.json",
+      "sha256": "e49e6d081e2b8ef934e18e72a052af4c1b4064726b3b57f875f9faac6567194b"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-weapon-shop-holograms.json",
+      "file": "evidence/current-historical-weapon-shop-holograms.json",
+      "sha256": "41016f3633896487d21cb95346ffc17b00ea3981a92d9691bffaa4e1c5dac2ce"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/soaker-image-recheck.json",
+      "file": "evidence/current-soaker-image-recheck.json",
+      "sha256": "08439515cd935d04820101e232381df84f74bcaa6bda5d74ccbc8d242fe0a8ce"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/hit-economy-source-audit.json",
+      "file": "evidence/current-hit-economy-source-audit.json",
+      "sha256": "b0ce2ccde62d129502420c52f613a5ae3f91792588ab032624dd708700d67400"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-visible-text.json",
+      "file": "evidence/current-historical-visible-text.json",
+      "sha256": "f06a7146db5b2d54c790fa86e311ed3231cb3bb859219ff1c985339724ce03c5"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-machine-holograms.json",
+      "file": "evidence/current-historical-machine-holograms.json",
+      "sha256": "d51b3ef84eae36ff87dc0908dcac1df2ee940e7509d9f8960cdca672606fac23"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/official-party-menu.json",
+      "file": "evidence/current-official-party-menu.json",
+      "sha256": "649e39cf6d994b65dfb0cebe4ded6e4221e66931cdb441643079cfdbee9fd81c"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/menu-tooltip-observations.json",
+      "file": "evidence/current-menu-tooltip-observations.json",
+      "sha256": "7c15589d20302397b6cff6e55ae2067df3e9e5ce45ba78c919661937423ddb70"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/percy-team-machine-observations.json",
+      "file": "evidence/current-percy-team-machine-observations.json",
+      "sha256": "6706744d17832e9345cf80a8cd406519be6aaa7f5365df3051fa3384042ad241"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/dragon-wrath-historical-tooltip.json",
+      "file": "evidence/current-dragon-wrath-historical-tooltip.json",
+      "sha256": "22f20d79505d2adccadbf2a891a748fd57cb47e0e152a209e826a9b8ea795b83"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/lucky-chest-2024-observations.json",
+      "file": "evidence/current-lucky-chest-2024-observations.json",
+      "sha256": "5ac042b782df7e12b8e49c49fd3b579b1b2a5dfe1f8906247362aebb5eea2764"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/kaisheng-public-guide-observations.json",
+      "file": "evidence/current-kaisheng-public-guide-observations.json",
+      "sha256": "7bb7db48634eb1ae605da7c5568d5334f8b3a32c94f030835870608500814541"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/tutorial-book-candidates.json",
+      "file": "evidence/current-tutorial-book-candidates.json",
+      "sha256": "90ceeedfb19956b7800ecc4f948fdb084cfa10bb2478620ecf201c05ce55ea0f"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/tutorial-ui-observations.json",
+      "file": "evidence/current-tutorial-ui-observations.json",
+      "sha256": "80cc51de2bb3578fe332afeb74def450f2a64f9dfc8974dbf769be4774e579c6"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/tutorial-ui-followup.json",
+      "file": "evidence/current-tutorial-ui-followup.json",
+      "sha256": "f60d27674ba57b179d8620f4bd3dc32e44879fa29e4f4099f547b94f80cc3e81"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/tutorial-hover-observations.json",
+      "file": "evidence/current-tutorial-hover-observations.json",
+      "sha256": "7e1d04155c1dc6f688935a733547e661847888257881fc0e6203298d1d599246"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/archive-pregame-inventory-audit.json",
+      "file": "evidence/current-archive-pregame-inventory-audit.json",
+      "sha256": "52ea4c6418d4076f893e1856f9ca436116f40ece61d2ee6f3458e3a36d2903f6"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/formatted-chat-candidates.json",
+      "file": "evidence/current-formatted-chat-candidates.json",
+      "sha256": "8b055e767d6fce599f09c93bb5361cdcd8e60bd46e0e0b320de707dfc49687ca"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/official-refill-text-candidates.json",
+      "file": "evidence/current-official-refill-text-candidates.json",
+      "sha256": "3c2d2ac09d255f840711bced4d1630d71f5b7a260c2691c9696b8f53f925a3d1"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/nmz-recognizer-source-audit.json",
+      "file": "evidence/current-nmz-recognizer-source-audit.json",
+      "sha256": "af1ae6778912d0bd60ae57727a8820c65e27bbfbec4506789644c93667d38fd1"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/littlephilip-mob-appearance-audit.json",
+      "file": "evidence/current-littlephilip-mob-appearance-audit.json",
+      "sha256": "132f675fcad1cfaa2e853d9f0155ce42f404142029be0be39ea0cac78e51d009"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/community-mob-attribute-changes.json",
+      "file": "evidence/current-community-mob-attribute-changes.json",
+      "sha256": "1c95be2bb338a04f28532d5a8f99a633b0674dbb0f7e96a34a84b0e45e35de39"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/child-mob-lifecycle-audit.json",
+      "file": "evidence/current-child-mob-lifecycle-audit.json",
+      "sha256": "d802ba78558beed9a8a5919300266ae609fec866cb76f9c7e30cf7bc1072a2b1"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/gaara-round-respawn-observations.json",
+      "file": "evidence/current-gaara-round-respawn-observations.json",
+      "sha256": "5e852c371e8a6b5a3d092e933a7fbed46cdff0ff2e8843e2593cd6652c40efd2"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/cast-death-spectator-observations.json",
+      "file": "evidence/current-cast-death-spectator-observations.json",
+      "sha256": "b0ac1b2026fd7ac3bfbcd811ca0be452f81323a67e1ff3f3178d1b587bc06d74"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/sumo-death-result-observations.json",
+      "file": "evidence/current-sumo-death-result-observations.json",
+      "sha256": "307db0381ada6aebe7a136fbc162843495f86791b7ae175783b1d3ab1375dda0"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/sumo-remaining-candidates.json",
+      "file": "evidence/current-sumo-remaining-candidates.json",
+      "sha256": "8d497b73f5dd7cc2de6afb36cfd571606f446b3fe0e35b67922a1a59a3fe8604"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/revive-followup.json",
+      "file": "evidence/current-revive-followup.json",
+      "sha256": "29dc711a922ca3733972feb717de127cf9a2f1bb8982aaec1319460bc3f758ae"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/death-retention-version-audit.json",
+      "file": "evidence/current-death-retention-version-audit.json",
+      "sha256": "6b9452af67d03b1bc931b55b336ef7a813d1ad552347118aa93e4c3a7a36600a"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/spectator-source-followup.json",
+      "file": "evidence/current-spectator-source-followup.json",
+      "sha256": "fcffc472028f7daf6f59df5b897f478edc8a0635988ec4756cd4d91226af80dd"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/weapon-sound-candidates.json",
+      "file": "evidence/current-weapon-sound-candidates.json",
+      "sha256": "c15d8a27f735295e53851cfe60cf1a66f3eff217ab01e7cb3a4db6b45c8541b4"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/nonweapon-sound-candidates.json",
+      "file": "evidence/current-nonweapon-sound-candidates.json",
+      "sha256": "a5bac0cd1807991987ad88d66aa80a05094fe36272f9ded09e1c8509044774df"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/replay-and-sound-route-audit.json",
+      "file": "evidence/current-replay-and-sound-route-audit.json",
+      "sha256": "067821d9b6c5d85647d9dc7bb19fc17df3783d1d5518b3c889b2d4e9c193e10a"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/easter-egg-observations.json",
+      "file": "evidence/current-easter-egg-observations.json",
+      "sha256": "54e290652ac16b315657c98e295442198da9f055edb0ad7d4c18061a3aae3e3e"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/wevoo-easter-followup.json",
+      "file": "evidence/current-wevoo-easter-followup.json",
+      "sha256": "1983e055920c2bc5fbf838072db8c5508318cb4dc411c606d8c98eedfaca7ac9"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/atwiki-wave-source-audit.json",
+      "file": "evidence/current-atwiki-wave-source-audit.json",
+      "sha256": "185a98288d7bc79f45fdebd9cb80da0e07a20bf8d5f111d87ce67279b1bed1e4"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/zu-special-wave-clues.json",
+      "file": "evidence/current-zu-special-wave-clues.json",
+      "sha256": "cf19b11922548d6e76b6e6ba7d005c3155c5f8af735a9d9367d2a1af49e8d8f9"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/faircauth-source-audit.json",
+      "file": "evidence/current-faircauth-source-audit.json",
+      "sha256": "b232f5b17b60bd613093928a99f884344d8b81f7a6279f70d2685b0b1ae5f6cb"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/historical-weapon-ui.json",
+      "file": "evidence/previous-historical-weapon-ui.json",
+      "sha256": "1b4d220aeae676ff8d612bc7fad2b0478d1de150e092dd74545196a26f82de4a"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/historical-mob-appearance.json",
+      "file": "evidence/previous-historical-mob-appearance.json",
+      "sha256": "35e1bc228e2198e2bb687bd96ccb28b8bf9002b30920c22cd2c416f914c9fd0a"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/candidate-map-template.json",
+      "file": "evidence/previous-candidate-map-template.json",
+      "sha256": "c54996e5909b2ad9151a83a9ac4ffb3591fbdd58832c2b9d13a02ece16240b5d"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/community-window-coordinates.json",
+      "file": "evidence/previous-community-window-coordinates.json",
+      "sha256": "94141f265ba754329f4ebcb8f9065bdff320b8b20801072a02d0c41fcd347418"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/window-coordinate-interpretation.json",
+      "file": "evidence/previous-window-coordinate-interpretation.json",
+      "sha256": "404b3ae07a54e8a3a7d34518474277ad64df43b4a8415c4ffd32d31273ff215f"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/map-object-details.json",
+      "file": "evidence/previous-map-object-details.json",
+      "sha256": "e2ee8c3489108b800ac3c72e763d07b501e2a23b13e0e71eeb6754592b6fc7d6"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/map-object-summary.json",
+      "file": "evidence/previous-map-object-summary.json",
+      "sha256": "eecd2820eb7c9bfa8eafdca0fdad49010e75c3e412438ab5d3fe334ffd1553fb"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/english-chat-patterns.json",
+      "file": "evidence/previous-english-chat-patterns.json",
+      "sha256": "e43f3b114fd7cda239fb36c7416481d345ab8ecc3ae33062e9d585c6817d94d4"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/bilingual-recognition.json",
+      "file": "evidence/previous-bilingual-recognition.json",
+      "sha256": "8abc95d5a90145540a155c6fb2482f9e51d0a839322c3784fa1fcaf406e848d9"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/nmz-powerup-patterns.json",
+      "file": "evidence/previous-nmz-powerup-patterns.json",
+      "sha256": "1a327de1278581aaa0056c6f80fdf0e456ef2d8b8cea264b4bf6f36f35465f4b"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/round-evidence.json",
+      "file": "evidence/previous-round-evidence.json",
+      "sha256": "7213c9a70e621ed4aa5463f480fd389e080ce6a56bfb9bd6712f19a6b2d4f352"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/head-skin-manifest.json",
+      "file": "evidence/previous-head-skin-manifest.json",
+      "sha256": "8b16668a5e9ea3e06722374fc329bdfe040cb2d23fe68f4c19b669a3794076f4"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/consolidated/patch-ledger.json",
+      "file": "evidence/current-patch-ledger.json",
+      "sha256": "3b0ffc9dedb007b51652e453f575f7a1b79875fa4d2cae1e752d9ef51fd51886"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/consolidated/conflict-decisions.json",
+      "file": "evidence/current-conflict-decisions.json",
+      "sha256": "ef969d8da4a2fbb04ed506f4eca8d8c2fc5a900083ea02ea2429b0723c57abaa"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/consolidated/working-profile.json",
+      "file": "evidence/current-working-profile.json",
+      "sha256": "a24fd61698eaf2989e189b5b6fcf8443d1b46880a1fbd47f799ce1a4d7d78169"
+    },
+    {
+      "original": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/consolidated/target-field-matrix.json",
+      "file": "evidence/current-target-field-matrix.json",
+      "sha256": "dc871d27176a32a0685e93cfc5477a106a28eba74a662e406bec8f05277b9924"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/DEN_WAVES.json",
+      "file": "evidence/previous-DEN_WAVES.json",
+      "sha256": "a81f54ec3b0aec7f096c9016a57812cd5211a1af6c28fa487486fbbdd5ce8d1a"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/DEH_WAVES.json",
+      "file": "evidence/previous-DEH_WAVES.json",
+      "sha256": "91e9ab9dfb605c9806023a12fb7f6f6f6fcd5efbe3ffadcb4256e0e7c16791da"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/DER_WAVES.json",
+      "file": "evidence/previous-DER_WAVES.json",
+      "sha256": "88250e8b016008fff5981240c6a89757f17c39cb4154b600612c445495d9bde2"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/研究结论.md",
+      "file": "evidence/first-研究结论.md",
+      "sha256": "7a7c50b51007edd606707b4e21e503d6ece34751e95dafb931240bd2a8525714"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/视觉证据.md",
+      "file": "evidence/first-视觉证据.md",
+      "sha256": "66efa6b1f46343bbc41a0317775a37b20843d4049e24acb7df935c4ae21edbb8"
+    },
+    {
+      "original": "/Users/mac/Documents/Codex/2026-10-02/zai/work/zombies-research/addon-LICENSE.txt",
+      "file": "evidence/raw-addon-LICENSE.txt",
+      "sha256": "2ad5a76737ffb6e013edfc3d372ed3abdfa3badaf70d671c7af03c1873d71f5b"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/reference/1443f834719a-weapon-tooltip-wy8pU0i.png",
+      "sha256": "1443f834719a3f9559e9ccba2ca94d4d60812c6aac3c60214965841417eac0fb",
+      "bytes": 66374,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-wy8pU0i.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b6a5cd42746e-weapon-tooltip-Q347l93.png",
+      "sha256": "b6a5cd42746ec871f822566ceec033a332fea8d5ea90009df587680d9647ca7a",
+      "bytes": 69640,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-Q347l93.png"
+      ]
+    },
+    {
+      "file": "assets/reference/229139b65522-weapon-tooltip-1MJNxNw.png",
+      "sha256": "229139b65522a3f69dcd2e871440a497c6363b610800c300e4a4496cf819d7a0",
+      "bytes": 75525,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-1MJNxNw.png"
+      ]
+    },
+    {
+      "file": "assets/reference/370bd4793e0e-weapon-pistol-hFg3dPj.png",
+      "sha256": "370bd4793e0e529f8e44590e21700f3c01bebd6a4663e0a66faf5e9c76f7d631",
+      "bytes": 70432,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-pistol-hFg3dPj.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d7a0a16e83de-weapon-tooltip-PR6UQk4.png",
+      "sha256": "d7a0a16e83de5834767b3dc8211bc64caa6411fb07707b3df948b835cf0b88aa",
+      "bytes": 73781,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-PR6UQk4.png"
+      ]
+    },
+    {
+      "file": "assets/reference/9b9a72e071c8-weapon-tooltip-Uw3RNwR.png",
+      "sha256": "9b9a72e071c85489eada08b815da4b91320d85a05a28560eff83836b470e04cd",
+      "bytes": 69180,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-Uw3RNwR.png"
+      ]
+    },
+    {
+      "file": "assets/reference/3b94437edc9d-weapon-tooltip-WkhtaB7.png",
+      "sha256": "3b94437edc9d469ff92393acc7ce34251aaa55d2a35eedcea8756f5ab202585a",
+      "bytes": 70970,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-WkhtaB7.png"
+      ]
+    },
+    {
+      "file": "assets/reference/54a61792b908-weapon-tooltip-GZMw8uN.png",
+      "sha256": "54a61792b908660d04760eceda515d6d60a93494c89ff0585b4330c40c087056",
+      "bytes": 58418,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-GZMw8uN.png"
+      ]
+    },
+    {
+      "file": "assets/reference/5f138131caa8-weapon-tooltip-ROgLWa2.png",
+      "sha256": "5f138131caa84de5d977983dba7065f71a53994c777342ecfe3cc4bdc3bb9aef",
+      "bytes": 61638,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-ROgLWa2.png"
+      ]
+    },
+    {
+      "file": "assets/reference/4ef0b0771298-weapon-tooltip-2Rlf1x7.png",
+      "sha256": "4ef0b07712981a0b7990483cd672f89bfa9fb212e96762f443dbbecb57640f88",
+      "bytes": 72112,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-2Rlf1x7.png"
+      ]
+    },
+    {
+      "file": "assets/reference/523bfe85d9ff-weapon-tooltip-C0WDahJ.png",
+      "sha256": "523bfe85d9ff910baadd952eb189119b5e615736b3760541ce7b10c6df0b5ed0",
+      "bytes": 73561,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-C0WDahJ.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b3c92d53a9a2-weapon-tooltip-5Kes5Nb.png",
+      "sha256": "b3c92d53a9a27b1bfe07e81b6b3fec898bbf7601b2b180f06a355d57ed891373",
+      "bytes": 69828,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-5Kes5Nb.png"
+      ]
+    },
+    {
+      "file": "assets/reference/0d8f21bf3e9d-weapon-tooltip-4MrmlE8.png",
+      "sha256": "0d8f21bf3e9df603faa4dcd44c665f380bf790d62b0d1a3fe009763c3a0085e2",
+      "bytes": 73016,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-4MrmlE8.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b2201c49c76a-weapon-tooltip-UCsz6QE.png",
+      "sha256": "b2201c49c76adad8c389b1b7b6eb01045d920f962d7feec21f92fcd8884eba08",
+      "bytes": 71559,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-UCsz6QE.png"
+      ]
+    },
+    {
+      "file": "assets/reference/308962bf09a2-weapon-tooltip-IQciYEC.png",
+      "sha256": "308962bf09a2b3fa01b12d63d095f218353d719d7549f2337ac9e22061da8d16",
+      "bytes": 75027,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-IQciYEC.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8755e0adc556-weapon-tooltip-nCbpd7I.png",
+      "sha256": "8755e0adc55685402be280fdab5d540338c1c16ae7cebdd00c589371580f2ce7",
+      "bytes": 73023,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-nCbpd7I.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8f85b997f5be-weapon-tooltip-fSGzmvA.png",
+      "sha256": "8f85b997f5be59c13f051a9edb53bcd0088f5c524965c5919ff333e88e53a562",
+      "bytes": 73141,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-fSGzmvA.png"
+      ]
+    },
+    {
+      "file": "assets/reference/13688d776a66-weapon-tooltip-N0AGC6L.png",
+      "sha256": "13688d776a66d71163360b433582109e8975ad5c7f781b306d8f4d78d5c333ec",
+      "bytes": 74843,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-N0AGC6L.png"
+      ]
+    },
+    {
+      "file": "assets/reference/dfce4fe3e97a-weapon-tooltip-VX5bYdU.png",
+      "sha256": "dfce4fe3e97a2ca95032ea17ff8f4ff65402f34d40a8e952beea623c553366b9",
+      "bytes": 73438,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-VX5bYdU.png"
+      ]
+    },
+    {
+      "file": "assets/reference/9393f79bbf75-weapon-tooltip-VEVD2nh.png",
+      "sha256": "9393f79bbf756a59869229557712f48a6ecd2a563b34d1e6db07ae8f75ff307e",
+      "bytes": 73626,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-VEVD2nh.png"
+      ]
+    },
+    {
+      "file": "assets/reference/507a19ecb480-weapon-tooltip-QDF0FuD.png",
+      "sha256": "507a19ecb4807e570c6e612ea3e049fdc533acc56fc598c015ae6b0a7a57bdbc",
+      "bytes": 72042,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-QDF0FuD.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b4b742e0b45a-weapon-tooltip-AvGa4YX.png",
+      "sha256": "b4b742e0b45a8efcaf747094a6063768bd6bed828f6c914ac4ad064948b5568d",
+      "bytes": 75432,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-AvGa4YX.png"
+      ]
+    },
+    {
+      "file": "assets/reference/476cf99eabf3-weapon-tooltip-PbZbZNx.png",
+      "sha256": "476cf99eabf37642584970f25cfcadda8863d4bb1ca80678fcba1425d77812d9",
+      "bytes": 71958,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-PbZbZNx.png"
+      ]
+    },
+    {
+      "file": "assets/reference/5bc1af9204c7-weapon-tooltip-WloV1iQ.png",
+      "sha256": "5bc1af9204c7ea0e30683207552e8a1afe90a333ee35965a0a8ba664d9107098",
+      "bytes": 75665,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-WloV1iQ.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8314e7a040ec-weapon-tooltip-yt8KbRE.png",
+      "sha256": "8314e7a040ec29a74b13c1a7b2a0b220a55559ea510b4c4e9b5dd6952975eabc",
+      "bytes": 69413,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-yt8KbRE.png"
+      ]
+    },
+    {
+      "file": "assets/reference/dc853b7266a4-weapon-tooltip-NYN7hPW.png",
+      "sha256": "dc853b7266a415a325f2d8be94909edd9de2985ec046636a74e88240305d141e",
+      "bytes": 72229,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-NYN7hPW.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8b20e5141845-weapon-tooltip-OLdQPUd.png",
+      "sha256": "8b20e5141845f649c14b7cef42ce44583ac7806c1806b341a12a124cc30b1740",
+      "bytes": 71785,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-OLdQPUd.png"
+      ]
+    },
+    {
+      "file": "assets/reference/1722f954cd31-weapon-tooltip-AfZaRaC.png",
+      "sha256": "1722f954cd3124e52a917a544766809b03228e27b2a2615dfe5a40d40201ddb4",
+      "bytes": 77768,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/weapon-tooltip-AfZaRaC.png"
+      ]
+    },
+    {
+      "file": "assets/reference/a7fd38bc794c-guide-004.png",
+      "sha256": "a7fd38bc794c5402b785e6ba420a433526e62b7639f321fc7a6525813fa5be90",
+      "bytes": 3796,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-004.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b0da371726ce-guide-011.png",
+      "sha256": "b0da371726ce78926a93626a59a1afb83cdbaff8dfb3513fbcfbfe859179ccae",
+      "bytes": 31587,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-011.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b90e6a74f959-guide-012.png",
+      "sha256": "b90e6a74f9591e4c68a2222849085c1e2945ca20d271aee7469af555d0b3684d",
+      "bytes": 4258,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-012.png"
+      ]
+    },
+    {
+      "file": "assets/reference/bdd8d70999ee-guide-013.png",
+      "sha256": "bdd8d70999ee87b5efaac1da14927fcd93de9294f42e2f64720927beeaee9e05",
+      "bytes": 34300,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-013.png"
+      ]
+    },
+    {
+      "file": "assets/reference/eaa19e12374e-guide-014.png",
+      "sha256": "eaa19e12374e27d65f16967500fe3779c6a7874223c156e46805bc96740b8a66",
+      "bytes": 3958,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-014.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d1294b0ca437-guide-016.png",
+      "sha256": "d1294b0ca43771098d43ec6e6457d884524a654613ec8b1d16fea0143d34c40c",
+      "bytes": 30285,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-016.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ddc66315f457-guide-017.png",
+      "sha256": "ddc66315f457c14958219e6d4ca42185df0e4d412ccb12dc8b4f78f22bebc84d",
+      "bytes": 10785,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-017.png"
+      ]
+    },
+    {
+      "file": "assets/reference/f94a2c9fde90-guide-018.png",
+      "sha256": "f94a2c9fde9078da58e4c2b9e0e3db845af2bba47a7a76adcea7d800d53473a3",
+      "bytes": 10994,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-018.png"
+      ]
+    },
+    {
+      "file": "assets/reference/6ed2ed344eed-guide-019.png",
+      "sha256": "6ed2ed344eedfd009c7c28d5dd5499c32d3e7f448c50ff384d473afd590d44ec",
+      "bytes": 11041,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-019.png"
+      ]
+    },
+    {
+      "file": "assets/reference/1ad16e0d86f0-guide-020.png",
+      "sha256": "1ad16e0d86f04fffa802c2f508a3bad1d9d42b3b578f98b5796629616717c082",
+      "bytes": 11279,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-020.png"
+      ]
+    },
+    {
+      "file": "assets/reference/3214e9e7d532-guide-021.png",
+      "sha256": "3214e9e7d5326f46ddfd8ca5ec2ec2791a6bbb85fcc9b0e152e6fe48d7fc9e19",
+      "bytes": 4114,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-021.png"
+      ]
+    },
+    {
+      "file": "assets/reference/51fdd2fb2142-guide-015.png",
+      "sha256": "51fdd2fb214226a070d7ec91dffd1b65559ead0b709d5aa828d9e40b45095af6",
+      "bytes": 3934,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-015.png"
+      ]
+    },
+    {
+      "file": "assets/reference/46c4553a60ae-BV1ZeYYeeEDm-509.494-soaker-held.png",
+      "sha256": "46c4553a60ae22661adb393645697b6930d0f2f8169135efe7e853959c0bd027",
+      "bytes": 114904,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-509.494-soaker-held.png"
+      ]
+    },
+    {
+      "file": "assets/maps/60397a241742-Zombies-2017-09-26.zip",
+      "sha256": "60397a2417423ac21d024a6dc421937619620e9bc5b194427988e060b5306e06",
+      "bytes": 13090888,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/downloads/Zombies-2017-09-26.zip"
+      ]
+    },
+    {
+      "file": "assets/maps/dc5282bcfe6a-ZombiesDeadEndWorld.zip",
+      "sha256": "dc5282bcfe6a35660e296ce1acc98c509c2222b9b17ee0dfa8584080b7024f8e",
+      "bytes": 2853839,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/work/zombies-research/ZombiesDeadEndWorld.zip"
+      ]
+    },
+    {
+      "file": "assets/textures/111aebbfefbb-10b8eb333622ae7de9b53b3602f41f63db9c2528b5be231ac96516611fb1a.png",
+      "sha256": "111aebbfefbb8b839e0613115ece9a67f27490fba4f641948ea8dfa88959edd0",
+      "bytes": 904,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/10b8eb333622ae7de9b53b3602f41f63db9c2528b5be231ac96516611fb1a.png"
+      ]
+    },
+    {
+      "file": "assets/textures/1adc15f4b4dc-14422a82c899a9c1454384d32cc54c4ae7a1c4d72430e6e446d53b8b385e330.png",
+      "sha256": "1adc15f4b4dcbd06d613e533d898b062aa0e8e236f9e4553ea563db021722464",
+      "bytes": 925,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/14422a82c899a9c1454384d32cc54c4ae7a1c4d72430e6e446d53b8b385e330.png"
+      ]
+    },
+    {
+      "file": "assets/textures/c349e889b128-15833b5a448843dde256a321062f33879d54bee8917aa13867436df733a3db5.png",
+      "sha256": "c349e889b1284b482ef2b16a6a4896ef827068d16901ec52eafb1eee7c6f16ee",
+      "bytes": 377,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/15833b5a448843dde256a321062f33879d54bee8917aa13867436df733a3db5.png"
+      ]
+    },
+    {
+      "file": "assets/textures/2737186daf65-16bcd180b1c8fc4ca39cf467c345ae83cc16b63cb255703460103a3eeba457.png",
+      "sha256": "2737186daf65909de18edc3adc339e26135a9f5af647f5af506a6e8e96b9cc05",
+      "bytes": 738,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/16bcd180b1c8fc4ca39cf467c345ae83cc16b63cb255703460103a3eeba457.png"
+      ]
+    },
+    {
+      "file": "assets/textures/c8b656591eaf-171d8979c1878a05987a7faf21b56d1b744f9d068c74cffcde1ea1edad5852.png",
+      "sha256": "c8b656591eaf9180f4922a61ea3f8a40f666818e619cca7be78d69ef71a36358",
+      "bytes": 452,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/171d8979c1878a05987a7faf21b56d1b744f9d068c74cffcde1ea1edad5852.png"
+      ]
+    },
+    {
+      "file": "assets/textures/cda4d0fb53de-1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f.png",
+      "sha256": "cda4d0fb53dec7e66bf65a7346ec2bb63d3da260c6588e28cc6f98229907bdbd",
+      "bytes": 680,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f.png"
+      ]
+    },
+    {
+      "file": "assets/textures/99f453f3aa9c-1d9bfe5f2bc5a64024f7591b24f95112508d7d66adc998bfd3ce5afdf149ae4f.png",
+      "sha256": "99f453f3aa9c1b0d2d26e09f848cf0ee46db8a8f4df4b35596d8a29c18e34784",
+      "bytes": 2116,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/1d9bfe5f2bc5a64024f7591b24f95112508d7d66adc998bfd3ce5afdf149ae4f.png"
+      ]
+    },
+    {
+      "file": "assets/textures/00aa8a700de8-2232383d46a55b3fa38a3214bea9e96b6377f39ef06613b0d81ab3a86c50c869.png",
+      "sha256": "00aa8a700de8404edd58a5f769f653006e5052ddc4532b4ab44a3a8c28728682",
+      "bytes": 1161,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/2232383d46a55b3fa38a3214bea9e96b6377f39ef06613b0d81ab3a86c50c869.png"
+      ]
+    },
+    {
+      "file": "assets/textures/d861a88ca6ca-3beb4a5ebc0da6adc96cc3ecb273e6533ce6a6caae3e747eef9a8ac1e682eb5.png",
+      "sha256": "d861a88ca6ca807b7fd8d7720adee6a7a31e3bf4b623a2adaabe127aa11234f2",
+      "bytes": 531,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/3beb4a5ebc0da6adc96cc3ecb273e6533ce6a6caae3e747eef9a8ac1e682eb5.png"
+      ]
+    },
+    {
+      "file": "assets/textures/40a0240fce6d-3db5182f7d19a03285610c46088959ca2e07755eb72b0ad4df29f86f959888e.png",
+      "sha256": "40a0240fce6d586e8b13feb65ac6acfb9f5ea0002fc1ed51f8a1bdc34ed29ef1",
+      "bytes": 1325,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/3db5182f7d19a03285610c46088959ca2e07755eb72b0ad4df29f86f959888e.png"
+      ]
+    },
+    {
+      "file": "assets/textures/740e25fc2faf-4053e26867bb57538e9789137dbbb53774e18eda6fef51cb2edf426b37264.png",
+      "sha256": "740e25fc2faf95f4d87d24cc5e260da0b64afe96fedce1debfff1c81c886f1b2",
+      "bytes": 2255,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/4053e26867bb57538e9789137dbbb53774e18eda6fef51cb2edf426b37264.png"
+      ]
+    },
+    {
+      "file": "assets/textures/3175a8d0b9d2-41314c5dd0f3d64b27f54fa4aef83a029805125037af22c459e5fbcfae50.png",
+      "sha256": "3175a8d0b9d225f04865d9545bb1f592f6f5dd8d5521f12139db1a0b573c0fb2",
+      "bytes": 1945,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/41314c5dd0f3d64b27f54fa4aef83a029805125037af22c459e5fbcfae50.png"
+      ]
+    },
+    {
+      "file": "assets/textures/85db6fd70005-41a6a411b802b22e5324795ce34e3cae4a83796a18d92332666cbf21488c0.png",
+      "sha256": "85db6fd7000540180dfcc5521004839fef0d6cb58a362a10c0bea156a8626fa7",
+      "bytes": 969,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/41a6a411b802b22e5324795ce34e3cae4a83796a18d92332666cbf21488c0.png"
+      ]
+    },
+    {
+      "file": "assets/textures/0aaf2dd0cc3d-422768db6573651626552bb26442609a7279c7843cb69b8e603d2c1db645d0.png",
+      "sha256": "0aaf2dd0cc3d552ac4e8d13aca6b921aaf358e641070e8b5ac91920ca42e5883",
+      "bytes": 1727,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/422768db6573651626552bb26442609a7279c7843cb69b8e603d2c1db645d0.png"
+      ]
+    },
+    {
+      "file": "assets/textures/c9b5cfdef53c-47c1fa361615d8db37183a525ad9bcef55e11e465f4dbe19a71960ad36694e.png",
+      "sha256": "c9b5cfdef53c3b5a1362f45932a31a8b8c5ffcff07327933927f027fdfebd35b",
+      "bytes": 614,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/47c1fa361615d8db37183a525ad9bcef55e11e465f4dbe19a71960ad36694e.png"
+      ]
+    },
+    {
+      "file": "assets/textures/623fd083da90-56128e3ec440d0cfe5241a42f2761f3e5b8466b8f9138c4bdd2bd37a66883646.png",
+      "sha256": "623fd083da9015694f4ef2d71f05a4cdd1acfbe7433b6fb135752e44b8f8e872",
+      "bytes": 2590,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/56128e3ec440d0cfe5241a42f2761f3e5b8466b8f9138c4bdd2bd37a66883646.png"
+      ]
+    },
+    {
+      "file": "assets/textures/428ab76dec0d-5f8e161d5e37adb31f875c43a5dbaf74a93e1bc93054b361f4ce0b54a6744.png",
+      "sha256": "428ab76dec0d6cb3c87110224247140d00acef95cb920e93909ed287235fe4e7",
+      "bytes": 637,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/5f8e161d5e37adb31f875c43a5dbaf74a93e1bc93054b361f4ce0b54a6744.png"
+      ]
+    },
+    {
+      "file": "assets/textures/7f5e7ffa9587-601018c11df6c3de73ca99cd181fcb5ae09a7d0af73cb5c10f9e6831433751e.png",
+      "sha256": "7f5e7ffa9587cebb92f1de351193a337ca0f3453f31f96dd272368a093169b1b",
+      "bytes": 2035,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/601018c11df6c3de73ca99cd181fcb5ae09a7d0af73cb5c10f9e6831433751e.png"
+      ]
+    },
+    {
+      "file": "assets/textures/0c7feb929670-647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210.png",
+      "sha256": "0c7feb929670f2842a2aa42aebc9dbb59401f3b5302042d83e625713ea08ae83",
+      "bytes": 1618,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210.png"
+      ]
+    },
+    {
+      "file": "assets/textures/669be19a71d3-76c0d0459c67f2be82fbe5406ab8d1378da1f28f7a3f82f1dfc47615a955a7.png",
+      "sha256": "669be19a71d3325cbca2fa305cf6494b9cab6039be093ac087e904425cca636d",
+      "bytes": 2616,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/76c0d0459c67f2be82fbe5406ab8d1378da1f28f7a3f82f1dfc47615a955a7.png"
+      ]
+    },
+    {
+      "file": "assets/textures/85429a93bd1c-8569245371edff63a26913a972f2c44fbe41f75e42668a72599759cf452f3a.png",
+      "sha256": "85429a93bd1cfdb2163031a29fb7145273be05fc042593a4548659c50981cafb",
+      "bytes": 2275,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/8569245371edff63a26913a972f2c44fbe41f75e42668a72599759cf452f3a.png"
+      ]
+    },
+    {
+      "file": "assets/textures/db1f89325029-8963b1d40297ebc467a44d9bb5a921a16c74dce15d5eb808f95b08ac8a84d28.png",
+      "sha256": "db1f89325029c084dd8116c9e596a1cbcbdcb07f87da92b89cfca9016f31f0b0",
+      "bytes": 2068,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/8963b1d40297ebc467a44d9bb5a921a16c74dce15d5eb808f95b08ac8a84d28.png"
+      ]
+    },
+    {
+      "file": "assets/textures/bd45453e01a5-911f7da84ccc16893432ff90d21c27d44c6d9a455345f716ffd0c18248a1876a.png",
+      "sha256": "bd45453e01a54a2b2cab0f88fd2552c504b8f771c04b72e72a409afc99921d1c",
+      "bytes": 810,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/911f7da84ccc16893432ff90d21c27d44c6d9a455345f716ffd0c18248a1876a.png"
+      ]
+    },
+    {
+      "file": "assets/textures/5e247728d634-93b01fb2f6ba47c9d7638491f37cd8582a937731186df4d1eccd59b65bf37.png",
+      "sha256": "5e247728d6349ce5dc551a604585277883d579cff6e31448eef92353541c0e44",
+      "bytes": 645,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/93b01fb2f6ba47c9d7638491f37cd8582a937731186df4d1eccd59b65bf37.png"
+      ]
+    },
+    {
+      "file": "assets/textures/c19d4452589e-9ed6ff4d0f2fd91847a836e476acf8d4afbadf4d841e0cd48746f7347cf42.png",
+      "sha256": "c19d4452589e4876aed19f84ccf975de14296535780939dbe44c53dccf107ba4",
+      "bytes": 2497,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/9ed6ff4d0f2fd91847a836e476acf8d4afbadf4d841e0cd48746f7347cf42.png"
+      ]
+    },
+    {
+      "file": "assets/textures/03cb5c6e8348-a4a1f870f7ff642613db735c8cd5e3bdf8fdfa32808748e434b1adeb6a96256.png",
+      "sha256": "03cb5c6e834855e989cdf13bfc053a500327875bf64b181d45d3d0e87fd44dec",
+      "bytes": 1064,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/a4a1f870f7ff642613db735c8cd5e3bdf8fdfa32808748e434b1adeb6a96256.png"
+      ]
+    },
+    {
+      "file": "assets/textures/e85a8f6b8d88-a930e656b4838ecedbd1d1d3931ead0f27f16798a592fefd1d1b6f11673417.png",
+      "sha256": "e85a8f6b8d88ab7a66cf7060acc8471e6dfc805b806d70c967b55a7c137e3831",
+      "bytes": 609,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/a930e656b4838ecedbd1d1d3931ead0f27f16798a592fefd1d1b6f11673417.png"
+      ]
+    },
+    {
+      "file": "assets/textures/0bb207ffab08-b0bfc2577f6e26c6c6f7365c2c4076bccee653124989382ce93bca4fc9e39b.png",
+      "sha256": "0bb207ffab0865a0ce9a4586c66c3457eeb70b610d6264be24b29e4d2cd894d0",
+      "bytes": 1380,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/b0bfc2577f6e26c6c6f7365c2c4076bccee653124989382ce93bca4fc9e39b.png"
+      ]
+    },
+    {
+      "file": "assets/textures/f5c2bc4b434f-b22e534b76fcd3a0cb7e359e2eee595a7d7c401020ac1331fb43afccb1d5563.png",
+      "sha256": "f5c2bc4b434f16617b887016da4062cba174978ea6e80064273050244b0219a4",
+      "bytes": 1006,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/b22e534b76fcd3a0cb7e359e2eee595a7d7c401020ac1331fb43afccb1d5563.png"
+      ]
+    },
+    {
+      "file": "assets/textures/0a25e85f31a8-b63a3959c259671f2db33e55422cb9d366fbb4a24291e5fee5ec53fdb15f43fe.png",
+      "sha256": "0a25e85f31a8976f5a4e7f5dceafa623cda3891480889e2579a0a01f921e021b",
+      "bytes": 839,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/b63a3959c259671f2db33e55422cb9d366fbb4a24291e5fee5ec53fdb15f43fe.png"
+      ]
+    },
+    {
+      "file": "assets/textures/d15916a95c89-b7e38be28dfb3f703f90a4607119fcef94bf3e1c82621c29306f0538219d4e1.png",
+      "sha256": "d15916a95c89eb362ab1a0cd4eb85f96360c5a30be93e963369c1dd81e51022c",
+      "bytes": 464,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/b7e38be28dfb3f703f90a4607119fcef94bf3e1c82621c29306f0538219d4e1.png"
+      ]
+    },
+    {
+      "file": "assets/textures/5636519ae4a0-c11b865e18df146d340d9adb7639858e89b418179dcca23a86f544909270.png",
+      "sha256": "5636519ae4a0809c528f32b51096ecc9c76f6329768c4775c3eb412d227f3e23",
+      "bytes": 1105,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/c11b865e18df146d340d9adb7639858e89b418179dcca23a86f544909270.png"
+      ]
+    },
+    {
+      "file": "assets/textures/e23391729993-c51944b488e11cda65177d5911d651282b3012665e63b8929e1b6a4744b7ca8.png",
+      "sha256": "e23391729993e51647807f6bee74623313292f535032f402d20f9fd8993ed04d",
+      "bytes": 1542,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/c51944b488e11cda65177d5911d651282b3012665e63b8929e1b6a4744b7ca8.png"
+      ]
+    },
+    {
+      "file": "assets/textures/1ab3a6edc191-d7ab62fb77189352541dd95a8ee7e3631f7c1658f463f661680c283493d8a.png",
+      "sha256": "1ab3a6edc1916778f7f548807331bee62c2ee2bae0c98dc0c5b13ddd30a3757a",
+      "bytes": 1394,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/d7ab62fb77189352541dd95a8ee7e3631f7c1658f463f661680c283493d8a.png"
+      ]
+    },
+    {
+      "file": "assets/textures/b24a80fe04a8-da3f476ab7dff9225426df81e544983ce19812c8d7ebbe56990045fc9a8365.png",
+      "sha256": "b24a80fe04a86c82c586946ffa3b583457489ac9ab7b53686f44cc6619ddbc31",
+      "bytes": 909,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/da3f476ab7dff9225426df81e544983ce19812c8d7ebbe56990045fc9a8365.png"
+      ]
+    },
+    {
+      "file": "assets/textures/8e0491eeaa02-edc3060cf7524ae3eb4dfd2b58980395d23f7e3695514154b1e4a80d29c9f3f.png",
+      "sha256": "8e0491eeaa0276a870afb86975963959db7f29afb8b08670ee42c1bed714f90c",
+      "bytes": 1655,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/edc3060cf7524ae3eb4dfd2b58980395d23f7e3695514154b1e4a80d29c9f3f.png"
+      ]
+    },
+    {
+      "file": "assets/textures/b36fbc9f7d89-f1af46febd45c0f4d81e8fa1b66b275d89e272b2ad55c978553a99c733e1ff.png",
+      "sha256": "b36fbc9f7d89c6372a3492cc82d42f2a0ea1e346cb1d0742651ba64943b50531",
+      "bytes": 732,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/f1af46febd45c0f4d81e8fa1b66b275d89e272b2ad55c978553a99c733e1ff.png"
+      ]
+    },
+    {
+      "file": "assets/textures/f21662d656a9-f2f3a2dfce0c3dab7ee10db385e5229f1a39534a8ba2646178e37c4fa93b.png",
+      "sha256": "f21662d656a9f039a72f136d04b6748c3d97ad3e4ee4029af3a6958b744f13b3",
+      "bytes": 1219,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/f2f3a2dfce0c3dab7ee10db385e5229f1a39534a8ba2646178e37c4fa93b.png"
+      ]
+    },
+    {
+      "file": "assets/textures/5bbc7e92dd81-fcaf4473372364426444e49676f6e3372438afa3a6eb04a38af8e412965c1b8.png",
+      "sha256": "5bbc7e92dd816b2f99c6bbe06a8cdf1d5f46803ab7c8296bb2ab3ef655e17df7",
+      "bytes": 580,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/textures/fcaf4473372364426444e49676f6e3372438afa3a6eb04a38af8e412965c1b8.png"
+      ]
+    },
+    {
+      "file": "assets/reference/062d0b0dcd1e-guide-067.png",
+      "sha256": "062d0b0dcd1ec2d4e673e346652ed95c27690a2e3440ee0492361231e428c880",
+      "bytes": 20768,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-067.png"
+      ]
+    },
+    {
+      "file": "assets/reference/0eb93168c1e3-guide-069.png",
+      "sha256": "0eb93168c1e320bb003a8aacdcd29992992d50d1d55a3e348dc52a7b1b6d1426",
+      "bytes": 17804,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-069.png"
+      ]
+    },
+    {
+      "file": "assets/reference/2ee4808fb798-guide-071.png",
+      "sha256": "2ee4808fb7984458b1e92ea1a742271022381f61a2226783111dc22a510328e3",
+      "bytes": 15725,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-071.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8fe11a4e4ab1-guide-073.png",
+      "sha256": "8fe11a4e4ab1353d925381a9c7cc6e0b2a87ccc0e91b3a49e9e01e8cf108d98a",
+      "bytes": 15622,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-073.png"
+      ]
+    },
+    {
+      "file": "assets/reference/1e4325685338-guide-075.png",
+      "sha256": "1e4325685338e7d85cdb9b099d49c0c3fce6577ce5452f1490d496869b739dd8",
+      "bytes": 19844,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-075.png"
+      ]
+    },
+    {
+      "file": "assets/reference/744baebdcda7-guide-077.png",
+      "sha256": "744baebdcda7c6538fa8e031940c34a12ce58b6345a44fcef970311f826bc381",
+      "bytes": 21801,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-077.png"
+      ]
+    },
+    {
+      "file": "assets/reference/babb98f60a52-guide-079.png",
+      "sha256": "babb98f60a52fc8913e5b94a2b2a84d428fe8e51ff009a0a1a1da30c7ec11844",
+      "bytes": 37363,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-079.png"
+      ]
+    },
+    {
+      "file": "assets/reference/7fda99a09e19-statistics2017-00.png",
+      "sha256": "7fda99a09e19035742f51c6cf83c926c3b2d3940d47a25c394d4559c9ad74ddf",
+      "bytes": 487531,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-00.png"
+      ]
+    },
+    {
+      "file": "assets/reference/9320a22289e1-statistics2017-02.png",
+      "sha256": "9320a22289e1297a471274fe34d0f396a81412d58a197c07f8adaa339a762a77",
+      "bytes": 312879,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-02.png"
+      ]
+    },
+    {
+      "file": "assets/reference/e9253345d8a4-statistics2017-03.png",
+      "sha256": "e9253345d8a4b1432ed425d7826d1d8154b22e9f7d4901ba11ccefd48bac108c",
+      "bytes": 363196,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-03.png"
+      ]
+    },
+    {
+      "file": "assets/reference/6f1e053aec3c-statistics2017-04.png",
+      "sha256": "6f1e053aec3c78d56d3e99b88becfb15a973947d946298e2f808b5047cbac4f4",
+      "bytes": 287087,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-04.png"
+      ]
+    },
+    {
+      "file": "assets/reference/116c13f56cb5-statistics2017-05.png",
+      "sha256": "116c13f56cb55584de2e2d173253fc0be99ad5331cb0601f4f050dce97362238",
+      "bytes": 293143,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-05.png"
+      ]
+    },
+    {
+      "file": "assets/reference/6e094beeb998-statistics2017-06.png",
+      "sha256": "6e094beeb998b518fdf16907848f6e9a0c3b1859985cbc64e861fc96cc2027ed",
+      "bytes": 367979,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-06.png"
+      ]
+    },
+    {
+      "file": "assets/reference/975c54832325-statistics2017-07.png",
+      "sha256": "975c548323251280a479c2f418b18be20028959572f4c233b46eda78f08cfb3c",
+      "bytes": 341534,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-07.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ebb9970d372f-statistics2017-08.png",
+      "sha256": "ebb9970d372fb9e226cd42eef2d61acbcba6643b2f207628112fa9ce9345a501",
+      "bytes": 497326,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-08.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8931107d3b13-statistics2017-09.png",
+      "sha256": "8931107d3b138143b08c99494481e5986c9b626e428fd7c05ead03388a9cbc08",
+      "bytes": 551197,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-09.png"
+      ]
+    },
+    {
+      "file": "assets/reference/373bcbb3eb43-statistics2017-10.png",
+      "sha256": "373bcbb3eb4320d7a44d661831e7805959534a06526cf66c0cd1e92a81d8c1ae",
+      "bytes": 532177,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-10.png"
+      ]
+    },
+    {
+      "file": "assets/reference/e7e10b6d06f5-forum-team-machine-632552.png",
+      "sha256": "e7e10b6d06f5089fa64a1be9579ea868c24267004660b9f6ca4bbf16606d74f0",
+      "bytes": 109017,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-team-machine-632552.png"
+      ]
+    },
+    {
+      "file": "assets/reference/e85aaaa5a157-forum-machine-634006.png",
+      "sha256": "e85aaaa5a1579d6e72f7a1aa9e1eb6bd544b24bf11102ef8fa916f5673cfb3bb",
+      "bytes": 135790,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-634006.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d05e49ba36ab-forum-machine-631567.png",
+      "sha256": "d05e49ba36ab8638c9125c0a2a4a94bbdf3ec7c636f300e1191cd4f81cba5d8a",
+      "bytes": 99995,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-631567.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8942f00b1eaf-forum-machine-631677.png",
+      "sha256": "8942f00b1eaf6d16925e7c58e57b5172d7d527bdce7c7dda482d11908e87869c",
+      "bytes": 127034,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-631677.png"
+      ]
+    },
+    {
+      "file": "assets/reference/bea3b4c1ff24-forum-machine-631676.png",
+      "sha256": "bea3b4c1ff24c85ddfb4af6ebda72b612242f06b4532b2ae19e446ff2852a998",
+      "bytes": 80784,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-631676.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ebf3ee50f493-forum-machine-631660.png",
+      "sha256": "ebf3ee50f4937a425fd66617c1010f0ab8b8d7c2484ed4c067f1b4d87412b6b8",
+      "bytes": 97499,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-631660.png"
+      ]
+    },
+    {
+      "file": "assets/reference/0dd5c91e4535-forum-machine-631616.png",
+      "sha256": "0dd5c91e453575affeab0185ff65a16847a7d5d10d3c16410052629c1c7203de",
+      "bytes": 85406,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-631616.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d6af6f44c5fa-forum-machine-631788.png",
+      "sha256": "d6af6f44c5fa054595e089ab45c505959575f0c30c982766a71c6ae5cbde9570",
+      "bytes": 146686,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-machine-631788.png"
+      ]
+    },
+    {
+      "file": "assets/reference/cc70e326c3b9-official-2018-party-options.png",
+      "sha256": "cc70e326c3b96fd59240344751e75b45881a6d5ab6b144c69807aec436e448f2",
+      "bytes": 27860,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/official-2018-party-options.png"
+      ]
+    },
+    {
+      "file": "assets/reference/4cc7853a5b07-BV1LR4y1P7cm-2294.133.png",
+      "sha256": "4cc7853a5b079f0b0426e029bc525fdbe148b241ad40a69937850532bf3e3e7b",
+      "bytes": 98526,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-2294.133.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d5eb5957a656-20d6YjS1abs-722.956-full-revive-result.png",
+      "sha256": "d5eb5957a656fac53ff63635ffea2f524d4a68c8b092d4f43b2e6ce4bb89aa7c",
+      "bytes": 152002,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-722.956-full-revive-result.png"
+      ]
+    },
+    {
+      "file": "assets/reference/448548bbe808-20d6YjS1abs-722.887-full-revive-chat.png",
+      "sha256": "448548bbe808322076fb25654de1be2225b941fc35b2868347a8f6e2f6575cfd",
+      "bytes": 104225,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-722.887-full-revive-chat.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8d6b053cead1-20d6YjS1abs-724.365-dragon-wrath-chat.png",
+      "sha256": "8d6b053cead1fd1f872abd90158856f7ad5ff73e29298bb472fd27aba3661681",
+      "bytes": 110717,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-724.365-dragon-wrath-chat.png"
+      ]
+    },
+    {
+      "file": "assets/reference/94b5842f6bf8-20d6YjS1abs-724.721-team-machine.png",
+      "sha256": "94b5842f6bf82a20eba26f90282cbbeb1013b2bed0ce2211f7c212eca5f6780c",
+      "bytes": 76363,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-724.721-team-machine.png"
+      ]
+    },
+    {
+      "file": "assets/reference/8ed67d84cca2-20d6YjS1abs-725.073-close-tooltip.png",
+      "sha256": "8ed67d84cca2b99581bca862ff95bd8d9de512cc2b566069dcca1c42dd61496e",
+      "bytes": 78002,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-725.073-close-tooltip.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ef5664c682e7-20d6YjS1abs-725.209-full-revive-tooltip.png",
+      "sha256": "ef5664c682e77240205a3d853197c377d0d47bdaeb12f54e12dcb0230476ee52",
+      "bytes": 82916,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-725.209-full-revive-tooltip.png"
+      ]
+    },
+    {
+      "file": "assets/reference/294d88144d83-20d6YjS1abs-725.663-full-revive-tooltip.png",
+      "sha256": "294d88144d839f620a2d6f295e8e56481fffa2b1977f666e590bcd770f7ee0f6",
+      "bytes": 84133,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-725.663-full-revive-tooltip.png"
+      ]
+    },
+    {
+      "file": "assets/reference/4b6c5b1516b2-20d6YjS1abs-726.246-full-revive-result.png",
+      "sha256": "4b6c5b1516b2cae2eee3ecddc33892ce60684aa9b1e7c23bca04161be5b5abcd",
+      "bytes": 114299,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/20d6YjS1abs-726.246-full-revive-result.png"
+      ]
+    },
+    {
+      "file": "assets/reference/18465a1d1be9-AHoXkny_EjU-36.463-dragon-wrath-tooltip.png",
+      "sha256": "18465a1d1be984c65c9e7ab4f1364d8cabb5cd1036f502bf5347af0478b7645b",
+      "bytes": 83314,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/AHoXkny_EjU-36.463-dragon-wrath-tooltip.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d5ab82f10751-AHoXkny_EjU-38.973-activation.png",
+      "sha256": "d5ab82f10751c5ddc156bd9f1d18b2b40d739aeee799ca2db2fc1a7b168b1689",
+      "bytes": 140126,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/AHoXkny_EjU-38.973-activation.png"
+      ]
+    },
+    {
+      "file": "assets/reference/2a32ddc4f1e4-AHoXkny_EjU-41.380-kill-result.png",
+      "sha256": "2a32ddc4f1e46470226a7c73987015b3bd4c481c4b41c2c726e83170fcc2870f",
+      "bytes": 134062,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/AHoXkny_EjU-41.380-kill-result.png"
+      ]
+    },
+    {
+      "file": "assets/reference/555d04a7fbbc-BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+      "sha256": "555d04a7fbbcb8d10d7d6f1aa2a79290efc8d4f749966b85419042da8b2924b7",
+      "bytes": 123074,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png"
+      ]
+    },
+    {
+      "file": "assets/reference/cdff30c64a74-BV1ZeYYeeEDm-488.214-flamethrower-found.png",
+      "sha256": "cdff30c64a74d371e5272b9b372c2c99abd9bc87944cfbf08d3221e4e975b602",
+      "bytes": 140765,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-488.214-flamethrower-found.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ea8a7d697850-BV1ZeYYeeEDm-499.086-item-expired.png",
+      "sha256": "ea8a7d697850f2a049ea99974388f99e0dad0323a1b96c610c97b4653a9fd775",
+      "bytes": 134071,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-499.086-item-expired.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b19935b0c237-BV1ZeYYeeEDm-499.711-item-expired-clear.png",
+      "sha256": "b19935b0c237fd3828a96a659f263af79e16e98a6acbb8e987ff686124c3b0e2",
+      "bytes": 121963,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-499.711-item-expired-clear.png"
+      ]
+    },
+    {
+      "file": "assets/reference/296ae8c27eed-BV1ZeYYeeEDm-509.897-lucky-chest-price.png",
+      "sha256": "296ae8c27eed1f0b9ddca38e38116001b5e19f3345db15ec83b427a42e907450",
+      "bytes": 119120,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-509.897-lucky-chest-price.png"
+      ]
+    },
+    {
+      "file": "assets/reference/444269a5d1c9-BV1ZeYYeeEDm-510.526-soaker-claim.png",
+      "sha256": "444269a5d1c93d7d9b431a43dc4a6beece5502dc21ca7c4c1265ebbdecaa737c",
+      "bytes": 118335,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-510.526-soaker-claim.png"
+      ]
+    },
+    {
+      "file": "assets/reference/43891519d608-BV1ZeYYeeEDm-518.113-rolling-zapper.png",
+      "sha256": "43891519d6081dcce4f363e6ebc933df1e12ffb7f4dbc8df9b394a49c0cf3bbf",
+      "bytes": 138256,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1ZeYYeeEDm-518.113-rolling-zapper.png"
+      ]
+    },
+    {
+      "file": "assets/reference/26cbf83fadb4-BV1CE411W7c4-0141.445.png",
+      "sha256": "26cbf83fadb42bbc9521b1135edcd1e2238d5e32d6ed9c86ee06427b0128c76c",
+      "bytes": 152969,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1CE411W7c4-0141.445.png"
+      ]
+    },
+    {
+      "file": "assets/reference/547b55a707a8-kaisheng21-win-bottom-200pct.jpg",
+      "sha256": "547b55a707a876a6fa00b4fda5b719c6e53ecdf70731d47ce2c6001b12138c50",
+      "bytes": 197306,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-win-bottom-200pct.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8432b57162a3-kaisheng21-win-context-150pct.jpg",
+      "sha256": "8432b57162a3135bea369502920e28fbaa1379044a993b4d8ebc5e290a31d395",
+      "bytes": 105687,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-win-context-150pct.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/58ca6bb76873-kaisheng21-author-scope-150pct.jpg",
+      "sha256": "58ca6bb768738e886795f778de9eb1a93d8401e7cd0ddd0402d39dde556c2d72",
+      "bytes": 165336,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-author-scope-150pct.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/1975daea320f-kaisheng21-death-map-table.jpg",
+      "sha256": "1975daea320f4932dc5a20afd4e8cb59f965a7a3226e3659b2ad29fa4dccc6c3",
+      "bytes": 89657,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-death-map-table.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/be8bc3a9c773-kaisheng21-repair-windows.jpg",
+      "sha256": "be8bc3a9c77345c3ac03aaf34697e42fa6a0f1b47d572c07b2a6acc4456d7336",
+      "bytes": 113947,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-repair-windows.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/48e5a31d78cc-kaisheng21-shotgun.jpg",
+      "sha256": "48e5a31d78cc29b05ef4804e91724311fed189daf78d8d6a4d663d8aa8893ac6",
+      "bytes": 126321,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-shotgun.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/03cf64a2f1da-kaisheng21-armor.jpg",
+      "sha256": "03cf64a2f1da9a62aefb529366610dff49cea808572f03ba00a41eacbce43c55",
+      "bytes": 115381,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-armor.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/b92f24b63a00-kaisheng21-rifle-sniper-prices.jpg",
+      "sha256": "b92f24b63a009e971e7979dae1b62d3dbaf65e85ec7decaed5e202b356219374",
+      "bytes": 115373,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-rifle-sniper-prices.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/00d8867eb0a7-kaisheng21-gallery-price.jpg",
+      "sha256": "00d8867eb0a7e1175e0966d305abac54f8b698b2f855eb39128f6ba29d38ccba",
+      "bytes": 93655,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-gallery-price.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/fb25a3583cac-kaisheng21-fast-revive-locked.jpg",
+      "sha256": "fb25a3583cac674984583d12b4dbb592ea395bf7c9d9344fbedb0705ea9fcda6",
+      "bytes": 107824,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-fast-revive-locked.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/6f2d8df03eb4-kaisheng21-easter-egg-notes.jpg",
+      "sha256": "6f2d8df03eb427bf061e5ee77eafe5f1c66049608f199fd148b53ca0537e63ff",
+      "bytes": 111602,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-easter-egg-notes.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/f9d9bf023407-kaisheng21-late-mob-notes.jpg",
+      "sha256": "f9d9bf0234075ec92b5be53fd9f9a24b5017be45d55faa47fc4e63a0d0cd89ed",
+      "bytes": 111964,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/kaisheng21-late-mob-notes.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/9941999cf0ec-guide-001.png",
+      "sha256": "9941999cf0ec8c5ccdf6a9c8826aa2f710831b9534eb41f7a363e2e964b8362b",
+      "bytes": 2521,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-001.png"
+      ]
+    },
+    {
+      "file": "assets/reference/58ff439be30b-tutorial-gaara-page1-030.jpg",
+      "sha256": "58ff439be30b0ec2c9093013f816aadf0804c8d929907b4212d3910ed304e1ce",
+      "bytes": 92289,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-gaara-page1-030.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/be1e5e04ebb5-tutorial-diary-page2-072.334.jpg",
+      "sha256": "be1e5e04ebb5a7488642f1a374a05f5a2428931c992c59fcefa0e8962b4d00d9",
+      "bytes": 129533,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-diary-page2-072.334.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/cda4e7067338-tutorial-sirknightj-029.333.jpg",
+      "sha256": "cda4e7067338ca957eedae5daa3462516a73b8f1b7f793ab3155f6b8466623fd",
+      "bytes": 125900,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sirknightj-029.333.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/df120f326d52-tutorial-sirknightj-shoot-tip.jpg",
+      "sha256": "df120f326d52d61f0b2dedcafc4949e2450210369874c7e4c374ee90ec7a6f91",
+      "bytes": 119931,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sirknightj-shoot-tip.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/57b4dc9f78a5-tutorial-diary-page1-069.985.jpg",
+      "sha256": "57b4dc9f78a56d6cf268e6c2c5bc48d02bac3dfcbb372e142d5a9cbd82d9a3f6",
+      "bytes": 134031,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-diary-page1-069.985.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3e0db8b60e92-tutorial-diary-normal-090.182.jpg",
+      "sha256": "3e0db8b60e92482521080f770ac8c5b131103f29cbbf669556dabbfc8339eab8",
+      "bytes": 111114,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-diary-normal-090.182.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8ab4ff91c4d5-tutorial-king-countdown-004.093.jpg",
+      "sha256": "8ab4ff91c4d5c6f0359283cf602dc67077e4114fcd91e81d381c6670013ddfb1",
+      "bytes": 134054,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-king-countdown-004.093.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/82adbb5144d0-tutorial-king-intro-011.085.jpg",
+      "sha256": "82adbb5144d0107ba0e29bab3bd246d9159d56b4f76565af1fccc983ed35ba8a",
+      "bytes": 130010,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-king-intro-011.085.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/e9c70c15ff93-tutorial-duo-cancel-007.025.jpg",
+      "sha256": "e9c70c15ff93e7fc53d51a96ad0f0df748975467ea40ed4742feff14d3af89c0",
+      "bytes": 149018,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-duo-cancel-007.025.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/57d4bbb51d3b-tutorial-sumo-controls-hover-019.059.jpg",
+      "sha256": "57d4bbb51d3bc79c6e1ce29c8624483c8104cbc5682c1fb80ca944c82a5f23db",
+      "bytes": 128014,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sumo-controls-hover-019.059.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/6c10202e1c1d-tutorial-sumo-page2-019.404.jpg",
+      "sha256": "6c10202e1c1d5b0fa951f8d40e5fb4f549cd95bcd1fa4e55daff7a499d07e189",
+      "bytes": 126641,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sumo-page2-019.404.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/bb7d1e4205df-tutorial-sumo-back-hover-019.943.jpg",
+      "sha256": "bb7d1e4205df90101416de3ee0248274c993e3366f83368cbeba84f80cd3e93e",
+      "bytes": 124738,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sumo-back-hover-019.943.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/7c1f92ec500d-tutorial-sumo-returned-020.482.jpg",
+      "sha256": "7c1f92ec500d3a4cfa466b156b787cfacaa24bd78e366e0d336d62ca7048d397",
+      "bytes": 124211,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sumo-returned-020.482.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3caa6c6bac72-tutorial-sumo-date-050.126.jpg",
+      "sha256": "3caa6c6bac725ce8fb977381724eacdee1cf02c373c6371c637c48614c1d20c9",
+      "bytes": 140178,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/tutorial-sumo-date-050.126.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/10134b9d6e50-sumo-second-double-gold-1801.280.jpg",
+      "sha256": "10134b9d6e5096f78dcb135de2b117aad095e8885a5c14e0bcad6a9073a89335",
+      "bytes": 120157,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-second-double-gold-1801.280.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/a2155309e63e-forum-shotgun-633582.png",
+      "sha256": "a2155309e63e3d0a509e150762234cce5fe50f9f1554f2a301d834cd66919458",
+      "bytes": 67546,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-shotgun-633582.png"
+      ]
+    },
+    {
+      "file": "assets/reference/6d8a4d5ab317-forum-rifle-633580.png",
+      "sha256": "6d8a4d5ab31746efcf1783d3c68847e43625127851b5ca7fabfd51aef7348096",
+      "bytes": 63223,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-rifle-633580.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b57eaaa75f7b-forum-sniper-633578.png",
+      "sha256": "b57eaaa75f7b532caec39ddef0661a98ca3c0ba919da6f87c8b58e4c3f02a05c",
+      "bytes": 92612,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-sniper-633578.png"
+      ]
+    },
+    {
+      "file": "assets/reference/83e79339ebf2-forum-rocket-633579.png",
+      "sha256": "83e79339ebf2d06ada9ef10a869de0f250f13cbfd7ad9ac0b5b14e8b92159c81",
+      "bytes": 57376,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/forum-rocket-633579.png"
+      ]
+    },
+    {
+      "file": "assets/reference/90b18f727e86-mob-guide-953082.jpg",
+      "sha256": "90b18f727e862518841462d50c070376d9d36763dc4d9afba73ea9b2ef611ffc",
+      "bytes": 44360,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-953082.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/9be8c544268c-mob-guide-953059.jpg",
+      "sha256": "9be8c544268c6191d8bae5ef335b8e0a7f6e11c3ee8cdb91b579edb9924388a7",
+      "bytes": 45894,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-953059.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/6cfbf046a2ca-mob-guide-978773.jpg",
+      "sha256": "6cfbf046a2ca8527f3c8a9a9e85ae74a59349e3a4538d926ee346d5d830b7f61",
+      "bytes": 47449,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978773.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3fd41810419c-mob-guide-978775.jpg",
+      "sha256": "3fd41810419c701649a651835fe6104369ce734cfae3d0c5be9d2bc08e39f3a0",
+      "bytes": 45258,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978775.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/84c364c1e44a-mob-guide-978779.jpg",
+      "sha256": "84c364c1e44ab7aeb61a08f157e4fb7ad5188672df24b44d631c86bc234d6234",
+      "bytes": 45034,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978779.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/e63006fcf4bf-mob-guide-978787.jpg",
+      "sha256": "e63006fcf4bf6ff035b9ecfd1522183410ee81fd1a7a6654c075e6819b4d149f",
+      "bytes": 44876,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978787.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/ba1898351144-mob-guide-978820.jpg",
+      "sha256": "ba1898351144837a5b153ad7b6d09d9d118eee44a26e7a3897c595e1ee2b01aa",
+      "bytes": 43424,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978820.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/4a27c936c539-mob-guide-978825.jpg",
+      "sha256": "4a27c936c5391bb74e55a8394e8cc365730c17f6e18dac8c7fb6c4056f9b98bb",
+      "bytes": 40917,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978825.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/910dd798bb97-mob-guide-978826.jpg",
+      "sha256": "910dd798bb9751e104549dd3d657b76313255cb6a13aae24f684e378a7db5730",
+      "bytes": 45288,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-978826.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/f1ac14f0acb5-mob-guide-953058.jpg",
+      "sha256": "f1ac14f0acb5a83658218334ce3cf1dd185f1ed315ab0ef94654af5b04c982cd",
+      "bytes": 46925,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-953058.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/2774f68c699a-mob-guide-953262.jpg",
+      "sha256": "2774f68c699a269e48e2cfe60f4d4c85ebb5b62354b755249fe267d8e0a67562",
+      "bytes": 46470,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-953262.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3527528053b3-mob-guide-953089.jpg",
+      "sha256": "3527528053b37e95132cbff24223877280b791500e3b9da492408401fb4e1d84",
+      "bytes": 44358,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-953089.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/312ec0efe278-mob-guide-954194.jpg",
+      "sha256": "312ec0efe2781d35a954e56bd58104685438a9b4f3e1c13d81a146e59476f3aa",
+      "bytes": 42904,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954194.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/c6f7dd5fce91-mob-guide-954271.jpg",
+      "sha256": "c6f7dd5fce91125acdb2e8b4a5459e77f2241af1f4ef6d7fc98e640517afa436",
+      "bytes": 45094,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954271.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/ea4d71e24c6c-mob-guide-954276.jpg",
+      "sha256": "ea4d71e24c6c3124427710006f420e2bda9093ff33b4a6640648788260257d1c",
+      "bytes": 48566,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954276.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/6abad06f21e8-mob-guide-954270.jpg",
+      "sha256": "6abad06f21e8fda6db4b7457f0049738790e3a6e1361cc7bc59397ef47e051c3",
+      "bytes": 49567,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954270.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3e63aa0d67ec-mob-guide-954280.jpg",
+      "sha256": "3e63aa0d67ec62ef422773c49329e2910216e598da6a5815b1fea11f14fcb016",
+      "bytes": 47624,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954280.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/e56d26601485-mob-guide-954283.jpg",
+      "sha256": "e56d2660148552153a63249e982ea1876f7e53d474096d3a721a0fb382175478",
+      "bytes": 41617,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954283.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/4f496a5da2d4-mob-guide-954284.jpg",
+      "sha256": "4f496a5da2d4c4249785c2dd0e4e3730fb4da88042c59b4341d34636579b36e6",
+      "bytes": 37506,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954284.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8a8f7999a19e-mob-guide-954200.jpg",
+      "sha256": "8a8f7999a19eaee8c7218305b009946fa246205f8b569b704d9badb1bcb1ba31",
+      "bytes": 45840,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954200.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/f57cac0f1cdc-mob-guide-954278.jpg",
+      "sha256": "f57cac0f1cdcecf392ed39853b86d7d15a50b38964dd0b7b405f415a5cc5de3b",
+      "bytes": 46273,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954278.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/b216c2aa2c24-mob-guide-954288.jpg",
+      "sha256": "b216c2aa2c24aaebfd8997510e4de7a4056dc3754f536056d87c081b11eb7732",
+      "bytes": 46916,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/mob-guide-954288.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8478ca4161c9-gaara-before-down-clear-1580.704.jpg",
+      "sha256": "8478ca4161c98983f8c6eb977ec3901c9b94d49ce199b6ad380ba33c0f5446d2",
+      "bytes": 108898,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-before-down-clear-1580.704.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/9ac3ddccbffc-gaara-before-down-1582.677.jpg",
+      "sha256": "9ac3ddccbffc53a59e1c80388c6e0b3c778c5d5fb0b26367eae675018d2eb95e",
+      "bytes": 105204,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-before-down-1582.677.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/51546aa0ef9f-gaara-down-timer-1598.464.jpg",
+      "sha256": "51546aa0ef9f6cea98613905d165b862de7f1023b0ca1b332669047d3a7bb10a",
+      "bytes": 112824,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-down-timer-1598.464.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/542e1bd97632-gaara-dead-before-round15-1657.667.jpg",
+      "sha256": "542e1bd9763293c8488406443f28f5d5dd784469c3c250dca7e13c244724be78",
+      "bytes": 133674,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-dead-before-round15-1657.667.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/b6d0e67b9652-gaara-last-two-before-respawn-1659.640.jpg",
+      "sha256": "b6d0e67b9652043d623569b129ba0e6042e6644f73e123115898c2ae6d419494",
+      "bytes": 123671,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-last-two-before-respawn-1659.640.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/2207a1d4200e-gaara-respawn-round15-1661.614.jpg",
+      "sha256": "2207a1d4200ec79c532c85cd2b8f8615d94abead50b6d20e732252648db2cc53",
+      "bytes": 123929,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-respawn-round15-1661.614.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/9d088259d103-gaara-shotgun-after-respawn-1665.561.jpg",
+      "sha256": "9d088259d103ddca7ca2bd7cf236df4dc21149646a65b8c03ac2324158ea51b2",
+      "bytes": 113392,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-shotgun-after-respawn-1665.561.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/c4b6082f2e3d-gaara-after-respawn-ammo-1667.534.jpg",
+      "sha256": "c4b6082f2e3dd16097d5979733d087b24fb7425b851fcc8cab67f48f2d7d6773",
+      "bytes": 105182,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/gaara-after-respawn-ammo-1667.534.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/b25c8971ed74-cast-downed-805.893.jpg",
+      "sha256": "b25c8971ed7438cebc599ddf561bb0a9a2b1d742e1029631f148d34eeeb27b3e",
+      "bytes": 130225,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/cast-downed-805.893.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/733085054f71-cast-local-death-817.819.jpg",
+      "sha256": "733085054f716ec4e58aee903f98074800ec20bdfcdbf6e0f70827a1b54267be",
+      "bytes": 121171,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/cast-local-death-817.819.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8e4c7d28f86c-cast-spectator-826.876.jpg",
+      "sha256": "8e4c7d28f86cd3f6a2d2d1f648e916f92dd3e8afc857a381b181cb399bfbcd4d",
+      "bytes": 113010,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/cast-spectator-826.876.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/34b1af18fbd1-wall-report-alien-replay-0.239.jpg",
+      "sha256": "34b1af18fbd169833886cd8ced42699bfc6e9ff3b51a3c1be69b637583bf8964",
+      "bytes": 127227,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/wall-report-alien-replay-0.239.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/d8abd738fbe3-sumo-downed-transition-769.679.jpg",
+      "sha256": "d8abd738fbe329753b7e03984e29e0d7f392a296d46c43e955d745688c83da7d",
+      "bytes": 116697,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-downed-transition-769.679.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8d68a0faf592-sumo-downed-empty-hotbar-771.835.jpg",
+      "sha256": "8d68a0faf59202cda36515400edafb20038063448aab634fb2d77b192f46f596",
+      "bytes": 128916,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-downed-empty-hotbar-771.835.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/e8f7038521e5-sumo-failure-start-773.991.jpg",
+      "sha256": "e8f7038521e5240182995fefb603853ed5a2da8acae1e545489fafe0ee8893bc",
+      "bytes": 118912,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-failure-start-773.991.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/23fd75fb730b-sumo-gameover-780.459.jpg",
+      "sha256": "23fd75fb730bf0e13b3020fb2facb0be6bd2f36638ad5b5d45cbd8d3e7d5169a",
+      "bytes": 128270,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-gameover-780.459.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/61fe0c30a6ee-sumo-gameover-hotbar-787.465.jpg",
+      "sha256": "61fe0c30a6ee06542cba97dc60a1c21db423d647a382ab173dd673e60eccd0df",
+      "bytes": 116322,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-gameover-hotbar-787.465.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3b89e580658a-sumo-r30-revived-1903.147.jpg",
+      "sha256": "3b89e580658a99d45422064b9bedf8eac8ade1f50dace7f8dc013339e3ca2b49",
+      "bytes": 109923,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-r30-revived-1903.147.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/deb967c96e40-sumo-win-stats-1917.529.jpg",
+      "sha256": "deb967c96e4060882e01ad370acb4ce2f38f8a46426d3e3007e5f1a433a51bee",
+      "bytes": 123710,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-win-stats-1917.529.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/700c7bab1c48-sumo-win-1921.456.jpg",
+      "sha256": "700c7bab1c48ab7bbea639558d47a615ed2c54e15a0868b8d978aff30c5c3e6b",
+      "bytes": 134215,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-win-1921.456.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/742b5befd4ca-sumo-first-win-2779.323.jpg",
+      "sha256": "742b5befd4caa2cbce12aaf445cdcc35bef8f9849bca2c0b8198fbb4b2e47157",
+      "bytes": 143397,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-first-win-2779.323.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/4d6f96c4562e-sumo-second-win-stats-2306.016.jpg",
+      "sha256": "4d6f96c4562e2fcb1cd5223a787cba38e5bd41a4104f558773ab281d7a0c8919",
+      "bytes": 144682,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-second-win-stats-2306.016.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/0f132c3e984f-sumo-second-lobby-stats-2317.057.jpg",
+      "sha256": "0f132c3e984f100814228d547de075e94453afa7c872d27a7f8dc8c24f3a7c61",
+      "bytes": 156787,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/sumo-second-lobby-stats-2317.057.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3836db8afdbf-BV1LR4y1P7cm-1634.365.png",
+      "sha256": "3836db8afdbf7488f1c3920f2feee9bb1924ad21f88904ffd55d8d97cdfb5e51",
+      "bytes": 149311,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1634.365.png"
+      ]
+    },
+    {
+      "file": "assets/reference/62689da3cd21-BV1LR4y1P7cm-1634.963.png",
+      "sha256": "62689da3cd21e185c183d1a638a63d41a9f6d8a2d11593e2c59838d3c63d8f98",
+      "bytes": 152093,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1634.963.png"
+      ]
+    },
+    {
+      "file": "assets/reference/86cd5f77d35a-BV1LR4y1P7cm-1635.305.png",
+      "sha256": "86cd5f77d35afaf82adb9ed60943f571725d1c9397fb1e81a68c675c39e37530",
+      "bytes": 150452,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1635.305.png"
+      ]
+    },
+    {
+      "file": "assets/reference/1fd24f000f24-BV1LR4y1P7cm-1635.586.png",
+      "sha256": "1fd24f000f24b52bdaacc42cf56a786ea16ddd643eeb9f234cec21857df71311",
+      "bytes": 152135,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1635.586.png"
+      ]
+    },
+    {
+      "file": "assets/reference/5cb9bd9744ba-BV1LR4y1P7cm-1635.882.png",
+      "sha256": "5cb9bd9744ba3e7e3fd61220307a1b662c3621e8f32d31dc51db4d4876d804ef",
+      "bytes": 142767,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1635.882.png"
+      ]
+    },
+    {
+      "file": "assets/reference/7a25864d0df3-BV1LR4y1P7cm-1636.145.png",
+      "sha256": "7a25864d0df3e4522aa126409eaedb2393d7af54da88c5de2735df2967beacaa",
+      "bytes": 148156,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1636.145.png"
+      ]
+    },
+    {
+      "file": "assets/reference/7202c6aea19f-official-2017-spectator-menu.png",
+      "sha256": "7202c6aea19f7db2758c0d7ec37ad71df653febe2b861a94b5958f3fc1a12c76",
+      "bytes": 47246,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/sources/official-2017-spectator-menu.png"
+      ]
+    },
+    {
+      "file": "assets/reference/64b6283f6674-For6P_eZ-Ac-0018.447.png",
+      "sha256": "64b6283f66749d3604022549fd50fbecc03fab49cea47296748a673ffbb0c954",
+      "bytes": 157062,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/For6P_eZ-Ac-0018.447.png"
+      ]
+    },
+    {
+      "file": "assets/reference/74d16845d562-For6P_eZ-Ac-0021.741.png",
+      "sha256": "74d16845d562b3a5806ee0e35a90f2f827d64a37ac013ed08a29104159cb4c21",
+      "bytes": 142678,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/For6P_eZ-Ac-0021.741.png"
+      ]
+    },
+    {
+      "file": "assets/reference/83e0bd9b77a9-easter-georgeuk-012.jpg",
+      "sha256": "83e0bd9b77a9370280b86529db4ffa548f65c4288b55286379025d873ce9c2fb",
+      "bytes": 113861,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-012.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/48c8ee9223ab-easter-egg-saeko-630995.jpg",
+      "sha256": "48c8ee9223ab426d3427fd27075f37d508138e7c278086f807d0de22a53dfe28",
+      "bytes": 101135,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-egg-saeko-630995.jpg",
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-egg-saeko-631044.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/1d419f17f82b-easter-georgeuk-023.jpg",
+      "sha256": "1d419f17f82b6d8e2acfbe385751ed42befae38d54eef1846272b771f78ab364",
+      "bytes": 108086,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-023.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/893ca7519760-easter-georgeuk-026.jpg",
+      "sha256": "893ca75197608f5a721e56e64d18447c5bc26970ed764c414b6b713086e6238a",
+      "bytes": 112316,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-026.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/9b8f32aff98e-easter-georgeuk-029.jpg",
+      "sha256": "9b8f32aff98edb6baa46960e57cb75a998ea3a28893d86f90ba30afeb7c67923",
+      "bytes": 116466,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-029.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/80263922e8e0-easter-georgeuk-032.jpg",
+      "sha256": "80263922e8e092c516d9c3783b4330c3b8fabc7e035adc00ecabf2fa070d9ef7",
+      "bytes": 108214,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-032.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/dde639aa4a43-easter-egg-saeko-631078.jpg",
+      "sha256": "dde639aa4a43ab7cfd20122fdbd6edc8270ca19c3e5640a0b961aa2b7d885686",
+      "bytes": 117729,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-egg-saeko-631078.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3927cd441187-easter-georgeuk-036.jpg",
+      "sha256": "3927cd4411878ad5e681f0c80bcd77bd2dc320f7313946096be36c604a940f5b",
+      "bytes": 110648,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-036.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3f435fe4b2ff-easter-georgeuk-040.jpg",
+      "sha256": "3f435fe4b2ff7e06bafd3db1cac5634756411d83ce14a4560693122ff134b671",
+      "bytes": 107741,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-040.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/a092b0860561-easter-egg-saeko-631074.jpg",
+      "sha256": "a092b0860561094dfcf68762c71cdb9f5d4a101dd9a43a2e2a5874b8454867ad",
+      "bytes": 114764,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-egg-saeko-631074.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3c0c86407356-easter-georgeuk-055.jpg",
+      "sha256": "3c0c8640735655422bc867c21a8833bf0315a94c25c61a1db5fb59086a406d7d",
+      "bytes": 102883,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-055.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/a066a3322ac8-easter-georgeuk-059.jpg",
+      "sha256": "a066a3322ac8c3a10e534c5ddccd20bbb9bb6edb5d8717b2c78196af2c8c4b7c",
+      "bytes": 104747,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-059.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/da87b8d46619-easter-georgeuk-063.jpg",
+      "sha256": "da87b8d466191008933bae9406867c496d26932454c9c230a33d94777679452a",
+      "bytes": 103331,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-063.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/90d17af5b833-easter-egg-saeko-649607.jpg",
+      "sha256": "90d17af5b8339dfc2fbd11444f7fd14f0af3aa8909170079badb80b693eed720",
+      "bytes": 122196,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-egg-saeko-649607.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/d0d605b08a65-easter-wevoo-011.jpg",
+      "sha256": "d0d605b08a659fa595ca7cd31e182065a30b3a5a742abe818161d71281ed3a43",
+      "bytes": 182082,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-011.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/f80db866afa4-easter-wevoo-025.960.jpg",
+      "sha256": "f80db866afa4a36a07225e802d8eb0230e8ede5090d47834e3ab8ed361c06f01",
+      "bytes": 163945,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-025.960.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/4e6cb3e69e8d-easter-wevoo-030.170.jpg",
+      "sha256": "4e6cb3e69e8d38b5d42c7df81e4b468ada701ba29226112350ccac19a0b37736",
+      "bytes": 157059,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-030.170.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/0e484e63690e-easter-wevoo-031.106.jpg",
+      "sha256": "0e484e63690e7c85569d659a5c8c4a6a0226224fe3bf04640a58c79587707cfc",
+      "bytes": 157286,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-031.106.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/b3d86881ec59-easter-wevoo-040.jpg",
+      "sha256": "b3d86881ec590d527a1339c9e94a2a863a9f2f7947a3fac958bf1630b9c310b6",
+      "bytes": 153518,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-040.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/270c4c697cb0-easter-wevoo-091.446.jpg",
+      "sha256": "270c4c697cb036c76455695ec69b6a4a9371d6b05b9ac86058199bb94661acc4",
+      "bytes": 156482,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-091.446.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/7a2a913f15a9-easter-wevoo-092.615.jpg",
+      "sha256": "7a2a913f15a9c154fe6d998544eaa9abc4e12ee43ffb472799d2c8f3b6bd6c02",
+      "bytes": 155482,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-092.615.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/8428a9df2d23-easter-wevoo-093.785.jpg",
+      "sha256": "8428a9df2d238cc565c7e3340f389ebc30d807924d461cf236c869a5101b4c32",
+      "bytes": 134129,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-093.785.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/ffd5c81c2f9e-easter-wevoo-097.527.jpg",
+      "sha256": "ffd5c81c2f9ee37158a00a95fe5311fe0e686367861aad017dd9a99948216a19",
+      "bytes": 128310,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-097.527.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/49159e05230f-easter-wevoo-098.462.jpg",
+      "sha256": "49159e05230f841b2f9ae1cfc4f318db9c0170f189a05d8b03993ac4438bc724",
+      "bytes": 145514,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-098.462.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/ac1f4412accc-easter-wevoo-100.099.jpg",
+      "sha256": "ac1f4412accc4c88900e3a1973d24605d47d1730400e819dde64bb06785cee52",
+      "bytes": 164091,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-100.099.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/fa348f2e3752-easter-wevoo-175.641.jpg",
+      "sha256": "fa348f2e375217c917852fbed478dbf38a17b4399d19a182a705f054dbfbbfa1",
+      "bytes": 164768,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-175.641.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3fd9e9f7ac09-easter-wevoo-176.343.jpg",
+      "sha256": "3fd9e9f7ac09cf2e221c2148f0de7eb3b14732359dfbfeab80e8ab927f55631c",
+      "bytes": 145098,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-176.343.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/cdf8a81c4be6-easter-wevoo-177.512.jpg",
+      "sha256": "cdf8a81c4be6723632ee5486155291eeddae95298ca94aaf1b53a115e017944f",
+      "bytes": 160871,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-177.512.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/47d0809902e7-easter-wevoo-180.319.jpg",
+      "sha256": "47d0809902e746a7b39fd5c7051c801c2175f476cf32be76769545ae0a625ac2",
+      "bytes": 162858,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-180.319.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/e72beaafe261-easter-wevoo-200.432.jpg",
+      "sha256": "e72beaafe261c9df4fb99f888941af2fc39ad6f09d5e454a8467d70cc35e8da9",
+      "bytes": 156375,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-wevoo-200.432.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/6b7dc006c467-BV1CE411W7c4-0123.763.png",
+      "sha256": "6b7dc006c4671db19fd4ab464b8f1663ea6563d8a7e1019c0a018ea496ee6ffd",
+      "bytes": 148995,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1CE411W7c4-0123.763.png"
+      ]
+    },
+    {
+      "file": "assets/reference/33e114925c80-cowmunism-drive-minecraft-directory.jpg",
+      "sha256": "33e114925c80259f69f2c6e88592f1eef3ffa26fc524f5ec9447ace4df355fe9",
+      "bytes": 25336,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/cowmunism-drive-minecraft-directory.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/68cbf904870e-BV1mt4y187dK-0032.820.png",
+      "sha256": "68cbf904870e43046419170785ea4a141ec953b4f30ddc8bceea710f5155f74c",
+      "bytes": 128245,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-0032.820.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b95f4757663a-BV1mt4y187dK-632.712.png",
+      "sha256": "b95f4757663ae16539e03cb6ae5ed9a4dd8086feb6661bc47a685b239f32b26e",
+      "bytes": 150681,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-632.712.png"
+      ]
+    },
+    {
+      "file": "assets/reference/95225d01c935-BV1mt4y187dK-917.636.png",
+      "sha256": "95225d01c9355fbc81342b45dd30b46c5fcb42d9b1cbff972daece6e293ecbb1",
+      "bytes": 113953,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-917.636.png"
+      ]
+    },
+    {
+      "file": "assets/reference/e2411530e110-BV1mt4y187dK-1214.668.png",
+      "sha256": "e2411530e110badc274281632b6a7fde92b7979f10d2c0e217b92416f98dd769",
+      "bytes": 119521,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-1214.668.png"
+      ]
+    },
+    {
+      "file": "assets/reference/c626d9ec57c6-BV1mt4y187dK-1523.414.png",
+      "sha256": "c626d9ec57c6097757a15ed0a67980dae6aa590d924c4b14e00867253a001cc1",
+      "bytes": 119401,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-1523.414.png"
+      ]
+    },
+    {
+      "file": "assets/reference/152682ab1259-BV1mt4y187dK-3047.641.png",
+      "sha256": "152682ab125917ace493d45865ccc513251e02ee72049923519c827c944b2105",
+      "bytes": 153338,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-3047.641.png"
+      ]
+    },
+    {
+      "file": "assets/reference/811d9c456a64-BV1mt4y187dK-3114.140.png",
+      "sha256": "811d9c456a64768e2b6cd146d48830f055e39d9564e41a3d51d8ae3cddac466d",
+      "bytes": 101659,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1mt4y187dK-3114.140.png"
+      ]
+    },
+    {
+      "file": "assets/reference/351f03277f93-anpuuA4vFuY-0000.png",
+      "sha256": "351f03277f930120e4f5c1706b213ff1b495e918245696bb4ba104a13b4174d2",
+      "bytes": 168417,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/anpuuA4vFuY-0000.png"
+      ]
+    },
+    {
+      "file": "assets/reference/108d94354667-anpuuA4vFuY-0005.png",
+      "sha256": "108d943546673c2534f3d017e498288c09df4990c02cabfde03b7bfc859afb90",
+      "bytes": 162081,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/anpuuA4vFuY-0005.png"
+      ]
+    },
+    {
+      "file": "assets/reference/47cd4f53cdfd-anpuuA4vFuY-0757.483.png",
+      "sha256": "47cd4f53cdfd3906d7d5eebf3b886280693dd186d872fe0ba069f8a15f2862e2",
+      "bytes": 143502,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/anpuuA4vFuY-0757.483.png"
+      ]
+    },
+    {
+      "file": "assets/reference/5790b6e2573b-BV19a5QzpEvE-0032.999.png",
+      "sha256": "5790b6e2573b5f049ace122302517299c6ac7b61a2b13bfbe74fa621b4a46f85",
+      "bytes": 146371,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV19a5QzpEvE-0032.999.png"
+      ]
+    },
+    {
+      "file": "assets/reference/eeeebc90fce1-BV19a5QzpEvE-0370.439.png",
+      "sha256": "eeeebc90fce1e538b8d590936c05a642216723fe10ef0cd0956213da3f818de4",
+      "bytes": 143551,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV19a5QzpEvE-0370.439.png"
+      ]
+    },
+    {
+      "file": "assets/reference/bb4593beb535-BV19a5QzpEvE-1957.814.png",
+      "sha256": "bb4593beb5359341f6cd938a4edc056ec54e42cd03c45d5ba0c99e4c8f937fab",
+      "bytes": 173572,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV19a5QzpEvE-1957.814.png"
+      ]
+    },
+    {
+      "file": "assets/reference/79c21fa350f4-BV1LR4y1P7cm-0031.308.png",
+      "sha256": "79c21fa350f46f3517561d76c1ecb17bcb2c30851cb48ba68a345b99cc116928",
+      "bytes": 122744,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-0031.308.png"
+      ]
+    },
+    {
+      "file": "assets/reference/a0dbc99842de-BV1LR4y1P7cm-0566.717.png",
+      "sha256": "a0dbc99842dee45119e9e0e035f43dc80dd3a2a1bea598eb5d78f327ae8d14f7",
+      "bytes": 126124,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-0566.717.png"
+      ]
+    },
+    {
+      "file": "assets/reference/f9f5f8c8e923-BV1LR4y1P7cm-0847.157.png",
+      "sha256": "f9f5f8c8e923f9aeb64341d672184af2f05adc75c59c2a6e4dd5d783e82ad4b4",
+      "bytes": 152744,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-0847.157.png"
+      ]
+    },
+    {
+      "file": "assets/reference/3ce4b26100e7-BV1LR4y1P7cm-0942.158.png",
+      "sha256": "3ce4b26100e76e34d7e3ef523558a1531ab44df3247941145bfb59dc5579d080",
+      "bytes": 134445,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-0942.158.png"
+      ]
+    },
+    {
+      "file": "assets/reference/222912ff8153-BV1LR4y1P7cm-961.028.png",
+      "sha256": "222912ff815319f35aea230ef2366e9f04d55712f7f9a8f545673dd7cdf979bd",
+      "bytes": 121199,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-961.028.png"
+      ]
+    },
+    {
+      "file": "assets/reference/d76b90da2b23-BV1LR4y1P7cm-1222.450.png",
+      "sha256": "d76b90da2b236c4467e304a3c2814855d38b9c7c20c5e5edce2eebd9767b4235",
+      "bytes": 149336,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1222.450.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ef3192461971-BV1LR4y1P7cm-1543.992.png",
+      "sha256": "ef3192461971a1d8cc0d0743d72c82711871f521f81310791afacd925f2c2aa8",
+      "bytes": 138413,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1543.992.png"
+      ]
+    },
+    {
+      "file": "assets/reference/df96a19f5849-BV1LR4y1P7cm-1629.781.png",
+      "sha256": "df96a19f58490b44eee359982c512250cab2c68497439d03d777563b7e2f8e5a",
+      "bytes": 140375,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1629.781.png"
+      ]
+    },
+    {
+      "file": "assets/reference/9b22eb491569-BV1LR4y1P7cm-1635.149.png",
+      "sha256": "9b22eb49156938281f34b9618f40519330e5025080f62f8ed4d60fef62b1d499",
+      "bytes": 140658,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1635.149.png"
+      ]
+    },
+    {
+      "file": "assets/reference/5433d071c4bc-BV1LR4y1P7cm-1645.437.png",
+      "sha256": "5433d071c4bc5e63a2ce25428d3b7afabb237cfa28fb65f1f95806c3d293bdd5",
+      "bytes": 135330,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1645.437.png"
+      ]
+    },
+    {
+      "file": "assets/reference/cf147ab9fdf9-BV1LR4y1P7cm-1267.320.png",
+      "sha256": "cf147ab9fdf9326f973cbc8537e5a73310caac10edfa32adcd077cb0d71bb1a9",
+      "bytes": 129386,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1267.320.png"
+      ]
+    },
+    {
+      "file": "assets/reference/60266e1b4dc3-BV1LR4y1P7cm-1248.857.png",
+      "sha256": "60266e1b4dc390a8aa6809a599ff8f9a0d9190f2ca46797362fa1036897064a1",
+      "bytes": 184685,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1248.857.png"
+      ]
+    },
+    {
+      "file": "assets/reference/eac69dfce58d-BV1LR4y1P7cm-2294.151.png",
+      "sha256": "eac69dfce58de4a9f35762a82c19ba723a80c46595add4e4ce3b0295c038900c",
+      "bytes": 89221,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-2294.151.png"
+      ]
+    },
+    {
+      "file": "assets/reference/2e615af21907-BV1LR4y1P7cm-2297.309.png",
+      "sha256": "2e615af21907e8b088df5104111db4b76e46f87808c6fba89e87b671fd603b84",
+      "bytes": 110292,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-2297.309.png"
+      ]
+    },
+    {
+      "file": "assets/reference/b2c12267238f-BV1LR4y1P7cm-1247.496.png",
+      "sha256": "b2c12267238f62f1d40d183e19fd3d4f459711e3a11669fb3081cacd5bbff6e6",
+      "bytes": 175941,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1247.496.png"
+      ]
+    },
+    {
+      "file": "assets/reference/cf65d1ddea56-BV1LR4y1P7cm-1247.806.png",
+      "sha256": "cf65d1ddea56886cef9158c1d0cf6dd4cbe80fe3acf563f01c5739212530abfa",
+      "bytes": 181114,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1247.806.png"
+      ]
+    },
+    {
+      "file": "assets/reference/6ae6a2a996c1-BV1LR4y1P7cm-1249.086.png",
+      "sha256": "6ae6a2a996c14debee5f1bcd5b3033a7389fe7052557d119f38ee43817f8b970",
+      "bytes": 203904,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1LR4y1P7cm-1249.086.png"
+      ]
+    },
+    {
+      "file": "assets/reference/ee4eb448c7ad-BV1CE411W7c4-0018.309.png",
+      "sha256": "ee4eb448c7adc154fb575a4e119639b3e72ff5a091b15bd500816d32da40e29a",
+      "bytes": 159885,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1CE411W7c4-0018.309.png"
+      ]
+    },
+    {
+      "file": "assets/reference/28443be2ff18-BV1CE411W7c4-0154.055.png",
+      "sha256": "28443be2ff18667eefa81336408c8ccc7c506d350051b8fb1b77b526c328bd64",
+      "bytes": 153734,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1CE411W7c4-0154.055.png"
+      ]
+    },
+    {
+      "file": "assets/reference/2a8ec6079482-BV1CE411W7c4-1070.103.png",
+      "sha256": "2a8ec607948258a93fd02ea02c83127a3562c5caa85637ae317fc56d08f8ec9a",
+      "bytes": 134507,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1CE411W7c4-1070.103.png"
+      ]
+    },
+    {
+      "file": "assets/reference/9d57558833e5-BV1Fv411P7od-0021.895.png",
+      "sha256": "9d57558833e582cfc29c2e7fc30970064dbf4650da00c5a43bf434f3a697796a",
+      "bytes": 131960,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1Fv411P7od-0021.895.png"
+      ]
+    },
+    {
+      "file": "assets/reference/6f8ac5489509-BV1Fv411P7od-0039.807.png",
+      "sha256": "6f8ac548950964615d2417d9d35550c90943bfa9ae7625e3e24e19c483d20754",
+      "bytes": 154744,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1Fv411P7od-0039.807.png"
+      ]
+    },
+    {
+      "file": "assets/reference/1d903de3d9da-BV1Fv411P7od-0043.427.png",
+      "sha256": "1d903de3d9da3d1e5f152a15a19f62e42cd31c5f60275d13a2c34fc72f46b0bb",
+      "bytes": 167697,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/BV1Fv411P7od-0043.427.png"
+      ]
+    },
+    {
+      "file": "assets/reference/84340e70974b-easter-georgeuk-008.jpg",
+      "sha256": "84340e70974b71b87cb6c983005ffa55f1ce162ad4041d778950a39f4a20eb48",
+      "bytes": 117146,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-008.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/ed85131b566f-easter-georgeuk-071.jpg",
+      "sha256": "ed85131b566fba42bd81fa5485aa8c60d2c7bfe35a6057321e3627e0a0824132",
+      "bytes": 110818,
+      "original_paths": [
+        "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/images/easter-georgeuk-071.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/3565ea29c2b7-de-floorplan.jpg",
+      "sha256": "3565ea29c2b70fd055f1644b84497383d3db4dd166a1ecce8406cafc57d892c4",
+      "bytes": 185411,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/de-floorplan.jpg"
+      ]
+    },
+    {
+      "file": "assets/reference/c5bc8765f777-official-2017.png",
+      "sha256": "c5bc8765f77788ec68b604966ad05f2c1cdae934547c2f7ad493224bf1ab8b4d",
+      "bytes": 779548,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/official-2017.png"
+      ]
+    },
+    {
+      "file": "assets/reference/721503d8bf7d-lucky-chest.png",
+      "sha256": "721503d8bf7d115943c146a656ab1277da7d5c869f57bb82f7f620ab101013b1",
+      "bytes": 96265,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/lucky-chest.png"
+      ]
+    },
+    {
+      "file": "assets/reference/988ea795bdd0-official-2017-2.png",
+      "sha256": "988ea795bdd048850f6590bc65eb15f0c81e286ef3f2e5815982aff13ba7fe44",
+      "bytes": 741647,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/official-2017-2.png"
+      ]
+    },
+    {
+      "file": "assets/reference/3ee50df9a15b-official-2017-3.png",
+      "sha256": "3ee50df9a15be4aa9395b47314f9043099f15004e3faa5dddb8b50356f65aca3",
+      "bytes": 751444,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/official-2017-3.png"
+      ]
+    },
+    {
+      "file": "assets/reference/3462b2a280a5-scoreboard.png",
+      "sha256": "3462b2a280a5a123fae9ff777418188a5560982fb6e0a3caa90fbdc4a66ee8c0",
+      "bytes": 13581,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/scoreboard.png"
+      ]
+    },
+    {
+      "file": "assets/reference/bf3edf9b5814-hotbar.png",
+      "sha256": "bf3edf9b581493a02cbd719982118d29203e21158b21942cdd3d5a2ccb55a62d",
+      "bytes": 13629,
+      "original_paths": [
+        "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research/images/hotbar.png"
+      ]
+    }
+  ],
+  "unresolved_asset_paths": []
+}

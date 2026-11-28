@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "sourceStatus": "Recipes cross-checked against retained JP/KR Wiki; original playthrough exact 759-762 seconds confirms the fourth basketball immediately unlocks Baller without a workbench. Gold per part follows 2024-06-26 patch.",
+  "sources": [
+    "https://hypixel.net/threads/june-arcade-zombies-prison-patch-notes.5701277/",
+    "https://w.atwiki.jp/hypixeljp/pages/225.html",
+    "https://www.namu.moe/w/Prison(%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies)"
+  ],
+  "goldPerPartPerPlayer": 100,
+  "parts": [
+    {
+      "id": "green_key_pass",
+      "regions": [
+        "cell_block"
+      ]
+    },
+    {
+      "id": "faded_yellow_key_pass",
+      "regions": [
+        "corridors"
+      ]
+    },
+    {
+      "id": "yellow_ink",
+      "regions": [
+        "visitors_room"
+      ]
+    },
+    {
+      "id": "sharpened_tool",
+      "regions": [
+        "cafeteria"
+      ]
+    },
+    {
+      "id": "key_pass_blueprint",
+      "regions": [
+        "library"
+      ]
+    },
+    {
+      "id": "old_key_pass_printer",
+      "regions": [
+        "monitor_room"
+      ]
+    },
+    {
+      "id": "red_ink",
+      "regions": [
+        "medical_bay"
+      ]
+    },
+    {
+      "id": "broken_key_pass",
+      "regions": [
+        "yard",
+        "the_courts"
+      ]
+    },
+    {
+      "id": "black_key_pass_fragment",
+      "regions": [
+        "offices"
+      ]
+    },
+    {
+      "id": "prison_grade_key_pass_glue",
+      "regions": [
+        "offices"
+      ]
+    },
+    {
+      "id": "nfc_chip",
+      "regions": [
+        "offices"
+      ]
+    },
+    {
+      "id": "turret_base",
+      "regions": [
+        "alleyway"
+      ]
+    },
+    {
+      "id": "turret_zombie_sensor",
+      "regions": [
+        "boiler_room"
+      ]
+    },
+    {
+      "id": "turret_muzzle",
+      "regions": [
+        "guards_gunroom",
+        "guards_quarters"
+      ]
+    },
+    {
+      "id": "turret_head",
+      "regions": [
+        "isolation"
+      ]
+    },
+    {
+      "id": "orange_basketball",
+      "regions": [
+        "the_courts"
+      ]
+    },
+    {
+      "id": "striped_basketball",
+      "regions": [
+        "the_courts"
+      ]
+    },
+    {
+      "id": "basketball_flavored_basketball",
+      "regions": [
+        "the_courts"
+      ]
+    },
+    {
+      "id": "basketball",
+      "regions": [
+        "the_courts"
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "green_key_pass",
+      "automatic": true,
+      "parts": [
+        "green_key_pass"
+      ]
+    },
+    {
+      "id": "yellow_key_pass",
+      "automatic": false,
+      "parts": [
+        "faded_yellow_key_pass",
+        "yellow_ink",
+        "sharpened_tool"
+      ]
+    },
+    {
+      "id": "red_key_pass",
+      "automatic": false,
+      "parts": [
+        "key_pass_blueprint",
+        "old_key_pass_printer",
+        "red_ink",
+        "broken_key_pass"
+      ]
+    },
+    {
+      "id": "black_key_pass",
+      "automatic": false,
+      "parts": [
+        "black_key_pass_fragment",
+        "prison_grade_key_pass_glue",
+        "nfc_chip"
+      ]
+    },
+    {
+      "id": "deployable_turret",
+      "automatic": false,
+      "parts": [
+        "turret_base",
+        "turret_zombie_sensor",
+        "turret_muzzle",
+        "turret_head"
+      ]
+    },
+    {
+      "id": "the_baller",
+      "automatic": true,
+      "parts": [
+        "orange_basketball",
+        "striped_basketball",
+        "basketball_flavored_basketball",
+        "basketball"
+      ]
+    }
+  ]
+}

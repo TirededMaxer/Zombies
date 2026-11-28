@@ -1,0 +1,143 @@
+{
+  "status": "normal_escape_source_rules_and_observed_round_freeze",
+  "source_urls": [
+    "https://w.atwiki.jp/hypixeljp/pages/225.html",
+    "https://www.speedrun.com/hypixel_zombies/runs/yl2rpg3z"
+  ],
+  "video": "docs/research/prison/video/escape-power-20260401.mp4",
+  "video_sha256": "d3ea4e6e333fd9f8a71c43dcd657f77e8a0f7a555f1e4978ded304dcdb6a8882",
+  "facts": [
+    {
+      "topic": "activation",
+      "source": "JP wiki",
+      "rule": "Power on and all living members in Head Managers Office; right click The Helicopter. Black Key Pass/1500 room door is the spatial prerequisite."
+    },
+    {
+      "topic": "duration_and_outcome",
+      "source": "JP wiki and source video",
+      "rule": "Survive120 seconds; enemy elimination is not the victory condition."
+    },
+    {
+      "topic": "normal_schedule",
+      "source": "JP wiki",
+      "rule": "8 waves at0/15/30/45/60/75/90/105 seconds, four windows and five enemies per window. Warden at60 seconds."
+    },
+    {
+      "topic": "mode_prices",
+      "source": "JP table",
+      "normal": 3250,
+      "hard": 5000,
+      "rip": 7500
+    },
+    {
+      "topic": "round_counter",
+      "source": "source video",
+      "frames": [
+        {
+          "ordinal": 8,
+          "source_frame": 5460,
+          "seconds": 91.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0008.png",
+          "sha256": "8676668a7f2612841d92e6ca4a9bc852f64ba5ea0f50f789f59f4e9fde4878c2"
+        },
+        {
+          "ordinal": 11,
+          "source_frame": 5640,
+          "seconds": 94.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0011.png",
+          "sha256": "77b832be44725f4484feb707632fd341535467d31ff908233987ce5e21042068"
+        },
+        {
+          "ordinal": 27,
+          "source_frame": 12660,
+          "seconds": 211.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0027.png",
+          "sha256": "9e2adc5784683785f7486820f203b35a317fb87499c612934a4b35dd9866cc6f"
+        }
+      ],
+      "observation": "Round2 remains through activation and win. Final scoreboard still shows51 zombies left. Source game-time HUD freezes around3:27; leaderboard submitted time3:28. These displays are not exact server ticks."
+    },
+    {
+      "topic": "dead_member",
+      "source": "source video",
+      "frame": {
+        "ordinal": 11,
+        "source_frame": 5640,
+        "seconds": 94.0,
+        "file": "build/prison/escape-activation-and-finish/frame-0011.png",
+        "sha256": "77b832be44725f4484feb707632fd341535467d31ff908233987ce5e21042068"
+      },
+      "observation": "kweanu is DEAD outside the active defenders and escape continues; source at91 shows QUIT and later rejoined."
+    },
+    {
+      "topic": "countdown",
+      "source": "source video",
+      "frames": [
+        {
+          "ordinal": 8,
+          "source_frame": 5460,
+          "seconds": 91.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0008.png",
+          "sha256": "8676668a7f2612841d92e6ca4a9bc852f64ba5ea0f50f789f59f4e9fde4878c2"
+        },
+        {
+          "ordinal": 25,
+          "source_frame": 12540,
+          "seconds": 209.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0025.png",
+          "sha256": "fab2b6bd27cf548ee4db4dee6432dc00c81b978b36c4356d58cecfc189fbe704"
+        },
+        {
+          "ordinal": 26,
+          "source_frame": 12600,
+          "seconds": 210.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0026.png",
+          "sha256": "6faf0c2c61a54a589c62f53b08a427f49ca9f7da25514aafd2d7f12778bdbb2a"
+        }
+      ],
+      "observation": "Initial120-seconds message and final ten-second countdown use singular at1."
+    },
+    {
+      "topic": "room_and_terminal",
+      "source": "source video",
+      "frames": [
+        {
+          "ordinal": 6,
+          "source_frame": 5340,
+          "seconds": 89.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0006.png",
+          "sha256": "a78771594bcfef395a3dc011ff0f095584e77f533a065acb0e1053c80d69017e"
+        },
+        {
+          "ordinal": 8,
+          "source_frame": 5460,
+          "seconds": 91.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0008.png",
+          "sha256": "8676668a7f2612841d92e6ca4a9bc852f64ba5ea0f50f789f59f4e9fde4878c2"
+        },
+        {
+          "ordinal": 27,
+          "source_frame": 12660,
+          "seconds": 211.0,
+          "file": "build/prison/escape-activation-and-finish/frame-0027.png",
+          "sha256": "9e2adc5784683785f7486820f203b35a317fb87499c612934a4b35dd9866cc6f"
+        }
+      ],
+      "observation": "Terminal label at central end desk; iron bars span entrance after start. Exact block selection, model pose and Warden spawn not recoverable from these frames alone."
+    }
+  ],
+  "adopted_choices": [
+    "Keep pre-existing enemies and stop ordinary wave dispatch/round advancement after start.",
+    "Include connected DOWNED members in the room check; exclude disconnected/permanently-left/DEAD members.",
+    "Select one five-enemy group per window per wave; exact source choice granularity not stated.",
+    "Use measured desk blocks, door footprint and safe central carpet for working geometry candidates."
+  ],
+  "unresolved": [
+    "JP/KR escape pool conflict including Murder Pigman.",
+    "Hard/RIP escape wave counts and exact composition.",
+    "Original label/model poses, click extent, iron-bar cells, and Warden site.",
+    "Complete native arena/player input and full client escape match."
+  ],
+  "runtime_candidate": "docs/implementation-kit/prison/data/prison-escape-candidate.json",
+  "released": false
+}

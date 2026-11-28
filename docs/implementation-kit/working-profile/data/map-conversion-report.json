@@ -1,0 +1,84 @@
+{
+  "status": "offline_structural_conversion_passed",
+  "input": "assets/maps/60397a241742-Zombies-2017-09-26.zip",
+  "input_sha256": "60397a2417423ac21d024a6dc421937619620e9bc5b194427988e060b5306e06",
+  "output": "working-profile/worlds/DeadEnd-1.8.9",
+  "source_saved_version": "1.12.1",
+  "target": "Java 1.8.9 / Spigot 1.8.8 Anvil",
+  "chunk_bounds": {
+    "x": [
+      -7,
+      8
+    ],
+    "z": [
+      -6,
+      9
+    ]
+  },
+  "preserved": {
+    "blocks_and_metadata_y16_plus": true,
+    "entity_positions_rotations_poses": true,
+    "equipment_item_NBT_including_head_textures": true,
+    "tile_entity_payloads_except_id": true
+  },
+  "source_counts": {
+    "chunks": 256,
+    "minecraft:armor_stand": 148,
+    "minecraft:skull": 21,
+    "minecraft:chest": 29,
+    "minecraft:sign": 54,
+    "minecraft:hopper": 4,
+    "minecraft:banner": 2,
+    "minecraft:end_portal": 2,
+    "minecraft:painting": 1,
+    "minecraft:comparator": 1,
+    "minecraft:furnace": 1,
+    "minecraft:jukebox": 1
+  },
+  "output_counts": {
+    "chunks": 256,
+    "ArmorStand": 148,
+    "Skull": 21,
+    "Chest": 29,
+    "Sign": 54,
+    "Hopper": 4,
+    "Banner": 2,
+    "Airportal": 2,
+    "Painting": 1,
+    "Comparator": 1,
+    "Furnace": 1,
+    "RecordPlayer": 1
+  },
+  "invalid_y8_replacements": 21001,
+  "replacement_policy": "Only unsupported numeric IDs >255 at Y8 changed to air; every position logged. Valid Y8 blocks retained. No change at Y>=16.",
+  "world_options": "void flat; adventure; disable natural mobs/daylight/fire/random ticks; relight requested",
+  "runtime_tested": false,
+  "original_server_same_version_certified": false,
+  "remaining": [
+    "实际1.8.9加载/光照/头颅渲染未运行验证",
+    "地图为历史下载存档，未认证2024同版逐方块",
+    "Y8异常已做显式替换，不宣称原样无损"
+  ],
+  "files": [
+    {
+      "file": "working-profile/worlds/DeadEnd-1.8.9/level.dat",
+      "sha256": "8f57d19f20ad143b36025483d82ec7f28f1e08b4ccc1b069d475fce34f282530"
+    },
+    {
+      "file": "working-profile/worlds/DeadEnd-1.8.9/region/r.-1.-1.mca",
+      "sha256": "f151e8b8ddaadbef4d8a7a280a4cddefefb16f934e0eeb8c82ab0701b0bab1ed"
+    },
+    {
+      "file": "working-profile/worlds/DeadEnd-1.8.9/region/r.-1.0.mca",
+      "sha256": "c66db486939b660740dc4a77c0a740a41734977bb9677bf3bb2ad1e8e195ea27"
+    },
+    {
+      "file": "working-profile/worlds/DeadEnd-1.8.9/region/r.0.-1.mca",
+      "sha256": "79ddf5141ed57d9bec9cc43402f4fc25a14c0c36720b5dd476035cf8d8a82cba"
+    },
+    {
+      "file": "working-profile/worlds/DeadEnd-1.8.9/region/r.0.0.mca",
+      "sha256": "c95e3fcd4aaf36091dd420e8ebc2ffaa8b6754d3ca0f1ff5408d3595b71b4316"
+    }
+  ]
+}

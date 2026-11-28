@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "templateId": "dead_end_v1",
+  "files": [
+    {
+      "path": "level.dat",
+      "bytes": 545,
+      "sha256": "8f57d19f20ad143b36025483d82ec7f28f1e08b4ccc1b069d475fce34f282530"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "bytes": 180224,
+      "sha256": "f151e8b8ddaadbef4d8a7a280a4cddefefb16f934e0eeb8c82ab0701b0bab1ed"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "bytes": 303104,
+      "sha256": "c66db486939b660740dc4a77c0a740a41734977bb9677bf3bb2ad1e8e195ea27"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "bytes": 237568,
+      "sha256": "79ddf5141ed57d9bec9cc43402f4fc25a14c0c36720b5dd476035cf8d8a82cba"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "bytes": 413696,
+      "sha256": "c95e3fcd4aaf36091dd420e8ebc2ffaa8b6754d3ca0f1ff5408d3595b71b4316"
+    }
+  ]
+}

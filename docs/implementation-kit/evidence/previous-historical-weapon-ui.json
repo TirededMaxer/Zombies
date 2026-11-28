@@ -1,0 +1,295 @@
+{
+  "warning": "UI显示值，不是实测弹道/伤害；截图跨2017-2018年，不组成单一版本。Ammo按原标签保留，未推断是否包含弹匣。Zombie Soaker末行截图疑似损坏，未采为确定值。",
+  "entries": [
+    {
+      "weapon": "Rifle",
+      "source": "https://hypixel.net/attachments/upload_2018-9-9_14-11-28-png.1006567/",
+      "evidence": "images/guide-004.png",
+      "source_image_label": "upload_2018-9-9_14-11-28.png",
+      "before": {
+        "damage_hp_display": 6,
+        "ammo_display": 288,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.5
+      },
+      "after": {
+        "damage_hp_display": 8,
+        "ammo_display": 315,
+        "clip_display": 35,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Sniper",
+      "source": "https://hypixel.net/attachments/upload_2017-12-21_12-2-48-png.783207/",
+      "evidence": "images/guide-011.png",
+      "source_image_label": "upload_2017-12-21_12-2-48.png",
+      "before": {
+        "damage_hp_display": 30,
+        "ammo_display": 40,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 1.0,
+        "reload_seconds_display": 2.0
+      },
+      "after": {
+        "damage_hp_display": 40,
+        "ammo_display": 60,
+        "clip_display": 5,
+        "fire_interval_seconds_display": 1.0,
+        "reload_seconds_display": 1.5
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Flamethrower",
+      "source": "https://hypixel.net/attachments/upload_2018-9-30_22-12-8-png.1018527/",
+      "evidence": "images/guide-012.png",
+      "source_image_label": "upload_2018-9-30_22-12-8.png",
+      "before": {
+        "damage_hp_display": 2,
+        "ammo_display": 350,
+        "clip_display": 50,
+        "fire_interval_seconds_display": 0.1,
+        "reload_seconds_display": 3.0
+      },
+      "after": {
+        "damage_hp_display": 2,
+        "ammo_display": 500,
+        "clip_display": 50,
+        "fire_interval_seconds_display": 0.1,
+        "reload_seconds_display": 1.8
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Zombie Soaker",
+      "source": "https://hypixel.net/attachments/upload_2017-12-21_12-4-56-png.783213/",
+      "evidence": "images/guide-013.png",
+      "source_image_label": "upload_2017-12-21_12-4-56.png",
+      "before": {
+        "damage_hp_display": 5,
+        "ammo_display": 256,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.5
+      },
+      "after": {
+        "damage_hp_display": 8,
+        "ammo_display": 320,
+        "clip_display": 32,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Zombie Zapper",
+      "source": "https://hypixel.net/attachments/upload_2018-8-8_20-49-18-png.982391/",
+      "evidence": "images/guide-014.png",
+      "source_image_label": "upload_2018-8-8_20-49-18.png",
+      "before": {
+        "damage_hp_display": 12,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 2.0
+      },
+      "after": {
+        "damage_hp_display": 18,
+        "ammo_display": 120,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.5
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Elder Gun",
+      "source": "https://hypixel.net/attachments/upload_2017-12-21_12-3-35-png.783209/",
+      "evidence": "images/guide-016.png",
+      "source_image_label": "upload_2017-12-21_12-3-35.png",
+      "before": {
+        "damage_hp_display": 15,
+        "ammo_display": 60,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 0.9,
+        "reload_seconds_display": 2.0
+      },
+      "after": {
+        "damage_hp_display": 20,
+        "ammo_display": 100,
+        "clip_display": 4,
+        "fire_interval_seconds_display": 0.8,
+        "reload_seconds_display": 2.0
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Gold Digger I",
+      "source": "https://hypixel.net/attachments/upload_2018-9-10_20-36-6-png.1007451/",
+      "evidence": "images/guide-017.png",
+      "source_image_label": "upload_2018-9-10_20-36-6.png",
+      "before": {
+        "damage_hp_display": 6,
+        "ammo_display": 70,
+        "clip_display": 7,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.5
+      },
+      "after": {
+        "damage_hp_display": 8,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.4
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Gold Digger II",
+      "source": "https://hypixel.net/attachments/upload_2018-9-10_20-36-50-png.1007452/",
+      "evidence": "images/guide-018.png",
+      "source_image_label": "upload_2018-9-10_20-36-50.png",
+      "before": {
+        "damage_hp_display": 8,
+        "ammo_display": 100,
+        "clip_display": 10,
+        "fire_interval_seconds_display": 0.5,
+        "reload_seconds_display": 1.4
+      },
+      "after": {
+        "damage_hp_display": 10,
+        "ammo_display": 130,
+        "clip_display": 13,
+        "fire_interval_seconds_display": 0.4,
+        "reload_seconds_display": 1.3
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Gold Digger III",
+      "source": "https://hypixel.net/attachments/upload_2018-9-10_20-37-34-png.1007453/",
+      "evidence": "images/guide-019.png",
+      "source_image_label": "upload_2018-9-10_20-37-34.png",
+      "before": {
+        "damage_hp_display": 10,
+        "ammo_display": 130,
+        "clip_display": 13,
+        "fire_interval_seconds_display": 0.4,
+        "reload_seconds_display": 1.3
+      },
+      "after": {
+        "damage_hp_display": 12,
+        "ammo_display": 160,
+        "clip_display": 16,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.2
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Gold Digger IV",
+      "source": "https://hypixel.net/attachments/upload_2018-9-10_20-38-13-png.1007454/",
+      "evidence": "images/guide-020.png",
+      "source_image_label": "upload_2018-9-10_20-38-13.png",
+      "before": {
+        "damage_hp_display": 12,
+        "ammo_display": 160,
+        "clip_display": 16,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.2
+      },
+      "after": {
+        "damage_hp_display": 15,
+        "ammo_display": 200,
+        "clip_display": 20,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.1
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "Gold Digger V",
+      "source": "https://hypixel.net/attachments/upload_2018-9-10_20-38-53-png.1007455/",
+      "evidence": "images/guide-021.png",
+      "source_image_label": "upload_2018-9-10_20-38-53.png",
+      "before": {
+        "damage_hp_display": 15,
+        "ammo_display": 200,
+        "clip_display": 20,
+        "fire_interval_seconds_display": 0.3,
+        "reload_seconds_display": 1.1
+      },
+      "after": {
+        "damage_hp_display": 20,
+        "ammo_display": 250,
+        "clip_display": 25,
+        "fire_interval_seconds_display": 0.2,
+        "reload_seconds_display": 1.0
+      },
+      "status": "visually_read_historical_ui",
+      "locale": "en_US",
+      "server_version": null,
+      "tooltip_format_codes": null,
+      "mechanical_damage_verified": false
+    },
+    {
+      "weapon": "The Puncher",
+      "evidence": "images/guide-015.png",
+      "source": "https://hypixel.net/attachments/upload_2018-9-10_20-35-0-png.1007449/",
+      "before": {
+        "enemies_affected_display": 3,
+        "knockback_cooldown_seconds_display": 5.0
+      },
+      "after": {
+        "enemies_affected_display": 5,
+        "knockback_cooldown_seconds_display": 3.0
+      },
+      "status": "visually_read_historical_ui",
+      "server_version": null
+    }
+  ]
+}

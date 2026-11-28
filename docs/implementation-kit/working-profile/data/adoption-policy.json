@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-08",
+  "user_approved": {
+    "map_conversion": true,
+    "ai_replica_fallback": true,
+    "effects_replica_fallback": true,
+    "self_translated_chinese": true,
+    "color_fidelity_required": true,
+    "custom_wave_quotas": true,
+    "custom_sound_particle_parameters": true,
+    "rescue_rules": true,
+    "chest_migration_each_round": true,
+    "map_spatial_design": true
+  },
+  "execution_authorization": {
+    "local_minecraft": false,
+    "automatic_original_certification": false
+  },
+  "source_order": [
+    "用户最新明确规则",
+    "原服明确证据（不与用户规则冲突时）",
+    "已批准的复刻AI/效果与项目设计",
+    "缺颜色原证据继续标为待核对"
+  ],
+  "primary_algorithm": "ZAP b5bb6c2637a5fb7b2ab6382026b1f2728e1c8bf6",
+  "primary_legacy_effect_config": "Phloxz公开1.8配置快照",
+  "selection_basis": "在已检查来源中，ZAP覆盖选敌/寻路/破窗/射线/救援等核心逻辑最广，作为暂定算法基线；但DE装备配置未随仓库提供，因此旧版效果实参补用Phloxz。不是对所有网络项目作绝对排名。",
+  "release_boundary": "参考算法需用Java8/Spigot1.8.8重新实现或适配；此处只准备开发规格与数据，不宣称已接入插件。",
+  "active_overrides": "production-scope.json",
+  "player_count_scaling": false
+}

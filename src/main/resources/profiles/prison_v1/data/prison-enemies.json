@@ -1,0 +1,1982 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "source_health_and_explicit_behavior_inputs_not_complete_enemy_profile",
+  "families": [
+    {
+      "name": "Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 8,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "좀비 / Zombie (1, 1, 1)"
+        ],
+        [
+          "20, 25, 30 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Prisoner Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 9,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Prisoner Zombie, Celled Prisoner Zombie (1 / 4, 1 / 4, 1 / 4)[24]",
+          "Prisoner Zombie, Celled Prisoner Zombie (1 / 4, 1 / 4, 1 / 4)[24]"
+        ],
+        [
+          "20, 25[25], 30[26] HP",
+          "20, 25[25], 30[26] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 25,
+          "text": "[25] 라운드 11: 28 HP, 라운드 22: 30 HP"
+        },
+        "rip": {
+          "id": 26,
+          "text": "[26] 라운드 11: 35 HP, 라운드 22: 40 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Celled Prisoner Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 9,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Prisoner Zombie, Celled Prisoner Zombie (1 / 4, 1 / 4, 1 / 4)[24]",
+          "Prisoner Zombie, Celled Prisoner Zombie (1 / 4, 1 / 4, 1 / 4)[24]"
+        ],
+        [
+          "20, 25[25], 30[26] HP",
+          "20, 25[25], 30[26] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 25,
+          "text": "[25] 라운드 11: 28 HP, 라운드 22: 30 HP"
+        },
+        "rip": {
+          "id": 26,
+          "text": "[26] 라운드 11: 35 HP, 라운드 22: 40 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Prisoner Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 10,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Prisoner Pigman, Celled Prisoner Pigman (1, 1, 1)"
+        ],
+        [
+          "20, 25[27], 30[28] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 27,
+          "text": "[27] 라운드 16: 28 HP"
+        },
+        "rip": {
+          "id": 28,
+          "text": "[28] 라운드 16: 35 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Celled Prisoner Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 16,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 10,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Prisoner Pigman, Celled Prisoner Pigman (1, 1, 1)"
+        ],
+        [
+          "20, 25[27], 30[28] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 27,
+          "text": "[27] 라운드 16: 28 HP"
+        },
+        "rip": {
+          "id": 28,
+          "text": "[28] 라운드 16: 35 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Guard Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 27
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 32
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 37
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 42
+          }
+        ]
+      },
+      "child_attribute_deltas": {
+        "Warden": {
+          "hard": [
+            {
+              "round": 30,
+              "wave": 1,
+              "fields": {
+                "health": 37
+              }
+            }
+          ],
+          "rip": [
+            {
+              "round": 30,
+              "wave": 1,
+              "fields": {
+                "health": 47
+              }
+            }
+          ]
+        }
+      },
+      "source_table": 11,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Guard Zombie (3, 3, 3)"
+        ],
+        [
+          "27, 32[29][!], 37[31][!] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 29,
+          "text": "[29] 라운드 11: 35 HP, 라운드 30: 37 HP(워든이 소환한 Guard Zombie)"
+        },
+        "rip": {
+          "id": 31,
+          "text": "[31] 라운드 11: 42 HP, 라운드 30: 47 HP(워든이 소환한 Guard Zombie)"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Baby Prisoner Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 12,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Baby Prisoner Pigman (4, 4, 4)"
+        ],
+        [
+          "20, 25[33], 30[34] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 33,
+          "text": "[33] 라운드 11: 28 HP"
+        },
+        "rip": {
+          "id": 34,
+          "text": "[34] 라운드 11: 35 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Zombie Wolf",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 16
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 21
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 26
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 13,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Zombie Wolf (5, 5, 5)"
+        ],
+        [
+          "16, 21, 26 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Celled Prisoner Pigman Follower",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 25
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 14,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Celled Prisoner Pigman Follower (6, 6, 6)"
+        ],
+        [
+          "20, 25, 30 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Tank Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 58
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 60
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 65
+          },
+          {
+            "round": 25,
+            "wave": 1,
+            "hp": 70
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 15,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Tank Zombie(11, 11, 11)"
+        ],
+        [
+          "50, 58[35], 65[36] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 35,
+          "text": "[35] 라운드 25: 60 HP"
+        },
+        "rip": {
+          "id": 36,
+          "text": "[36] 라운드 25: 70 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Prisoner Skeleton",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 16,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Prisoner Skeleton (12, 12, 12)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "skill": {
+          "kind": "arrow",
+          "range": 18,
+          "windup_ticks": 10,
+          "cooldown_ticks": 40,
+          "count": 1,
+          "interval_ticks": 0,
+          "damage_hp": 3,
+          "speed": 1.2,
+          "gravity": 0.05,
+          "spread_degrees": 0
+        }
+      },
+      "combat_working_choices": "Source attack role and Human three-shot count are retained. Range, timing, ballistics, ordinary shot damage, Bomb radius/damage and linear AABB falloff are explicit engineering choices. King Drowned18HP follows KR prose; JP describes its attack qualitatively as low. No native/server measurement is claimed."
+    },
+    {
+      "name": "Shady Skeleton",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 29,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 17,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Shady Skeleton (13, 13, 13)"
+        ],
+        [
+          "20, 28[37], 35[38] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 37,
+          "text": "[37] 라운드 29: 30 HP"
+        },
+        "rip": {
+          "id": 38,
+          "text": "[38] 라운드 29: 40 HP"
+        }
+      },
+      "combat_overrides": {
+        "skill": {
+          "kind": "arrow",
+          "range": 18,
+          "windup_ticks": 10,
+          "cooldown_ticks": 40,
+          "count": 1,
+          "interval_ticks": 0,
+          "damage_hp": 3,
+          "speed": 1.2,
+          "gravity": 0.05,
+          "spread_degrees": 0
+        }
+      },
+      "combat_working_choices": "Source attack role and Human three-shot count are retained. Range, timing, ballistics, ordinary shot damage, Bomb radius/damage and linear AABB falloff are explicit engineering choices. King Drowned18HP follows KR prose; JP describes its attack qualitatively as low. No native/server measurement is claimed."
+    },
+    {
+      "name": "Bomb",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 18,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "폭탄 / Bomb (13, 13, 13)"
+        ],
+        [
+          "20, 28[39], 35[40] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 39,
+          "text": "[39] 라운드 21: 30 HP"
+        },
+        "rip": {
+          "id": 40,
+          "text": "[40] 라운드 21: 40 HP"
+        }
+      },
+      "combat_overrides": {
+        "melee_enabled": false,
+        "on_death_explosion": {
+          "radius": 2.5,
+          "damage_hp": 4,
+          "linear_falloff": true
+        },
+        "skill": {
+          "kind": "thrown_item",
+          "range": 18,
+          "windup_ticks": 10,
+          "cooldown_ticks": 40,
+          "count": 1,
+          "interval_ticks": 0,
+          "damage_hp": 4,
+          "speed": 0.8,
+          "gravity": 0.025,
+          "spread_degrees": 0,
+          "projectile_material": "TNT",
+          "blast_radius": 3,
+          "blast_linear_falloff": true
+        }
+      },
+      "combat_working_choices": "Source attack role and Human three-shot count are retained. Range, timing, ballistics, ordinary shot damage, Bomb radius/damage and linear AABB falloff are explicit engineering choices. King Drowned18HP follows KR prose; JP describes its attack qualitatively as low. No native/server measurement is claimed."
+    },
+    {
+      "name": "Human Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 19,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Human Zombie (13, 13, 13)"
+        ],
+        [
+          "20, 28[41], 35[42] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 41,
+          "text": "[41] 라운드 26: 30 HP"
+        },
+        "rip": {
+          "id": 42,
+          "text": "[42] 라운드 26: 40 HP"
+        }
+      },
+      "combat_overrides": {
+        "skill": {
+          "kind": "hitscan",
+          "range": 18,
+          "windup_ticks": 10,
+          "cooldown_ticks": 50,
+          "count": 3,
+          "interval_ticks": 3,
+          "damage_hp": 2,
+          "speed": 0,
+          "gravity": 0,
+          "spread_degrees": 0
+        }
+      },
+      "combat_working_choices": "Source attack role and Human three-shot count are retained. Range, timing, ballistics, ordinary shot damage, Bomb radius/damage and linear AABB falloff are explicit engineering choices. King Drowned18HP follows KR prose; JP describes its attack qualitatively as low. No native/server measurement is claimed."
+    },
+    {
+      "name": "Murder Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 20,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Murder Zombie (15, 15, 15)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Murder Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 21,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Murder Pigman (15, 15, 15)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Inferno Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 22,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Inferno Pigman (17, 17, 17)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "skill": {
+          "kind": "melee_ignite",
+          "fire_ticks": 40
+        }
+      },
+      "combat_working_choices": "JP names ignition on melee (KR also confirms Fly/Fry ignition).40tick fire duration adopts the existing project combat cadence, not a measured original duration."
+    },
+    {
+      "name": "King Drowned",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 22,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 23,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "King Drowned (19, 19, 19)"
+        ],
+        [
+          "20, 28[44], 35[45] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 44,
+          "text": "[44] 라운드 22: 30 HP"
+        },
+        "rip": {
+          "id": 45,
+          "text": "[45] 라운드 22: 40 HP"
+        }
+      },
+      "combat_overrides": {
+        "skill": {
+          "kind": "thrown_item",
+          "range": 18,
+          "windup_ticks": 10,
+          "cooldown_ticks": 40,
+          "count": 1,
+          "interval_ticks": 0,
+          "damage_hp": 18,
+          "speed": 0.9,
+          "gravity": 0.02,
+          "spread_degrees": 0,
+          "projectile_material": "PRISMARINE_SHARD"
+        }
+      },
+      "combat_working_choices": "Source attack role and Human three-shot count are retained. Range, timing, ballistics, ordinary shot damage, Bomb radius/damage and linear AABB falloff are explicit engineering choices. King Drowned18HP follows KR prose; JP describes its attack qualitatively as low. No native/server measurement is claimed."
+    },
+    {
+      "name": "Tank Drowned",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 23,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 23,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 24,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Tank Drowned (19, 19, 19)"
+        ],
+        [
+          "20, 28[46], 35[47] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 46,
+          "text": "[46] 라운드 23: 30 HP"
+        },
+        "rip": {
+          "id": 47,
+          "text": "[47] 라운드 23: 40 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Basketball Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 28
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 35
+          },
+          {
+            "round": 26,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 25,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Basketball Zombie (19, 19, 19)"
+        ],
+        [
+          "20, 28[48], 35[49] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 48,
+          "text": "[48] 라운드 26: 30 HP"
+        },
+        "rip": {
+          "id": 49,
+          "text": "[49] 라운드 26: 40 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Frost Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 26,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Frost Zombie (21, 21, 21)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "melee_slowness": {
+          "duration_ticks": 100,
+          "amplifier": 2,
+          "probability": 1.0
+        }
+      },
+      "behavior_choice": "JP says hit applies Slowness III for 5s; KR says probabilistic without exact probability. Working JP 100% choice; not original-server verified."
+    },
+    {
+      "name": "Drowned",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 27,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Drowned (22, 22, 22)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "skill": {
+          "kind": "thrown_item",
+          "range": 18,
+          "windup_ticks": 10,
+          "cooldown_ticks": 40,
+          "count": 1,
+          "interval_ticks": 0,
+          "damage_hp": 6,
+          "speed": 0.9,
+          "gravity": 0.02,
+          "spread_degrees": 0,
+          "projectile_material": "PRISMARINE_SHARD"
+        }
+      },
+      "combat_working_choices": "Source attack role and Human three-shot count are retained. Range, timing, ballistics, ordinary shot damage, Bomb radius/damage and linear AABB falloff are explicit engineering choices. King Drowned18HP follows KR prose; JP describes its attack qualitatively as low. No native/server measurement is claimed."
+    },
+    {
+      "name": "Scuba Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 28,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Scuba Zombie (22, 22, 22)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Drowned Wolf",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 29,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Drowned Wolf (23, 23, 23)"
+        ],
+        [
+          "30, 40[!], 50[!] HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Knight Drowned",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 30,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Knight Drowned (24, 24, 24)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Fly Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 31,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Fry Zombie (25, 25, 25)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "skill": {
+          "kind": "melee_ignite",
+          "fire_ticks": 40
+        }
+      },
+      "combat_working_choices": "JP names ignition on melee (KR also confirms Fly/Fry ignition).40tick fire duration adopts the existing project combat cadence, not a measured original duration.",
+      "source_name_alias": "Fry Zombie"
+    },
+    {
+      "name": "Fly Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 32,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Fry Pigman (25, 25, 25)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "skill": {
+          "kind": "melee_ignite",
+          "fire_ticks": 40
+        }
+      },
+      "combat_working_choices": "JP names ignition on melee (KR also confirms Fly/Fry ignition).40tick fire duration adopts the existing project combat cadence, not a measured original duration.",
+      "source_name_alias": "Fry Pigman"
+    },
+    {
+      "name": "Nurse Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 20
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 30
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 33,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Nurse Zombie (25, 25, 25)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {
+        "traits": {
+          "heal_hp": 2,
+          "heal_ticks": 120
+        }
+      },
+      "behavior_choice": "KR specifies self-heal 2 HP each 6s; JP describes nearby healing. Working self-heal choice; aura remains unresolved."
+    },
+    {
+      "name": "Blaze",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 40
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 45
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 48
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 50
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          },
+          {
+            "round": 11,
+            "wave": 1,
+            "hp": 53
+          },
+          {
+            "round": 21,
+            "wave": 1,
+            "hp": 55
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 34,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "Blaze"
+        ],
+        [
+          "40, 45[52], 50[53] HP"
+        ]
+      ],
+      "source_footnotes": {
+        "hard": {
+          "id": 52,
+          "text": "[52] 라운드 1~10에서 스폰되면 45 HP, 라운드 11~20에서 스폰되면 48 HP, 라운드 21 이후 스폰되면 50 HP"
+        },
+        "rip": {
+          "id": 53,
+          "text": "[53] 라운드 1~10에서 스폰되면 50 HP, 라운드 11~20에서 스폰되면 53 HP, 라운드 21 이후 스폰되면 55 HP"
+        }
+      },
+      "combat_overrides": {}
+    },
+    {
+      "name": "Angry Prisoner Zombie",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 300,
+            "melee_damage_hp": 10
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 35,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie (10, 10, 10)",
+          "Angry Prisoner Zombie (10, 10, 10)"
+        ],
+        [
+          "300, 550, 750 HP",
+          "300, 550, 750 HP"
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie Minion (10, 10, 10)",
+          "Angry Prisoner Zombie Follower (10, 10, 10)"
+        ],
+        [
+          "200, 205, 210 HP",
+          "50, 55, 60 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {},
+      "death_offspring_quotas": {
+        "Angry Prisoner Zombie Minion": 3,
+        "Guard Zombie": 3
+      },
+      "death_offspring_source": "JP Prison boss entries and KR Angry Prisoner Zombie prose both specify three descendants plus three Guards at each death generation.",
+      "melee_damage_source": "KR Prison boss prose explicitly states10HP against an unarmored player on Normal. Other difficulty damage retains the declared project choices."
+    },
+    {
+      "name": "Angry Prisoner Zombie Minion",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 200
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 205
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 210
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 35,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie (10, 10, 10)",
+          "Angry Prisoner Zombie (10, 10, 10)"
+        ],
+        [
+          "300, 550, 750 HP",
+          "300, 550, 750 HP"
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie Minion (10, 10, 10)",
+          "Angry Prisoner Zombie Follower (10, 10, 10)"
+        ],
+        [
+          "200, 205, 210 HP",
+          "50, 55, 60 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {},
+      "death_offspring_quotas": {
+        "Angry Prisoner Zombie Follower": 3,
+        "Guard Zombie": 3
+      },
+      "death_offspring_source": "JP Prison boss entries and KR Angry Prisoner Zombie prose both specify three descendants plus three Guards at each death generation."
+    },
+    {
+      "name": "Angry Prisoner Zombie Follower",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 50
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 55
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 60
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 35,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie (10, 10, 10)",
+          "Angry Prisoner Zombie (10, 10, 10)"
+        ],
+        [
+          "300, 550, 750 HP",
+          "300, 550, 750 HP"
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie Minion (10, 10, 10)",
+          "Angry Prisoner Zombie Follower (10, 10, 10)"
+        ],
+        [
+          "200, 205, 210 HP",
+          "50, 55, 60 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Corrupeted Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 450
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 36,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Corrupeted Pigman (20, 20, 20)",
+          "Headless Pigman (20, 20, 20)"
+        ],
+        [
+          "450, 550, 750 HP",
+          "150, 158, 165 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Headless Pigman",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 150
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 158
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 165
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 36,
+      "source_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Corrupeted Pigman (20, 20, 20)",
+          "Headless Pigman (20, 20, 20)"
+        ],
+        [
+          "450, 550, 750 HP",
+          "150, 158, 165 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    },
+    {
+      "name": "Warden",
+      "health_by_difficulty": {
+        "normal": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 2000
+          }
+        ],
+        "hard": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 550
+          }
+        ],
+        "rip": [
+          {
+            "round": 1,
+            "wave": 1,
+            "hp": 750
+          }
+        ]
+      },
+      "child_attribute_deltas": {},
+      "source_table": 37,
+      "source_rows": [
+        [
+          ""
+        ],
+        [
+          "워든 / Warden (30, 30, 30)"
+        ],
+        [
+          "2000, 550, 750 HP"
+        ]
+      ],
+      "source_footnotes": {},
+      "combat_overrides": {}
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/research/prison/extracted/kr-round-and-health-candidates.json",
+      "sha256": "b9c0542e5151bf6026e832dee0dc49e2da909f51c8fcdf421ccf66cc51a3fe74"
+    },
+    {
+      "path": "docs/research/prison/sources/kr-wiki.html",
+      "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-prison.txt",
+      "sha256": "55d6a9499292bca0b986be73e33de5831b10682ec58bef857d5cfc8ac13740f1"
+    }
+  ],
+  "notes": [
+    "HP is absolute for each difficulty/stage; do not multiply by old-map HP modifiers.",
+    "Guard Zombie R30 footnote HP belongs to Warden children, not all earlier Guards.",
+    "Source states RIP round30 has two Wardens; Normal round quota must not be copied to RIP.",
+    "Escape Warden child HP depends on the current round; unnamed stage values remain unverified.",
+    "Angry Prisoner root/minion death quotas are independently stated by JP and KR prose; no new timer or condition is inferred.",
+    "Movement, base melee damage, appearances, spawns and remaining skills are not supplied by this health table.",
+    "Ranged/ignition roles are supplemented from retained JP/KR prose; selected timings/ballistics/damage are explicitly marked working choices, not health-table facts."
+  ],
+  "full_profile_compiled": false,
+  "native_combat_validated": false,
+  "released": false
+}

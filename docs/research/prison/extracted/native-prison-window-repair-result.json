@@ -1,0 +1,454 @@
+{
+  "status": "all_prison_native_window_break_repair_transactions_passed",
+  "probe": "build/prison/native-window-repair-v1",
+  "raw_sha256": "730aa85d9b1d1ca47b65a6f1a4f013447f71aeb40ae59494bff33282f073b7c9",
+  "windows": 62,
+  "boards": 248,
+  "total_gold": 2480,
+  "closed": true,
+  "profile_revision": "d1c6b7a04539e1b6d969e605ebdd75463ed0b13aa51b03ed2631172f2ac142af",
+  "scope": "Logical ALIVE/sneaking player and hostile fixtures at declared anchors. Actual Bukkit world, compiled Prison profile, WindowService block writes, timers and wallet transactions. Player network input and hostile navigation covered separately.",
+  "source_snapshot": [
+    {
+      "path": "tools/prison/native-survey/prepare.py",
+      "sha256": "d6c754080748218017be826ed51d38e759453a50378ae3e18dfbc0648117c859"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWorkbenchSurvey.java",
+      "sha256": "e79f234a472aea1a5b9807c7bc5947a33706f4a45e8b1e94a665cd3136ebc7ba"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+      "sha256": "9b0e32579dc6b087bc055b1795169bdd7d177123be92ccf38ac65b74afa1cd6e"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWindowMotionSurvey.java",
+      "sha256": "2adb139bb3d8952f229af38f42d215dcda99e0c545c82ffc1474ffac272c744f"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWindowRepairSurvey.java",
+      "sha256": "a25fca72a0a0f0197ace45abc56c006e64a43bb850347d808b57bb65dbb9168c"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonPartsSurvey.java",
+      "sha256": "13ce494d1bf72d279cbaa2cb72662f07c2f39d3bc38f749c0de739b2f280ab20"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMotionBodies.java",
+      "sha256": "fc7013e6a47a56d15e2a96eb6b911977ab952083bea0638fd0c6fa5630650d00"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+      "sha256": "b250bb4926a92e187d11faf52925c5b345dc1cd2c4b387e3ddba5816c3b99bb6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+      "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+      "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+      "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+      "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+      "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+      "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "b67246cc002b928f096d90232bdec2b3b043da86a2b1e05e6321e225ae5906f0"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+      "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+      "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+    }
+  ],
+  "fixture_profile_inputs": [
+    {
+      "path": "map-catalog.json",
+      "sha256": "27e56e879cd2e3fdddd77d13a36fd5beae91157bfed40fc6f55f3c2b43d07b96"
+    },
+    {
+      "path": "profile/contracts/config.schema.json",
+      "sha256": "955e6502f530b65c74b1e890a21dc378fe201ada69ce16c5ac0a3822b06c4ad3"
+    },
+    {
+      "path": "profile/contracts/engineering-messages.json",
+      "sha256": "1e29a149b6429a570c3d4fcf3f7e9df874d27c6312faa49fc2d217bdd0b1e738"
+    },
+    {
+      "path": "profile/contracts/event-bindings.json",
+      "sha256": "10afcab3ed171288f60f0c29cb6d3e36582a73b8ab6334fd24f7f67c2379a02c"
+    },
+    {
+      "path": "profile/contracts/reason-codes.json",
+      "sha256": "02b3ed7c6c170fd8ac43d80785d28d9a147ac85b2f406834a6d1f5b7b0b534e0"
+    },
+    {
+      "path": "profile/contracts/text-resolvers.json",
+      "sha256": "cf04ac44c976bb3bd4f5a335bd980362c02c7a2a572771ee92bba403f11bf142"
+    },
+    {
+      "path": "profile/data/ai-combat-adopted.json",
+      "sha256": "4ee8215157fb94f93425b52e6e0f0de944a959a412c30c5ab51946399e7d0f7c"
+    },
+    {
+      "path": "profile/data/chest-migration.json",
+      "sha256": "7ce35e908eb612f43c71a7e369c38a05bc8dc5dea0647f564f2c3a6afe5de9db"
+    },
+    {
+      "path": "profile/data/color-contract.json",
+      "sha256": "8dabb3ae64a1d045fbda0638db77857814e267656c1d8a8dc6ce6fc08d4f40e2"
+    },
+    {
+      "path": "profile/data/corpse-model.json",
+      "sha256": "81fa567872917f0ef8c43039d771f1ebdf78769af3ff4443ef37561f8742d54e"
+    },
+    {
+      "path": "profile/data/economy-adopted.json",
+      "sha256": "d0c33d28f051efad3ffe533aee163576081cb81f41316ed78adaee79802a1400"
+    },
+    {
+      "path": "profile/data/effects-adopted.json",
+      "sha256": "e45b8380330178519e3e8f77f77e793d255b9bf96cfb6b58b60f876a5ab9fe35"
+    },
+    {
+      "path": "profile/data/holograms-adopted.json",
+      "sha256": "856ac5c31e0e6bcfcaa4572dc9c13ff5c0a2cd0f7e8d370b5f18b8b3cd627b9c"
+    },
+    {
+      "path": "profile/data/map-conversion-report.json",
+      "sha256": "c5d5bed19a8723db8ae7651d576474e60e0371fef84e0273c7bae59e9a949a1f"
+    },
+    {
+      "path": "profile/data/map-models-adopted.json",
+      "sha256": "ef37740c47e3dbb103324cd77ca6737a30c2c1a182f1929f36d9cddefd7f596e"
+    },
+    {
+      "path": "profile/data/match-flow-adopted.json",
+      "sha256": "999d1052344af04b8c93a1cd4e8c90abd5e725219e9de549c093f5a6fc7d246e"
+    },
+    {
+      "path": "profile/data/mob-attributes-adopted.json",
+      "sha256": "fd0a3facc84f4c19e1579017fd51213025b156f00e92cafea0dc4b860e1b3331"
+    },
+    {
+      "path": "profile/data/mob-combat-adopted.json",
+      "sha256": "823ebd0146b08c451102838b546f062dfd97b4433974a777963514976d87e37d"
+    },
+    {
+      "path": "profile/data/mob-head-textures.json",
+      "sha256": "d7e28695490336f7c372b2c322310ed7009f3b106d9ff951fbc4c197d9a86d0f"
+    },
+    {
+      "path": "profile/data/mob-visuals-adopted.json",
+      "sha256": "bb472b906b5515f1caa644610bffec644cf4d5ec0573a08d33e55a7877587341"
+    },
+    {
+      "path": "profile/data/particle-presets.json",
+      "sha256": "4d2422a83f1d3662e5a6d8759d47daf9500b50e9f9ee70ebd0318da5503069a6"
+    },
+    {
+      "path": "profile/data/perks-player-adopted.json",
+      "sha256": "d395baff148b7dfc36e9b256e01f3e6d830a926bee2bc73b64d72f4abf4089fa"
+    },
+    {
+      "path": "profile/data/powerups-adopted.json",
+      "sha256": "bc6a8144a6c1580550c93dbbd722c4b5c983b5ca9199091642c0a37bc811503a"
+    },
+    {
+      "path": "profile/data/revive-death.json",
+      "sha256": "3c1ba98778b6dcad9fae6ec7e76e800e0bc24fea2a78e2c7203a6d85eb7827df"
+    },
+    {
+      "path": "profile/data/rounds-designed-hard.json",
+      "sha256": "640fe50598e1628bda37cbbdc9b635334d73610c19aeb334acc8e13fdc1c5dc4"
+    },
+    {
+      "path": "profile/data/rounds-designed-normal.json",
+      "sha256": "499de0f301dd59560c07085ec8ec88d9ae70f7f3b7db88c316d9c2d9a7f2bcf3"
+    },
+    {
+      "path": "profile/data/rounds-designed-rip.json",
+      "sha256": "255efad86bf7d3f13cea0be648256f8eb7d6a1227cfe1610bb8bed3b7051a201"
+    },
+    {
+      "path": "profile/data/spatial-adopted.json",
+      "sha256": "f5f88a4152713bae74f97c3a261878dea33ba7f920bb6db4c408591a1bd31713"
+    },
+    {
+      "path": "profile/data/ui-catalog.json",
+      "sha256": "338d600e48c7450bc75d8d9d7f19e525f47881d533a6768dee4b84fcbb89c78c"
+    },
+    {
+      "path": "profile/data/ui-layouts.json",
+      "sha256": "91afd88cf4bb24317fb7ed9e83071a3ca5ccf025c893d3094bb17edb67f54e07"
+    },
+    {
+      "path": "profile/data/wave-design.json",
+      "sha256": "6891de2a404798151d490b111f95ce60ea27b5d56e045ee8585ce052e06e9927"
+    },
+    {
+      "path": "profile/data/weapon-runtime-adopted.json",
+      "sha256": "7c1f848a02ed5f73663e3b9f3526bfae3441fe46e8a56d8e1f9b3b45bcdb8fd5"
+    },
+    {
+      "path": "profile/data/windows-adopted.json",
+      "sha256": "01556b55133b8e84efaaab1498d6227a9a76ac0ee3d15626126f3891b70f0e6a"
+    },
+    {
+      "path": "profile-manifest.json",
+      "sha256": "5cce63caf0c723bcda4e5eec8e51c27fd4ba14e73f60a7208c27feafd447bd94"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/chest-migration.json",
+      "sha256": "04ac5ba706ece6b105f63062b0cd6699741fdde38a12c8b1b8542830462d1709"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/economy-adopted.json",
+      "sha256": "51fe86650f55ebac3067e8ef40e5da1130369e1563ede1e4f3267264b5700a0a"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/holograms-adopted.json",
+      "sha256": "75f288596abc92c060af25a7e787c4e24bc043e33321747eabd46e31c33bf4b0"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/map-conversion-report.json",
+      "sha256": "7dcb40994e5f1f4028c7a8729f343c3920ea695494879cfd739eba209f2f0cc2"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/map-models-adopted.json",
+      "sha256": "7ab8597a7c057f28752c9b7a9388875b78e373c3cc1ec8a3889d60c96afc665b"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/mob-attributes-adopted.json",
+      "sha256": "1a685cbf61a90ae09c3b2dd911eb027451e74a8af1107e232e10bb36691cd507"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/mob-combat-adopted.json",
+      "sha256": "69cfac8a07daa6f76c94b3a556dde2dbcf24d41cd64e18a045dfde9899d4b399"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/mob-head-textures.json",
+      "sha256": "242f993502715f8a16dda5ef731d17a893b1983eda23fd8858917fba35182cee"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/mob-visuals-adopted.json",
+      "sha256": "1548542bc7a3583c556848dc139eaea85a4a66e180107bbd762bd64383bf5dd4"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/particle-presets.json",
+      "sha256": "ef208aae10f7ade706ec220da1e225a1e3838a5b510535d2485f868fb55a078f"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/perks-player-adopted.json",
+      "sha256": "d68552e4e46633047883f0581d08375d3e3de3d3503350877a1ba32896d0b0e3"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/powerups-adopted.json",
+      "sha256": "2d41162cb0a66ad09242dda06b49dcd6fe935011ff46b575290ac48d13619cd1"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/rounds-designed-hard.json",
+      "sha256": "22ce29ae3b724e6903a5469d73fc79ec4f9acd185e949b35481043708f673dec"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/rounds-designed-normal.json",
+      "sha256": "0b01f565fe3c0e80835a89f8a2ad4c13dedd97d3f9ef19fb1cf3ed4e377f4f1c"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/rounds-designed-rip.json",
+      "sha256": "2f58954fda9db24e906d702b084baf30b70a6e24b4f95302f3b0b7ee0abbfa20"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/spatial-adopted.json",
+      "sha256": "a54a97a73dd8282b9edc9edd4d2298018692525ee7a5c0367ad83df0c8662aca"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/ui-catalog.json",
+      "sha256": "bebdf52b463b81aaa54a1b9f9fd1a5634020e92c55bc2f07aaebe42e32ffbff2"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/ui-layouts.json",
+      "sha256": "a5fdd29b8121be9696af5df0b1bef5dcd1259829379fed215ce4dd5d8158c5c8"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/wave-design.json",
+      "sha256": "d7d126a658e3af61f634fbbb9e5697622ca180faf6f01a50c686c4a05e541825"
+    },
+    {
+      "path": "profiles/bad_blood_v1/data/windows-adopted.json",
+      "sha256": "01556b55133b8e84efaaab1498d6227a9a76ac0ee3d15626126f3891b70f0e6a"
+    },
+    {
+      "path": "profiles/bad_blood_v1/profile-manifest.json",
+      "sha256": "c412436feda24ca8d6b1192b5208e2c0278749a786be2302678ff511c7144cb9"
+    },
+    {
+      "path": "profiles/bad_blood_v1/template-manifest.json",
+      "sha256": "57de4d7511a701ecd7d51c1f443e3681494b2b57d773221ff7a8e8c9b98cfec9"
+    },
+    {
+      "path": "profiles/prison_v1/data/chest-migration.json",
+      "sha256": "eaa3095a080e6b98624b472458a9f8bac094281a4dad095765c8404ba2f4a03e"
+    },
+    {
+      "path": "profiles/prison_v1/data/economy-adopted.json",
+      "sha256": "3c19cab2775fbd2f9f183488ff3bbe37ba36214a8b0d3ddab2507e1b0211b753"
+    },
+    {
+      "path": "profiles/prison_v1/data/effects-adopted.json",
+      "sha256": "0aec9e0c6cee70659293a477cada7f4b9e382d13b0ca4732e681daad304d6abe"
+    },
+    {
+      "path": "profiles/prison_v1/data/holograms-adopted.json",
+      "sha256": "867109e4a1b72e5f221eaf3f6ea324e6659506d779a97872514bcf5600d88697"
+    },
+    {
+      "path": "profiles/prison_v1/data/map-conversion-report.json",
+      "sha256": "ad7630da398e756be0327269c2dd5d7ad291fff49a9da9d12e14af83ebd633b6"
+    },
+    {
+      "path": "profiles/prison_v1/data/map-models-adopted.json",
+      "sha256": "20a60bc9ea0ca103daa72c669ae752a355f8a2e607366b5b8fc6d62c2c1bddfa"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-attributes-adopted.json",
+      "sha256": "f48d4da4cbc4fdc76d94bacc7b55601b098e1e2fe6904c16338ce65fdd9e9d84"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-combat-adopted.json",
+      "sha256": "72e8a58f84e91e97fa34b2929feb92bcd5f1e9c427337764170338b466c98075"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-head-textures.json",
+      "sha256": "d9ed1938d8a531a98182576d8973a0f59b3fdf4f5515560325fde68f02a7cea5"
+    },
+    {
+      "path": "profiles/prison_v1/data/mob-visuals-adopted.json",
+      "sha256": "a82344d3999388db923cd0d2bd1cc047e2d4e0130e328defac297b4e6decde53"
+    },
+    {
+      "path": "profiles/prison_v1/data/particle-presets.json",
+      "sha256": "9521704dc92cc8aa956b69e1a8899d89c44d5ef72ccd170d8fa4cf4393651c11"
+    },
+    {
+      "path": "profiles/prison_v1/data/perks-player-adopted.json",
+      "sha256": "049e7668793c6ac7d5434e8930fad034563cf3a8f8e08d6aac3502b139c07f19"
+    },
+    {
+      "path": "profiles/prison_v1/data/powerups-adopted.json",
+      "sha256": "5ac66b5871159f9a5183d180f89d6086b9acb42511693f86d86e7185c7dbce94"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-boiler.json",
+      "sha256": "48cf5b716223a7477f7cd82b6c6f7e177f3bdfd01700f50288c2080d13f825a3"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-buildables.json",
+      "sha256": "449e715c762f9828002ff49eed0fae9aef3e8867252e6e23647227df1b21a531"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-crafting-ui.json",
+      "sha256": "9ad07286a7cdc798a7303fcd385b9c2e55594f80ef3ca733e3a80b01af8f4685"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-enemies.json",
+      "sha256": "111cf66fc7f8389bb3d9be2c41d39f4a8834500cff7c3d7af89f82090fa74265"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-escape.json",
+      "sha256": "7401608b356057153682eeec2ef870c35a73db21c629448ceaf63af70abb5d91"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-parts.json",
+      "sha256": "bcf13e3fb4bb20a3c3e73ff59622db9b4a5ad899c806c3825c71fd15f11f6794"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-skill-runtime.json",
+      "sha256": "ccb2915a7538a8a33819471cc994741742c59ce0e78667dbfe6f77669c7f46e9"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-skills.json",
+      "sha256": "929a280f867006090d2d99936a31de8139c1e69335316379340e9eb5a8569420"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-teleporters.json",
+      "sha256": "699a1f99ad3b3d869c37aff14fa10fb70632ed70149d8f8047bd4e9e7df56fd3"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-turret.json",
+      "sha256": "86b022eb54befd903340525c4754e5edfc9b34c0023b97466ca972d9027cc49f"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-warden.json",
+      "sha256": "cf92eab660496465366cd5611887f55a6c6c5906720f9c4e13eca8f196094b6f"
+    },
+    {
+      "path": "profiles/prison_v1/data/prison-workbenches.json",
+      "sha256": "a670509a98b862dc78732eb4e602a9a7fa13969c021bf3b7b19f6ca5c1a11cb5"
+    },
+    {
+      "path": "profiles/prison_v1/data/rounds-designed-hard.json",
+      "sha256": "406dd9c729af65eb366b25b9f0e169541a458bf22492f29a821dcf28fb4df451"
+    },
+    {
+      "path": "profiles/prison_v1/data/rounds-designed-normal.json",
+      "sha256": "f38aa96b854295ffe8641c28ec38db2b109916ee15643418cf8b255123e9faaf"
+    },
+    {
+      "path": "profiles/prison_v1/data/rounds-designed-rip.json",
+      "sha256": "ef4c3117da616bff1bce4db7c8b6e411f73532d522ffdc425913f6cfff55bc93"
+    },
+    {
+      "path": "profiles/prison_v1/data/spatial-adopted.json",
+      "sha256": "3e7309b80d9da2a2093cc0c4dfb0684a8cc27e44941d3d7631ec3132aafdb491"
+    },
+    {
+      "path": "profiles/prison_v1/data/ui-catalog.json",
+      "sha256": "e3dbb3bf0785c8ae082703a564c39a837ea0659e621171478344e0d6e2d33a7e"
+    },
+    {
+      "path": "profiles/prison_v1/data/ui-layouts.json",
+      "sha256": "3fc9e7ce2afb5c0e146aabda16f78c415920cfa1f92e3a5305b55dcc396db5c9"
+    },
+    {
+      "path": "profiles/prison_v1/data/wave-design.json",
+      "sha256": "21e0b1df11079ea72df17eef59243cbe207388572c5c1102267725e59f2383b7"
+    },
+    {
+      "path": "profiles/prison_v1/data/weapon-runtime-adopted.json",
+      "sha256": "1f51bb942982b8623ed10e5d52fd605525b0f39b7e803cd046fb922cc2144374"
+    },
+    {
+      "path": "profiles/prison_v1/profile-manifest.json",
+      "sha256": "cf2178093a5888331a619bc78f0a6d176be93d2f2188b358c1c2b6dddd772245"
+    },
+    {
+      "path": "template-manifest.json",
+      "sha256": "83603de0211d970a2be563ba0ecaad62dccf6605aa2898914fd0304e45f5d541"
+    }
+  ],
+  "jar_sha256": "378b7c1fb10ac33a3ff623614101816c7be28188868f671f2b7a3631815d6835",
+  "full_gameplay_validated": false,
+  "released": false
+}

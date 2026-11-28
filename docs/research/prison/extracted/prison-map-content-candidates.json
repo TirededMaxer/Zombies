@@ -1,0 +1,1166 @@
+{
+  "status": "source_candidates_not_runtime_profile",
+  "profileId": "prison_v1",
+  "source_url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "source_file": "docs/research/prison/sources/jp-wiki-prison.html",
+  "sha256": "6cae757bd131089e56266adc2898375ae2ec434cb54bdff927375dd27a5f6c9e",
+  "regions": [
+    {
+      "id": "cell_block",
+      "heading_as_stated": "Cell Block(独房棟)"
+    },
+    {
+      "id": "corridors",
+      "heading_as_stated": "Corridors"
+    },
+    {
+      "id": "visitors_room",
+      "heading_as_stated": "Visitor's Room"
+    },
+    {
+      "id": "cafeteria",
+      "heading_as_stated": "Cafeteria"
+    },
+    {
+      "id": "kitchen",
+      "heading_as_stated": "Kichen(厨房)"
+    },
+    {
+      "id": "shower_room",
+      "heading_as_stated": "Shower Room"
+    },
+    {
+      "id": "library",
+      "heading_as_stated": "Library(図書館)"
+    },
+    {
+      "id": "monitor_room",
+      "heading_as_stated": "Monitor Room"
+    },
+    {
+      "id": "medical_bay",
+      "heading_as_stated": "Medical Bay"
+    },
+    {
+      "id": "yard",
+      "heading_as_stated": "Yard"
+    },
+    {
+      "id": "the_courts",
+      "heading_as_stated": "The Courts"
+    },
+    {
+      "id": "alleyway",
+      "heading_as_stated": "Alleyway"
+    },
+    {
+      "id": "basement_corridor",
+      "heading_as_stated": "Basement Corridor"
+    },
+    {
+      "id": "stockage",
+      "heading_as_stated": "Stockage"
+    },
+    {
+      "id": "the_deep",
+      "heading_as_stated": "The Deep"
+    },
+    {
+      "id": "boiler_room",
+      "heading_as_stated": "Boiler Room"
+    },
+    {
+      "id": "guards_gunroom",
+      "heading_as_stated": "Guard's Gunroom"
+    },
+    {
+      "id": "guards_quarters",
+      "heading_as_stated": "Guard's Quarters"
+    },
+    {
+      "id": "isolation",
+      "heading_as_stated": "Isoration"
+    },
+    {
+      "id": "offices",
+      "heading_as_stated": "Offices"
+    },
+    {
+      "id": "head_managers_office",
+      "heading_as_stated": "Head Manager's Office"
+    }
+  ],
+  "shops": [
+    {
+      "kind": "perk",
+      "item_id": "fast_revive",
+      "id": "cell_block/fast_revive",
+      "region_id": "cell_block",
+      "price_gold": 500,
+      "price_as_stated": "500",
+      "location_as_stated": "Corridorsの扉の左",
+      "physical_position": null,
+      "source_table": 0,
+      "raw": [
+        "Fast Revive",
+        "Perk",
+        "500",
+        "Corridorsの扉の左"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "rifle",
+      "id": "cell_block/rifle",
+      "region_id": "cell_block",
+      "price_gold": 500,
+      "price_as_stated": "500",
+      "location_as_stated": "2階の窓と反対の角",
+      "physical_position": null,
+      "source_table": 0,
+      "raw": [
+        "Rifle",
+        "武器",
+        "500",
+        "2階の窓と反対の角"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "shotgun",
+      "id": "corridors/shotgun",
+      "region_id": "corridors",
+      "price_gold": 500,
+      "price_as_stated": "500",
+      "location_as_stated": "右奥の階段を降りてすぐ",
+      "physical_position": null,
+      "source_table": 1,
+      "raw": [
+        "Shotgun",
+        "武器",
+        "500",
+        "右奥の階段を降りてすぐ"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "sniper",
+      "id": "corridors/sniper",
+      "region_id": "corridors",
+      "price_gold": 800,
+      "price_as_stated": "800",
+      "location_as_stated": "2階のMonito roomの先を左折した角",
+      "physical_position": null,
+      "source_table": 1,
+      "raw": [
+        "Sniper",
+        "武器",
+        "800",
+        "2階のMonito roomの先を左折した角"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "LEATHER",
+      "part": "CHEST_AND_BOOTS",
+      "item_id": "leather_chest_and_boots",
+      "id": "corridors/leather_chest_and_boots",
+      "region_id": "corridors",
+      "price_gold": 300,
+      "price_as_stated": "300",
+      "location_as_stated": "入ってすぐ",
+      "physical_position": null,
+      "source_table": 1,
+      "raw": [
+        "革防具 C&B",
+        "防具",
+        "300",
+        "入ってすぐ"
+      ]
+    },
+    {
+      "kind": "teleporter",
+      "item_id": "teleporter",
+      "id": "corridors/teleporter",
+      "region_id": "corridors",
+      "price_gold": 250,
+      "price_as_stated": "250",
+      "location_as_stated": "2階の廊下の途中",
+      "physical_position": null,
+      "source_table": 1,
+      "raw": [
+        "Telepoter",
+        "-",
+        "250",
+        "2階の廊下の途中"
+      ]
+    },
+    {
+      "kind": "perk",
+      "item_id": "quick_fire",
+      "id": "visitors_room/quick_fire",
+      "region_id": "visitors_room",
+      "price_gold": 1000,
+      "price_as_stated": "1000",
+      "location_as_stated": "入って左折した奥",
+      "physical_position": null,
+      "source_table": 2,
+      "raw": [
+        "Quick Fire",
+        "Perk",
+        "1000",
+        "入って左折した奥"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "LEATHER",
+      "part": "HELMET_AND_LEGGINGS",
+      "item_id": "leather_helmet_and_leggings",
+      "id": "cafeteria/leather_helmet_and_leggings",
+      "region_id": "cafeteria",
+      "price_gold": 300,
+      "price_as_stated": "300",
+      "location_as_stated": "入って右",
+      "physical_position": null,
+      "source_table": 3,
+      "raw": [
+        "革防具 H&L",
+        "防具",
+        "300",
+        "入って右"
+      ]
+    },
+    {
+      "kind": "perk",
+      "item_id": "flame_bullets",
+      "id": "cafeteria/flame_bullets",
+      "region_id": "cafeteria",
+      "price_gold": 750,
+      "price_as_stated": "750",
+      "location_as_stated": "正面の窓際",
+      "physical_position": null,
+      "source_table": 3,
+      "raw": [
+        "Flame Bullet",
+        "Perk",
+        "750",
+        "正面の窓際"
+      ]
+    },
+    {
+      "kind": "perk",
+      "item_id": "frozen_bullets",
+      "id": "kitchen/frozen_bullets",
+      "region_id": "kitchen",
+      "price_gold": 1000,
+      "price_as_stated": "1000",
+      "location_as_stated": "入って右奥",
+      "physical_position": null,
+      "source_table": 4,
+      "raw": [
+        "Frozen Bullet",
+        "Perk",
+        "1000",
+        "入って右奥"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "shotgun",
+      "id": "shower_room/shotgun",
+      "region_id": "shower_room",
+      "price_gold": 500,
+      "price_as_stated": "500",
+      "location_as_stated": "入って右折した先",
+      "physical_position": null,
+      "source_table": 5,
+      "raw": [
+        "Shotgun",
+        "武器",
+        "500",
+        "入って右折した先"
+      ]
+    },
+    {
+      "kind": "machine",
+      "item_id": "ultimate_machine",
+      "id": "shower_room/ultimate_machine",
+      "region_id": "shower_room",
+      "price_gold": 1500,
+      "price_as_stated": "1500",
+      "location_as_stated": "入って左折した先",
+      "physical_position": null,
+      "source_table": 5,
+      "raw": [
+        "Ultimate",
+        "-",
+        "1500",
+        "入って左折した先"
+      ]
+    },
+    {
+      "kind": "teleporter",
+      "item_id": "teleporter",
+      "id": "shower_room/teleporter",
+      "region_id": "shower_room",
+      "price_gold": 250,
+      "price_as_stated": "250",
+      "location_as_stated": "入って左折した左",
+      "physical_position": null,
+      "source_table": 5,
+      "raw": [
+        "Telepoter",
+        "-",
+        "250",
+        "入って左折した左"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "CHAINMAIL",
+      "part": "CHEST_AND_BOOTS",
+      "item_id": "chainmail_chest_and_boots",
+      "id": "library/chainmail_chest_and_boots",
+      "region_id": "library",
+      "price_gold": 550,
+      "price_as_stated": "550",
+      "location_as_stated": "奥の本棚の間",
+      "physical_position": null,
+      "source_table": 6,
+      "raw": [
+        "チェーン防具 C&B",
+        "防具",
+        "550",
+        "奥の本棚の間"
+      ]
+    },
+    {
+      "kind": "perk",
+      "item_id": "extra_weapon",
+      "id": "monitor_room/extra_weapon",
+      "region_id": "monitor_room",
+      "price_gold": 1500,
+      "price_as_stated": "1500",
+      "location_as_stated": "入ってすぐ",
+      "physical_position": null,
+      "source_table": 7,
+      "raw": [
+        "Extra weapon",
+        "Perk",
+        "1500",
+        "入ってすぐ"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "nail_gun",
+      "id": "medical_bay/nail_gun",
+      "region_id": "medical_bay",
+      "price_gold": 820,
+      "price_as_stated": "820",
+      "location_as_stated": "入って右側の通路を進み、右",
+      "physical_position": null,
+      "source_table": 8,
+      "raw": [
+        "Nail Gun",
+        "武器",
+        "820",
+        "入って右側の通路を進み、右"
+      ]
+    },
+    {
+      "kind": "perk",
+      "item_id": "extra_health",
+      "id": "medical_bay/extra_health",
+      "region_id": "medical_bay",
+      "price_gold": null,
+      "price_as_stated": "回数によって変動(下記参照)",
+      "location_as_stated": "入って右",
+      "physical_position": null,
+      "source_table": 8,
+      "raw": [
+        "Extra Health",
+        "Perk",
+        "回数によって変動(下記参照)",
+        "入って右"
+      ],
+      "level_prices_gold": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3500,
+        5000
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "rocket_launcher",
+      "id": "yard/rocket_launcher",
+      "region_id": "yard",
+      "price_gold": 900,
+      "price_as_stated": "900",
+      "location_as_stated": "Guard's Quartersの扉がある角",
+      "physical_position": null,
+      "source_table": 11,
+      "raw": [
+        "Rocket Launcher",
+        "武器",
+        "900",
+        "Guard's Quartersの扉がある角"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "CHAINMAIL",
+      "part": "HELMET_AND_LEGGINGS",
+      "item_id": "chainmail_helmet_and_leggings",
+      "id": "yard/chainmail_helmet_and_leggings",
+      "region_id": "yard",
+      "price_gold": 450,
+      "price_as_stated": "450",
+      "location_as_stated": "左手前の壁際",
+      "physical_position": null,
+      "source_table": 11,
+      "raw": [
+        "チェーン H&L",
+        "防具",
+        "450",
+        "左手前の壁際"
+      ]
+    },
+    {
+      "kind": "perk",
+      "item_id": "mega_critical_bullets",
+      "id": "yard/mega_critical_bullets",
+      "region_id": "yard",
+      "price_gold": 2500,
+      "price_as_stated": "2500",
+      "location_as_stated": "左の壁際",
+      "physical_position": null,
+      "source_table": 11,
+      "raw": [
+        "Mega Critical Bullets",
+        "Perk",
+        "2500",
+        "左の壁際"
+      ]
+    },
+    {
+      "kind": "teleporter",
+      "item_id": "teleporter",
+      "id": "yard/teleporter",
+      "region_id": "yard",
+      "price_gold": 250,
+      "price_as_stated": "250",
+      "location_as_stated": "奥の鉄格子の手前",
+      "physical_position": null,
+      "source_table": 11,
+      "raw": [
+        "Telepoter",
+        "-",
+        "250",
+        "奥の鉄格子の手前"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "double_barrel_shotgun",
+      "id": "the_courts/double_barrel_shotgun",
+      "region_id": "the_courts",
+      "price_gold": 1330,
+      "price_as_stated": "1330",
+      "location_as_stated": "階段の左",
+      "physical_position": null,
+      "source_table": 12,
+      "raw": [
+        "Double Barrel Shotgun",
+        "武器",
+        "1330",
+        "階段の左"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "the_baller",
+      "id": "the_courts/the_baller",
+      "region_id": "the_courts",
+      "price_gold": 1200,
+      "price_as_stated": "1200",
+      "location_as_stated": "コートの左サイド(パーツを集めて開放)",
+      "physical_position": null,
+      "source_table": 12,
+      "raw": [
+        "The Baller",
+        "武器",
+        "1200",
+        "コートの左サイド(パーツを集めて開放)"
+      ],
+      "required_buildable": "the_baller"
+    },
+    {
+      "kind": "perk",
+      "item_id": "golden_bullets",
+      "id": "the_courts/golden_bullets",
+      "region_id": "the_courts",
+      "price_gold": 1000,
+      "price_as_stated": "1000",
+      "location_as_stated": "倉庫の間",
+      "physical_position": null,
+      "source_table": 12,
+      "raw": [
+        "Golden Bullets",
+        "Perk",
+        "1000",
+        "倉庫の間"
+      ]
+    },
+    {
+      "kind": "teleporter",
+      "item_id": "teleporter",
+      "id": "the_courts/teleporter",
+      "region_id": "the_courts",
+      "price_gold": 250,
+      "price_as_stated": "250",
+      "location_as_stated": "Allywayの壁の前",
+      "physical_position": null,
+      "source_table": 12,
+      "raw": [
+        "Telepoter",
+        "-",
+        "250",
+        "Allywayの壁の前"
+      ]
+    },
+    {
+      "kind": "machine",
+      "item_id": "team_machine",
+      "id": "alleyway/team_machine",
+      "region_id": "alleyway",
+      "price_gold": null,
+      "price_as_stated": "-",
+      "location_as_stated": "奥右",
+      "physical_position": null,
+      "source_table": 13,
+      "raw": [
+        "Team Machine",
+        "-",
+        "-",
+        "奥右"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "rail_gun",
+      "id": "basement_corridor/rail_gun",
+      "region_id": "basement_corridor",
+      "price_gold": 820,
+      "price_as_stated": "820",
+      "location_as_stated": "入口から直進した先",
+      "physical_position": null,
+      "source_table": 14,
+      "raw": [
+        "Rail Gun",
+        "武器",
+        "820",
+        "入口から直進した先"
+      ]
+    },
+    {
+      "kind": "teleporter",
+      "item_id": "teleporter",
+      "id": "basement_corridor/teleporter",
+      "region_id": "basement_corridor",
+      "price_gold": 250,
+      "price_as_stated": "250",
+      "location_as_stated": "入ってすぐ右",
+      "physical_position": null,
+      "source_table": 14,
+      "raw": [
+        "Telepoter",
+        "-",
+        "250",
+        "入ってすぐ右"
+      ]
+    },
+    {
+      "kind": "weapon",
+      "item_id": "black_hole_gun",
+      "id": "stockage/black_hole_gun",
+      "region_id": "stockage",
+      "price_gold": 2150,
+      "price_as_stated": "2150",
+      "location_as_stated": "最奥",
+      "physical_position": null,
+      "source_table": 15,
+      "raw": [
+        "Black Hole Gun",
+        "武器",
+        "2150",
+        "最奥"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "DIAMOND",
+      "part": "BOOTS",
+      "item_id": "diamond_boots",
+      "id": "the_deep/diamond_boots",
+      "region_id": "the_deep",
+      "price_gold": 1800,
+      "price_as_stated": "1800",
+      "location_as_stated": "最奥",
+      "physical_position": null,
+      "source_table": 16,
+      "raw": [
+        "ダイヤモンドのブーツ",
+        "防具",
+        "1800",
+        "最奥"
+      ]
+    },
+    {
+      "kind": "teleporter",
+      "item_id": "teleporter",
+      "id": "the_deep/teleporter",
+      "region_id": "the_deep",
+      "price_gold": 250,
+      "price_as_stated": "250",
+      "location_as_stated": "入ってすぐ右",
+      "physical_position": null,
+      "source_table": 16,
+      "raw": [
+        "Telepoter",
+        "-",
+        "250",
+        "入ってすぐ右"
+      ]
+    },
+    {
+      "kind": "machine",
+      "item_id": "power_switch",
+      "id": "the_deep/power_switch",
+      "region_id": "the_deep",
+      "price_gold": 1000,
+      "price_as_stated": "1000Gold",
+      "location_as_stated": "進んで左の部屋(浸水解除で開放)",
+      "physical_position": null,
+      "source_table": 16,
+      "raw": [
+        "Power Switch",
+        "-",
+        "1000Gold",
+        "進んで左の部屋(浸水解除で開放)"
+      ]
+    },
+    {
+      "kind": "machine",
+      "item_id": "boiler",
+      "id": "boiler_room/boiler",
+      "region_id": "boiler_room",
+      "price_gold": null,
+      "price_as_stated": "-",
+      "location_as_stated": "奥の段差の上のボタン",
+      "physical_position": null,
+      "source_table": 17,
+      "raw": [
+        "The Boiler",
+        "-",
+        "-",
+        "奥の段差の上のボタン"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "DIAMOND",
+      "part": "HELMET",
+      "item_id": "diamond_helmet",
+      "id": "guards_gunroom/diamond_helmet",
+      "region_id": "guards_gunroom",
+      "price_gold": 1800,
+      "price_as_stated": "1800",
+      "location_as_stated": "地下への階段の横",
+      "physical_position": null,
+      "source_table": 18,
+      "raw": [
+        "ダイヤモンドのヘルメット",
+        "防具",
+        "1800",
+        "地下への階段の横"
+      ]
+    },
+    {
+      "kind": "skill",
+      "item_id": "deployable_turret",
+      "id": "guards_gunroom/deployable_turret",
+      "region_id": "guards_gunroom",
+      "price_gold": 1450,
+      "price_as_stated": "1450",
+      "location_as_stated": "地下",
+      "physical_position": null,
+      "source_table": 18,
+      "raw": [
+        "Deployable Turret",
+        "Skill",
+        "1450",
+        "地下"
+      ],
+      "required_buildable": "deployable_turret"
+    },
+    {
+      "kind": "armor",
+      "quality": "IRON",
+      "part": "CHEST_AND_BOOTS",
+      "item_id": "iron_chest_and_boots",
+      "id": "guards_quarters/iron_chest_and_boots",
+      "region_id": "guards_quarters",
+      "price_gold": 1150,
+      "price_as_stated": "1150",
+      "location_as_stated": "Yard側から入って右",
+      "physical_position": null,
+      "source_table": 19,
+      "raw": [
+        "鉄防具 C&B",
+        "防具",
+        "1150",
+        "Yard側から入って右"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "IRON",
+      "part": "HELMET_AND_LEGGINGS",
+      "item_id": "iron_helmet_and_leggings",
+      "id": "isolation/iron_helmet_and_leggings",
+      "region_id": "isolation",
+      "price_gold": 1050,
+      "price_as_stated": "1050",
+      "location_as_stated": "最奥",
+      "physical_position": null,
+      "source_table": 20,
+      "raw": [
+        "鉄防具 H&L",
+        "防具",
+        "1050",
+        "最奥"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "DIAMOND",
+      "part": "LEGGINGS",
+      "item_id": "diamond_leggings",
+      "id": "offices/diamond_leggings",
+      "region_id": "offices",
+      "price_gold": 2250,
+      "price_as_stated": "2250",
+      "location_as_stated": "入ってすぐ右",
+      "physical_position": null,
+      "source_table": 21,
+      "raw": [
+        "ダイヤモンドのレギンス",
+        "防具",
+        "2250",
+        "入ってすぐ右"
+      ]
+    },
+    {
+      "kind": "armor",
+      "quality": "DIAMOND",
+      "part": "CHESTPLATE",
+      "item_id": "diamond_chestplate",
+      "id": "offices/diamond_chestplate",
+      "region_id": "offices",
+      "price_gold": 2500,
+      "price_as_stated": "2500",
+      "location_as_stated": "廊下を右折して左折",
+      "physical_position": null,
+      "source_table": 21,
+      "raw": [
+        "ダイヤモンドのチェストプレート",
+        "防具",
+        "2500",
+        "廊下を右折して左折"
+      ]
+    },
+    {
+      "kind": "machine",
+      "item_id": "helicopter",
+      "id": "head_managers_office/helicopter",
+      "region_id": "head_managers_office",
+      "price_gold": null,
+      "price_as_stated": "難易度によって変動(下記参照)",
+      "location_as_stated": "中央の机の上",
+      "physical_position": null,
+      "source_table": 22,
+      "raw": [
+        "The Helicopter",
+        "-",
+        "難易度によって変動(下記参照)",
+        "中央の机の上"
+      ],
+      "difficulty_prices_gold": {
+        "normal": 3250,
+        "hard": 5000,
+        "rip": 7500
+      }
+    },
+    {
+      "kind": "perk",
+      "item_id": "speed",
+      "id": "corridors/speed",
+      "region_id": "corridors",
+      "price_gold": 500,
+      "price_as_stated": "500金币",
+      "location_as_stated": "White wool/anvil machine beside the corridor closet",
+      "physical_position": null,
+      "source_table": null,
+      "raw": [
+        "迅捷",
+        "500金币"
+      ],
+      "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+      "source_seconds": 2466
+    }
+  ],
+  "parts": {
+    "green_key_pass": [
+      {
+        "region_id": "cell_block",
+        "appearance_as_stated": "緑のレコード",
+        "location_as_stated": "ランダムな独房の中",
+        "raw": [
+          "Green Key Pass",
+          "Green Key Pass",
+          "緑のレコード",
+          "ランダムな独房の中"
+        ],
+        "source_table": 0,
+        "physical_candidates": null
+      }
+    ],
+    "faded_yellow_key_pass": [
+      {
+        "region_id": "corridors",
+        "appearance_as_stated": "白のレコード",
+        "location_as_stated": "入ってすぐ右の看守室の様な部屋の中",
+        "raw": [
+          "Faded Yellow Key Pass",
+          "Yellow Key Pass",
+          "白のレコード",
+          "入ってすぐ右の看守室の様な部屋の中"
+        ],
+        "source_table": 1,
+        "physical_candidates": null
+      }
+    ],
+    "yellow_ink": [
+      {
+        "region_id": "visitors_room",
+        "appearance_as_stated": "黄色の染料",
+        "location_as_stated": "ランダムな机の上",
+        "raw": [
+          "Yellow Ink",
+          "Yellow Key Pass",
+          "黄色の染料",
+          "ランダムな机の上"
+        ],
+        "source_table": 2,
+        "physical_candidates": null
+      }
+    ],
+    "sharpened_tool": [
+      {
+        "region_id": "cafeteria",
+        "appearance_as_stated": "ガストの涙",
+        "location_as_stated": "入口左右どちらかの棚or窓際の机の上",
+        "raw": [
+          "Sharpened \"Tool\"",
+          "Yellow Key Pass",
+          "ガストの涙",
+          "入口左右どちらかの棚or窓際の机の上"
+        ],
+        "source_table": 3,
+        "physical_candidates": null
+      }
+    ],
+    "key_pass_blueprint": [
+      {
+        "region_id": "library",
+        "appearance_as_stated": "本",
+        "location_as_stated": "ランダムな本棚の上",
+        "raw": [
+          "Key Blueprint",
+          "Red Key Pass",
+          "本",
+          "ランダムな本棚の上"
+        ],
+        "source_table": 6,
+        "physical_candidates": null
+      }
+    ],
+    "old_key_pass_printer": [
+      {
+        "region_id": "monitor_room",
+        "appearance_as_stated": "鉄の馬鎧",
+        "location_as_stated": "棚の上か下",
+        "raw": [
+          "Old Key Printer",
+          "Red Key Pass",
+          "鉄の馬鎧",
+          "棚の上か下"
+        ],
+        "source_table": 7,
+        "physical_candidates": null
+      }
+    ],
+    "red_ink": [
+      {
+        "region_id": "medical_bay",
+        "appearance_as_stated": "レッドストーン",
+        "location_as_stated": "扉横の棚かパーテーションの上or右通路の窓横or右奥の部屋の椅子の後ろ",
+        "raw": [
+          "Red Ink",
+          "Red Key Pass",
+          "レッドストーン",
+          "扉横の棚かパーテーションの上or右通路の窓横or右奥の部屋の椅子の後ろ"
+        ],
+        "source_table": 10,
+        "physical_candidates": null
+      }
+    ],
+    "broken_key_pass": [
+      {
+        "region_id": "yard",
+        "appearance_as_stated": "割れたレコード",
+        "location_as_stated": "奥の作業台が積まれた横(The Courtsにある場合もある)",
+        "raw": [
+          "Broken Key Pass",
+          "Red Key Pass",
+          "割れたレコード",
+          "奥の作業台が積まれた横(The Courtsにある場合もある)"
+        ],
+        "source_table": 11,
+        "physical_candidates": null
+      },
+      {
+        "region_id": "the_courts",
+        "appearance_as_stated": "割れたレコード",
+        "location_as_stated": "どちらかの倉庫の棚の上(Yardにある場合もある)",
+        "raw": [
+          "Broken Key Pass",
+          "Red Key Pass",
+          "割れたレコード",
+          "どちらかの倉庫の棚の上(Yardにある場合もある)"
+        ],
+        "source_table": 12,
+        "physical_candidates": null
+      }
+    ],
+    "orange_basketball": [
+      {
+        "region_id": "the_courts",
+        "appearance_as_stated": "バスケットボール",
+        "location_as_stated": "階段の左下",
+        "raw": [
+          "Orange Basketball",
+          "The Baller",
+          "バスケットボール",
+          "階段の左下"
+        ],
+        "source_table": 12,
+        "physical_candidates": null
+      }
+    ],
+    "striped_basketball": [
+      {
+        "region_id": "the_courts",
+        "appearance_as_stated": "バスケットボール",
+        "location_as_stated": "階段の左上につながる梁の上",
+        "raw": [
+          "Striped Basketball",
+          "The Baller",
+          "バスケットボール",
+          "階段の左上につながる梁の上"
+        ],
+        "source_table": 12,
+        "physical_candidates": null
+      }
+    ],
+    "basketball_flavored_basketball": [
+      {
+        "region_id": "the_courts",
+        "appearance_as_stated": "バスケットボール",
+        "location_as_stated": "階段右の窓横",
+        "raw": [
+          "Basketball-Flavored Basketball",
+          "The Baller",
+          "バスケットボール",
+          "階段右の窓横"
+        ],
+        "source_table": 12,
+        "physical_candidates": null
+      }
+    ],
+    "basketball": [
+      {
+        "region_id": "the_courts",
+        "appearance_as_stated": "バスケットボール",
+        "location_as_stated": "Officesの扉がある段差の下",
+        "raw": [
+          "Basketball(バスケットボール)",
+          "The Baller",
+          "バスケットボール",
+          "Officesの扉がある段差の下"
+        ],
+        "source_table": 12,
+        "physical_candidates": null
+      }
+    ],
+    "turret_base": [
+      {
+        "region_id": "alleyway",
+        "appearance_as_stated": "棒",
+        "location_as_stated": "左側の荷物の下or途中の柱の裏or奥のコンテナの裏",
+        "raw": [
+          "Turret Base",
+          "Deployable Turret",
+          "棒",
+          "左側の荷物の下or途中の柱の裏or奥のコンテナの裏"
+        ],
+        "source_table": 13,
+        "physical_candidates": null
+      }
+    ],
+    "turret_zombie_sensor": [
+      {
+        "region_id": "boiler_room",
+        "appearance_as_stated": "レッドストーントーチ",
+        "location_as_stated": "右の棚or左の荷物の裏",
+        "raw": [
+          "Turret Zombie Sensor",
+          "Deployable Turret",
+          "レッドストーントーチ",
+          "右の棚or左の荷物の裏"
+        ],
+        "source_table": 17,
+        "physical_candidates": null
+      }
+    ],
+    "turret_muzzle": [
+      {
+        "region_id": "guards_gunroom",
+        "appearance_as_stated": "鉄格子",
+        "location_as_stated": "地下の瓦礫の中(Guard's Quartersにある場合もある)",
+        "raw": [
+          "Turret Muzzle",
+          "Deployable Turret",
+          "鉄格子",
+          "地下の瓦礫の中(Guard's Quartersにある場合もある)"
+        ],
+        "source_table": 18,
+        "physical_candidates": null
+      },
+      {
+        "region_id": "guards_quarters",
+        "appearance_as_stated": "鉄格子",
+        "location_as_stated": "Guard's Gunroomの扉横の棚の上(Guard's Gunroomにある場合もある)",
+        "raw": [
+          "Turret Muzzle",
+          "Deployable Turret",
+          "鉄格子",
+          "Guard's Gunroomの扉横の棚の上(Guard's Gunroomにある場合もある)"
+        ],
+        "source_table": 19,
+        "physical_candidates": null
+      }
+    ],
+    "turret_head": [
+      {
+        "region_id": "isolation",
+        "appearance_as_stated": "白い立方体",
+        "location_as_stated": "入ってすぐ右の小部屋or左の棚or最奥の個室の中",
+        "raw": [
+          "Turret Head",
+          "Deployable Turret",
+          "白い立方体",
+          "入ってすぐ右の小部屋or左の棚or最奥の個室の中"
+        ],
+        "source_table": 20,
+        "physical_candidates": null
+      }
+    ],
+    "nfc_chip": [
+      {
+        "region_id": "offices",
+        "appearance_as_stated": "金塊",
+        "location_as_stated": "廊下の途中の棚or廊下の瓦礫のどちらか",
+        "raw": [
+          "NFC Chip",
+          "Black Key Pass",
+          "金塊",
+          "廊下の途中の棚or廊下の瓦礫のどちらか"
+        ],
+        "source_table": 21,
+        "physical_candidates": null
+      }
+    ],
+    "black_key_pass_fragment": [
+      {
+        "region_id": "offices",
+        "appearance_as_stated": "黒いレコード",
+        "location_as_stated": "廊下を直進して左の部屋の中",
+        "raw": [
+          "Black Key Pass Fragment",
+          "Black Key Pass",
+          "黒いレコード",
+          "廊下を直進して左の部屋の中"
+        ],
+        "source_table": 21,
+        "physical_candidates": null
+      }
+    ],
+    "prison_grade_key_pass_glue": [
+      {
+        "region_id": "offices",
+        "appearance_as_stated": "砂糖",
+        "location_as_stated": "廊下を直進した先の机の下or観葉植物の上",
+        "raw": [
+          "Prison-Grade Key Pass Glue",
+          "Black Key Pass",
+          "砂糖",
+          "廊下を直進した先の机の下or観葉植物の上"
+        ],
+        "source_table": 21,
+        "physical_candidates": null
+      }
+    ]
+  },
+  "issues": [
+    {
+      "kind": "omitted_shop_in_jp_region_table",
+      "item_id": "speed",
+      "region_id": "corridors",
+      "source": "KR Prison region overview explicitly lists 신속",
+      "note": "Resolved by original film2466s showing迅捷500金币 on the retained white wool/anvil machine. Source row and native binding are included."
+    },
+    {
+      "kind": "price_source_conflict",
+      "item_id": "rifle",
+      "note": "JP Prison table 500; Fandom page 400. Retained as a candidate pending wall image."
+    },
+    {
+      "kind": "price_source_conflict",
+      "item_id": "rocket_launcher",
+      "note": "JP Prison region table 900; same Wiki general weapon table 800."
+    },
+    {
+      "kind": "secret_condition_unresolved",
+      "item_id": "black_hole_gun",
+      "note": "Physical teleporters: six. Tutorial 5/5 overlay is not a proven unlock counter."
+    }
+  ],
+  "scope": "Region/item/location-hint inventory only. No door coordinates, window spawn feet, buildable sites or hologram anchors are inferred from hints."
+}

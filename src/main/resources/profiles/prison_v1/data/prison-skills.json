@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "slot": 4,
+  "skills": [
+    {
+      "id": "heal",
+      "cooldown_ticks": 600,
+      "chest_reward": true,
+      "cooldown_material": "GUNPOWDER",
+      "cooldown_data": 0,
+      "item": {
+        "material": "GOLDEN_APPLE",
+        "name_key": "skill.heal.name",
+        "description_keys": ["skill.heal.description.1", "skill.heal.description.2", "skill.heal.description.3"]
+      }
+    },
+    {
+      "id": "lightning_rod",
+      "cooldown_ticks": 400,
+      "chest_reward": true,
+      "cooldown_material": "GUNPOWDER",
+      "cooldown_data": 0,
+      "item": {
+        "material": "BLAZE_ROD",
+        "name_key": "skill.lightning_rod.name",
+        "description_keys": ["skill.lightning_rod.description.1", "skill.lightning_rod.description.2", "skill.lightning_rod.description.3", "skill.lightning_rod.description.4"]
+      }
+    },
+    {
+      "id": "deployable_turret",
+      "cooldown_ticks": 1200,
+      "chest_reward": false,
+      "cooldown_material": "GUNPOWDER",
+      "cooldown_data": 0,
+      "item": {
+        "material": "TRIPWIRE_HOOK",
+        "name_key": "skill.deployable_turret.name",
+        "description_keys": ["skill.deployable_turret.description"]
+      }
+    }
+  ],
+  "texts": [
+    {"key": "skill.heal.name", "en_us": "&bHeal Skill", "zh_cn": "&b治疗技能"},
+    {"key": "skill.heal.description.1", "en_us": "&7Heals you for up to &c8♥ &7and", "zh_cn": "&7最多为你恢复 &c8♥&7，"},
+    {"key": "skill.heal.description.2", "en_us": "&7nearby teammates for up to", "zh_cn": "&7并为附近的队友恢复最多"},
+    {"key": "skill.heal.description.3", "en_us": "&c4♥&7.", "zh_cn": "&c4♥&7。"},
+    {"key": "skill.lightning_rod.name", "en_us": "&bLightning Rod Skill", "zh_cn": "&b闪电棒技能"},
+    {"key": "skill.lightning_rod.description.1", "en_us": "&7Deals up to &a80 HP &7of damage", "zh_cn": "&7对你瞄准的敌人"},
+    {"key": "skill.lightning_rod.description.2", "en_us": "&7to the enemy you're looking at", "zh_cn": "&7以及目标附近的敌人"},
+    {"key": "skill.lightning_rod.description.3", "en_us": "&7and any enemies near your", "zh_cn": "&7造成最多 &a80 HP"},
+    {"key": "skill.lightning_rod.description.4", "en_us": "&7target.", "zh_cn": "&7伤害。"},
+    {"key": "skill.deployable_turret.name", "en_us": "&bDeployable Turret Skill", "zh_cn": "&b可部署炮塔技能"},
+    {"key": "skill.deployable_turret.description", "en_us": "&7Places a turret that attacks nearby zombies for 20 seconds.", "zh_cn": "&7放置一座炮塔，攻击附近僵尸，持续 20 秒。"}
+  ],
+  "sources": {
+    "english_heal_tooltip": "https://hypixel.net/attachments/upload_2018-9-10_21-16-13-png.1007481/",
+    "english_lightning_tooltip": "https://hypixel.net/attachments/upload_2018-9-10_21-17-59-png.1007484/",
+    "cooldowns_prison_availability": "https://www.namu.moe/w/하이픽셀/Zombies/무기",
+    "slot_and_turret_cooldown_visual": "https://www.bilibili.com/video/BV1Vr421F7dg/"
+  },
+  "fidelity_gaps": [
+    "English Heal/Lightning descriptions are transcribed from original 2018 screenshots; same-version Prison comparison remains required.",
+    "Chinese descriptions and turret description are working translations/wording, not verified original Chinese copy.",
+    "Gunpowder cooldown icon is adopted from the retained turret footage; per-skill cooldown cosmetics still require actual-client comparison.",
+    "Native skill effects, replacement cooldown behavior, healing radius and lightning targeting/falloff remain separate integration requirements.",
+    "The texts array is merged into the Prison ui-catalog by the profile builder; it does not replace either existing map catalogue."
+  ]
+}

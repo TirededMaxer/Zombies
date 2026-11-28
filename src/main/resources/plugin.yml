@@ -1,0 +1,19 @@
+name: Zombies
+version: '${project.version}'
+main: io.github.tirededmaxer.zombies.ZombiesPlugin
+author: TirededMaxer
+description: Zombies gameplay recreation for Minecraft 1.8.9 clients.
+softdepend: [ProtocolLib]
+commands:
+  zombies:
+    aliases: [z]
+    description: Zombies game and administration commands.
+permissions:
+  zombies.play:
+    default: true
+  zombies.start:
+    default: true
+  zombies.stats:
+    default: true
+  zombies.admin:
+    default: op

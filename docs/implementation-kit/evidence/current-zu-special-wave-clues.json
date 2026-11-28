@@ -1,0 +1,1698 @@
+{
+  "commit": "485607b3245c7889cc897fd232c2098a05476eac",
+  "evidence_class": "community_client_static_configuration",
+  "previously_known_source": true,
+  "new_extraction": "Preserve prefixes omitted from the earlier timing-only comparison.",
+  "server_build": null,
+  "exact_mob_counts": null,
+  "limitations": [
+    "WINDOW/BOSS/BLAZES are mod categories, not original entity packets.",
+    "Prefix colors and letters in Prefix.java are mod UI, not Hypixel UI.",
+    "No measurement or independent provenance is established; matching times do not independently validate the server.",
+    "BOSS does not identify boss type or quantity; absence of a prefix does not prove absence of a mob.",
+    "GitHub README points to migrated repository; current migrated source returned HTTP 403 to web reader. Historical commit is used as permitted."
+  ],
+  "records": [
+    {
+      "difficulty": "normal",
+      "round": 1,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 2,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 3,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 4,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 5,
+      "wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 6,
+      "wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 7,
+      "wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 8,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 9,
+      "wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 10,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 900,
+          "nominal_seconds_at_20tps": 45.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "normal",
+      "round": 11,
+      "wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 12,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 13,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 14,
+      "wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 15,
+      "wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "normal",
+      "round": 16,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 17,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 18,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "normal",
+      "round": 19,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 20,
+      "wave_ticks": [
+        200,
+        480,
+        980
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        980
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 980,
+          "nominal_seconds_at_20tps": 49.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "normal",
+      "round": 21,
+      "wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 22,
+      "wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 23,
+      "wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 24,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 25,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 26,
+      "wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 27,
+      "wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 28,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 29,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "normal",
+      "round": 30,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 900,
+          "nominal_seconds_at_20tps": 45.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "round": 1,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 2,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 3,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 4,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 5,
+      "wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 6,
+      "wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 7,
+      "wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 8,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 9,
+      "wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 10,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 900,
+          "nominal_seconds_at_20tps": 45.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "round": 11,
+      "wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 12,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 13,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 14,
+      "wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 15,
+      "wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks": 500,
+          "nominal_seconds_at_20tps": 25.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "round": 16,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 17,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 18,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "round": 19,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 20,
+      "wave_ticks": [
+        200,
+        480,
+        980
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        980
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 980,
+          "nominal_seconds_at_20tps": 49.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "round": 21,
+      "wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 22,
+      "wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 23,
+      "wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 24,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 25,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 860,
+          "nominal_seconds_at_20tps": 43.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "round": 26,
+      "wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 27,
+      "wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 28,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 29,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "hard",
+      "round": 30,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 2,
+          "ticks": 480,
+          "nominal_seconds_at_20tps": 24.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks": 900,
+          "nominal_seconds_at_20tps": 45.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "rip",
+      "round": 1,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 2,
+      "wave_ticks": [
+        200,
+        400
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 3,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 4,
+      "wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        400,
+        700
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 5,
+      "wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        740
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 740,
+          "nominal_seconds_at_20tps": 37.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "rip",
+      "round": 6,
+      "wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 7,
+      "wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 8,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 9,
+      "wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        440,
+        760
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 10,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        900,
+        960
+      ],
+      "matches_existing_v2_times": false,
+      "special_wave_clues": [
+        {
+          "wave": 2,
+          "ticks": 480,
+          "nominal_seconds_at_20tps": 24.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks": 900,
+          "nominal_seconds_at_20tps": 45.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "rip",
+      "round": 11,
+      "wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        960
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 12,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 13,
+      "wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        1000
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 14,
+      "wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 15,
+      "wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        500,
+        920
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BLAZES"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks": 500,
+          "nominal_seconds_at_20tps": 25.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks": 920,
+          "nominal_seconds_at_20tps": 46.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "rip",
+      "round": 16,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 17,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 18,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 19,
+      "wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        940
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 20,
+      "wave_ticks": [
+        200,
+        480,
+        980
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        980,
+        1040
+      ],
+      "matches_existing_v2_times": false,
+      "special_wave_clues": [
+        {
+          "wave": 3,
+          "ticks": 980,
+          "nominal_seconds_at_20tps": 49.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "rip",
+      "round": 21,
+      "wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 22,
+      "wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 23,
+      "wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 24,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 25,
+      "wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        860
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks": 460,
+          "nominal_seconds_at_20tps": 23.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks": 860,
+          "nominal_seconds_at_20tps": 43.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "difficulty": "rip",
+      "round": 26,
+      "wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        460,
+        720
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 27,
+      "wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        880
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 28,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 29,
+      "wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        840
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": []
+    },
+    {
+      "difficulty": "rip",
+      "round": 30,
+      "wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "existing_v2_wave_ticks": [
+        200,
+        480,
+        900
+      ],
+      "matches_existing_v2_times": true,
+      "special_wave_clues": [
+        {
+          "wave": 1,
+          "ticks": 200,
+          "nominal_seconds_at_20tps": 10.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 2,
+          "ticks": 480,
+          "nominal_seconds_at_20tps": 24.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        },
+        {
+          "wave": 3,
+          "ticks": 900,
+          "nominal_seconds_at_20tps": 45.0,
+          "prefixes": [
+            "WINDOW",
+            "BOSS"
+          ]
+        }
+      ]
+    }
+  ]
+}

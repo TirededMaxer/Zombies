@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "scope": "Normative failure fixtures; planned acceptance, not executed tests",
+  "conditions": {
+    "NOT_READY": "所需运行能力、完整模板或开放席位不可用；其余业务前提成立。",
+    "NO_PERMISSION": "当前玩家缺少对应公开指令权限；不能泄露对象存在性。",
+    "NOT_LEADER": "在线合法成员不是当前房主；所有其他开局条件满足。",
+    "STALE_SESSION": "输入/任务携带已退休连接、场次或owner generation；当前对象已使用新代际。",
+    "STALE_VIEW": "当前菜单nonce/报价或对象revision已变化；输入仍使用旧版本。",
+    "WRONG_STATE": "当前阶段不在操作允许集合，或一次性状态已提交；不得跨阶段补执行。",
+    "NOT_ALIVE": "actor在线且绑定正确，但为DOWNED或DEAD，其他守卫满足。",
+    "NOT_ACCESSIBLE": "真实交互对象处于未开启区域或门不邻接玩家已开一侧。",
+    "TOO_FAR": "使用该业务规定的脚点/眼点/身体距离与固定锚点，构造范围外点；同世界和区域成立。",
+    "OCCUPIED": "另一合法owner已占对象，或控制器正在处理未结束交易/迁移。",
+    "COOLDOWN": "now=readyTick-1或目标仍处无敌/受击冷却；对比readyTick和readyTick+1边界。",
+    "INSUFFICIENT_GOLD": "当前权威钱包为实际价格-1；所有较早守卫通过，客户端伪报价不起作用。",
+    "NO_TARGETS": "正式目标集合为空或全部已达到所需状态；买家本身合法。",
+    "NO_SAFE_POSITION": "保持区/世界合法，但所有既定搜索候选无实际支撑、受阻或chunk未加载。",
+    "INVALID_ITEM": "服务端实际实例、槽角色或动作generation无效；合法外观名称不替代实例身份。",
+    "NEED_WEAPON_SLOT": "未持有效替换枪槽且已解锁枪槽全满；不能自动替换未选择的枪。",
+    "NEED_PERK_SLOT": "已有3技能、拟购不同技能，当前手持不是6/7/8合法技能槽。",
+    "ALREADY_OWNED": "所请求非重复可叠效果已处相同状态；本次不收费。",
+    "FULL_AMMO": "补弹要求clip和reserve同时满；装填要求clip满即可拒绝，不误搬弹。",
+    "MAX_LEVEL": "当前手持正式武器已为最后有效等级。",
+    "POWER_OFF": "所有空间/生命前提合法，但全场powerOn=false。",
+    "DOWNGRADE": "对应护甲购买会降低该组合护甲值；另一组装备保持不变。",
+    "NOT_OWNER": "领取者与该箱receipt.actor不同；原owner期限和奖品不变。",
+    "EXPIRED": "now恰好达到exclusive end/deadline，再用end-1与end+1对照；不延期。",
+    "NO_RESERVE": "clip未满而reserve=0，其他装填条件成立。",
+    "NO_MISSING_BOARD": "目标窗口所有规定板位已经存在且ID/data准确。",
+    "REPAIR_BLOCKED": "敌人实际AABB到当前修板中心最近点平方距离<=4；对照略大于4。",
+    "INVALID_TARGET": "目标不满足该操作资格、同场/同世界/当前生命或owner要求；旧ID不可转给新对象。",
+    "UNSUPPORTED_VERSION": "固定平台签名/版本探针失败；禁止玩法入口，按恢复能力保留RECOVERY_ONLY。",
+    "CONFIG_ERROR": "输入配置/枚举/引用违反schema；拒绝部分替换，保持此前合法状态。",
+    "IO_FAILURE": "实际关键IO在对应持久化点失败；保护原资产记录与连接，不模拟为成功。",
+    "TECHNICAL_ERROR": "实际构造、方块应用或注册后的内部初始化失败；注入undo成功及undo失败两条子路径。"
+  },
+  "overrides": [
+    {
+      "action": "CHEST_ROLL",
+      "reason": "NEED_WEAPON_SLOT",
+      "condition": "当前非枪槽且全部解锁枪槽已占满；按现有开抽eligible slot守卫拒绝，1000金币和奖池随机流不变。"
+    },
+    {
+      "action": "CHEST_MIGRATE",
+      "reason": "OCCUPIED",
+      "condition": "pendingMigrationRound合法，但付费交易仍ROLLING/CLAIMABLE；保留迁移请求，待领取或过期后重验。"
+    },
+    {
+      "action": "RESCUE_COMPLETE",
+      "reason": "INVALID_TARGET",
+      "condition": "目标已被机器救起或targetDownGeneration变化；旧救援完成不得二次复活或增加TeammatesRevived。"
+    },
+    {
+      "action": "DAMAGE",
+      "reason": "INVALID_TARGET",
+      "condition": "目标非当前可受伤生命、已移除或来源不是允许的模式伤害；不得给金币或取消救援。"
+    },
+    {
+      "action": "RELOAD_COMPLETE",
+      "reason": "INVALID_ITEM",
+      "condition": "装填instance已替换或reloadGeneration失配；不向新实例搬弹。"
+    },
+    {
+      "action": "REPAIR_COMPLETE",
+      "reason": "STALE_VIEW",
+      "condition": "当前待修板或window revision与开始时不同；旧完成不能重复补板/发钱。"
+    },
+    {
+      "action": "SPAWN",
+      "reason": "NO_SAFE_POSITION",
+      "condition": "真实dimensions预检后无合法窗口或Boss同区安全点；临时句柄清理、配额pending、首选/逻辑ID保留，零新抽数。"
+    },
+    {
+      "action": "LEAVE",
+      "reason": "IO_FAILURE",
+      "condition": "玩家安全退出已经取消动作/可能解绑，但关键原状返还IO失败；保持返还锁和durable记录，不返回战斗状态。"
+    },
+    {
+      "action": "JOIN",
+      "reason": "IO_FAILURE",
+      "condition": "原状快照持久化在任何竞技库存修改之前失败；不成功绑定或公开席位，不覆盖旧原状。"
+    },
+    {
+      "action": "REJOIN",
+      "reason": "IO_FAILURE",
+      "condition": "原restoreId绑定/恢复审计IO失败；保持资产保护，不捕获竞技库存为原状。"
+    },
+    {
+      "action": "SET_LOCALE",
+      "reason": "CONFIG_ERROR",
+      "condition": "提交不支持的语言标识；原zh_cn/en_us偏好及显示revision不发生部分替换。"
+    },
+    {
+      "action": "TEAM_AMMO",
+      "reason": "NO_TARGETS",
+      "condition": "全部合格在线roster正式武器clip/reserve已满；无钱款和teamMachineReadyTick变化。"
+    },
+    {
+      "action": "TEAM_REVIVE",
+      "reason": "NO_TARGETS",
+      "condition": "合格在线roster没有DOWNED/DEAD；不复活离线成员、不收费。"
+    },
+    {
+      "action": "TEAM_WRATH",
+      "reason": "NO_TARGETS",
+      "condition": "当前没有活敌；不登记40tick任务、不增加共享价或冷却。"
+    },
+    {
+      "action": "POWER_ON",
+      "reason": "ALREADY_OWNED",
+      "condition": "powerOn已true；复用AlreadyActivated专用文本，不重新收费。"
+    },
+    {
+      "action": "BUY_ARMOR",
+      "reason": "ALREADY_OWNED",
+      "condition": "对应两件已经是拟购档；复用AlreadyWearing文本，不修改另一组。"
+    }
+  ]
+}

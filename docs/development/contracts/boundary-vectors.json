@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "scope": "Mathematical specification fixtures, not executed plugin behavior",
+  "vectors": [
+    {
+      "id": "V-001",
+      "kind": "rescue_sphere",
+      "input": {
+        "delta": [
+          2,
+          0,
+          0
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "V-002",
+      "kind": "rescue_sphere",
+      "input": {
+        "delta": [
+          0,
+          2,
+          0
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "V-003",
+      "kind": "rescue_sphere",
+      "input": {
+        "delta": [
+          0,
+          -2,
+          0
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "V-004",
+      "kind": "rescue_sphere",
+      "input": {
+        "delta": [
+          2.001,
+          0,
+          0
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "V-005",
+      "kind": "rescue_sphere",
+      "input": {
+        "delta": [
+          1.5,
+          1.5,
+          0
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "V-006",
+      "kind": "rescue_sphere",
+      "input": {
+        "delta": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "V-007",
+      "kind": "hit_gold",
+      "input": {
+        "base": 7,
+        "headshot": false,
+        "double_gold": false
+      },
+      "expected": 7
+    },
+    {
+      "id": "V-008",
+      "kind": "hit_gold",
+      "input": {
+        "base": 7,
+        "headshot": true,
+        "double_gold": false
+      },
+      "expected": 10
+    },
+    {
+      "id": "V-009",
+      "kind": "hit_gold",
+      "input": {
+        "base": 7,
+        "headshot": true,
+        "double_gold": true
+      },
+      "expected": 21
+    },
+    {
+      "id": "V-010",
+      "kind": "hit_gold",
+      "input": {
+        "base": 30,
+        "headshot": true,
+        "double_gold": true
+      },
+      "expected": 90
+    },
+    {
+      "id": "V-011",
+      "kind": "hit_gold",
+      "input": {
+        "base": 8,
+        "headshot": false,
+        "double_gold": true
+      },
+      "expected": 16
+    },
+    {
+      "id": "V-012",
+      "kind": "chest_claim_time",
+      "input": {
+        "now": 79,
+        "award": 80,
+        "deadline": 280
+      },
+      "expected": false
+    },
+    {
+      "id": "V-013",
+      "kind": "chest_claim_time",
+      "input": {
+        "now": 80,
+        "award": 80,
+        "deadline": 280
+      },
+      "expected": true
+    },
+    {
+      "id": "V-014",
+      "kind": "chest_claim_time",
+      "input": {
+        "now": 279,
+        "award": 80,
+        "deadline": 280
+      },
+      "expected": true
+    },
+    {
+      "id": "V-015",
+      "kind": "chest_claim_time",
+      "input": {
+        "now": 280,
+        "award": 80,
+        "deadline": 280
+      },
+      "expected": false
+    },
+    {
+      "id": "V-016",
+      "kind": "immunity",
+      "input": {
+        "now": 100,
+        "revive": 100,
+        "duration": 60
+      },
+      "expected": true
+    },
+    {
+      "id": "V-017",
+      "kind": "immunity",
+      "input": {
+        "now": 159,
+        "revive": 100,
+        "duration": 60
+      },
+      "expected": true
+    },
+    {
+      "id": "V-018",
+      "kind": "immunity",
+      "input": {
+        "now": 160,
+        "revive": 100,
+        "duration": 60
+      },
+      "expected": false
+    },
+    {
+      "id": "V-019",
+      "kind": "quick_fire",
+      "input": {
+        "base_ticks": 10
+      },
+      "expected": 8
+    },
+    {
+      "id": "V-020",
+      "kind": "quick_fire",
+      "input": {
+        "base_ticks": 4
+      },
+      "expected": 3
+    },
+    {
+      "id": "V-021",
+      "kind": "quick_fire",
+      "input": {
+        "base_ticks": 2
+      },
+      "expected": 2
+    },
+    {
+      "id": "V-022",
+      "kind": "quick_fire",
+      "input": {
+        "base_ticks": 28
+      },
+      "expected": 21
+    },
+    {
+      "id": "V-023",
+      "kind": "quick_fire",
+      "input": {
+        "base_ticks": 1
+      },
+      "expected": 1
+    },
+    {
+      "id": "V-024",
+      "kind": "reload",
+      "input": {
+        "clip": 2,
+        "reserve": 20,
+        "capacity": 10
+      },
+      "expected": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "V-025",
+      "kind": "reload",
+      "input": {
+        "clip": 2,
+        "reserve": 3,
+        "capacity": 10
+      },
+      "expected": [
+        5,
+        0
+      ]
+    },
+    {
+      "id": "V-026",
+      "kind": "reload",
+      "input": {
+        "clip": 10,
+        "reserve": 3,
+        "capacity": 10
+      },
+      "expected": [
+        10,
+        3
+      ]
+    },
+    {
+      "id": "V-027",
+      "kind": "damage",
+      "input": {
+        "raw": 6,
+        "armor": 4,
+        "headshot": false
+      },
+      "expected": 5.04
+    },
+    {
+      "id": "V-028",
+      "kind": "damage",
+      "input": {
+        "raw": 6,
+        "armor": 4,
+        "headshot": true
+      },
+      "expected": 9
+    },
+    {
+      "id": "V-029",
+      "kind": "damage",
+      "input": {
+        "raw": 8,
+        "armor": 4,
+        "headshot": false
+      },
+      "expected": 6.72
+    },
+    {
+      "id": "V-030",
+      "kind": "damage",
+      "input": {
+        "raw": 8,
+        "armor": 4,
+        "headshot": true
+      },
+      "expected": 12
+    },
+    {
+      "id": "V-031",
+      "kind": "countdown_format",
+      "input": {
+        "ticks": 500
+      },
+      "expected": "25.0"
+    },
+    {
+      "id": "V-032",
+      "kind": "countdown_format",
+      "input": {
+        "ticks": 499
+      },
+      "expected": "25.0"
+    },
+    {
+      "id": "V-033",
+      "kind": "countdown_format",
+      "input": {
+        "ticks": 498
+      },
+      "expected": "24.9"
+    },
+    {
+      "id": "V-034",
+      "kind": "countdown_format",
+      "input": {
+        "ticks": 1
+      },
+      "expected": "0.1"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "status": "power_switch_model_visually_matched_coordinate_binding_candidate",
+  "source_video": "docs/research/prison/video/escape-boiler-keanu-20260331.mp4",
+  "source_video_sha256": "2888cbb37a4460c2d39c703d2d71e59edc317a141aa161a76e3ee55b05a44fbf",
+  "url": "https://www.youtube.com/watch?v=n6Vd-bv_5E0",
+  "visible_date": "2026-03-31",
+  "observations": [
+    {
+      "frame": {
+        "ordinal": 5,
+        "source_frame": 6270,
+        "seconds": 104.5,
+        "requested_seconds": [
+          104.5
+        ],
+        "file": "build/prison/power-switch-tight-transition/frame-0005.png",
+        "sha256": "ac9a55c503d0fb613db98c8586723c2e1fbffbf72beca8819f39d942765fcb1e"
+      },
+      "facts": [
+        "Power Switch and1,000 Gold are visible above a paired yellow machine beside the wooden scaffold in The Deep.",
+        "One upper block has a hay-bale band; the adjacent upper block is a redstone lamp with a white slab cap. A button and lever are attached to the yellow front.",
+        "The rear wall uses stone-brick skirting, cobblestone/moss sections, a boarded window and overhead iron trapdoor."
+      ]
+    }
+  ],
+  "native_correspondence": {
+    "hay": [
+      95,
+      62,
+      -3
+    ],
+    "lamp": [
+      95,
+      62,
+      -2
+    ],
+    "white_slab": [
+      95,
+      63,
+      -2
+    ],
+    "yellow_front": [
+      [
+        95,
+        60,
+        -3
+      ],
+      [
+        95,
+        60,
+        -2
+      ],
+      [
+        95,
+        61,
+        -3
+      ],
+      [
+        95,
+        61,
+        -2
+      ]
+    ],
+    "button": [
+      94,
+      61,
+      -3
+    ],
+    "lever": [
+      94,
+      61,
+      -2
+    ],
+    "inference": "Unique paired yellow machine and surrounding wood/stone landmarks support matching this saved native machine to the labelled source device. Frame has no world-coordinate HUD; exact control click extents/label pose remain working bindings."
+  },
+  "original_click_extents_or_label_pose_certified": false,
+  "native_purchase_validated": false,
+  "released": false
+}

@@ -1,0 +1,4141 @@
+{
+  "schema_version": 1,
+  "doors": [
+    {
+      "id": "door_1",
+      "regions": [
+        "alley",
+        "hotel"
+      ],
+      "price": 750,
+      "closed": [
+        {
+          "position": [
+            11,
+            68,
+            20
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            68,
+            21
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            68,
+            22
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            69,
+            20
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            69,
+            21
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            69,
+            22
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            70,
+            20
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            70,
+            21
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            70,
+            22
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            71,
+            20
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            71,
+            21
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            11,
+            71,
+            22
+          ],
+          "id": 155,
+          "data": 4
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            11,
+            68,
+            20
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            68,
+            21
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            68,
+            22
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            69,
+            20
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            69,
+            21
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            69,
+            22
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            70,
+            20
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            70,
+            21
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            70,
+            22
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            71,
+            20
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            71,
+            21
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            11,
+            71,
+            22
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_2",
+      "regions": [
+        "alley",
+        "office"
+      ],
+      "price": 500,
+      "closed": [
+        {
+          "position": [
+            26,
+            68,
+            42
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            68,
+            43
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            68,
+            44
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            69,
+            42
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            69,
+            43
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            69,
+            44
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            70,
+            42
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            70,
+            43
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            70,
+            44
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            71,
+            42
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            71,
+            43
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            26,
+            71,
+            44
+          ],
+          "id": 155,
+          "data": 4
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            26,
+            68,
+            42
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            68,
+            43
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            68,
+            44
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            69,
+            42
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            69,
+            43
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            69,
+            44
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            70,
+            42
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            70,
+            43
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            70,
+            44
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            71,
+            42
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            71,
+            43
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            71,
+            44
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_3",
+      "regions": [
+        "hotel",
+        "garden"
+      ],
+      "price": 500,
+      "closed": [
+        {
+          "position": [
+            16,
+            68,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            16,
+            69,
+            -8
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            70,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            16,
+            71,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            17,
+            68,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            17,
+            69,
+            -8
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            17,
+            70,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            17,
+            71,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            18,
+            68,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            18,
+            69,
+            -8
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            18,
+            70,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            18,
+            71,
+            -8
+          ],
+          "id": 155,
+          "data": 3
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            16,
+            68,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            69,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            70,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            16,
+            71,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            17,
+            68,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            17,
+            69,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            17,
+            70,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            17,
+            71,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            18,
+            68,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            18,
+            69,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            18,
+            70,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            18,
+            71,
+            -8
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_4",
+      "regions": [
+        "hotel",
+        "apartments"
+      ],
+      "price": 750,
+      "closed": [
+        {
+          "position": [
+            6,
+            75,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            6,
+            76,
+            3
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            6,
+            77,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            6,
+            78,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            7,
+            75,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            7,
+            76,
+            3
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            7,
+            77,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            7,
+            78,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            8,
+            75,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            8,
+            76,
+            3
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            8,
+            77,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            8,
+            78,
+            3
+          ],
+          "id": 155,
+          "data": 3
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            6,
+            75,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            6,
+            76,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            6,
+            77,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            6,
+            78,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            7,
+            75,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            7,
+            76,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            7,
+            77,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            7,
+            78,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            8,
+            75,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            8,
+            76,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            8,
+            77,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            8,
+            78,
+            3
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_5",
+      "regions": [
+        "apartments",
+        "power_station"
+      ],
+      "price": 1000,
+      "closed": [
+        {
+          "position": [
+            -9,
+            76,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -9,
+            77,
+            30
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -9,
+            78,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -9,
+            79,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -8,
+            76,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -8,
+            77,
+            30
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -8,
+            78,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -8,
+            79,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -7,
+            76,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -7,
+            77,
+            30
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            78,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            -7,
+            79,
+            30
+          ],
+          "id": 155,
+          "data": 3
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            -9,
+            76,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -9,
+            77,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -9,
+            78,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -9,
+            79,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -8,
+            76,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -8,
+            77,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -8,
+            78,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -8,
+            79,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            76,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            77,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            78,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            79,
+            30
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_6",
+      "regions": [
+        "power_station",
+        "gallery"
+      ],
+      "price": 750,
+      "closed": [
+        {
+          "position": [
+            14,
+            75,
+            53
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            75,
+            54
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            75,
+            55
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            76,
+            53
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            76,
+            54
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            76,
+            55
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            77,
+            53
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            77,
+            54
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            77,
+            55
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            78,
+            53
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            78,
+            54
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            78,
+            55
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            79,
+            53
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            79,
+            54
+          ],
+          "id": 155,
+          "data": 1
+        },
+        {
+          "position": [
+            14,
+            79,
+            55
+          ],
+          "id": 155,
+          "data": 1
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            14,
+            75,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            75,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            75,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            76,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            76,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            76,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            77,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            77,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            77,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            78,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            78,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            78,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            79,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            79,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            79,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_7",
+      "regions": [
+        "office",
+        "gallery"
+      ],
+      "price": 750,
+      "closed": [
+        {
+          "position": [
+            35,
+            75,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            35,
+            76,
+            57
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            77,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            35,
+            78,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            36,
+            75,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            36,
+            76,
+            57
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            77,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            36,
+            78,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            37,
+            75,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            37,
+            76,
+            57
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            77,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        },
+        {
+          "position": [
+            37,
+            78,
+            57
+          ],
+          "id": 155,
+          "data": 3
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            35,
+            75,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            76,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            77,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            78,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            75,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            76,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            77,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            78,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            75,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            76,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            77,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            78,
+            57
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    },
+    {
+      "id": "door_8",
+      "regions": [
+        "power_station",
+        "rooftop"
+      ],
+      "price": 750,
+      "closed": [
+        {
+          "position": [
+            -14,
+            82,
+            53
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            -14,
+            82,
+            54
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            -14,
+            82,
+            55
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            -14,
+            83,
+            53
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            83,
+            54
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            83,
+            55
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            84,
+            53
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            84,
+            54
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            84,
+            55
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            85,
+            53
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            -14,
+            85,
+            54
+          ],
+          "id": 155,
+          "data": 4
+        },
+        {
+          "position": [
+            -14,
+            85,
+            55
+          ],
+          "id": 155,
+          "data": 4
+        }
+      ],
+      "open": [
+        {
+          "position": [
+            -14,
+            82,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            82,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            82,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            83,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            83,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            83,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            84,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            84,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            84,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            85,
+            53
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            85,
+            54
+          ],
+          "id": 0,
+          "data": 0
+        },
+        {
+          "position": [
+            -14,
+            85,
+            55
+          ],
+          "id": 0,
+          "data": 0
+        }
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_01",
+      "region": "alley",
+      "spawn": [
+        36.56341594412264,
+        70.0,
+        12.027679467182912
+      ],
+      "inside_landing": [
+        36.5,
+        69.0625,
+        15.5
+      ],
+      "boards": [
+        {
+          "position": [
+            35,
+            71,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            35,
+            72,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            71,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            36,
+            72,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            71,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            72,
+            14
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_02",
+      "region": "alley",
+      "spawn": [
+        39.66385802336725,
+        70.0,
+        25.448539756925594
+      ],
+      "inside_landing": [
+        36.5,
+        69.0625,
+        25.5
+      ],
+      "boards": [
+        {
+          "position": [
+            37,
+            71,
+            24
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            71,
+            25
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            71,
+            26
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            72,
+            24
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            72,
+            25
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            37,
+            72,
+            26
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_03",
+      "region": "alley",
+      "spawn": [
+        9.206332036660736,
+        69.0,
+        27.732706819178674
+      ],
+      "inside_landing": [
+        11.5,
+        68.0625,
+        27.5
+      ],
+      "boards": [
+        {
+          "position": [
+            10,
+            70,
+            26
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            70,
+            27
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            70,
+            28
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            71,
+            26
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            71,
+            27
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            71,
+            28
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_04",
+      "region": "alley",
+      "spawn": [
+        8.751404992642449,
+        69.0,
+        39.48636717844619
+      ],
+      "inside_landing": [
+        11.5,
+        68.0625,
+        39.5
+      ],
+      "boards": [
+        {
+          "position": [
+            10,
+            70,
+            38
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            70,
+            39
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            70,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            71,
+            38
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            71,
+            39
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            10,
+            71,
+            40
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_05",
+      "region": "hotel",
+      "spawn": [
+        -6.495543162738223,
+        68.0,
+        16.501261726393135
+      ],
+      "inside_landing": [
+        -6.5,
+        67.0625,
+        19.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -8,
+            69,
+            18
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -8,
+            70,
+            18
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            69,
+            18
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -7,
+            70,
+            18
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -6,
+            69,
+            18
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -6,
+            70,
+            18
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_06",
+      "region": "hotel",
+      "spawn": [
+        -3.761472132188415,
+        68.0,
+        39.54546424775271
+      ],
+      "inside_landing": [
+        -3.5,
+        67.0625,
+        36.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -5,
+            69,
+            37
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -5,
+            70,
+            37
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -4,
+            69,
+            37
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -4,
+            70,
+            37
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -3,
+            69,
+            37
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -3,
+            70,
+            37
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_07",
+      "region": "hotel",
+      "spawn": [
+        27.56943374820408,
+        69.0,
+        10.38922529511006
+      ],
+      "inside_landing": [
+        24.5,
+        68.0625,
+        10.5
+      ],
+      "boards": [
+        {
+          "position": [
+            25,
+            70,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            70,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            70,
+            11
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            71,
+            9
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            71,
+            10
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            71,
+            11
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_08",
+      "region": "hotel",
+      "spawn": [
+        24.11686133451531,
+        69.0,
+        -0.578274530866324
+      ],
+      "inside_landing": [
+        21.5,
+        68.0625,
+        -0.5
+      ],
+      "boards": [
+        {
+          "position": [
+            22,
+            70,
+            -2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            22,
+            70,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            22,
+            70,
+            0
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            22,
+            71,
+            -2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            22,
+            71,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            22,
+            71,
+            0
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_09",
+      "region": "garden",
+      "spawn": [
+        2.306211116750171,
+        68.0,
+        -12.318655900542149
+      ],
+      "inside_landing": [
+        5.5,
+        67.0625,
+        -12.5
+      ],
+      "boards": [
+        {
+          "position": [
+            4,
+            69,
+            -14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            4,
+            69,
+            -13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            4,
+            69,
+            -12
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            4,
+            70,
+            -14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            4,
+            70,
+            -13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            4,
+            70,
+            -12
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_10",
+      "region": "garden",
+      "spawn": [
+        26.99049207523287,
+        68.0,
+        -30.26770556584075
+      ],
+      "inside_landing": [
+        27.5,
+        67.0625,
+        -27.5
+      ],
+      "boards": [
+        {
+          "position": [
+            26,
+            69,
+            -29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            26,
+            70,
+            -29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            69,
+            -29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            70,
+            -29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            28,
+            69,
+            -29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            28,
+            70,
+            -29
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_11",
+      "region": "garden",
+      "spawn": [
+        32.20844161892142,
+        68.0,
+        -12.53990290057853
+      ],
+      "inside_landing": [
+        29.5,
+        67.0625,
+        -12.5
+      ],
+      "boards": [
+        {
+          "position": [
+            30,
+            69,
+            -14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            30,
+            69,
+            -13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            30,
+            69,
+            -12
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            30,
+            70,
+            -14
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            30,
+            70,
+            -13
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            30,
+            70,
+            -12
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_12",
+      "region": "hotel",
+      "spawn": [
+        0.46334456754133085,
+        76.0,
+        -17.613325499418185
+      ],
+      "inside_landing": [
+        0.5,
+        75.0625,
+        -14.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -1,
+            77,
+            -16
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -1,
+            78,
+            -16
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            0,
+            77,
+            -16
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            0,
+            78,
+            -16
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            1,
+            77,
+            -16
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            1,
+            78,
+            -16
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_13",
+      "region": "hotel",
+      "spawn": [
+        21.690353109985853,
+        76.0,
+        -0.4922634239793459
+      ],
+      "inside_landing": [
+        19.5,
+        75.0625,
+        -0.5
+      ],
+      "boards": [
+        {
+          "position": [
+            20,
+            77,
+            -2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            77,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            77,
+            0
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            78,
+            -2
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            78,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            78,
+            0
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_14",
+      "region": "apartments",
+      "spawn": [
+        15.89608049498856,
+        76.0,
+        6.390055983714558
+      ],
+      "inside_landing": [
+        13.5,
+        75.0625,
+        6.5
+      ],
+      "boards": [
+        {
+          "position": [
+            14,
+            77,
+            5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            77,
+            6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            77,
+            7
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            78,
+            5
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            78,
+            6
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            14,
+            78,
+            7
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_15",
+      "region": "apartments",
+      "spawn": [
+        -12.301014722132534,
+        76.0,
+        21.370804720920866
+      ],
+      "inside_landing": [
+        -10.5,
+        75.0625,
+        21.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -12,
+            77,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -12,
+            77,
+            21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -12,
+            77,
+            22
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -12,
+            78,
+            20
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -12,
+            78,
+            21
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -12,
+            78,
+            22
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_16",
+      "region": "apartments",
+      "spawn": [
+        -11.157142408762027,
+        76.0,
+        45.61342908249947
+      ],
+      "inside_landing": [
+        -8.5,
+        75.0625,
+        45.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -10,
+            77,
+            44
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            77,
+            45
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            77,
+            46
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            78,
+            44
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            78,
+            45
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            78,
+            46
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_17",
+      "region": "apartments",
+      "spawn": [
+        2.460039594805263,
+        76.0,
+        61.00360722522206
+      ],
+      "inside_landing": [
+        2.5,
+        75.0625,
+        58.5
+      ],
+      "boards": [
+        {
+          "position": [
+            1,
+            77,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            1,
+            78,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            2,
+            77,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            2,
+            78,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            3,
+            77,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            3,
+            78,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_18",
+      "region": "gallery",
+      "spawn": [
+        29.1433706261529,
+        76.0,
+        50.43707139023412
+      ],
+      "inside_landing": [
+        26.5,
+        75.0625,
+        50.5
+      ],
+      "boards": [
+        {
+          "position": [
+            27,
+            77,
+            49
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            77,
+            50
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            77,
+            51
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            78,
+            49
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            78,
+            50
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            27,
+            78,
+            51
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_19",
+      "region": "gallery",
+      "spawn": [
+        20.656434841317676,
+        76.0,
+        65.10597872502609
+      ],
+      "inside_landing": [
+        20.5,
+        75.0625,
+        62.5
+      ],
+      "boards": [
+        {
+          "position": [
+            19,
+            77,
+            63
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            19,
+            78,
+            63
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            77,
+            63
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            20,
+            78,
+            63
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            21,
+            77,
+            63
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            21,
+            78,
+            63
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_20",
+      "region": "gallery",
+      "spawn": [
+        23.848247598830625,
+        76.0,
+        71.66637936684155
+      ],
+      "inside_landing": [
+        26.5,
+        75.0625,
+        71.5
+      ],
+      "boards": [
+        {
+          "position": [
+            25,
+            77,
+            70
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            77,
+            71
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            77,
+            72
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            78,
+            70
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            78,
+            71
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            25,
+            78,
+            72
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_21",
+      "region": "office",
+      "spawn": [
+        52.34315517596858,
+        76.0,
+        60.1687374277507
+      ],
+      "inside_landing": [
+        52.5,
+        75.0625,
+        57.5
+      ],
+      "boards": [
+        {
+          "position": [
+            51,
+            77,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            51,
+            78,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            52,
+            77,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            52,
+            78,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            53,
+            77,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            53,
+            78,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_22",
+      "region": "office",
+      "spawn": [
+        47.663625557791065,
+        76.0,
+        33.038521180274834
+      ],
+      "inside_landing": [
+        47.5,
+        75.0625,
+        35.5
+      ],
+      "boards": [
+        {
+          "position": [
+            46,
+            77,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            46,
+            78,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            47,
+            77,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            47,
+            78,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            48,
+            77,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            48,
+            78,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_23",
+      "region": "office",
+      "spawn": [
+        40.56368953754411,
+        76.0,
+        33.429611175753955
+      ],
+      "inside_landing": [
+        40.5,
+        75.0625,
+        35.5
+      ],
+      "boards": [
+        {
+          "position": [
+            39,
+            77,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            39,
+            78,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            40,
+            77,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            40,
+            78,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            77,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            41,
+            78,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_24",
+      "region": "rooftop",
+      "spawn": [
+        -18.095990449627216,
+        83.0,
+        33.266696557227064
+      ],
+      "inside_landing": [
+        -18.5,
+        82.0625,
+        35.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -19,
+            84,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -19,
+            85,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -18,
+            84,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -18,
+            85,
+            34
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_25",
+      "region": "rooftop",
+      "spawn": [
+        -19.57891211339746,
+        83.0,
+        59.70097468335238
+      ],
+      "inside_landing": [
+        -19.5,
+        82.0625,
+        57.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -21,
+            84,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -21,
+            85,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -20,
+            84,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -20,
+            85,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -19,
+            84,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -19,
+            85,
+            58
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_26",
+      "region": "rooftop",
+      "spawn": [
+        -31.99197354368411,
+        83.0,
+        28.27738892967046
+      ],
+      "inside_landing": [
+        -32.5,
+        82.0625,
+        30.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -33,
+            84,
+            29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -33,
+            85,
+            29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -32,
+            84,
+            29
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -32,
+            85,
+            29
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_27",
+      "region": "rooftop",
+      "spawn": [
+        -46.72671635827858,
+        83.0,
+        32.96125659484583
+      ],
+      "inside_landing": [
+        -44.5,
+        82.0625,
+        32.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -46,
+            84,
+            32
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -46,
+            84,
+            33
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -46,
+            85,
+            32
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -46,
+            85,
+            33
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_28",
+      "region": "power_station",
+      "spawn": [
+        2.8831389088115764,
+        83.0,
+        34.80517016971046
+      ],
+      "inside_landing": [
+        2.5,
+        82.0625,
+        37.5
+      ],
+      "boards": [
+        {
+          "position": [
+            1,
+            84,
+            36
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            1,
+            85,
+            36
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            2,
+            84,
+            36
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            2,
+            85,
+            36
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            3,
+            84,
+            36
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            3,
+            85,
+            36
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_29",
+      "region": "power_station",
+      "spawn": [
+        -1.558844461141,
+        83.0,
+        60.5101143321878
+      ],
+      "inside_landing": [
+        -1.5,
+        82.0625,
+        58.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -3,
+            84,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -3,
+            85,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -2,
+            84,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -2,
+            85,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -1,
+            84,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -1,
+            85,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    },
+    {
+      "id": "window_30",
+      "region": "power_station",
+      "spawn": [
+        -9.592773261650082,
+        83.0,
+        60.936950863527734
+      ],
+      "inside_landing": [
+        -9.5,
+        82.0625,
+        58.5
+      ],
+      "boards": [
+        {
+          "position": [
+            -11,
+            84,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -11,
+            85,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            84,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -10,
+            85,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -9,
+            84,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            -9,
+            85,
+            59
+          ],
+          "id": 126,
+          "data": 0
+        }
+      ],
+      "vault": {
+        "duration_ticks": 12,
+        "arc_height": 0.35,
+        "damageable": true,
+        "collision": "disable ordinary movement only for scheduled vault; endpoint must pass live AABB or retry",
+        "trajectory": "lerp(spawn,inside_landing,t)+Y(4*.35*t*(1-t))"
+      }
+    }
+  ]
+}

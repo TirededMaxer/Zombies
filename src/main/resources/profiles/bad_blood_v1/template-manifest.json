@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "templateId": "bad_blood_v1",
+  "files": [
+    {
+      "path": "level.dat",
+      "bytes": 638,
+      "sha256": "721952822628fb36561d1fbcd628c479486189cf81a3b0467c9c3cac77d75df2"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "bytes": 253952,
+      "sha256": "3aca7f31dde7645adeaa7d333cddf56c5b1a46dbee9c50d230f5d6010847f58d"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "bytes": 200704,
+      "sha256": "a71c08488c8d77e5a2c6b9120b42f43f1c2973eba5c312041ff7488cbf7b16e2"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "bytes": 102400,
+      "sha256": "d4e16d60c748c1d790fab836ed01ab44dac457e4457a3206a925a691241dd4d8"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "bytes": 139264,
+      "sha256": "e6426a7ad2d50bf3e42ecc3f9bee3e2b4772676bae2e49107140a59f4bf06afd"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Build output and local IDE state
+/target/
+/build/
+/dist/
+/logs/
+**/__pycache__/
+*.py[cod]
+/.idea/
+*.iml
+*.iws
+*.ipr
+/.DS_Store
+**/.DS_Store
+# Local server, worlds, recordings and secrets
+/run/
+/server/
+/recordings/
+*.log
+.env
+.env.*

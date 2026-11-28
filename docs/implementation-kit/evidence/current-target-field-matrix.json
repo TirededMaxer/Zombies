@@ -1,0 +1,447 @@
+{
+  "profile": "DE-2024-06-26-research",
+  "rule": "只保留目标时点最后一条明确变更值；早期值沿用是工作假设，非100%认证；2025修复不提前套入",
+  "rules": [
+    {
+      "field": "pistol.ultimate.clip_ammo",
+      "working_value": 14,
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "pistol.ultimate.max_ammo",
+      "working_value": 448,
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "chest.english_name",
+      "working_value": "Lucky Chest",
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "insta_kill.item_icon",
+      "working_value": "skull",
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "pregame.practice_gun_and_dummies",
+      "working_value": true,
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "down.red_tint",
+      "working_value": true,
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "game.time_limit_minutes",
+      "working_value": 120,
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "difficulty.available",
+      "working_value": [
+        "Normal",
+        "Hard",
+        "RIP"
+      ],
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "difficulty.hard_rip_access",
+      "working_value": "party_of_4; leader_selects; members_may_view",
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "endless.enabled",
+      "working_value": false,
+      "last_explicit_patch": "arcade_release",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "pregame.leaderboards",
+      "working_value": [
+        "Total Rounds Survived",
+        "Fastest Win"
+      ],
+      "last_explicit_patch": "sep2018_restore",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "tutorial.currency_word",
+      "working_value": "gold",
+      "last_explicit_patch": "dec2020",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "corpse.remains_after_death_or_leaving",
+      "working_value": true,
+      "last_explicit_patch": "march2019",
+      "target_confidence": "inherited_working_value",
+      "unknown": [
+        "cleanup timing"
+      ],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "scoreboard.current_section_visible",
+      "working_value": true,
+      "last_explicit_patch": "prison_release",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "shop.requires_current_open_section",
+      "working_value": true,
+      "last_explicit_patch": "prison_release",
+      "target_confidence": "inherited_working_value",
+      "unknown": [],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "team_machine.revive_destination",
+      "working_value": "machine_user_position",
+      "last_explicit_patch": "prison_release",
+      "target_confidence": "inherited_working_value",
+      "unknown": [
+        "yaw/pitch",
+        "offset",
+        "fallback if user moves"
+      ],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "spawn.window_activation_distance_blocks",
+      "working_value": 50,
+      "last_explicit_patch": "prison_followup",
+      "target_confidence": "explicit_after_value_at_target_announcement",
+      "unknown": [
+        "distance metric",
+        "Y axis",
+        "strict vs inclusive radius",
+        "eligible players"
+      ],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "sound.lifecycle_events",
+      "working_value": [
+        "start",
+        "next_round",
+        "end"
+      ],
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [
+        "sound IDs",
+        "pitch",
+        "volume",
+        "sequence"
+      ],
+      "not_a_runtime_certification": true
+    },
+    {
+      "field": "sound.powerup.distinct_activation",
+      "working_value": true,
+      "last_explicit_patch": "sep2018",
+      "target_confidence": "inherited_working_value",
+      "unknown": [
+        "event parameters"
+      ],
+      "not_a_runtime_certification": true
+    }
+  ],
+  "unknown_systems": [
+    {
+      "system": "版本",
+      "required_fields": "原服参考日期、补丁前后、客户端、难度、人数、语言、材质包和辅助模组",
+      "current_evidence": "尚无覆盖全部系统的同一版本",
+      "completion": "unproven"
+    },
+    {
+      "system": "世界",
+      "required_fields": "每个方块 ID/data、朝向、碰撞、光照、天空/时间、天气、边界、隐藏通路",
+      "current_evidence": "已有1.20.4及2017上传的1.12.1候选存档；旧存档存在异常扩展方块编号，未认证1.8.9原服完整世界。",
+      "completion": "unproven"
+    },
+    {
+      "system": "出生与重生",
+      "required_fields": "玩家出生点、朝向、随机/固定分配、倒地恢复点、回合复活点",
+      "current_evidence": "Gaara08/11/17同局R14死亡→R15恢复已取证；没有精确复活坐标、朝向或固定/随机分配规则。",
+      "completion": "unproven"
+    },
+    {
+      "system": "房间与门",
+      "required_fields": "区域检测、门体坐标、开门顺序、门价、共享解锁、声音、碰撞更新时间",
+      "current_evidence": "候选模板和历史参考",
+      "completion": "unproven"
+    },
+    {
+      "system": "窗口",
+      "required_fields": "数量、位置、板条方块、每板破坏时间、同时破坏者、翻窗动画、修复距离、敌人阻断、回报上限",
+      "current_evidence": "30 个社区点；动态参数不全",
+      "completion": "unproven"
+    },
+    {
+      "system": "机器模型",
+      "required_fields": "每个盔甲架的坐标、旋转、姿态、小型/隐形/标记、装备、染色、头颅贴图、点击实体",
+      "current_evidence": "候选 NBT 可查；原服未逐个对应",
+      "completion": "unproven"
+    },
+    {
+      "system": "浮空字",
+      "required_fields": "每行原文、§颜色与样式、行距、世界坐标、朝向、可见距离、个人化状态与更新顺序",
+      "current_evidence": "新增历史浮空字原文转录；机器/护甲/武器/掉落/门/倒地状态可查。坐标与完整分支仍缺。",
+      "completion": "unproven"
+    },
+    {
+      "system": "机器状态",
+      "required_fields": "未通电、可买、已买、余额不足、技能满槽、武器满级、倒地不可操作等全部分支",
+      "current_evidence": "大部分状态缺失",
+      "completion": "unproven"
+    },
+    {
+      "system": "箱子界面",
+      "required_fields": "容器类型/标题/行数、0 起算格位、物品 ID/data、数量、名称/lore、附魔光效、隐藏标志、点击结果",
+      "current_evidence": "2022团队机器27格容器已记录0起算11/13/15/22图标位；完整双语lore仍缺。",
+      "completion": "unproven"
+    },
+    {
+      "system": "Ultimate",
+      "required_fields": "交互方式（是否存在菜单须核验）、各层价格、无武器/无钱/满级提示、购买后弹药、升级动画与音效",
+      "current_evidence": "2020电击枪和The Puncher强化成功聊天；是否通过菜单交互未确定，不能预设。",
+      "completion": "unproven"
+    },
+    {
+      "system": "Team Machine",
+      "required_fields": "三个功能的格位、双语名称/lore、金币、冷却、涨价、范围、延迟、所有玩家状态下的效果",
+      "current_evidence": "2022菜单与Ammo Supply成功聊天；一次金币9,563→8,563。缺其余功能名称/lore、涨价/冷却/失败分支。；Full Revive英文悬停与Ammo Supply样本已取得，Dragon Wrath为2018 Endless/地图未确认；2024-06-20机器复活传至操作者。",
+      "completion": "unproven"
+    },
+    {
+      "system": "Lucky Chest",
+      "required_fields": "初始点、移动规则、转动时间、可见物品序列、中奖概率、重复武器、替换/领取、超时、移位提示和音效",
+      "current_evidence": "规则片段、领取消息模式",
+      "completion": "unproven"
+    },
+    {
+      "system": "护甲墙",
+      "required_fields": "浮动模型、购买前后文案、替换和禁止降级、头胸/腿靴拆分、防御效果",
+      "current_evidence": "历史截图与候选模板",
+      "completion": "unproven"
+    },
+    {
+      "system": "玩家背包",
+      "required_fields": "0–35 格、热栏 0–8 格、护甲栏、占位物、书、技能、丢弃/拖动/换槽限制",
+      "current_evidence": "部分热栏截图；2017候场书0/床8/中间七格空，与2021练习枪布局分开；第一页书文、颜色及标签已有原服录像。完整悬停/行为仍缺。 2018完整第二页含HIDE/GO BACK已捕获；悬停与点击行为仍缺。 07/05/17录像补到CONTROLS/GO BACK悬停及前后翻页；HIDE仍缺。公开ZIP备份同为1.12.1、同两件物品，床名称/lore仍仅候选。",
+      "completion": "unproven"
+    },
+    {
+      "system": "武器显示",
+      "required_fields": "原文名称、所有 lore 行、品质色、升级前后差异、附魔、耐久、弹药 EXP 与数字映射",
+      "current_evidence": "新增2020 Zombie Zapper领取摘要及2022狙击枪摘要；Blow Dart在2020 Dead End幸运箱出现，撤销其他地图排除结论。",
+      "completion": "unproven"
+    },
+    {
+      "system": "武器射击",
+      "required_fields": "按键/长按、单发和连射、射击间隔、换枪后冷却、装填中切枪、空弹行为、补弹、取消装填",
+      "current_evidence": "多数无受控样本",
+      "completion": "unproven"
+    },
+    {
+      "system": "弹道",
+      "required_fields": "起点、方向、散射分布、弹丸数量、射程、步进、墙/实体判定、穿透次数、衰减、命中优先级",
+      "current_evidence": "未确认精确算法",
+      "completion": "unproven"
+    },
+    {
+      "system": "命中",
+      "required_fields": "头部区域、减伤、爆头倍率或无视护甲、无敌帧、击退、火焰/减速/眩晕、连锁与范围伤害",
+      "current_evidence": "社区描述存在冲突",
+      "completion": "unproven"
+    },
+    {
+      "system": "玩家状态",
+      "required_fields": "血量、自然回血延迟/速率、饥饿、移速、护甲、药水效果、坠落和火焰伤害",
+      "current_evidence": "未完整取证",
+      "completion": "unproven"
+    },
+    {
+      "system": "怪物配置",
+      "required_fields": "实体种类、年龄、体型、HP、护甲、NBT、装备、染色、头颅、手持、药水效果",
+      "current_evidence": "社区普通难度17类怪物变化表已完整保存并结构化；缺测量方法和版本，仍未验收。",
+      "completion": "unproven"
+    },
+    {
+      "system": "刷怪调度",
+      "required_fields": "30 回合逐波时间、逐怪种数量、生成间隔、顺序、同时生成、失败重试、区域可用、玩家/窗口抽样",
+      "current_evidence": "三难度各30回合候选原表；官方2024-06-26明确旧地图窗口启用距离恢复50格（Prison发布时40格、之前50格）。其余算法未知，见consolidated/round-candidates.json。",
+      "completion": "unproven"
+    },
+    {
+      "system": "难度",
+      "required_fields": "每档完整名称、选择权限、投票/队长机制、人数影响、所有数值变化；核实第四档",
+      "current_evidence": "2020结算明确RIP Difficulty；三档公开数据，第四档仍未解决。；官方v0.2引入三档、2018-06移除困难/深渊、2018-09四人队伍恢复。未得到第四档发布依据。",
+      "completion": "unproven"
+    },
+    {
+      "system": "移动 AI",
+      "required_fields": "索敌距离、目标选择、重新索敌、仇恨切换、视线、障碍、路径重算、卡住修复",
+      "current_evidence": "未确认",
+      "completion": "unproven"
+    },
+    {
+      "system": "近战",
+      "required_fields": "攻击范围、判定时机、冷却、伤害、击退、击倒之后目标切换",
+      "current_evidence": "未确认",
+      "completion": "unproven"
+    },
+    {
+      "system": "远程",
+      "required_fields": "射线/箭/火球的数量、角度、蓄力、间隔、移动时攻击、碰撞和伤害",
+      "current_evidence": "外观与说明，缺精确参数",
+      "completion": "unproven"
+    },
+    {
+      "system": "Boss",
+      "required_fields": "血条字符/颜色/段数/更新、各技能范围/冷却/伤害、免疫、召唤、死亡结束条件",
+      "current_evidence": "三只 Boss 历史图",
+      "completion": "unproven"
+    },
+    {
+      "system": "死亡分裂",
+      "required_fields": "子实体种类/数量/位置/年龄、窗内死亡是否分裂、子怪是否计分和给钱",
+      "current_evidence": "已定位历史作者的岩浆怪3只及窗口例外、蠹虫5秒生成与箭命中说法冲突、子怪30秒寿命和伤害冲突；均无原始测量，见child-mob-lifecycle-audit.json。",
+      "completion": "unproven"
+    },
+    {
+      "system": "金币收入",
+      "required_fields": "身体/爆头、每颗弹丸/每目标、穿透、范围、击杀、刀、火焰、双倍金钱、取整顺序",
+      "current_evidence": "部分社区表，待核对；2018-07-17的10倍是Arcade奖励，不能用于局内命中金币。",
+      "completion": "unproven"
+    },
+    {
+      "system": "金币支出",
+      "required_fields": "所有门、武器、护甲、补弹、技能、升级、机器、宝箱；连续使用涨价；失败交易",
+      "current_evidence": "部分价格；有冲突",
+      "completion": "unproven"
+    },
+    {
+      "system": "补给",
+      "required_fields": "回合模式、触发击杀、位置、高度、图标、旋转、粒子、拾取范围、持续/消失/闪烁、叠加",
+      "current_evidence": "社区周期和历史图；参数不全 07/06/17原服录像补到Double Gold中央标题、30s聊天和29.1s顶部条；未测精确持续与声音。",
+      "completion": "unproven"
+    },
+    {
+      "system": "倒地",
+      "required_fields": "状态转换时机、尸体呈现、姿态、碰撞、红屏、移动/射击限制、剩余时间和全部提示",
+      "current_evidence": "历史尸体图及2022倒地25秒聊天；具体状态机仍缺。 07/05/17录像补到本地倒地后九格空热栏、灰色dismount提示和REVIVE；不认证底层坐骑实体。",
+      "completion": "unproven"
+    },
+    {
+      "system": "救援",
+      "required_fields": "开始距离、持续输入、基础耗时、Fast Revive、冷却、多人、打断、延寿、恢复点/血量/移速",
+      "current_evidence": "2022新增简体接近提示和1.1/0.9/0.6/0.3s至成功序列，期间切枪/开火仍继续。初始耗时未测定。2024重置倒地钟/AFK仅玩家报告，不能确认为参数。 2024官方开发者确认频繁倒地会抑制Fast Revive；阈值/时间窗口仍未公开。",
+      "completion": "unproven"
+    },
+    {
+      "system": "死亡与观战",
+      "required_fields": "装备/技能/弹药/金币保留、观战热栏、传送、目标选择、回合结束后恢复",
+      "current_evidence": "Cast07/06/17局中死亡标题/聊天/0-4-7-8热栏；Gaara08/11/17补同局R14死亡→R15恢复，金币1313→1313、枪槽恢复、两个技能图标消失、护甲HUD恢复。装填中死亡弹药22→26，不能建立通用公式；悬停/旁观菜单/分支仍缺。",
+      "completion": "unproven"
+    },
+    {
+      "system": "掉线重连",
+      "required_fields": "活着/倒地/死亡/结束时退出、重连期限、重连位置、装备和名字状态",
+      "current_evidence": "2017-07-19官方确认PTL NPC重连入口；2018年3月玩家报告重连后等待下回合。期限、位置、状态及物品保留未完整取证。",
+      "completion": "unproven"
+    },
+    {
+      "system": "计分板",
+      "required_fields": "标题、日期/服务器、回合、怪数、队员顺序/颜色/血量/钱/状态、击杀、时间、区域、空行",
+      "current_evidence": "跨年代截图，需统一版本；2024-06-20官方加入持续当前区域显示，旧截图不回填该行。",
+      "completion": "unproven"
+    },
+    {
+      "system": "聊天",
+      "required_fields": "完整句子、称谓占位符、§格式、标点空格、点击/悬停、可见对象、重复频率",
+      "current_evidence": "17个无格式英文识别模式之外，新补27项含格式匹配常量（含片段及其他地图）；缺原始抓包、版本和全量简中。 新增2017候场人数不足取消/重启、倒计时单复数、榜单切换和开局说明全文的视觉证据。",
+      "completion": "unproven"
+    },
+    {
+      "system": "标题与 Action Bar",
+      "required_fields": "开局、每回合、Boss、救援、胜负、补给等文字、颜色、淡入/停留/淡出、相互覆盖",
+      "current_evidence": "零散文字/颜色检测",
+      "completion": "unproven"
+    },
+    {
+      "system": "音效",
+      "required_fields": "每个触发事件的 1.8.9 sound ID、音高、音量、坐标、衰减、范围、叠加、延迟和重复次数",
+      "current_evidence": "未取得完整清单 2017/2023自定义音效包作者说明与公开1.8.9源码镜像已补审：输入音高×资源音高后clamp0.5–2.0，识别器2.5不是直接听感参数；未得原版音频/原始包。",
+      "completion": "unproven"
+    },
+    {
+      "system": "粒子",
+      "required_fields": "类型、数量、坐标、方向、偏移、速度、RGB、间隔、可见距离",
+      "current_evidence": "未取得完整清单",
+      "completion": "unproven"
+    },
+    {
+      "system": "彩蛋",
+      "required_fields": "每个触发点、条件、每人/全局次数、金币/生命/物品奖励、冷却、聊天和音效",
+      "current_evidence": "2017录像12帧及早期图片5张：书架/排水沟/蘑菇聊天、隐藏房间20+45+49金币、公寓100金币和Not this one!、巴士治疗提示。范围/次数/冷却/坐标/官方中文仍缺，见easter-egg-observations.json。 WEVOO2017录像补到AbsorptionII0:59与四心、巴士伤血→满血、宝箱94金币和约5s候选、画廊一条评价；旧地图与社区三个坐标仅候选交叉核对。",
+      "completion": "unproven"
+    },
+    {
+      "system": "等待与练习",
+      "required_fields": "进出提示、倒计时、队伍、练习枪、靶、命中提示、游戏开始清理",
+      "current_evidence": "2017多段原服候场录像已有书/床热栏、倒计时/进出/教程与按钮悬停；2018-09-06官方加入练习枪/靶。完整版本槽位、枪lore、靶反馈和开局清理仍缺。",
+      "completion": "unproven"
+    },
+    {
+      "system": "结束",
+      "required_fields": "胜利/失败判定、多人同时倒地、末怪和 Boss 死亡同 tick、结算、统计、离场",
+      "current_evidence": "2020 RIP第30回合失败标题/结算，2022/2025胜利样本；同tick和多人边界仍缺。 07/05/17失败七项统计与07/06/17通关35:13/个人最佳已留帧；胜负均有红色Game Over!侧栏，胜利保留战斗热栏。 第二局40:02完整七项统计显示Deaths0；返回Prototype大厅后结果聊天仍在，返回输入未辨清。",
+      "completion": "unproven"
+    },
+    {
+      "system": "双语系统",
+      "required_fields": "服务器语言选择、切换生效时点、缺失翻译回退、同局不同语言视角、原版字体换行",
+      "current_evidence": "尚无完整官方导出或双视角样本",
+      "completion": "unproven"
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "status": "translated_subset_not_complete_UI",
+  "entries": [
+    {
+      "key": "/Weapon/Knife/DisplayName",
+      "en_us": "&aKnife",
+      "zh_cn": "&a小刀",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/PracticeGun/DisplayName",
+      "en_us": "&6PracticeGun",
+      "zh_cn": "&6练习枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/PracticeGun/UltimateDisplayName",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/PracticeGun/Lores/0",
+      "en_us": "&7Practice with this gun!",
+      "zh_cn": "&7使用这把枪进行练习！",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Pistol/DisplayName",
+      "en_us": "&6Pistol",
+      "zh_cn": "&6手枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Pistol/UltimateDisplayName",
+      "en_us": "&6&lUltimate Pistol",
+      "zh_cn": "&6&l强化手枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Pistol/Lores/0",
+      "en_us": "&7This is your starter gun. You're",
+      "zh_cn": "&7这是你的初始武器。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Pistol/Lores/1",
+      "en_us": "&7gonna want to upgrade this at",
+      "zh_cn": "&7你迟早需要强化它，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Pistol/Lores/2",
+      "en_us": "&7some point, or may Notch save",
+      "zh_cn": "&7否则就只能祈求Notch",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Pistol/Lores/3",
+      "en_us": "&7your soul.",
+      "zh_cn": "&7拯救你的灵魂了。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Rifle/DisplayName",
+      "en_us": "&6Rifle",
+      "zh_cn": "&6步枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Rifle/UltimateDisplayName",
+      "en_us": "&6&lUltimate Rifle",
+      "zh_cn": "&6&l强化步枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Rifle/Lores/0",
+      "en_us": "&7Shoots at a faster rate than the",
+      "zh_cn": "&7射击速度比手枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Rifle/Lores/1",
+      "en_us": "&7Pistol.",
+      "zh_cn": "&7更快。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Shotgun/DisplayName",
+      "en_us": "&6Shotgun",
+      "zh_cn": "&6霰弹枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Shotgun/UltimateDisplayName",
+      "en_us": "&6&lUltimate Shotgun",
+      "zh_cn": "&6&l强化霰弹枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Shotgun/Lores/0",
+      "en_us": "&7Shoots at barrage of bullets.",
+      "zh_cn": "&7一次射出多发弹丸。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Shotgun/Lores/1",
+      "en_us": "&7Good for close range combat.",
+      "zh_cn": "&7适合近距离作战。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Flamethrower/DisplayName",
+      "en_us": "&6Flamethrower",
+      "zh_cn": "&6火焰喷射器",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Flamethrower/UltimateDisplayName",
+      "en_us": "&6&lUltimate Flamethrower",
+      "zh_cn": "&6&l强化火焰喷射器",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Flamethrower/Lores/0",
+      "en_us": "&7Sprays fire on enemies. Less",
+      "zh_cn": "&7向敌人喷射火焰，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Flamethrower/Lores/1",
+      "en_us": "&7effective on fire zombies.",
+      "zh_cn": "&7对火焰僵尸效果较弱。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieSoaker/DisplayName",
+      "en_us": "&6Zombie Soaker",
+      "zh_cn": "&6僵尸水枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieSoaker/UltimateDisplayName",
+      "en_us": "&6&lUltimate Zombie Soaker",
+      "zh_cn": "&6&l强化僵尸水枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieSoaker/Lores/0",
+      "en_us": "&7Deals bonus damage to fire",
+      "zh_cn": "&7对火焰僵尸造成",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieSoaker/Lores/1",
+      "en_us": "&7zombies!",
+      "zh_cn": "&7额外伤害！",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/RocketLauncher/DisplayName",
+      "en_us": "&6Rocket Launcher",
+      "zh_cn": "&6火箭发射器",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/RocketLauncher/UltimateDisplayName",
+      "en_us": "&6&lUltimate Rocket Launcher",
+      "zh_cn": "&6&l强化火箭发射器",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/RocketLauncher/Lores/0",
+      "en_us": "&7Launches fire rockets that",
+      "zh_cn": "&7发射火箭弹，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/RocketLauncher/Lores/1",
+      "en_us": "&7explode on impact.",
+      "zh_cn": "&7在撞击时爆炸。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ElderGun/DisplayName",
+      "en_us": "&6Elder Gun",
+      "zh_cn": "&6远古守卫者枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ElderGun/UltimateDisplayName",
+      "en_us": "&6&lUltimate Elder Gun",
+      "zh_cn": "&6&l强化远古守卫者枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ElderGun/Lores/0",
+      "en_us": "&7Shoots a long beam that can",
+      "zh_cn": "&7发射一道长光束，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ElderGun/Lores/1",
+      "en_us": "&7penetrate multiple enemies,",
+      "zh_cn": "&7穿透多个敌人，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ElderGun/Lores/2",
+      "en_us": "&7stunning them.",
+      "zh_cn": "&7并使它们眩晕。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/BlowDart/DisplayName",
+      "en_us": "&6Blow Dart",
+      "zh_cn": "&6吹箭",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/BlowDart/UltimateDisplayName",
+      "en_us": "&6&lUltimate Blow Dart",
+      "zh_cn": "&6&l强化吹箭",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/BlowDart/Lores/0",
+      "en_us": "&7Shoots poisonous darts, briefly",
+      "zh_cn": "&7发射带毒吹箭，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/BlowDart/Lores/1",
+      "en_us": "&7poisoning and slowing any hit",
+      "zh_cn": "&7使命中的敌人短暂",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/BlowDart/Lores/2",
+      "en_us": "&7enemies!",
+      "zh_cn": "&7中毒并减速！",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Sniper/DisplayName",
+      "en_us": "&6Sniper",
+      "zh_cn": "&6狙击枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Sniper/UltimateDisplayName",
+      "en_us": "&6&lUltimate Sniper",
+      "zh_cn": "&6&l强化狙击枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Sniper/Lores/0",
+      "en_us": "&7Deals high damage from long",
+      "zh_cn": "&7从远距离造成高额伤害，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Sniper/Lores/1",
+      "en_us": "&7distances. Bullets can penetrate",
+      "zh_cn": "&7子弹可以穿透",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/Sniper/Lores/2",
+      "en_us": "&7multiple enemies.",
+      "zh_cn": "&7多个敌人。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ThePuncher/DisplayName",
+      "en_us": "&aThe Puncher",
+      "zh_cn": "&a击退斧",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ThePuncher/UltimateDisplayName",
+      "en_us": "&a&lThe Puncher Ultimate",
+      "zh_cn": "&a&l强化击退斧",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ThePuncher/Lores/0",
+      "en_us": "&7Damages enemies within a small",
+      "zh_cn": "&7伤害小范围内的敌人，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ThePuncher/Lores/1",
+      "en_us": "&7radius, knocking them back when",
+      "zh_cn": "&7并在冷却结束时",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ThePuncher/Lores/2",
+      "en_us": "&7not cooling down.",
+      "zh_cn": "&7将它们击退。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieZapper/DisplayName",
+      "en_us": "&6Zombie Zapper",
+      "zh_cn": "&6僵尸电击枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieZapper/UltimateDisplayName",
+      "en_us": "&6&lZombie Zapper Ultimate",
+      "zh_cn": "&6&l强化僵尸电击枪",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieZapper/Lores/0",
+      "en_us": "&7When you shoot an enemy, nearby",
+      "zh_cn": "&7射中一个敌人时，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Weapon/ZombieZapper/Lores/1",
+      "en_us": "&7enemies are electrified.",
+      "zh_cn": "&7附近的敌人也会受到电击。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/Speed/DisplayName",
+      "en_us": "&9&lSpeed",
+      "zh_cn": "&9&l速度",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/Speed/Lores/0",
+      "en_us": "&7Gain Speed I.",
+      "zh_cn": "&7获得速度I。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/Speed/Lores/1",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/Speed/Lores/2",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraHealth/DisplayName",
+      "en_us": "&9&lExtra Health",
+      "zh_cn": "&9&l额外生命",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraHealth/Lores/0",
+      "en_us": "&7Gain an extra &a10 HP of",
+      "zh_cn": "&7额外获得 &a10 点",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraHealth/Lores/1",
+      "en_us": "&7maximum health.",
+      "zh_cn": "&7最大生命值。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraHealth/Lores/2",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraHealth/Lores/3",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FastRevive/DisplayName",
+      "en_us": "&9&lFast Revive",
+      "zh_cn": "&9&l快速救援",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FastRevive/Lores/0",
+      "en_us": "&7Revive fallen teammates twice as",
+      "zh_cn": "&7救援倒地队友的速度",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FastRevive/Lores/1",
+      "en_us": "&7fast.",
+      "zh_cn": "&7提升至两倍。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FastRevive/Lores/2",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FastRevive/Lores/3",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FlameBullets/DisplayName",
+      "en_us": "&9&lFlame Bullets",
+      "zh_cn": "&9&l火焰子弹",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FlameBullets/Lores/0",
+      "en_us": "&7All your bullets set enemies on fire,",
+      "zh_cn": "&7你的所有子弹都会点燃敌人，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FlameBullets/Lores/1",
+      "en_us": "&7including enemies immune to fire.",
+      "zh_cn": "&7包括免疫火焰的敌人。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FlameBullets/Lores/2",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FlameBullets/Lores/3",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FrozenBullets/DisplayName",
+      "en_us": "&9&lFrozen Bullets",
+      "zh_cn": "&9&l冰冻子弹",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FrozenBullets/Lores/0",
+      "en_us": "&7All your bullets are ice cold,",
+      "zh_cn": "&7你的所有子弹都变得冰冷，",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FrozenBullets/Lores/1",
+      "en_us": "&7slowing enemies down briefly",
+      "zh_cn": "&7使敌人短暂减速",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FrozenBullets/Lores/2",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/FrozenBullets/Lores/3",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraWeapon/DisplayName",
+      "en_us": "&9&lExtra Weapon",
+      "zh_cn": "&9&l额外武器",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraWeapon/Lores/0",
+      "en_us": "&7Adds one weapon slot",
+      "zh_cn": "&7为你的物品栏",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraWeapon/Lores/1",
+      "en_us": "&7to your inventory.",
+      "zh_cn": "&7增加一个武器槽位。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraWeapon/Lores/2",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/ExtraWeapon/Lores/3",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/QuickFire/DisplayName",
+      "en_us": "&9&lQuick Fire",
+      "zh_cn": "&9&l快速射击",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/QuickFire/Lores/0",
+      "en_us": "&7Increase the fire rate",
+      "zh_cn": "&7将所有武器的",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/QuickFire/Lores/1",
+      "en_us": "&7of all Weapons by 25%.",
+      "zh_cn": "&7射速提升25%。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/QuickFire/Lores/2",
+      "en_us": "",
+      "zh_cn": "",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    },
+    {
+      "key": "/Perks/QuickFire/Lores/3",
+      "en_us": "&8&oActive until death.",
+      "zh_cn": "&8&o效果持续至死亡。",
+      "translation_origin": "project_self_translation_user_authorized",
+      "format_origin": "Phloxz 1.8 candidate",
+      "format_tokens_preserved": true,
+      "original_hypixel_color_verified": false
+    }
+  ],
+  "format_rule": "每行色码/格式码顺序和占位符逐一验证相同；后续翻译尽量用带样式的文本片段，避免重排导致颜色落到错误词上。",
+  "color_boundary": "能够保证相对于所采用原文的色码保留；社区配置颜色未被原服画面验证的部分仍不能保证原服一致。",
+  "remaining": [
+    "Gold Digger",
+    "全部聊天/标题/书页/观战/菜单状态",
+    "未有原服颜色证据的字段"
+  ]
+}

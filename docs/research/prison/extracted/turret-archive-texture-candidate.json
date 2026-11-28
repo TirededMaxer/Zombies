@@ -1,0 +1,42 @@
+{
+  "status": "archive_texture_bound_to_provisional_part_model",
+  "source_entity_file": "docs/research/prison/extracted/downloaded-map-entities.json",
+  "sample_position": [
+    12.5,
+    56.25,
+    -24.5
+  ],
+  "sample_equipment": [
+    {},
+    {},
+    {},
+    {},
+    {
+      "id": "minecraft:skull",
+      "Count": 1,
+      "tag": {
+        "SkullOwner": {
+          "Id": "04049c90-d3e9-4621-9caf-0000aaa14396",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzVmZDc1MTZkZGJjODFhOWM4MWMxZDllMWMyYzk4ODBkMjNhZTE2M2IzZmIyMTZlZTBjYzQzOTE3YTg4MjgifX19"
+              }
+            ]
+          }
+        },
+        "display": {
+          "Name": "§9Turret"
+        }
+      },
+      "Damage": 3
+    }
+  ],
+  "url": "https://textures.minecraft.net/texture/75fd7516ddbc81a9c81c1d9e1c2c9880d23ae163b3fb216ee0cc43917a8828",
+  "asset": "docs/research/prison/assets/turret-archive-texture.png",
+  "sha256": "27047c54ad508b7e2ee24cf354431cf69b7b902678a66f57aed7744d0b0cfc80",
+  "scope": "Used only in incomplete Prison part candidate content; not a complete released Profile.",
+  "same_bytes_as": "docs/research/prison/sources/turret-head-14396.png",
+  "visual_reference": "docs/research/prison/sources/official-turret.png",
+  "visual_observation": "Archive/candidate skin has the red/black central lens, white shell and grey side marks visible in the official deployed-turret photo. Part pose, facing and hidden-face identity are not certified by that photo."
+}

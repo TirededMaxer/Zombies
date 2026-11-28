@@ -1,0 +1,40 @@
+{
+  "reviewed_at_utc": "2026-11-03T09:26:10.886584+00:00",
+  "sources": [
+    {
+      "url": "https://hypixel.net/threads/june-arcade-zombies-prison-patch-notes.5701277/",
+      "published": "2024-06-26",
+      "facts": [
+        "Buildable pickups reward100Gold to every player",
+        "Normal turret5HP/5shotspersecond; Quantum6shotspersecond",
+        "Black Hole Gun ammo capacity8 and explosion20HP",
+        "Prison shop purchase must not fire held weapon"
+      ]
+    },
+    {
+      "url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+      "facts": [
+        "Power Switch1000Gold and required for machines",
+        "Team Machine Ammo Supply1000, Full Revive2000 at buyer position",
+        "Dragon Wrath3000then+1000perpurchase;40tick delay and15block radius"
+      ]
+    }
+  ],
+  "compiled_ammo_semantics": {
+    "path": "src/main/java/io/github/tirededmaxer/zombies/definition/WeaponDefinition.java",
+    "reserve_capacity_json": "Historical field is totalCapacity; actualreserve=totalCapacity-clipCapacity",
+    "black_hole_gun": {
+      "total": 8,
+      "loaded": 1,
+      "reserve": 7
+    }
+  },
+  "scope": "Source/runtime review for native commerce and acquired-secret tests. Does not establish any pending probe outcome or full-game/client acceptance.",
+  "retained_video_review": {
+    "path": "build/prison/black-hole-combat-overview/frame-0010.png",
+    "sha256": "a3e8ec6b95a9f2b5cde315295b34cd4535181e446b9975cd0820ee83d090591a",
+    "seconds": 100,
+    "source_video": "docs/research/prison/video/black-hole-original.mp4",
+    "observed": "Original inventory tooltip: Black Hole Gun, FLINT silhouette,20HP,ammo8,magazine1,fire2.00s,reload3.0s. Edited playback does not measure exact projectile lifetime."
+  }
+}

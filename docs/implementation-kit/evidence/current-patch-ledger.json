@@ -1,0 +1,1195 @@
+{
+  "date": "2026-10-04",
+  "status": "official_boundaries_not_exhaustive_server_changelog",
+  "ordering": "按公告日排序；汇总、预告、回溯说明在timing/kind单独标注",
+  "records": [
+    {
+      "id": "launch",
+      "date": "2017-07-05",
+      "title": "v0.1 首次发布",
+      "author": "aPunch",
+      "source_file": "sources/official-2017-launch-visible.txt",
+      "url": "https://hypixel.net/threads/introducing-hypixel-zombies-play-it-now-in-the-ptl.1202632/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "rounds.story",
+          "detail": "v0.1 共30回合，完成第30回合获胜。",
+          "categories": [
+            3
+          ],
+          "before": null,
+          "after": 30,
+          "kind": "announced_change"
+        },
+        {
+          "field": "controls",
+          "detail": "右键射击/开门/买武器，左键装填，潜行修窗/救援；经验条显示弹药。",
+          "categories": [
+            2,
+            6,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "death.next_round",
+          "detail": "未救起会死亡；幸存队友过关后下一回合返回。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "economy.core",
+          "detail": "击杀、修窗获得Gold，购买区域、武器和强化；开启电源使用机器。",
+          "categories": [
+            4
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "rejoin",
+      "date": "2017-07-19",
+      "title": "重连及未公开数值的平衡调整",
+      "author": "aPunch",
+      "source_file": "sources/official-2017-rejoin-visible.txt",
+      "url": "https://hypixel.net/threads/zombies-rejoin.1239650/post-10189729",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "rejoin.entry",
+          "detail": "PTL NPC提供重连入口；不确定期限和各状态分支。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "pregame.leaderboard",
+          "detail": "加入最快通关榜。",
+          "categories": [
+            2
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "rounds.weapons.map",
+          "detail": "调整回合、枪械、地图漏洞并加入彩蛋，未列具体差量。",
+          "categories": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "v02",
+      "date": "2017-08-16",
+      "title": "v0.2",
+      "author": "aPunch",
+      "source_file": "sources/official-v02-visible.txt",
+      "url": "https://hypixel.net/threads/zombies-v0-2-patch-endless-mode-harder-difficulties.1277872/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "modes",
+          "detail": "加入Endless（最初100回合上限）；Story保留30；Normal降低难度；Hard/RIP加入两种模式。",
+          "categories": [
+            2,
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "weapons.roster",
+          "detail": "加入Gold Digger、Zombie Zapper、The Puncher。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "weapons.balance",
+          "detail": "Rifle、Elder Gun伤害加强，未给前后值。",
+          "categories": [
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "soaker.particles",
+          "detail": "改变Zombie Soaker粒子，未给粒子参数。",
+          "categories": [
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "map.exploits",
+          "detail": "修复地图漏洞，未给方块差分。",
+          "categories": [
+            1
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "v03",
+      "date": "2017-10-19",
+      "title": "v0.3",
+      "author": "aPunch",
+      "source_file": "sources/official-2017-v03-visible.txt",
+      "url": "https://hypixel.net/threads/zombies-v0-3-play-the-new-map-bad-blood.1388612/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "down.room",
+          "detail": "队友可看到倒地玩家所在房间，文本字节/颜色未给。",
+          "categories": [
+            2,
+            7,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "map.exploits",
+          "detail": "修复Dead End地图漏洞，未给坐标。",
+          "categories": [
+            1
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "maps.bad_blood",
+          "detail": "新增Bad Blood内容单独归档，不并入Dead End。",
+          "categories": [
+            3,
+            5,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "other_map"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "normal_nerf",
+      "date": "2017-11-16",
+      "title": "普通难度调整",
+      "author": "Jayavarmen",
+      "source_file": "sources/official-2017-normal-balance-visible.txt",
+      "url": "https://hypixel.net/threads/zombies-normal-difficulty-is-now-easier-more-fun.1426518/",
+      "scope": "明确Normal；不得把削弱外推Hard/RIP",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "normal.balance",
+          "detail": "降低两地图Normal难度，主要前期回合；Dead End重点削弱Pigmen、Wolves、Empowered Zombies。未公布HP、攻击或数量差量。",
+          "categories": [
+            3,
+            5
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "state2018",
+      "date": "2018-05-09",
+      "title": "State of Zombies",
+      "author": "aPunch",
+      "source_file": "sources/official-2018-may-visible.txt",
+      "url": "https://hypixel.net/threads/state-of-zombies-may-2018.1655047/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "maps.bad_blood",
+          "detail": "Bad Blood此前临时撤下；公告未给实际撤下日。",
+          "categories": [
+            2
+          ],
+          "before": null,
+          "after": null,
+          "kind": "availability_report"
+        },
+        {
+          "field": "roadmap.arcade",
+          "detail": "迁入Arcade、修复Zapper仍是预告；实际发布另见6月公告。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "roadmap"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "arcade_release",
+      "date": "2018-06-21",
+      "title": "迁入Arcade",
+      "author": "ConnorLinfoot",
+      "source_file": "sources/official-2018-june-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-update-zombies-hide-and-seek-and-more.1706643/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "modes",
+          "detail": "移除Hard/RIP及所有Endless；Dead End和Bad Blood保留Normal。",
+          "categories": [
+            2,
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "zapper.chain",
+          "detail": "修复Zapper连锁伤害故障；未给范围/目标数。",
+          "categories": [
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "economy.arcade",
+          "detail": "加入回合/胜利Arcade币、成就及挑战，不能混作局内Gold。",
+          "categories": [
+            4,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "map.exploits",
+          "detail": "地图漏洞修复，未给逐方块差异。",
+          "categories": [
+            1
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "summer2018",
+      "date": "2018-07-17",
+      "title": "Arcade Summer Update II",
+      "author": "aPunch",
+      "source_file": "sources/official-2018-july-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-summer-update-ii-hide-and-seek-and-bugfixes.1751303/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "economy.arcade.multiplier",
+          "detail": "Arcade奖励币收益提高10倍；不是局内命中Gold乘10。",
+          "categories": [
+            4
+          ],
+          "before": null,
+          "after": 10,
+          "kind": "announced_change"
+        },
+        {
+          "field": "soaker.tooltip",
+          "detail": "修复Zombie Soaker属性说明拼写；未给具体替换文本，不能据此独自把3blockX解释为倍率。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "roadmap.difficulties",
+          "detail": "四人队伍Hard/RIP尚为后续更新计划，9月才有发布记录。",
+          "categories": [
+            2,
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "roadmap"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "sep2018",
+      "date": "2018-09-06",
+      "title": "Zombies Update",
+      "author": "aPunch",
+      "source_file": "sources/official-2018-september-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-zombies-update-and-miniwalls-maps.1814731/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "pistol.ultimate.clip",
+          "detail": "确保每次双发。",
+          "categories": [
+            6
+          ],
+          "before": 15,
+          "after": 14,
+          "kind": "announced_change"
+        },
+        {
+          "field": "pistol.ultimate.ammo",
+          "detail": "终极手枪最大弹药调整。",
+          "categories": [
+            6
+          ],
+          "before": 450,
+          "after": 448,
+          "kind": "announced_change"
+        },
+        {
+          "field": "chest.name",
+          "detail": "宝箱英文名称变更。",
+          "categories": [
+            2,
+            8
+          ],
+          "before": "Weapons Chest",
+          "after": "Lucky Chest",
+          "kind": "announced_change"
+        },
+        {
+          "field": "powerup.insta_kill.icon",
+          "detail": "秒杀图标剑改为骷髅头。",
+          "categories": [
+            2
+          ],
+          "before": "sword",
+          "after": "skull",
+          "kind": "announced_change"
+        },
+        {
+          "field": "pregame.practice",
+          "detail": "增加练习枪和靶。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": false,
+          "after": true,
+          "kind": "announced_change"
+        },
+        {
+          "field": "down.red_tint",
+          "detail": "倒地增加红色屏幕效果。",
+          "categories": [
+            2,
+            7
+          ],
+          "before": false,
+          "after": true,
+          "kind": "announced_change"
+        },
+        {
+          "field": "sound.lifecycle",
+          "detail": "加入开局、下一回合、结束提示声音。具体ID/音高/音量未给。",
+          "categories": [
+            9
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "sound.powerup",
+          "detail": "各补给加入独立激活声音。",
+          "categories": [
+            9
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "time.limit_minutes",
+          "detail": "游戏时限变更。",
+          "categories": [
+            3
+          ],
+          "before": 90,
+          "after": 120,
+          "kind": "announced_change"
+        },
+        {
+          "field": "armor.shop",
+          "detail": "展示现有护甲及购买后护甲。",
+          "categories": [
+            2
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "party.difficulty",
+          "detail": "Hard/RIP返回DE/BB；需四人队伍，队长改难度，队员可查看。",
+          "categories": [
+            2,
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "pregame.leaderboards",
+          "detail": "最快通关榜改为累计存活回合榜；次日补记恢复。",
+          "categories": [
+            2
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "mob.hp.corrections",
+          "detail": "修复部分回合部分怪种错误HP，未给条目。",
+          "categories": [
+            3,
+            5
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "bugfixes",
+          "detail": "修复补给条停在0.1s、假名倒地皮肤、子弹粒子穿屏障、候场等级颜色、老玩家射击提示。",
+          "categories": [
+            2,
+            5,
+            6,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "sep2018_restore",
+      "date": "2018-09-07",
+      "title": "主帖补记：恢复最快榜",
+      "author": "aPunch",
+      "source_file": "sources/official-2018-september-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-zombies-update-and-miniwalls-maps.1814731/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "同一公告内明确标注 September 7th 的追加说明",
+      "changes": [
+        {
+          "field": "pregame.leaderboards",
+          "detail": "DE/BB同时有累计存活回合榜和最快通关榜；不能把9月6日暂时删除状态带入7日后工作配置。",
+          "categories": [
+            2
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "march2019",
+      "date": "2019-03-01",
+      "title": "Arcade Update 1/2",
+      "author": "OrangeMarshall",
+      "source_file": "sources/official-2019-march-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-update-1-2-new-leaderboards-stats-npc-game-improvements-and-more.1972009/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告3月1日，主帖最后编辑3月4日；不将全部编辑视为1日逐项部署",
+      "changes": [
+        {
+          "field": "death.corpse",
+          "detail": "超时未救起或离开游戏，身体现在继续留在地面。未给清理时机。",
+          "categories": [
+            2,
+            7
+          ],
+          "before": null,
+          "after": "persists_after_death",
+          "kind": "announced_change"
+        },
+        {
+          "field": "rewards.fix",
+          "detail": "修复长局倒地崩溃以及无法获得金币/经验/排行榜奖励。",
+          "categories": [
+            4,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "arcade.global_ui",
+          "detail": "全Arcade候场名字/Tab按等级格式化；欢迎消息改在候场加入发送；采用新奖励摘要，结束后延迟显示。",
+          "categories": [
+            2,
+            4,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "dec2020",
+      "date": "2020-12-10",
+      "title": "Bug Patch December 2020",
+      "author": "TheBirmanator",
+      "source_file": "sources/official-2020-december-visible.txt",
+      "url": "https://hypixel.net/threads/bug-patch-december-2020.3623223/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "tutorial.currency",
+          "detail": "仅教学书的货币名称纠正。",
+          "categories": [
+            2,
+            8
+          ],
+          "before": "coins",
+          "after": "gold",
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "summer2021",
+      "date": "2021-06-30",
+      "title": "夏季成就",
+      "author": "Sylent",
+      "source_file": "sources/official-2021-summer-visible.txt",
+      "url": "https://hypixel.net/threads/summer-update-sale-achievements-and-more.4350557/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "seasonal.achievements",
+          "detail": "新增用Soaker/Flamethrower各击杀10只僵尸的夏季成就；不是武器伤害改动。",
+          "categories": [
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "seasonal"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "oct2021",
+      "date": "2021-10-21",
+      "title": "Arcade Cosmetics等",
+      "author": "Hypixel Team",
+      "source_file": "sources/death-retention-2021-official-source.json",
+      "url": "https://hypixel.net/threads/arcade-update-cosmetics-achievements-and-more.4520048/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "spectator.revive",
+          "detail": "修复旁观者救援。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "emptygun.durability",
+          "detail": "空弹左击丢枪改善，仍可反复打坏；不能写成永久不可破坏。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "tooltip.rounding",
+          "detail": "小数显示修正，未给完整前后值。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "fast_revive.report",
+          "detail": "当时Fast Revive问题仍调查中，不是具体阈值证明。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "investigation"
+        },
+        {
+          "field": "cosmetics",
+          "detail": "Zombies支持移动轨迹和胜利舞；玩家粒子不能全部归为武器效果。",
+          "categories": [
+            2,
+            6,
+            9
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "该保存文件是先前web读取的研究者摘要；新增浏览器DOM未成功展开正文，不能伪装为原文。"
+    },
+    {
+      "id": "feb2022",
+      "date": "2022-02-08",
+      "title": "Bug Fixes February 2022",
+      "author": "OrangeMarshall",
+      "source_file": "sources/official-2022-february-visible.txt",
+      "url": "https://hypixel.net/threads/bug-fixes-february-2022.4784665/",
+      "scope": "Zombies女巫；非DE怪种新增证明",
+      "timing": "近期修复汇总；精确部署日未知",
+      "changes": [
+        {
+          "field": "witch.spectator",
+          "detail": "修复女巫索敌旁观者；并不证明女巫是Dead End怪种。",
+          "categories": [
+            3,
+            5
+          ],
+          "before": null,
+          "after": null,
+          "kind": "other_map"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "replay2022",
+      "date": "2022-10-11",
+      "title": "Replay System Update",
+      "author": "OrangeMarshall",
+      "source_file": "sources/official-2022-replay-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-games-wool-wars-support-new-features-and-fixes-replay-system-update.5117168/post-36733668",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "replay.support",
+          "detail": "所有Zombies模式可回放；只支持部分浮空字。回放控制栏不属于局内死亡UI。",
+          "categories": [
+            2,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "evidence_capture_boundary"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "march2023",
+      "date": "2023-03-02",
+      "title": "Bug Fixes March 2023",
+      "author": "OrangeMarshall",
+      "source_file": "sources/official-2023-march-visible.txt",
+      "url": "https://hypixel.net/threads/bug-fixes-march-2023.5285394/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "此前数月修复汇总；不能将3月2日作每项精确切换日",
+      "changes": [
+        {
+          "field": "spectator.revive",
+          "detail": "再次列出旁观者救援修复，不推断期间始终存在或哪天回归。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "round.counter",
+          "detail": "修复怪数计数破坏导致提前结束回合。",
+          "categories": [
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "difficulty.midgame",
+          "detail": "修复开局后仍能改难度。",
+          "categories": [
+            2,
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "hologram.shoot",
+          "detail": "修复看向浮空字不能射击。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "rejoin.armor",
+          "detail": "修复重连不保留护甲。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "jan2024",
+      "date": "2024-01-15",
+      "title": "Arcade/Build Battle修复",
+      "author": "2008Choco",
+      "source_file": "sources/official-2024-patch-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-build-battle-bug-fix-patch-arcade-maps-january-2024.5541780/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "powerup.hologram",
+          "detail": "补给浮空字残留、救援/补给信息阻断交互修复。",
+          "categories": [
+            2,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "mob.fire_cleanup",
+          "detail": "产生投射物的怪先死亡后，落地火焰清理修复。",
+          "categories": [
+            3,
+            5
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "rejoin.armor",
+          "detail": "特定退出/旁观/重连/下一回合护甲丢失修复。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "round.credit",
+          "detail": "回合结束需仍在场才计存活回合；离开玩家成就修复。",
+          "categories": [
+            3,
+            4,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "jan2024_reply",
+      "date": "2024-01-15",
+      "title": "开发者回复47/52",
+      "author": "2008Choco",
+      "source_file": "sources/official-2024-patch-page3-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-build-battle-bug-fix-patch-arcade-maps-january-2024.5541780/post-39259736",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "证明此日设计解释；规则首次引入日期未知",
+      "changes": [
+        {
+          "field": "fast_revive.suppression",
+          "detail": "时间窗口内频繁倒地会抑制Fast Revive，属有意设计；次数和时间阈值未公布。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "confirmed_design_at_date"
+        },
+        {
+          "field": "hologram.interaction",
+          "detail": "商店/门浮空字需要交互；救援/补给/信息类应允许交互穿过。见同页52楼。",
+          "categories": [
+            2,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "jan2024_hotfix",
+      "date": "2024-01-16",
+      "title": "回复64/80 热修复",
+      "author": "2008Choco",
+      "source_file": "sources/official-2024-patch-page4-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-build-battle-bug-fix-patch-arcade-maps-january-2024.5541780/post-39261950",
+      "scope": "购买通用问题与AA特定补弹须逐项分开",
+      "timing": "两条回复分别15/16日；完成部署时刻未知",
+      "changes": [
+        {
+          "field": "purchase.hotfix",
+          "detail": "15日回复64购买问题修复逐步部署；16日回复80双管满弹补弹扣款修复。",
+          "categories": [
+            4,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "ammo.compatibility",
+          "detail": "双管/霰弹共享补弹有意，Rainbow/Rifle共享无意；AA武器不能引入DE。",
+          "categories": [
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "other_map"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "prison_release",
+      "date": "2024-06-20",
+      "title": "Prison发布：通用改动",
+      "author": "mrkeith",
+      "source_file": "sources/official-2024-prison-release-visible.txt",
+      "url": "https://hypixel.net/threads/hypixel-zombies-brand-new-prison-map-june-2024.5695258/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "scoreboard.room",
+          "detail": "计分板持续展示所在区域。",
+          "categories": [
+            2,
+            8
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "shop.zone",
+          "detail": "商店须在玩家当前区域且区域已开启才可用，修复跨区购买。",
+          "categories": [
+            1,
+            2,
+            4
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "bossbar.shoot",
+          "detail": "修复贴近有Boss条的僵尸时右键射击被吞。",
+          "categories": [
+            3,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "next_game.reset",
+          "detail": "修复同服多局间护甲/生命/技能残留。",
+          "categories": [
+            2,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "revive.out_of_bounds",
+          "detail": "修复救援传出地图。",
+          "categories": [
+            1,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "team_machine.revive_location",
+          "detail": "队伍机器救活的玩家传到操作者。此前位置规则未给。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": "machine_user_position",
+          "kind": "announced_change"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    },
+    {
+      "id": "prison_followup",
+      "date": "2024-06-26",
+      "title": "Prison后续补丁：旧地图窗口恢复",
+      "author": "mrkeith",
+      "source_file": "sources/official-2024-prison-followup-visible.txt",
+      "url": "https://hypixel.net/threads/june-arcade-zombies-prison-patch-notes.5701277/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "spawn.window_activation_radius",
+          "detail": "明确说明Prison发布时所有地图从50格改成40格；本补丁把其他地图恢复50格。DE属于其他地图。",
+          "categories": [
+            1,
+            3
+          ],
+          "before": 40,
+          "after": 50,
+          "kind": "announced_change"
+        },
+        {
+          "field": "spawn.window_release_retroactive",
+          "detail": "回溯证明Prison发布之前窗口距离50格，发布时40格。不是把50格外推到2017首发。",
+          "categories": [
+            3
+          ],
+          "before": 50,
+          "after": 40,
+          "kind": "retrospective_boundary"
+        },
+        {
+          "field": "prison.section_spawns",
+          "detail": "同区域全部窗口启用的新逻辑明确只适用Prison。",
+          "categories": [
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "other_map"
+        },
+        {
+          "field": "prison.balance",
+          "detail": "炮塔5发/秒每发5HP、建造部件每人100Gold等明确Prison专属，不进入DE。",
+          "categories": [
+            3,
+            4,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "other_map"
+        }
+      ],
+      "limits": "只确认启用距离数字；距离度量、Y轴、玩家状态、抽样权重、边界<或<=、窗口重试未给。"
+    },
+    {
+      "id": "sep2025",
+      "date": "2025-09-30",
+      "title": "Arcade Bug Fixes",
+      "author": "2008Choco",
+      "source_file": "sources/official-2025-september-visible.txt",
+      "url": "https://hypixel.net/threads/arcade-bug-fixes-september-2025.5986071/",
+      "scope": "Dead End 或 Zombies 通用",
+      "timing": "公告日期；不精确到服务实例部署时刻",
+      "changes": [
+        {
+          "field": "perks.full_swap",
+          "detail": "满技能槽替换失败修复。",
+          "categories": [
+            2,
+            4
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "weapon.client_durability",
+          "detail": "1.8客户端武器打玩家导致本地耐久减少修复。",
+          "categories": [
+            2,
+            6
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "rejoin.downed_armor",
+          "detail": "倒地退出重连丢护甲修复。",
+          "categories": [
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "armor.mixed_tier",
+          "detail": "已买钻石装备后不能购买其他部位低级护甲修复。",
+          "categories": [
+            2,
+            4
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "extra_weapon.placeholder",
+          "detail": "替换Extra Weapon后Gun #3染料未清理修复。",
+          "categories": [
+            2,
+            7
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "powerup.height",
+          "detail": "补给物品生成过高撞上浮空字修复，未给高度值。",
+          "categories": [
+            2
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "spawn.no_zone",
+          "detail": "不在区域内的玩家刷怪逻辑改善，未给算法。",
+          "categories": [
+            3
+          ],
+          "before": null,
+          "after": null,
+          "kind": "announced_change"
+        },
+        {
+          "field": "other_maps",
+          "detail": "Clown索敌和Prison工作台提示另记；不把它们当DE怪种或工作台功能。",
+          "categories": [
+            2,
+            3,
+            5
+          ],
+          "before": null,
+          "after": null,
+          "kind": "other_map"
+        }
+      ],
+      "limits": "未列出的字段不由本公告证明不变"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": "source_context_only_not_numeric_trigger_measurement",
+  "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "source_video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "inspected": [
+    {
+      "frame": {
+        "ordinal": 2,
+        "source_frame": 25350,
+        "seconds": 845.0,
+        "requested_seconds": [
+          845.0
+        ],
+        "file": "build/prison/shady-corrupted-source-context/frame-0002.png",
+        "sha256": "3f2250f78b1094b476ff144b25c782675725e2a8b24972b1c37871c024dc68d1"
+      },
+      "observation": "R13 Yard wall/corridor context; no complete Shady distance transition is shown in this frame."
+    },
+    {
+      "frame": {
+        "ordinal": 8,
+        "source_frame": 45000,
+        "seconds": 1500.0,
+        "requested_seconds": [
+          1500.0
+        ],
+        "file": "build/prison/shady-corrupted-source-context/frame-0008.png",
+        "sha256": "ecf2dc265a1b969d6313b2ea59cfecb52d73734158999a9cfe1700e8fa445b06"
+      },
+      "observation": "R20 Basement Corridor, diamond lower-armor boss attacker and10enemies remaining. Does not identify an exact Headless trigger or numeric HP threshold."
+    }
+  ],
+  "scope": "Twelve source frames retained, two inspected for context.8block Shady range and quarter-HP summon policy remain explicit working choices, not frame-derived source facts."
+}

@@ -1,0 +1,223 @@
+{
+  "video_sources": [
+    {
+      "id": "LAdkYfyA-dY",
+      "url": "https://www.youtube.com/watch?v=LAdkYfyA-dY",
+      "title": "MINECRAFT HYPIXEL ZOMBIES! *FIRST TIME RIP*",
+      "uploader": "DiaryOfAnotherGay",
+      "publication_date": "2018-06-09",
+      "scoreboard_date_visible": "06/03/18",
+      "map": "Dead End",
+      "mode_visible": "Story (Normal)",
+      "duration_seconds": 691.901,
+      "client_version": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "Custom font, GUI, item textures, hearts and crosshair; facecam partly obscures leaderboards.",
+        "Title RIP is not the observed difficulty: scoreboard says Story (Normal).",
+        "Edited recording: lobby countdown jumps; no exact timing or click-event proof."
+      ],
+      "observations": [
+        {
+          "file": "images/tutorial-diary-page1-069.985.jpg",
+          "video_time_seconds": 69.985155,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Page1of2 complete heading/body/HIDE/CONTROLS, same words as2017Gaara.",
+            "ZOMBIES sidebar, mapDeadEnd,4/4,20s,mini94A.",
+            "Leaderboard lower section Your Position, N/A, Click to toggle!, All Normal Hard RIP; Normal green."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        },
+        {
+          "file": "images/tutorial-diary-page2-072.334.jpg",
+          "video_time_seconds": 72.33365,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Page2of2, Controls black bold underlined; four action instructions.",
+            "HIDE darkred bold, GO BACK green bold, Done gray below book.",
+            "No hover tooltip visible."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        },
+        {
+          "file": "images/tutorial-diary-normal-090.182.jpg",
+          "video_time_seconds": 90.182213,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Date06/03/18,Round1,ZombiesLeft8,Story(Normal),time0:10.",
+            "This is not RIP difficulty despite video title."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        }
+      ]
+    },
+    {
+      "id": "Nj-LNo_YYw4",
+      "url": "https://www.youtube.com/watch?v=Nj-LNo_YYw4",
+      "title": "Hypixel - First experience playing zombies",
+      "uploader": "The Uknown King",
+      "publication_date": "2017-07-26",
+      "scoreboard_date_visible": "07/26/17",
+      "map": "Dead End",
+      "duration_seconds": 334.961,
+      "client_version": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "Chat is visually transcribed; exact whitespace, separator length and formatting bytes unavailable.",
+        "No complete book, hover or inventory GUI at sampled opening times."
+      ],
+      "observations": [
+        {
+          "file": "images/tutorial-king-countdown-004.093.jpg",
+          "video_time_seconds": 4.092887,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Red central1; chat countdown10/5/4/3/2/1; last line uses singularsecond.",
+            "Green leaderboard-toggle confirmation with cyan/boldDeadEnd.",
+            "MapDeadEnd,4/4,1s,mini194S; book0,bed8,selectedempty3 (zero based)."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        },
+        {
+          "file": "images/tutorial-king-intro-011.085.jpg",
+          "video_time_seconds": 11.084996,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Complete yellow bold starting instructions, white boldZombies heading, green separator.",
+            "R1,8remaining,time0:06; yellow/grayRIGHT-CLICK shooting prompt."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        }
+      ]
+    },
+    {
+      "id": "3BbiwRnXf-Q",
+      "url": "https://www.youtube.com/watch?v=3BbiwRnXf-Q",
+      "title": "Hypixel Zombies #1",
+      "uploader": "TheGamingDuo",
+      "publication_date": "2017-07-14",
+      "scoreboard_date_visible": null,
+      "map": "Dead End",
+      "duration_seconds": 684.521,
+      "client_version": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "Single expanded chat history, not continuous event timing.",
+        "Chat input /achat and usage error are player actions, not Zombies tutorial messages."
+      ],
+      "observations": [
+        {
+          "file": "images/tutorial-duo-cancel-007.025.jpg",
+          "video_time_seconds": 7.025296,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Red not-enough-players/start-cancelled message, then quit/join and renewed20s countdown in chat history.",
+            "MapDeadEnd,4/4,12s,mini24A; selectedbook0/bed8."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        }
+      ]
+    }
+  ],
+  "page_two": {
+    "frame": "images/tutorial-diary-page2-072.334.jpg",
+    "counter": "Page 2 of 2",
+    "heading": {
+      "text": "Controls",
+      "appearance": "black bold underlined"
+    },
+    "lines_normalized_for_wrapping": [
+      "RIGHT-CLICK to shoot.",
+      "LEFT-CLICK to reload.",
+      "HOLD SNEAK to repair windows and revive teammates.",
+      "RIGHT-CLICK to use machines and weapon shops."
+    ],
+    "colors": "Action phrases gold/yellow, explanatory text black; darkred HIDE and green GO BACK both bold.",
+    "button_underlines_certified": null,
+    "sequence": [
+      {
+        "time": 69.985155,
+        "state": "page1,20s"
+      },
+      {
+        "time": 71.394252,
+        "state": "page1,19s, lower-right page arrow colored under cursor; inspected but not saved"
+      },
+      {
+        "time": 72.33365,
+        "state": "page2,18s"
+      },
+      {
+        "time": 73.273048,
+        "state": "book closed,15s; inspected but not saved"
+      }
+    ],
+    "boundary": "Page1→Page2 is observed, but no CONTROLS text-click, GO BACK text-click, HIDE result or hover wording. Countdown jumps prevent duration inference.",
+    "candidate_crosscheck": "Four control sentences and HIDE/GO BACK labels agree with public archive. GO BACK visible label is now independently corroborated; behavior remains candidate."
+  },
+  "pregame_messages": {
+    "cancel_frame": "images/tutorial-duo-cancel-007.025.jpg",
+    "cancel": {
+      "text": "We don't have enough players! Start cancelled.",
+      "appearance": "red"
+    },
+    "chat_history_after_cancel": [
+      "Flash52302 has quit!",
+      "Treffis has joined (4/4)!",
+      "The game starts in 20 seconds!"
+    ],
+    "boundary": "Shown history supports cancellation and renewed countdown; no exact player-count gate, debounce or packet ordering inferred.",
+    "countdown_frame": "images/tutorial-king-countdown-004.093.jpg",
+    "countdown_values_visible": [
+      10,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "countdown_plural": "The game starts in {n} seconds!",
+    "countdown_singular": "The game starts in 1 second!",
+    "countdown_appearance": "Words yellow;10 gold/orange;5/4/3/2/1 red in this chat sample. Central1 red; sidebar1s green.",
+    "leaderboard_toggle": {
+      "text": "You have toggled the leaderboards to show Dead End positions!",
+      "appearance": "green, with Dead End cyan/bold"
+    },
+    "leaderboard_boundary": "2017 map-toggle message and2018 difficulty labels are distinct observations, not proof of identical interaction implementation."
+  },
+  "opening_chat": {
+    "frame": "images/tutorial-king-intro-011.085.jpg",
+    "heading": "Zombies",
+    "body": "Fight with your teammates against oncoming hoards of Zombies and other dangerous mobs. Progress through the map to buy better weapons and armor in order to defend against upgraded enemies. Survive as many rounds as possible!",
+    "appearance": "Heading white bold; body yellow bold; green horizontal separator. Visually centered within chat, exact spaces and separator glyph count not certified.",
+    "spelling_note": "Retain visible hoards; do not silently correct to hordes.",
+    "boundary": "This is visible introductory text, not a claim of endless gameplay or a rule beyond30rounds."
+  },
+  "still_missing": [
+    "book hover text and item lore",
+    "HIDE command and persistence behavior",
+    "CONTROLS/GO BACK text-link behavior",
+    "bed tooltip and exit confirmation",
+    "complete spectator and player inventory",
+    "raw sounds",
+    "official Simplified Chinese",
+    "coherent fully evidenced version"
+  ],
+  "hover_followup": {
+    "file": "data/tutorial-hover-observations.json",
+    "resolution": "CONTROLS/GO BACK hover and visible navigation now corroborated in07/05/17video; HIDE remains missing."
+  }
+}

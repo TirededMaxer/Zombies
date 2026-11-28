@@ -1,0 +1,155 @@
+{
+  "scope": "Dead End rescue follow-up, source-specific observations, no accepted exact mechanical constants",
+  "video_source": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+  "scoreboard_date": "04/25/22",
+  "client_version": "1.16.5",
+  "frames": [
+    {
+      "file": "images/BV1LR4y1P7cm-1634.365.png",
+      "video_time_seconds": 1634.364605,
+      "state": "revive_nearby_prompt",
+      "visible_text_normalized": "按住shift来救援britishlime。",
+      "format_codes": null,
+      "world_coordinates": null,
+      "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+      "observations": [
+        "按住shift来救援britishlime。"
+      ],
+      "colors": {
+        "player_name": "aqua",
+        "other_text": "yellow/gold, dim in nearby prompt"
+      }
+    },
+    {
+      "file": "images/BV1LR4y1P7cm-1634.963.png",
+      "video_time_seconds": 1634.962526,
+      "state": "revive_sequence_0",
+      "visible_text_normalized": "Reviving britishlime - 1.1s",
+      "format_codes": null,
+      "world_coordinates": null,
+      "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+      "observations": [
+        "Reviving britishlime - 1.1s"
+      ],
+      "colors": {
+        "Reviving": "dark green",
+        "player_name": "aqua",
+        "separator": "gray",
+        "remaining_time": "red"
+      }
+    },
+    {
+      "file": "images/BV1LR4y1P7cm-1635.305.png",
+      "video_time_seconds": 1635.305369,
+      "state": "revive_sequence_10",
+      "visible_text_normalized": "Reviving britishlime - 0.9s",
+      "format_codes": null,
+      "world_coordinates": null,
+      "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+      "observations": [
+        "Reviving britishlime - 0.9s",
+        "Selected diamond hoe remains; EXP ammo changes from 70 to 69 while revival continues."
+      ],
+      "colors": {
+        "Reviving": "dark green",
+        "player_name": "aqua",
+        "separator": "gray",
+        "remaining_time": "red"
+      }
+    },
+    {
+      "file": "images/BV1LR4y1P7cm-1635.586.png",
+      "video_time_seconds": 1635.585916,
+      "state": "revive_sequence_20",
+      "visible_text_normalized": "Reviving britishlime - 0.6s",
+      "format_codes": null,
+      "world_coordinates": null,
+      "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+      "observations": [
+        "Reviving britishlime - 0.6s",
+        "Selection changes to enchanted shovel-shaped shotgun; revival still shows 0.6s."
+      ],
+      "colors": {
+        "Reviving": "dark green",
+        "player_name": "aqua",
+        "separator": "gray",
+        "remaining_time": "red"
+      }
+    },
+    {
+      "file": "images/BV1LR4y1P7cm-1635.882.png",
+      "video_time_seconds": 1635.881839,
+      "state": "revive_sequence_30",
+      "visible_text_normalized": "Reviving britishlime - 0.3s",
+      "format_codes": null,
+      "world_coordinates": null,
+      "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+      "observations": [
+        "Reviving britishlime - 0.3s",
+        "Selection changes to enchanted pickaxe-shaped sniper; weapon effects and dying enemies visible while revival shows 0.3s."
+      ],
+      "colors": {
+        "Reviving": "dark green",
+        "player_name": "aqua",
+        "separator": "gray",
+        "remaining_time": "red"
+      }
+    },
+    {
+      "file": "images/BV1LR4y1P7cm-1636.145.png",
+      "video_time_seconds": 1636.144526,
+      "state": "revive_sequence_40",
+      "visible_text_normalized": "yangyulu救援了britishlime!",
+      "format_codes": null,
+      "world_coordinates": null,
+      "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+      "observations": [
+        "yangyulu救援了britishlime!",
+        "Target scoreboard changes from 等待救援 to displayed gold 2,375. Local balance 4,809 -> 4,839 coincides with two kills and two +15金钱 messages; do not label this as revive gold."
+      ],
+      "colors": {
+        "rescuer_name": "green",
+        "target_name": "aqua",
+        "other_text": "yellow/gold"
+      }
+    }
+  ],
+  "direct_findings": [
+    "Nearby prompt in Chinese, subsequent rescue progress in English in same recording.",
+    "Four sampled remaining values 1.1s, 0.9s, 0.6s, 0.3s precede successful rescue.",
+    "Weapon switching and shooting occur while this rescue progresses. Do not invent a general cancellation rule that any shot or weapon change interrupts rescue."
+  ],
+  "not_proven": [
+    "Exact initial rescue duration, Fast Revive ownership or successful perk effect.",
+    "Server tick precision, client latency, start radius, line of sight, multiple-rescuer target selection.",
+    "Rescued player health or inventory restoration; the recording is the rescuer perspective.",
+    "Whether releasing sneak resets, pauses or restarts the down timer in this version.",
+    "No exact format codes or 1.8.9 rendering proof."
+  ],
+  "community_reports": [
+    {
+      "url": "https://hypixel.net/threads/zombies-reviving-inactity.5732387/",
+      "source_dom": "sources/forum-5732387-visible.txt",
+      "date": "2024-07-29 to 2024-08-18",
+      "map_in_firsthand_report": "Dead End",
+      "reported_by": "WalkerScolex (#1); ProBot (#7/#12); Melongan (#13)",
+      "paraphrase": "First poster reports repeated partial rescues followed by an inactivity kick. Replies distinguish downed immobility from death/spectating and claim interrupted rescue resets the 25-second down timer.",
+      "limits": "No video, timestamps, exact AFK threshold, reset amount or version. Initial replies disagree over network vs immobility; original poster appears to confuse down timer with AFK timer. Treat reset behavior as unverified claim, not measured specification."
+    },
+    {
+      "url": "https://hypixel.net/threads/zombies-bugs-and-suggestions.4022765/",
+      "source_dom": "sources/forum-4022765-visible.txt",
+      "author": "Percy84",
+      "posted": "2021-03-20",
+      "edited": "2021-04-23",
+      "paraphrase": "Reports intended fast/base rescue durations 0.5/1.5 seconds and failures around corners, holograms or multiple downed players. A reply proposes intentional anti-corner behavior; author says no explanation was provided.",
+      "limits": "This 2021 discussion alone establishes neither intentional behavior nor armor-stand causation. The later 2024 official reply confirms conditional Fast Revive suppression (see official-version-boundaries.json), but not every reported cause or the disputed 0.3/0.5 duration."
+    }
+  ],
+  "new_acceptance_cases": [
+    "Rescue interrupted by sneak release, leaving radius, damage, rescuer down/death, target death or disconnect.",
+    "Down-clock before/during/after partial rescue, including repeated interruption and interaction with AFK warning/kick.",
+    "Multiple rescuers and multiple downed targets; target selection and progress ownership.",
+    "Shooting, switching and reload during rescue; distinguish observed success from universal behavior."
+  ]
+}

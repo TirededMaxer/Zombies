@@ -1,0 +1,326 @@
+{
+  "profile": "DE-2024-06-26-research",
+  "rules": [
+    {
+      "id": "rule.pistol.ultimate.clip_ammo",
+      "field": "pistol.ultimate.clip_ammo",
+      "value": 14,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.pistol.ultimate.max_ammo",
+      "field": "pistol.ultimate.max_ammo",
+      "value": 448,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.chest.english_name",
+      "field": "chest.english_name",
+      "value": "Lucky Chest",
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.insta_kill.item_icon",
+      "field": "insta_kill.item_icon",
+      "value": "skull",
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.pregame.practice_gun_and_dummies",
+      "field": "pregame.practice_gun_and_dummies",
+      "value": true,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.down.red_tint",
+      "field": "down.red_tint",
+      "value": true,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.game.time_limit_minutes",
+      "field": "game.time_limit_minutes",
+      "value": 120,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.difficulty.available",
+      "field": "difficulty.available",
+      "value": [
+        "Normal",
+        "Hard",
+        "RIP"
+      ],
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.difficulty.hard_rip_access",
+      "field": "difficulty.hard_rip_access",
+      "value": "party_of_4; leader_selects; members_may_view",
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.endless.enabled",
+      "field": "endless.enabled",
+      "value": false,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "arcade_release",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.pregame.leaderboards",
+      "field": "pregame.leaderboards",
+      "value": [
+        "Total Rounds Survived",
+        "Fastest Win"
+      ],
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018_restore",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.tutorial.currency_word",
+      "field": "tutorial.currency_word",
+      "value": "gold",
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "dec2020",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.corpse.remains_after_death_or_leaving",
+      "field": "corpse.remains_after_death_or_leaving",
+      "value": true,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "march2019",
+      "use": "working_inheritance",
+      "unresolved": [
+        "cleanup timing"
+      ]
+    },
+    {
+      "id": "rule.scoreboard.current_section_visible",
+      "field": "scoreboard.current_section_visible",
+      "value": true,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "prison_release",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.shop.requires_current_open_section",
+      "field": "shop.requires_current_open_section",
+      "value": true,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "prison_release",
+      "use": "working_inheritance",
+      "unresolved": []
+    },
+    {
+      "id": "rule.team_machine.revive_destination",
+      "field": "team_machine.revive_destination",
+      "value": "machine_user_position",
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "prison_release",
+      "use": "working_inheritance",
+      "unresolved": [
+        "yaw/pitch",
+        "offset",
+        "fallback if user moves"
+      ]
+    },
+    {
+      "id": "rule.spawn.window_activation_distance_blocks",
+      "field": "spawn.window_activation_distance_blocks",
+      "value": 50,
+      "unit": "blocks",
+      "evidence_scope": "explicit_after_value_at_target_announcement",
+      "source_patch": "prison_followup",
+      "use": "target_anchor",
+      "unresolved": [
+        "distance metric",
+        "Y axis",
+        "strict vs inclusive radius",
+        "eligible players"
+      ]
+    },
+    {
+      "id": "rule.sound.lifecycle_events",
+      "field": "sound.lifecycle_events",
+      "value": [
+        "start",
+        "next_round",
+        "end"
+      ],
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": [
+        "sound IDs",
+        "pitch",
+        "volume",
+        "sequence"
+      ]
+    },
+    {
+      "id": "rule.sound.powerup.distinct_activation",
+      "field": "sound.powerup.distinct_activation",
+      "value": true,
+      "unit": null,
+      "evidence_scope": "inherited_working_value",
+      "source_patch": "sep2018",
+      "use": "working_inheritance",
+      "unresolved": [
+        "event parameters"
+      ]
+    },
+    {
+      "id": "rule.controls.shoot",
+      "field": "controls.shoot",
+      "value": "RIGHT_CLICK",
+      "use": "historical_rule_working_inheritance",
+      "source_patch": "launch",
+      "unresolved": []
+    },
+    {
+      "id": "rule.controls.reload",
+      "field": "controls.reload",
+      "value": "LEFT_CLICK",
+      "use": "historical_rule_working_inheritance",
+      "source_patch": "launch",
+      "unresolved": []
+    },
+    {
+      "id": "rule.controls.buy",
+      "field": "controls.buy",
+      "value": "RIGHT_CLICK",
+      "use": "historical_rule_working_inheritance",
+      "source_patch": "launch",
+      "unresolved": []
+    },
+    {
+      "id": "rule.controls.repair_window",
+      "field": "controls.repair_window",
+      "value": "HOLD_SNEAK",
+      "use": "historical_rule_working_inheritance",
+      "source_patch": "launch",
+      "unresolved": []
+    },
+    {
+      "id": "rule.controls.revive",
+      "field": "controls.revive",
+      "value": "HOLD_SNEAK",
+      "use": "historical_rule_working_inheritance",
+      "source_patch": "launch",
+      "unresolved": []
+    },
+    {
+      "id": "rule.story.victory_round",
+      "field": "story.victory_round",
+      "value": 30,
+      "use": "historical_rule_working_inheritance",
+      "source_patch": "launch",
+      "unresolved": []
+    },
+    {
+      "id": "official_combat_1",
+      "use": "dated_official_rule_not_complete_formula",
+      "source": "https://hypixel.net/threads/zombies-the-current-problems-noted-and-suggestions.1217218/post-10076490",
+      "date": "2017-07-09",
+      "statement": {
+        "url": "https://hypixel.net/threads/zombies-the-current-problems-noted-and-suggestions.1217218/post-10076490",
+        "date": "2017-07-09",
+        "author": "Jayavarmen",
+        "role": "Hypixel Staff / Game Designer",
+        "fact": "Headshots bypass zombie armor damage reduction; the benefit grows with stronger armor.",
+        "scope": "Dated official explanation of armor bypass. No universal numeric critical-damage multiplier, hitbox, rounding, enchantment or resistance order supplied.",
+        "context": "Reply #27 confirms the player test used round 1 and retracts the inference from equal shot counts."
+      }
+    },
+    {
+      "id": "official_combat_2",
+      "use": "dated_official_rule_not_complete_formula",
+      "source": "https://hypixel.net/threads/zombies-the-current-problems-noted-and-suggestions.1217218/post-10067277",
+      "date": "2017-07-08",
+      "statement": {
+        "url": "https://hypixel.net/threads/zombies-the-current-problems-noted-and-suggestions.1217218/post-10067277",
+        "date": "2017-07-08",
+        "author": "Jayavarmen",
+        "role": "Hypixel Staff / Game Designer",
+        "facts": [
+          "Zombies have not been given extended reach; increased speed is the explanation offered for easy hits.",
+          "Knockback already reduced, without a numeric coefficient.",
+          "Rocket Launcher nerfed earlier that morning, without before/after values."
+        ],
+        "announced_not_verified_shipped": [
+          "Further Empowered Zombie nerf intended later that day.",
+          "Texture pack planned, with no release date."
+        ],
+        "scope": "Does not prove exact vanilla AI implementation/reach units or completed delivery of future plans. Later sources must not retroactively supply the missing values."
+      }
+    },
+    {
+      "id": "rule.fast_revive.suppression",
+      "field": "fast_revive.suppression",
+      "value": "frequent_downs_within_time_window",
+      "use": "official_design_at_2024_01_15",
+      "source_patch": "jan2024_reply",
+      "threshold": null,
+      "window_seconds": null
+    },
+    {
+      "id": "rule.currency.separation",
+      "value": "match_gold_and_arcade_rewards_are_distinct",
+      "use": "implementation_constraint",
+      "source_patch": "summer2018"
+    }
+  ],
+  "source_ledger": "evidence/current-patch-ledger.json",
+  "not_executable_current_plugin_config": true
+}

@@ -1,0 +1,51 @@
+{
+  "status": "source rules with user-delegated failure branches",
+  "capacity": 4,
+  "minimum_players": 1,
+  "auto_start": "start20second countdown when4ready; party leader can start with1..4; leave below4 cancels auto countdown",
+  "difficulties": [
+    "normal",
+    "hard",
+    "rip"
+  ],
+  "difficulty_selection": "leader selects during WAITING or COUNTDOWN without restarting the countdown; source4-party restriction removed as project choice to support explicit1..4 roster; wave stats never scale",
+  "round_start": "atomic state transition, respawns, title, then source wave clock",
+  "intermission_ticks": 200,
+  "max_match_ticks": 144000,
+  "time_limit_source": "2018 official inherited120minutes",
+  "terminal_priority": [
+    "technical_abort",
+    "no_connected_alive_players",
+    "120minute_time_limit",
+    "round30_clear"
+  ],
+  "timeout_result": "defeat once, no success rewards; record reason TIME_LIMIT",
+  "disconnect": "life state DEAD immediately; if no connected ALIVE players remain, lose even when downed players/corpses exist",
+  "technical_abort": "freeze timers, close transactions and rollback uncommitted debits, safe return, no win/loss record; log original exception with match ID",
+  "round_empty": "wait for all queued scheduled mobs/children and damaging projectiles; harmless decor never blocks clear",
+  "last_enemy_stuck": "after600ticks without movement/damage, try path recalculation then relocate same entity/HP to valid nearby window; max3 recoveries then technical abort, no free kill",
+  "projectile_max_ticks": 100,
+  "results": {
+    "delay_before_return_ticks": 400,
+    "seven_statistics": [
+      "Zombies Killed",
+      "Rounds Survived",
+      "Doors Opened",
+      "Windows Repaired",
+      "Teammates Revived",
+      "Deaths",
+      "Time Survived"
+    ],
+    "kill": "last applied hostile lethal hit credited once; no cleanup/expiry kills",
+    "death": "full death transitions only; down count separate",
+    "survived_round": "present roster member at clear and connected; no account-wide network rewards",
+    "time": "active match ticks excluding technical pause; display mm:ss",
+    "leaderboards": [
+      "Total Rounds Survived",
+      "Fastest Win"
+    ],
+    "ties": "time then completion timestamp then UUID",
+    "persistence": "local append log + atomic snapshot; no external services"
+  },
+  "next_match": "fresh world clone and match UUID; clear all arena-tagged entities/tasks/UI; reset inventory/perks/economy and machine counters"
+}

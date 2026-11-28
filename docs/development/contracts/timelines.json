@@ -1,0 +1,121 @@
+{
+  "scope": "planned deterministic timelines; branches are independent fixtures",
+  "timelines": [
+    {
+      "id": "TL-RESCUE",
+      "initial": {
+        "downTick": 100,
+        "bleedRemaining": 500
+      },
+      "steps": [
+        {
+          "tick": 100,
+          "event": "downed",
+          "expect": "remaining500"
+        },
+        {
+          "tick": 101,
+          "event": "no owner",
+          "expect": "remaining499"
+        },
+        {
+          "tick": 110,
+          "event": "owner begins normal",
+          "expect": "progress1 and bleed491"
+        },
+        {
+          "tick": 139,
+          "event": "continuous valid owner",
+          "expect": "ALIVE fullHP immunityEnd199"
+        }
+      ]
+    },
+    {
+      "id": "TL-CANCEL",
+      "initial": {
+        "attemptStart": 100,
+        "requiredTicks": 30,
+        "bleedRemaining": 40
+      },
+      "steps": [
+        {
+          "tick": 100,
+          "event": "accepted rescue",
+          "expect": "progress1 bleed40"
+        },
+        {
+          "tick": 128,
+          "event": "valid",
+          "expect": "progress29 bleed40"
+        },
+        {
+          "tick": 129,
+          "event": "positive damage to rescuer",
+          "expect": "progress0 bleed39 no revive"
+        }
+      ]
+    },
+    {
+      "id": "TL-BOX",
+      "initial": {
+        "rollStart": 100
+      },
+      "steps": [
+        {
+          "tick": 180,
+          "event": "award",
+          "expect": "CLAIMABLE deadline380"
+        },
+        {
+          "tick": 379,
+          "event": "owner claim",
+          "expect": "accepted if otherwise valid"
+        },
+        {
+          "tick": 380,
+          "event": "alternative unclaimed expiry",
+          "expect": "EXPIRED and one private notification"
+        }
+      ]
+    },
+    {
+      "id": "TL-DOT",
+      "initial": {
+        "applyTick": 100,
+        "duration": 40,
+        "interval": 20
+      },
+      "steps": [
+        {
+          "tick": 120,
+          "event": "fire pulse",
+          "expect": "1 rawHP"
+        },
+        {
+          "tick": 140,
+          "event": "last fire pulse then expiry",
+          "expect": "1 rawHP then status removed"
+        }
+      ]
+    },
+    {
+      "id": "TL-RESULT",
+      "initial": {
+        "terminalServiceTick": 1000,
+        "simulationTick": 700
+      },
+      "steps": [
+        {
+          "tick": 1399,
+          "event": "service time",
+          "expect": "result still visible simulationTick700"
+        },
+        {
+          "tick": 1400,
+          "event": "service time",
+          "expect": "restore requested simulationTick700"
+        }
+      ]
+    }
+  ]
+}

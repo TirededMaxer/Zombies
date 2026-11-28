@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "source_status": "partial_source_matched_sites_render_and_input_candidates_not_released",
+  "pickup_reach": 4.5,
+  "pickup_input": "BOTH",
+  "parts": [
+    {
+      "id": "broken_key_pass",
+      "material": "RECORD_11",
+      "data": 0,
+      "display_name": "§cBroken Key Pass",
+      "sites": [
+        {
+          "id": "yard_piston_video_164",
+          "region_id": "yard",
+          "origin": [
+            52.5,
+            72.15,
+            49.5
+          ],
+          "stand": [
+            53.5,
+            71,
+            49.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "faded_yellow_key_pass",
+      "material": "WHITE_RECORD",
+      "data": 0,
+      "display_name": "§eFaded Yellow Key Pass",
+      "sites": [
+        {
+          "id": "corridors_table_video_45",
+          "region_id": "corridors",
+          "origin": [
+            107.5,
+            72.05,
+            6.5
+          ],
+          "stand": [
+            106.5,
+            71,
+            6.5
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "corridors_bed_video_42",
+          "region_id": "corridors",
+          "origin": [
+            109.5,
+            71.6,
+            11.5
+          ],
+          "stand": [
+            108.5,
+            71,
+            11.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "yellow_ink",
+      "material": "INK_SACK",
+      "data": 11,
+      "display_name": "§eYellow Ink",
+      "sites": [
+        {
+          "id": "visitors_table_video_64",
+          "region_id": "visitors_room",
+          "origin": [
+            130.5,
+            72.05,
+            1.5
+          ],
+          "stand": [
+            128.5,
+            71,
+            -0.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "key_pass_blueprint",
+      "material": "BOOK",
+      "data": 0,
+      "display_name": "§cKey Pass Blueprint",
+      "sites": [
+        {
+          "id": "library_recess_video_95",
+          "region_id": "library",
+          "origin": [
+            124.5,
+            80.55,
+            1.25
+          ],
+          "stand": [
+            125.5,
+            79,
+            -1.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        },
+        {
+          "id": "library_step_video_105",
+          "region_id": "library",
+          "origin": [
+            131.5,
+            81.05,
+            -16.5
+          ],
+          "stand": [
+            130.5,
+            80,
+            -16.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "sharpened_tool",
+      "material": "GHAST_TEAR",
+      "data": 0,
+      "display_name": "§eSharpened \"Tool\"",
+      "sites": [
+        {
+          "id": "cafeteria_entrance_shelf_video_72",
+          "region_id": "cafeteria",
+          "origin": [
+            112.5,
+            72.05,
+            14.5
+          ],
+          "stand": [
+            112.5,
+            71,
+            15.5
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "cafeteria_window_counter_video_77",
+          "region_id": "cafeteria",
+          "origin": [
+            98.5,
+            72.05,
+            18.5
+          ],
+          "stand": [
+            99.5,
+            71,
+            18.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "old_key_pass_printer",
+      "material": "IRON_BARDING",
+      "data": 0,
+      "display_name": "§cOld Key Pass Printer",
+      "sites": [
+        {
+          "id": "monitor_shelf_video_115",
+          "region_id": "monitor_room",
+          "origin": [
+            103.5,
+            80.05,
+            2.5
+          ],
+          "stand": [
+            103.5,
+            78,
+            4.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red_ink",
+      "material": "REDSTONE",
+      "data": 0,
+      "display_name": "§cRed Ink",
+      "sites": [
+        {
+          "id": "medical_partition_video_125",
+          "region_id": "medical_bay",
+          "origin": [
+            123.5,
+            81.24,
+            25.5
+          ],
+          "stand": [
+            123.5,
+            78.5625,
+            24.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.65,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nfc_chip",
+      "material": "GOLD_NUGGET",
+      "data": 0,
+      "display_name": "§7NFC Chip",
+      "sites": [
+        {
+          "id": "offices_corridor_shelf_video_194",
+          "region_id": "offices",
+          "origin": [
+            73.5,
+            72.05,
+            84.5
+          ],
+          "stand": [
+            71.5,
+            71,
+            84.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black_key_pass_fragment",
+      "material": "RECORD_8",
+      "data": 0,
+      "display_name": "§7Black Key Pass Fragment",
+      "sites": [
+        {
+          "id": "offices_desk_video_218",
+          "region_id": "offices",
+          "origin": [
+            67.5,
+            72.05,
+            95.5
+          ],
+          "stand": [
+            68.5,
+            71,
+            95.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "turret_base",
+      "material": "STICK",
+      "data": 0,
+      "display_name": "§7Turret Base",
+      "sites": [
+        {
+          "id": "alley_table_video_337",
+          "region_id": "alleyway",
+          "origin": [
+            86.5,
+            72.05,
+            69.5
+          ],
+          "stand": [
+            86.5,
+            71,
+            68.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "turret_muzzle",
+      "material": "IRON_FENCE",
+      "data": 0,
+      "display_name": "§7Turret Muzzle",
+      "sites": [
+        {
+          "id": "quarters_shelf_video_410",
+          "region_id": "guards_quarters",
+          "origin": [
+            40.5,
+            73.55,
+            38.5
+          ],
+          "stand": [
+            40.5,
+            73,
+            37.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.65,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turret_zombie_sensor",
+      "material": "REDSTONE_TORCH_ON",
+      "data": 0,
+      "display_name": "§7Turret Zombie Sensor",
+      "sites": [
+        {
+          "id": "boiler_shelf_video_441",
+          "region_id": "boiler_room",
+          "origin": [
+            65.5,
+            64.55,
+            -0.5
+          ],
+          "stand": [
+            64.5,
+            62,
+            1.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.4,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "green_key_pass",
+      "material": "GREEN_RECORD",
+      "data": 0,
+      "display_name": "§aGreen Key Pass",
+      "sites": [
+        {
+          "id": "cell_table_video_20",
+          "region_id": "cell_block",
+          "origin": [
+            90.5,
+            72.05,
+            9.5
+          ],
+          "stand": [
+            89.5,
+            71,
+            9.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "prison_grade_key_pass_glue",
+      "material": "SUGAR",
+      "data": 0,
+      "display_name": "§7Prison-Grade Key Pass Glue",
+      "sites": [
+        {
+          "id": "offices_plant_video_233",
+          "region_id": "offices",
+          "origin": [
+            49.5,
+            75.05,
+            87.5
+          ],
+          "stand": [
+            49.5,
+            72.5,
+            84.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turret_head",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "display_name": "§7Turret Head",
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzVmZDc1MTZkZGJjODFhOWM4MWMxZDllMWMyYzk4ODBkMjNhZTE2M2IzZmIyMTZlZTBjYzQzOTE3YTg4MjgifX19",
+      "sites": [
+        {
+          "id": "isolation_shelf_video_363",
+          "region_id": "isolation",
+          "origin": [
+            40.5,
+            71.55,
+            50.5
+          ],
+          "stand": [
+            40.5,
+            71,
+            51.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.65,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orange_basketball",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "display_name": "§6Orange Basketball",
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "sites": [
+        {
+          "id": "courts_under_stairs_video_285",
+          "region_id": "the_courts",
+          "origin": [
+            105.5,
+            71.05,
+            40.5
+          ],
+          "stand": [
+            104.5,
+            71,
+            40.5
+          ],
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "id": "striped_basketball",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Striped Basketball",
+      "sites": [
+        {
+          "id": "courts_high_ledge_video_275",
+          "region_id": "the_courts",
+          "origin": [
+            96.5,
+            78.05,
+            39.5
+          ],
+          "stand": [
+            97.5,
+            78,
+            39.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basketball_flavored_basketball",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Basketball-Flavored Basketball",
+      "sites": [
+        {
+          "id": "courts_window_recess_video_279",
+          "region_id": "the_courts",
+          "origin": [
+            134.5,
+            73.05,
+            38.5
+          ],
+          "stand": [
+            134.5,
+            71,
+            40.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basketball",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Basketball",
+      "sites": [
+        {
+          "id": "courts_anvil_corner_video_271",
+          "region_id": "the_courts",
+          "origin": [
+            95.5,
+            71.05,
+            89.5
+          ],
+          "stand": [
+            96.5,
+            71,
+            89.5
+          ],
+          "yaw": 0,
+          "selection_offset": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": "docs/research/prison/extracted/prison-part-site-candidates.json",
+  "notes": "Five of nineteen part families, eight candidate sites. Original render centers/poses and pickup input remain unverified. requireComplete intentionally rejects this file for a production Profile.",
+  "fidelity_gaps": [
+    "All 19 part types are represented; alternative random sites are incomplete.",
+    "Basketball skins share public head 282 provisionally. Exact original per-part textures and native poses require visual acceptance.",
+    "Candidate centers/selection points are mapped to archive supports and do not certify original entity coordinates."
+  ]
+}

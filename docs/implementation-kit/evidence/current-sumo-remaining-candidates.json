@@ -1,0 +1,175 @@
+{
+  "sources": [
+    {
+      "uploader": "strangersumo3",
+      "map": "Dead End",
+      "difficulty": null,
+      "client_version": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+        "Starts mid-match; not a full continuous run from pregame.",
+        "No raw sound events, formatted packets or item NBT."
+      ],
+      "id": "kc7hHGvHZwI",
+      "url": "https://www.youtube.com/watch?v=kc7hHGvHZwI",
+      "title": "FIRST TO BEAT NEW PROTOTYPE GAME ON HYPIXEL! (Minecraft Zombies #1)",
+      "publication_date": "2017-07-06",
+      "scoreboard_date_visible": "07/05/17",
+      "duration_seconds": 2794.521,
+      "observations": [
+        {
+          "file": "images/sumo-first-win-2779.323.jpg",
+          "video_time_seconds": 2779.32281,
+          "time_precision": "read-only currentTime; paused readyState4 verified",
+          "observations": [
+            "Green You Win title; red Game Over! sidebar;0remaining;651kills;51:09.",
+            "Letterkenny remains DEAD while other three show balances. Death/disconnect cause unknown.",
+            "Completion chat Round30 in51:09 and NEW PERSONAL BEST; combat icons remain. Upper result stats no longer readable."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        }
+      ]
+    },
+    {
+      "uploader": "strangersumo3",
+      "map": "Dead End",
+      "difficulty": null,
+      "client_version": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+        "Starts mid-match; not a full continuous run from pregame.",
+        "No raw sound events, formatted packets or item NBT."
+      ],
+      "id": "uxNq0seIuNY",
+      "url": "https://www.youtube.com/watch?v=uxNq0seIuNY",
+      "title": "THIS GAME IS TOO EASY (Minecraft Zombies #2 WITH @DOOPLIX)",
+      "publication_date": "2017-07-07",
+      "scoreboard_date_visible": "07/06/17",
+      "duration_seconds": 2323.401,
+      "observations": [
+        {
+          "file": "images/sumo-second-double-gold-1801.280.jpg",
+          "video_time_seconds": 1801.27952,
+          "time_precision": "read-only currentTime; paused readyState4 verified",
+          "observations": [
+            "R25; chat DoubleGsOnMyBelt activated Double Gold for30s!; gold central Double Gold title.",
+            "Top bar Double Gold -29.1s, gold effect name and green countdown, magenta bar.",
+            "Recent +8Gold and +16Gold lines present; not matched same-target shot measurements."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        },
+        {
+          "file": "images/sumo-second-win-stats-2306.016.jpg",
+          "video_time_seconds": 2306.016338,
+          "time_precision": "read-only currentTime; paused readyState4 verified",
+          "observations": [
+            "R30 won40:02; full result stats:down3,deaths0,kills464,revived3,doors3,accuracy69%,headshot28%.",
+            "Header Zombies -40:02 (Round30); boss kill chat LilSumoVert killed The Broodmother!; combat hotbar.",
+            "Title partially obscured by sidebar/hologram. Chat input visible but no exit command readable."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        },
+        {
+          "file": "images/sumo-second-lobby-stats-2317.057.jpg",
+          "video_time_seconds": 2317.057456,
+          "time_precision": "read-only currentTime; paused readyState4 verified",
+          "observations": [
+            "Now in PROTOTYPE lobby; same game result chat remains fully visible with seven stats.",
+            "Lobby inventory and advertising are outside DeadEnd gameplay; transition cause not captured."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        }
+      ]
+    }
+  ],
+  "double_gold": {
+    "frame": "images/sumo-second-double-gold-1801.280.jpg",
+    "chat": "DoubleGsOnMyBelt activated Double Gold for 30s!",
+    "chat_colors": {
+      "player": "cyan",
+      "body": "yellow",
+      "Double Gold": "gold, visually emphasized",
+      "30s": "red"
+    },
+    "central_title": {
+      "text": "Double Gold",
+      "color_family": "gold"
+    },
+    "top_bar": {
+      "text": "Double Gold - 29.1s",
+      "name_color_family": "gold",
+      "time_color_family": "green",
+      "bar_color_family": "magenta"
+    },
+    "candidate_crosscheck": "micu-21 wording and broad color families corroborated for this historical DeadEnd recording; literal formatting codes/reset placement not certified.",
+    "boundary": "30s is displayed duration, not measured tick timing. No complete activation-to-expiration sequence, stacking rules, spawning schedule, pickup model ID or sound. +8/+16 lines do not isolate the same shot/target."
+  },
+  "second_win": {
+    "time": "40:02",
+    "round": 30,
+    "stats": {
+      "Times Knocked Down": 3,
+      "Deaths": 0,
+      "Zombie Kills": 464,
+      "Players Revived": 3,
+      "Doors Opened": 3,
+      "Gun Accuracy": "69%",
+      "Headshot Accuracy": "28%"
+    },
+    "header": {
+      "text": "Zombies - 40:02 (Round 30)",
+      "colors": {
+        "Zombies": "yellow",
+        "separator_time": "white",
+        "Round30": "red",
+        "parentheses": "gray"
+      }
+    },
+    "boss_kill_chat": {
+      "text": "LilSumoVert killed The Broodmother!",
+      "colors": {
+        "player": "cyan",
+        "killed": "gray/white",
+        "boss": "purple"
+      },
+      "exact_codes": null
+    },
+    "win_chat": "You completed Round 30 in 40:02!",
+    "postgame_lobby": {
+      "frame": "images/sumo-second-lobby-stats-2317.057.jpg",
+      "result_chat_preserved": true,
+      "return_method": null,
+      "bed_click_or_command": null,
+      "lobby_items_are_gameplay_items": false
+    },
+    "routing_decision": "Full result says Deaths0, so no further local-death/respawn hunt in this particular match; downed/revive sequences may still exist."
+  },
+  "first_win": {
+    "time": "51:09",
+    "round": 30,
+    "kills_sidebar": 651,
+    "teammate_dead": "Letterkenny",
+    "death_cause": null,
+    "local_death_count": null,
+    "boundary": "A teammate DEAD during win does not distinguish full death from disconnect or establish respawn rules."
+  },
+  "remaining": [
+    "local complete death→spectator→next-round respawn recording",
+    "spectator container and item hovers",
+    "exact return-to-lobby input and cancel behavior",
+    "original1.8.9 UI and official SimplifiedChinese",
+    "powerup sound IDs,pitch,volume,stacking and schedule"
+  ],
+  "minecraft_used": false,
+  "crowdin_application_sent": false
+}

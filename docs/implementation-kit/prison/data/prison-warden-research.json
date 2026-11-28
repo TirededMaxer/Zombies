@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "research_template_incomplete_parameters_do_not_load_as_profile",
+  "source_observations": "docs/research/prison/extracted/warden-pattern-observations.json",
+  "first_ticks": {
+    "normal": null,
+    "hard": null,
+    "rip": null
+  },
+  "cooldown_ticks": {
+    "normal": null,
+    "hard": null,
+    "rip": null
+  },
+  "windup_ticks": {
+    "summon": null,
+    "fireball": null,
+    "lightning": null
+  },
+  "summon_warning_interval_ticks": null,
+  "lightning_warning_interval_ticks": null,
+  "fireball": {
+    "count": null,
+    "interval_ticks": null,
+    "lifetime_ticks": null,
+    "speed": null,
+    "gravity": null,
+    "damage_hp": null,
+    "blast_radius": null,
+    "fire_ticks": null
+  },
+  "lightning": {
+    "radius": null,
+    "damage_hp": null,
+    "line_of_sight": null,
+    "bypass_armor": null
+  },
+  "warning_sound": null,
+  "warning_volume": null,
+  "warning_pitch": null,
+  "summon_quotas": {
+    "Guard Zombie": 6,
+    "Drowned Wolf": 6
+  },
+  "known_behavior": [
+    "First completed pattern is Summon Minions; subsequent patterns are random among all three, with repeats allowed.",
+    "Summon warning has four alarm pulses.",
+    "Warning text is in English even in the retained Chinese client footage."
+  ],
+  "unverified": [
+    "All null parameters need same-version source/video measurement; approximate prose is not an automatic tick conversion.",
+    "Fireball target choice and direct/blast interaction need original-server comparison.",
+    "Lightning anchor/range/line of sight/armor interaction need verification.",
+    "Native projectile, sound, particle and two-Warden/escape acceptance are incomplete."
+  ],
+  "full_profile_compiled": false,
+  "native_boss_validated": false,
+  "released": false
+}

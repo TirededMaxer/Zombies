@@ -1,0 +1,132 @@
+{
+  "status": "handheld_povs_downloaded_round1_difficulty_and_round7_initial_counts_visually_confirmed",
+  "sources": [
+    {
+      "mode": "hard",
+      "run_url": "https://www.speedrun.com/hypixel_zombies/runs/z107xjrm",
+      "url": "https://www.youtube.com/watch?v=nduT2QdBdyw",
+      "id": "nduT2QdBdyw",
+      "uploader": "Melonapplesauce",
+      "title": "Prison Hard Quad 20:18 (WR)",
+      "upload_date": "20260530",
+      "video": "docs/research/prison/video/hard-30r-melon-20260530.mp4",
+      "sha256": "d21518e0c8a4762f62be360c3bad18b7ff0f4c8873d2b007612cb3ec1db41f26",
+      "bytes": 344228745,
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "46428/1597",
+        "avg_frame_rate": "46428/1597",
+        "duration": "1244.839967",
+        "nb_frames": "36190"
+      },
+      "visible_date": "2026-05-30",
+      "difficulty_visually_confirmed": true,
+      "round7_initial_count_frame": {
+        "ordinal": 66,
+        "source_frame": 5670,
+        "seconds": 195.032954,
+        "requested_seconds": [
+          195.0
+        ],
+        "file": "build/prison/hard-30r-hud-index-balanced/frame-0066.png",
+        "sha256": "7f65c6e44ed0c6876eab4f129ead1aed26d091eeb11bd10696a0480cd08e6b39"
+      },
+      "round7_initial_count": 21,
+      "hud_ocr_scope": {
+        "manifest": "build/prison/hard-30r-hud-index-balanced/manifest.json",
+        "ocr": "build/prison/hard-30r-hud-index-balanced/ocr.jsonl",
+        "samples": 415,
+        "errors": 0,
+        "scope": "OCR of a moving handheld monitor recording is noisy and is only a search aid. The selected round7 source crops were inspected directly; no full30-round or per-wave verification is claimed."
+      }
+    },
+    {
+      "mode": "rip",
+      "run_url": "https://www.speedrun.com/hypixel_zombies/runs/zpv58l8z",
+      "url": "https://www.youtube.com/watch?v=yCE--5fpprw",
+      "id": "yCE--5fpprw",
+      "uploader": "Melonapplesauce",
+      "title": "Prison RIP Quad 20:27 (WR)",
+      "upload_date": "20260529",
+      "video": "docs/research/prison/video/rip-30r-melon-20260529.mp4",
+      "sha256": "319be8378c1174ab24253a77208f07959b08bc0d3f947119efc5c5c4ebbd241d",
+      "bytes": 332158683,
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "duration": "1251.966667",
+        "nb_frames": "37559"
+      },
+      "visible_date": "2026-05-29",
+      "difficulty_visually_confirmed": true,
+      "round7_initial_count_frame": {
+        "ordinal": 68,
+        "source_frame": 6030,
+        "seconds": 201.0,
+        "requested_seconds": [
+          201.0
+        ],
+        "file": "build/prison/rip-30r-hud-index-balanced/frame-0068.png",
+        "sha256": "6302cf2c75deb685592cf0fa9f371bf968619ce0b605451577fbde437babc7de"
+      },
+      "round7_initial_count": 26,
+      "hud_ocr_scope": {
+        "manifest": "build/prison/rip-30r-hud-index-balanced/manifest.json",
+        "ocr": "build/prison/rip-30r-hud-index-balanced/ocr.jsonl",
+        "samples": 417,
+        "errors": 0,
+        "scope": "OCR of a moving handheld monitor recording is noisy and is only a search aid. The selected round7 source crops were inspected directly; no full30-round or per-wave verification is claimed."
+      }
+    }
+  ],
+  "scope": "Source metadata and speedrun category identify candidates. Visible date/difficulty/round counts and per-wave identities still require frame review. The initial download temporary names were corrected after metadata established2026dates and Melonapplesauce POV.",
+  "full_profile_compiled": false,
+  "released": false,
+  "second_pov_sources": [
+    {
+      "mode": "hard",
+      "run_url": "https://www.speedrun.com/hypixel_zombies/runs/z107xjrm",
+      "url": "https://www.youtube.com/watch?v=dtgA1DuSAOo",
+      "id": "dtgA1DuSAOo",
+      "uploader": "NEIL",
+      "title": "20:18 Hard Quad",
+      "upload_date": "20260530",
+      "video": "docs/research/prison/video/hard-30r-neil-20260530.mp4",
+      "sha256": "4f2624cffe3b8b7ff9eed8771c736952e41e8ba764a4083e00fb7d4ad3cb269b",
+      "bytes": 708319701,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "duration": "1252.850000",
+        "nb_frames": "75171"
+      },
+      "scope": "Second POV is a direct game capture with player coordinate HUD; runtime positions can be cross-checked against the downloaded template. Full per-wave counts not yet certified."
+    },
+    {
+      "mode": "rip",
+      "run_url": "https://www.speedrun.com/hypixel_zombies/runs/zpv58l8z",
+      "url": "https://www.youtube.com/watch?v=fWTuSL_lYMI",
+      "id": "fWTuSL_lYMI",
+      "uploader": "NEIL",
+      "title": "20:27 RIP Quad",
+      "upload_date": "20260529",
+      "video": "docs/research/prison/video/rip-30r-neil-20260529.mp4",
+      "sha256": "ee908bebe2146f2372df8af477b811fe8678678a3f7de73bfded9e9ac6227e81",
+      "bytes": 723428557,
+      "probe": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "duration": "1281.066667",
+        "nb_frames": "76864"
+      },
+      "scope": "Second POV is a direct game capture with player coordinate HUD; runtime positions can be cross-checked against the downloaded template. Full per-wave counts not yet certified."
+    }
+  ]
+}

@@ -1,0 +1,3819 @@
+{
+  "entries": [
+    {
+      "id": "BV1mt4y187dK:0",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-0032.820.png",
+        "video_time_seconds": 32.819747,
+        "state": "round_2",
+        "observations": [
+          "红色回合标题、金币/暴击/修窗提示、双倍金钱Bossbar、热栏初始布局。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/68cbf904870e-BV1mt4y187dK-0032.820.png"
+      ]
+    },
+    {
+      "id": "BV1mt4y187dK:1",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-632.712.png",
+        "video_time_seconds": 632.712153,
+        "state": "round_11",
+        "observations": [
+          "电源机器已激活状态、持有霰弹枪、战斗粒子。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/b95f4757663a-BV1mt4y187dK-632.712.png"
+      ]
+    },
+    {
+      "id": "BV1mt4y187dK:2",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-917.636.png",
+        "video_time_seconds": 917.6359,
+        "state": "round_13",
+        "observations": [
+          "战斗与热栏参考。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/95225d01c935-BV1mt4y187dK-917.636.png"
+      ]
+    },
+    {
+      "id": "BV1mt4y187dK:3",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-1214.668.png",
+        "video_time_seconds": 1214.667873,
+        "state": "round_16",
+        "observations": [
+          "火箭筒购买浮空字、900 金钱、铲形悬浮模型。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/e2411530e110-BV1mt4y187dK-1214.668.png"
+      ]
+    },
+    {
+      "id": "BV1mt4y187dK:4",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-1523.414.png",
+        "video_time_seconds": 1523.414437,
+        "state": "round_17",
+        "observations": [
+          "僵尸无头盔，胸/腿/靴为铁装外观，手持斧。附近队友头顶30与心图标。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/c626d9ec57c6-BV1mt4y187dK-1523.414.png"
+      ]
+    },
+    {
+      "id": "BV1mt4y187dK:5",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-3047.641.png",
+        "video_time_seconds": 3047.641361,
+        "state": "round_30",
+        "observations": [
+          "金币提示+45金錢（暴擊）与+30金錢；白色粒子。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/152682ab1259-BV1mt4y187dK-3047.641.png"
+      ]
+    },
+    {
+      "id": "BV1mt4y187dK:6",
+      "source_url": "https://www.bilibili.com/video/BV1mt4y187dK/",
+      "scoreboard_date": "06/22/22",
+      "publication_date": "2022-07-01",
+      "client_version": null,
+      "language": "Chinese containing traditional forms; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1mt4y187dK-3114.140.png",
+        "video_time_seconds": 3114.139868,
+        "state": "win",
+        "observations": [
+          "绿色标题你贏了!、灰色副标题你堅持到了 第30回合!（空格未逐字符确定）、奖励区与游戏结束计分板。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/811d9c456a64-BV1mt4y187dK-3114.140.png"
+      ]
+    },
+    {
+      "id": "anpuuA4vFuY:0",
+      "source_url": "https://www.youtube.com/watch?v=anpuuA4vFuY",
+      "scoreboard_date": "05/01/23",
+      "publication_date": null,
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified textures and font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/anpuuA4vFuY-0000.png",
+        "video_time_seconds": 0,
+        "observations": [
+          "开局倒计时2；游戏开始前队伍四人，party options提示。"
+        ]
+      },
+      "assets": [
+        "assets/reference/351f03277f93-anpuuA4vFuY-0000.png"
+      ]
+    },
+    {
+      "id": "anpuuA4vFuY:1",
+      "source_url": "https://www.youtube.com/watch?v=anpuuA4vFuY",
+      "scoreboard_date": "05/01/23",
+      "publication_date": null,
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified textures and font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/anpuuA4vFuY-0005.png",
+        "video_time_seconds": 5,
+        "observations": [
+          "Round 1 红色标题；Fast Revive / Requires Power!；3名队友QUIT。Solo为录像玩法人数描述，非第四难度证明。"
+        ]
+      },
+      "assets": [
+        "assets/reference/108d94354667-anpuuA4vFuY-0005.png"
+      ]
+    },
+    {
+      "id": "anpuuA4vFuY:2",
+      "source_url": "https://www.youtube.com/watch?v=anpuuA4vFuY",
+      "scoreboard_date": "05/01/23",
+      "publication_date": null,
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified textures and font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/anpuuA4vFuY-0757.483.png",
+        "video_time_seconds": 757.483333,
+        "observations": [
+          "英文绿色修窗进行提示与修复完成提示；原图可复核。"
+        ],
+        "text_visible": [
+          "Repairing windows. Keep holding SNEAK to continue repairing.",
+          "You have fully repaired this window!"
+        ],
+        "format_codes": null
+      },
+      "assets": [
+        "assets/reference/47cd4f53cdfd-anpuuA4vFuY-0757.483.png"
+      ]
+    },
+    {
+      "id": "BV19a5QzpEvE:0",
+      "source_url": "https://www.bilibili.com/video/BV19a5QzpEvE/",
+      "scoreboard_date": "04/21/25",
+      "publication_date": "2025-04-22",
+      "client_version": null,
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV19a5QzpEvE-0032.999.png",
+        "video_time_seconds": 32.998504,
+        "state": "round_2",
+        "observations": [
+          "简体字修窗提示及第二回合；全服硬币奖励与局内金钱分开。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "第2回合",
+          "正在修复窗户。保持潜行状态以继续修复。",
+          "你已经完全修复此窗户！"
+        ],
+        "visible_colors": {
+          "round_title": "red",
+          "repair_messages": "green"
+        }
+      },
+      "assets": [
+        "assets/reference/5790b6e2573b-BV19a5QzpEvE-0032.999.png"
+      ]
+    },
+    {
+      "id": "BV19a5QzpEvE:1",
+      "source_url": "https://www.bilibili.com/video/BV19a5QzpEvE/",
+      "scoreboard_date": "04/21/25",
+      "publication_date": "2025-04-22",
+      "client_version": null,
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV19a5QzpEvE-0370.439.png",
+        "video_time_seconds": 370.438895,
+        "state": "round_8_insta_kill",
+        "observations": [
+          "瞬间击杀Bossbar剩余3.2s，触发提示显示10秒；射击收益+8/+12暴击。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "瞬间击杀 - 3.2s",
+          "潜行以修复窗户。"
+        ],
+        "visible_colors": {
+          "effect_name": "red",
+          "remaining_time": "green",
+          "repair_actionbar": "yellow"
+        }
+      },
+      "assets": [
+        "assets/reference/eeeebc90fce1-BV19a5QzpEvE-0370.439.png"
+      ]
+    },
+    {
+      "id": "BV19a5QzpEvE:2",
+      "source_url": "https://www.bilibili.com/video/BV19a5QzpEvE/",
+      "scoreboard_date": "04/21/25",
+      "publication_date": "2025-04-22",
+      "client_version": null,
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "modified textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV19a5QzpEvE-1957.814.png",
+        "video_time_seconds": 1957.813834,
+        "state": "win",
+        "observations": [
+          "绿色胜利标题、灰色副标题。画面文字空格/标点宽度未逐字符验收。",
+          "结算32:24完成30回合；奖励区含Arcade Games Coins、Hypixel经验、活动经验，不能混入局内经济。",
+          "已退出玩家状态、Power Station区域名、庆祝复制玩家外观同时可见；客户端模组影响未排除。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "你赢了！",
+          "你坚持到了 第30回合！",
+          "游戏结束！",
+          "奖励总览"
+        ],
+        "visible_colors": {
+          "title": "green",
+          "subtitle": "gray",
+          "scoreboard_game_over": "red"
+        },
+        "displayed_values": {
+          "completed_rounds": 30,
+          "displayed_finish_time": "32:24"
+        }
+      },
+      "assets": [
+        "assets/reference/bb4593beb535-BV19a5QzpEvE-1957.814.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:0",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-0031.308.png",
+        "video_time_seconds": 31.307886,
+        "state": "round_1_repair_interrupted",
+        "observations": [
+          "修窗进行和因敌人中断的不同状态；右下声音字幕包含铁傀儡受伤等多个同时声源。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "因附近有敌人已停止修复！"
+        ],
+        "visible_colors": {
+          "interrupted_chat": "red"
+        }
+      },
+      "assets": [
+        "assets/reference/79c21fa350f4-BV1LR4y1P7cm-0031.308.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:1",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-0566.717.png",
+        "video_time_seconds": 566.717059,
+        "state": "round_10_boss_killed",
+        "observations": [
+          "聊天显示britishlime击杀炸弹僵尸；玩家持有霰弹枪。",
+          "正文颜色为灰色，玩家名青色，Boss名金色；精确格式码未知。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/a0dbc99842de-BV1LR4y1P7cm-0566.717.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:2",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-0847.157.png",
+        "video_time_seconds": 847.157082,
+        "state": "round_14_double_gold",
+        "observations": [
+          "双倍金钱Bossbar6.0s，+16与+24暴击提示；不能由单帧武器切换推出发射归属。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/f9f5f8c8e923-BV1LR4y1P7cm-0847.157.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:3",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-0942.158.png",
+        "video_time_seconds": 942.158169,
+        "state": "round_15_reload",
+        "observations": [
+          "红色重新装填中，金色手枪名称。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "重新装填中",
+          "手枪"
+        ],
+        "visible_colors": {
+          "reload_actionbar": "red",
+          "held_item": "gold"
+        }
+      },
+      "assets": [
+        "assets/reference/3ce4b26100e7-BV1LR4y1P7cm-0942.158.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:4",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-961.028.png",
+        "video_time_seconds": 961.028117,
+        "state": "round_15_sniper_purchase",
+        "observations": [
+          "绿色购买成功句含蓝色狙击枪名称。五行数值为聊天购买摘要，不能证明完整物品lore。",
+          "30.0生命值为UI显示；弹药40与弹夹4的总量/备用语义尚未通过连续开枪核验。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "你购买了狙击枪！",
+          "伤害: 30.0生命值",
+          "弹药: 40",
+          "弹夹弹量: 4",
+          "射速: 1.00s",
+          "装填: 2.0s"
+        ],
+        "visible_colors": {
+          "purchase_sentence": "green",
+          "weapon_name": "blue",
+          "field_labels": "gray",
+          "field_values": "green"
+        },
+        "displayed_values": {
+          "weapon": "Sniper",
+          "damage_display": 30.0,
+          "ammo_display": 40,
+          "clip_display": 4,
+          "fire_rate_display_seconds": 1.0,
+          "reload_display_seconds": 2.0
+        }
+      },
+      "assets": [
+        "assets/reference/222912ff8153-BV1LR4y1P7cm-961.028.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:5",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1222.450.png",
+        "video_time_seconds": 1222.449798,
+        "state": "round_18_combat",
+        "observations": [
+          "岩浆怪外观与白色粒子，金币+45暴击；声音字幕烟花爆炸不独立证明哪个实体或武器发声。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/d76b90da2b23-BV1LR4y1P7cm-1222.450.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:6",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1543.992.png",
+        "video_time_seconds": 1543.992164,
+        "state": "round_21_extra_weapon",
+        "observations": [
+          "聊天显示额外武器增益已激活，热栏增加武器槽；上一刻购买的价格未直接记录。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "你激活了额外武器增益效果！"
+        ],
+        "visible_colors": {
+          "sentence": "yellow",
+          "perk_name": "blue"
+        }
+      },
+      "assets": [
+        "assets/reference/ef3192461971-BV1LR4y1P7cm-1543.992.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:7",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1629.781.png",
+        "video_time_seconds": 1629.781094,
+        "state": "round_22_teammate_downed",
+        "observations": [
+          "中心副标题带玩家名和酒店；计分板等待救援；聊天明确25秒。",
+          "聊天怪物名首字在当前截图不够清楚，不作为完整怪物名称条目；标点和空格未做字节级核验。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "britishlime在酒店里被击倒！",
+          "你有25秒可以救援他们！",
+          "等待救援"
+        ],
+        "visible_colors": {
+          "player": "aqua",
+          "room": "green",
+          "mob": "aqua",
+          "25_seconds": "red",
+          "chat_body": "yellow",
+          "subtitle_body": "gray",
+          "scoreboard_downed": "yellow"
+        },
+        "displayed_values": {
+          "rescue_window_in_chat_seconds": 25
+        }
+      },
+      "assets": [
+        "assets/reference/df96a19f5849-BV1LR4y1P7cm-1629.781.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:8",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1635.149.png",
+        "video_time_seconds": 1635.148586,
+        "state": "round_22_reviving",
+        "observations": [
+          "救援进度仍用英文；0.9s是当前剩余时间，不是初始救援耗时。",
+          "画面中两个守卫者头部外观、青色盔甲的人形敌人靠近；客户端1.16.5限制仍适用。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "Reviving britishlime - 0.9s"
+        ],
+        "visible_colors": {
+          "reviving": "green",
+          "player": "aqua",
+          "remaining": "red"
+        },
+        "displayed_values": {
+          "remaining_seconds": 0.9
+        }
+      },
+      "assets": [
+        "assets/reference/9b22eb491569-BV1LR4y1P7cm-1635.149.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:9",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1645.437.png",
+        "video_time_seconds": 1645.437292,
+        "state": "round_23_revived",
+        "observations": [
+          "救援成功提示与+430全服硬币奖励；后者包含Network Booster，非局内金钱固定救援收益。",
+          "火焰子弹浮空字750金钱，可见紫色名称、金色价格。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "text_visible": [
+          "yangyulu救援了britishlime！",
+          "火焰子弹",
+          "750金钱"
+        ],
+        "visible_colors": {
+          "rescuer": "green",
+          "revived_player": "aqua",
+          "revive_body": "gray",
+          "perk": "purple",
+          "price": "gold"
+        }
+      },
+      "assets": [
+        "assets/reference/5433d071c4bc-BV1LR4y1P7cm-1645.437.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:10",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1267.320.png",
+        "video_time_seconds": 1267.320332,
+        "state": "round_18_inactive_weapons_chest",
+        "observations": [
+          "红色聊天指向公寓内启用的幸运箱；不是作者蓝色字幕。",
+          "具体标点和空格未逐字符验收。"
+        ],
+        "text_visible": [
+          "此幸运箱尚未启用！请在公寓中找到已启用的幸运箱！"
+        ],
+        "visible_colors": {
+          "chat": "red"
+        },
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/cf147ab9fdf9-BV1LR4y1P7cm-1267.320.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:11",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1248.857.png",
+        "video_time_seconds": 1248.857063,
+        "state": "round_18_sniper_upgrade_success",
+        "observations": [
+          "终极强化成功聊天；大量作者蓝色字幕遮挡了场景，不能转录被遮挡浮空字。",
+          "该帧是成功后的状态，没有清晰菜单，不证明箱子UI内容。"
+        ],
+        "text_visible": [
+          "终极强化！你已将狙击枪升级！"
+        ],
+        "visible_colors": {
+          "prefix": "gold",
+          "body": "yellow",
+          "weapon": "blue"
+        },
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/60266e1b4dc3-BV1LR4y1P7cm-1248.857.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:12",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-2294.151.png",
+        "video_time_seconds": 2294.151352,
+        "state": "round_28_team_machine_menu",
+        "observations": [
+          "标题团队机器；上部3行9列，共27格；箭形图标第2行第3列、金苹果形第2行第5列、黑色蛋形第2行第7列、屏障形第3行第5列。0起算格位11/13/15/22。",
+          "下部背包三行空格；热栏0剑、1铲形、2锄形、3镐形、4空、5空、6红石形、7金粒形、8铁锭形。只记录外观，物品ID及lore未读取。",
+          "没有可读悬停说明；不能仅凭图标确认后两个购买项的官方中文名。",
+          "同一玩家金币9,563。"
+        ],
+        "container": {
+          "title_visible": "团队机器",
+          "rows": 3,
+          "columns": 9,
+          "occupied_slots_zero_based": [
+            11,
+            13,
+            15,
+            22
+          ],
+          "item_ids": null,
+          "lore": null
+        },
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/eac69dfce58d-BV1LR4y1P7cm-2294.151.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:13",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-2297.309.png",
+        "video_time_seconds": 2297.308781,
+        "state": "round_28_ammo_supply_activation",
+        "observations": [
+          "聊天显示yangyulu使用团队机器激活了Ammo Supply!；用户名与团队机器绿色、其余正文灰色、Ammo Supply绿色粗体。标点和空格未逐字节确认。",
+          "玩家金币从菜单帧9,563变为8,563，本次净减少1,000；不是所有使用次数均固定价的证明。",
+          "右下玩家:升级为1.16.5客户端原生声音字幕，不等于1.8.9声音ID或精确音高音量。"
+        ],
+        "text_visible": [
+          "yangyulu使用团队机器激活了Ammo Supply!"
+        ],
+        "gold_before": 9563,
+        "gold_after": 8563,
+        "gold_net_change": -1000,
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/2e615af21907-BV1LR4y1P7cm-2297.309.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:14",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-2294.133.png",
+        "video_time_seconds": 2294.133284,
+        "state": "round_28_ammo_supply_tooltip",
+        "observations": [
+          "团队机器0起算格位11箭形图标悬停，标题Ammo Supply绿色粗体。",
+          "可读正文：填满你和队友所有武器的弹药。；花费:1000金钱；点击购买!。正文灰色，数字与金钱为金色，购买提示黄色。",
+          "描述与价格间、价格与购买提示间各有空行；精确空格/标点宽度及格式代码未取得。",
+          "客户端1.16.5；不是1.8.9像素或原始NBT证据。"
+        ],
+        "tooltip": {
+          "slot_zero_based": 11,
+          "name_visible": "Ammo Supply",
+          "visible_lines": [
+            "Ammo Supply",
+            "填满你和队友所有武器的弹药。",
+            "",
+            "花费:1000金钱",
+            "",
+            "点击购买!"
+          ],
+          "exact_whitespace_verified": false,
+          "item_id": null,
+          "format_codes": null
+        },
+        "gold_visible": 9563,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/4cc7853a5b07-BV1LR4y1P7cm-2294.133.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:15",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1247.496.png",
+        "video_time_seconds": 1247.495856,
+        "state": "round_18_ultimate_machine_approach",
+        "observations": [
+          "终极机器价格1,500金钱；玩家余额3,074。",
+          "蓝色教程字幕遮挡机器名称，不能把教程武器列表当官方UI。"
+        ],
+        "gold_visible": 3074,
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/b2c12267238f-BV1LR4y1P7cm-1247.496.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:16",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1247.806.png",
+        "video_time_seconds": 1247.8055,
+        "state": "round_18_ultimate_machine_price",
+        "observations": [
+          "浮空字终极机器为绿色，价格1,500金钱为金色；机器由铁砧、按钮、附魔台形物件等组成。",
+          "部分作者字幕仍遮挡；不能从这一帧确定交互范围或实体构成。",
+          "玩家余额3,074，持狙击枪对应物品。"
+        ],
+        "text_visible": [
+          "终极机器",
+          "1,500金钱"
+        ],
+        "gold_visible": 3074,
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/cf65d1ddea56-BV1LR4y1P7cm-1247.806.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:17",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1249.086.png",
+        "video_time_seconds": 1249.086064,
+        "state": "round_18_sniper_ultimate_balance_after",
+        "observations": [
+          "聊天显示终极强化! 你已将狙击枪升级!；前缀金色/加粗、正文黄色、武器名蓝紫色；精确空格格式未验证。",
+          "余额已刷新为1,574，与3,074相比净减少1,500；单次狙击枪强化样本。",
+          "1.16.5原生声音字幕显示玩家:升级；不能直接推定1.8.9声音ID/音高/音量。",
+          "采样的1247.496至1249.086画面没有可读完整强化菜单，未据此宣称所有时刻均无菜单。"
+        ],
+        "gold_before": 3074,
+        "gold_after": 1574,
+        "gold_net_change": -1500,
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/6ae6a2a996c1-BV1LR4y1P7cm-1249.086.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:18",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1634.365.png",
+        "video_time_seconds": 1634.364605,
+        "state": "revive_nearby_prompt",
+        "visible_text_normalized": "按住shift来救援britishlime。",
+        "format_codes": null,
+        "world_coordinates": null,
+        "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+        "observations": [
+          "按住shift来救援britishlime。"
+        ],
+        "colors": {
+          "player_name": "aqua",
+          "other_text": "yellow/gold, dim in nearby prompt"
+        }
+      },
+      "assets": [
+        "assets/reference/3836db8afdbf-BV1LR4y1P7cm-1634.365.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:19",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1634.963.png",
+        "video_time_seconds": 1634.962526,
+        "state": "revive_sequence_0",
+        "visible_text_normalized": "Reviving britishlime - 1.1s",
+        "format_codes": null,
+        "world_coordinates": null,
+        "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+        "observations": [
+          "Reviving britishlime - 1.1s"
+        ],
+        "colors": {
+          "Reviving": "dark green",
+          "player_name": "aqua",
+          "separator": "gray",
+          "remaining_time": "red"
+        }
+      },
+      "assets": [
+        "assets/reference/62689da3cd21-BV1LR4y1P7cm-1634.963.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:20",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1635.305.png",
+        "video_time_seconds": 1635.305369,
+        "state": "revive_sequence_10",
+        "visible_text_normalized": "Reviving britishlime - 0.9s",
+        "format_codes": null,
+        "world_coordinates": null,
+        "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+        "observations": [
+          "Reviving britishlime - 0.9s",
+          "Selected diamond hoe remains; EXP ammo changes from 70 to 69 while revival continues."
+        ],
+        "colors": {
+          "Reviving": "dark green",
+          "player_name": "aqua",
+          "separator": "gray",
+          "remaining_time": "red"
+        }
+      },
+      "assets": [
+        "assets/reference/86cd5f77d35a-BV1LR4y1P7cm-1635.305.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:21",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1635.586.png",
+        "video_time_seconds": 1635.585916,
+        "state": "revive_sequence_20",
+        "visible_text_normalized": "Reviving britishlime - 0.6s",
+        "format_codes": null,
+        "world_coordinates": null,
+        "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+        "observations": [
+          "Reviving britishlime - 0.6s",
+          "Selection changes to enchanted shovel-shaped shotgun; revival still shows 0.6s."
+        ],
+        "colors": {
+          "Reviving": "dark green",
+          "player_name": "aqua",
+          "separator": "gray",
+          "remaining_time": "red"
+        }
+      },
+      "assets": [
+        "assets/reference/1fd24f000f24-BV1LR4y1P7cm-1635.586.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:22",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1635.882.png",
+        "video_time_seconds": 1635.881839,
+        "state": "revive_sequence_30",
+        "visible_text_normalized": "Reviving britishlime - 0.3s",
+        "format_codes": null,
+        "world_coordinates": null,
+        "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+        "observations": [
+          "Reviving britishlime - 0.3s",
+          "Selection changes to enchanted pickaxe-shaped sniper; weapon effects and dying enemies visible while revival shows 0.3s."
+        ],
+        "colors": {
+          "Reviving": "dark green",
+          "player_name": "aqua",
+          "separator": "gray",
+          "remaining_time": "red"
+        }
+      },
+      "assets": [
+        "assets/reference/5cb9bd9744ba-BV1LR4y1P7cm-1635.882.png"
+      ]
+    },
+    {
+      "id": "BV1LR4y1P7cm:23",
+      "source_url": "https://www.bilibili.com/video/BV1LR4y1P7cm/",
+      "scoreboard_date": "04/25/22",
+      "publication_date": "2022-04-26",
+      "client_version": "1.16.5 (window title)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not verified; modern client item rendering",
+      "limits": [
+        "蓝色教程字幕与ev剪辑水印来自作者，不是游戏UI。",
+        "1.16.5声音字幕只提供类别线索；并发声源、版本声音映射使其不能直接确定1.8.9事件ID/音高/音量。",
+        "同一段中文界面中救援进度仍显示英文，不能自行把未翻译字符串翻成中文冒充官方。"
+      ],
+      "observation": {
+        "file": "images/BV1LR4y1P7cm-1636.145.png",
+        "video_time_seconds": 1636.144526,
+        "state": "revive_sequence_40",
+        "visible_text_normalized": "yangyulu救援了britishlime!",
+        "format_codes": null,
+        "world_coordinates": null,
+        "time_precision_note": "Media currentTime was read immediately before screenshot while playing; not frame-accurate or server tick time.",
+        "observations": [
+          "yangyulu救援了britishlime!",
+          "Target scoreboard changes from 等待救援 to displayed gold 2,375. Local balance 4,809 -> 4,839 coincides with two kills and two +15金钱 messages; do not label this as revive gold."
+        ],
+        "colors": {
+          "rescuer_name": "green",
+          "target_name": "aqua",
+          "other_text": "yellow/gold"
+        }
+      },
+      "assets": [
+        "assets/reference/7a25864d0df3-BV1LR4y1P7cm-1636.145.png"
+      ]
+    },
+    {
+      "id": "BV1CE411W7c4:0",
+      "source_url": "https://www.bilibili.com/video/BV1CE411W7c4/",
+      "scoreboard_date": "01/05/20",
+      "publication_date": "2020-03-06",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "custom font and textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1CE411W7c4-0018.309.png",
+        "video_time_seconds": 18.308517,
+        "state": "round_20",
+        "observations": [
+          "Zombie Soaker Ultimate金色名称；Power Switch及ACTIVE浮空字；三名队友QUIT，不能把solo当独立难度。",
+          "这是第20至30回合片段，并非完整30回合原始录制。"
+        ],
+        "format_codes": null
+      },
+      "assets": [
+        "assets/reference/ee4eb448c7ad-BV1CE411W7c4-0018.309.png"
+      ]
+    },
+    {
+      "id": "BV1CE411W7c4:1",
+      "source_url": "https://www.bilibili.com/video/BV1CE411W7c4/",
+      "scoreboard_date": "01/05/20",
+      "publication_date": "2020-03-06",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "custom font and textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1CE411W7c4-0123.763.png",
+        "video_time_seconds": 123.763284,
+        "state": "round_20_lucky_chest_blow_dart",
+        "observations": [
+          "聊天明确显示在Lucky Chest获得Blow Dart，计分板同时显示Map: Dead End。撤销BlowDart仅其他地图而排除的旧判断。",
+          "领取期限10s红色；武器名金色；Lucky Chest紫色；正文灰色。完整格式代码未知。"
+        ],
+        "text_visible": [
+          "You found Blow Dart in the Lucky Chest! You have 10s to claim it before it disappears!"
+        ],
+        "format_codes": null
+      },
+      "assets": [
+        "assets/reference/6b7dc006c467-BV1CE411W7c4-0123.763.png"
+      ]
+    },
+    {
+      "id": "BV1CE411W7c4:2",
+      "source_url": "https://www.bilibili.com/video/BV1CE411W7c4/",
+      "scoreboard_date": "01/05/20",
+      "publication_date": "2020-03-06",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "custom font and textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1CE411W7c4-0141.445.png",
+        "video_time_seconds": 141.445225,
+        "state": "round_20_zombie_zapper_claimed",
+        "observations": [
+          "Zombie Zapper领取聊天与五项显示数值清晰可见：Damage 12.0 HP, Ammo 100, Clip Ammo 10, Fire Rate 0.5s, Reload 2.0s。",
+          "这是聊天显示值，不证明服务器实际弹道/伤害算法或总弹药是否包含弹夹。",
+          "热栏镐形物品、经验条数字100；自定义材质和字体，不能凭外观确认原版物品ID。"
+        ],
+        "displayed_weapon_stats": {
+          "weapon": "Zombie Zapper",
+          "damage_hp": 12.0,
+          "ammo": 100,
+          "clip_ammo": 10,
+          "fire_rate_seconds": 0.5,
+          "reload_seconds": 2.0
+        },
+        "format_codes": null
+      },
+      "assets": [
+        "assets/reference/26cbf83fadb4-BV1CE411W7c4-0141.445.png"
+      ]
+    },
+    {
+      "id": "BV1CE411W7c4:3",
+      "source_url": "https://www.bilibili.com/video/BV1CE411W7c4/",
+      "scoreboard_date": "01/05/20",
+      "publication_date": "2020-03-06",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "custom font and textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1CE411W7c4-0154.055.png",
+        "video_time_seconds": 154.055387,
+        "state": "round_20_ultimate_success",
+        "text_visible": [
+          "You have upgraded your Zombie Zapper to Ultimate!",
+          "You have upgraded your The Puncher to Ultimate!"
+        ],
+        "observations": [
+          "正文黄色，武器名和Ultimate蓝紫色。没有观察到容器菜单；是否直接持物交互需连续录像进一步验证，不能预设存在武器选择菜单。",
+          "金币由领取后12,375变为9,375，跨两个升级的净差3,000；单次各自价格不能只用此差额拆分。"
+        ],
+        "format_codes": null
+      },
+      "assets": [
+        "assets/reference/28443be2ff18-BV1CE411W7c4-0154.055.png"
+      ]
+    },
+    {
+      "id": "BV1CE411W7c4:4",
+      "source_url": "https://www.bilibili.com/video/BV1CE411W7c4/",
+      "scoreboard_date": "01/05/20",
+      "publication_date": "2020-03-06",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "custom font and textures visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1CE411W7c4-1070.103.png",
+        "video_time_seconds": 1070.102804,
+        "state": "game_over_round_30",
+        "text_visible": [
+          "Game Over!",
+          "You made it to Round 30!",
+          "Zombies - 51:41 (Round 30)",
+          "RIP Difficulty",
+          "Times Knocked Down - 1",
+          "Deaths - 1",
+          "Zombie Kills - 2230",
+          "Players Revived - 0",
+          "Doors Opened - 6",
+          "Gun Accuracy - 70%",
+          "Headshot Accuracy - 54%"
+        ],
+        "observations": [
+          "红色Game Over!主标题、灰色You made it to Round 30!副标题。结算明确RIP Difficulty，不再仅依赖视频标题。",
+          "计分板Game Over!红色；剩余77；自己及一名队友DEAD、另两名QUIT；仍显示击杀2,230、时间51:41、地图Dead End。",
+          "热栏已换为观战/结束物品，底部播放器部分遮挡；不据此推定各物品名称和完整槽位。",
+          "左侧统计标签白色、数值绿色、边界绿色；Network Booster硬币推广属于全服信息，不混入局内经济。"
+        ],
+        "visible_colors": {
+          "title": "red",
+          "subtitle": "gray",
+          "difficulty": "red",
+          "statistics_labels": "white",
+          "statistics_values": "green"
+        },
+        "format_codes": null
+      },
+      "assets": [
+        "assets/reference/2a8ec6079482-BV1CE411W7c4-1070.103.png"
+      ]
+    },
+    {
+      "id": "BV1Fv411P7od:0",
+      "source_url": "https://www.bilibili.com/video/BV1Fv411P7od/",
+      "scoreboard_date": "08/27/21",
+      "publication_date": "2021-08-27",
+      "client_version": "1.12.2 (Minecraft window/taskbar label observed)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not established",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1Fv411P7od-0021.895.png",
+        "video_time_seconds": 21.895096,
+        "state": "pregame_4_players_20_second_notice",
+        "observations": [
+          "加入提示可见Vincent_electriz加入了游戏(4/4)!；玩家名灰色、主体黄色、人数青色，精确空格和格式码未知。",
+          "黄色提示：游戏将在20秒后开始!；计分板玩家4/4、即将开始20秒。",
+          "候场热栏0起算：槽0紫色书图标、槽1木锄状图标且显示10、槽8红床，其余槽空。未取得物品名称与lore。",
+          "经验等级显示1000；只记录显示值，不据此推定候场弹药算法。",
+          "顶部横条显示在MC.HYPIXEL.NET体验僵尸末日，颜色分段可见但未提取精确格式码。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/9d57558833e5-BV1Fv411P7od-0021.895.png"
+      ]
+    },
+    {
+      "id": "BV1Fv411P7od:1",
+      "source_url": "https://www.bilibili.com/video/BV1Fv411P7od/",
+      "scoreboard_date": "08/27/21",
+      "publication_date": "2021-08-27",
+      "client_version": "1.12.2 (Minecraft window/taskbar label observed)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not established",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1Fv411P7od-0039.807.png",
+        "video_time_seconds": 39.806907,
+        "state": "pregame_countdown_2",
+        "observations": [
+          "屏幕中央红色数字2；计分板即将开始2秒。",
+          "聊天区留存游戏将在10/5/4/3/2秒后开始!多条黄色提示；这张图不证明提示首发时刻或标题持续时间。",
+          "候场物品布局仍为书、木锄状物品、床；经验等级显示998，变化原因未测定。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/6f8ac5489509-BV1Fv411P7od-0039.807.png"
+      ]
+    },
+    {
+      "id": "BV1Fv411P7od:2",
+      "source_url": "https://www.bilibili.com/video/BV1Fv411P7od/",
+      "scoreboard_date": "08/27/21",
+      "publication_date": "2021-08-27",
+      "client_version": "1.12.2 (Minecraft window/taskbar label observed)",
+      "language": "Simplified Chinese forms visible; locale setting not observed",
+      "resource_pack": "not established",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1Fv411P7od-0043.427.png",
+        "video_time_seconds": 43.426831,
+        "state": "round_1_start",
+        "observations": [
+          "中央红色第1回合；计分板第1回合、剩余僵尸8，四位玩家各0金币、击杀僵尸0、时间0:01。",
+          "热栏0起算：槽0剑、槽1木锄状物品并显示10、槽2白色图标、槽3/4/5空、槽6/7/8灰色图标。未知图标不指认为具体物品ID或功能。",
+          "经验等级显示300，生命为10心；初始图标对应的名字/lore未显示。",
+          "聊天区Network Booster、商店和公会经验奖励文字与局内经济分开；蓝色大字是作者教学字幕，不是服务器UI。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/1d903de3d9da-BV1Fv411P7od-0043.427.png"
+      ]
+    },
+    {
+      "id": "For6P_eZ-Ac:0",
+      "source_url": "https://www.youtube.com/watch?v=For6P_eZ-Ac",
+      "scoreboard_date": "01/18/18 (first clip only)",
+      "publication_date": null,
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified textures",
+      "limits": [],
+      "observation": {
+        "file": "images/For6P_eZ-Ac-0018.447.png",
+        "time_seconds": 18.447058,
+        "state": "teammate_downed",
+        "text_normalized": [
+          "mees20 was knocked down by Guardian Zombie in Alley! You have 25s to revive them!",
+          "Hold SNEAK to revive mees20."
+        ],
+        "colors": {
+          "chat_body": "yellow",
+          "player": "gray",
+          "mob": "aqua",
+          "room": "green and bold",
+          "25s": "red",
+          "nearby_prompt": "yellow/gold with gray target name"
+        },
+        "scoreboard": {
+          "round": 25,
+          "zombies_left": 25,
+          "FightCore": "DEAD red",
+          "mees20": "REVIVE yellow",
+          "JorDanJor4": "DEAD red"
+        },
+        "limits": [
+          "Exact whitespace/format codes not captured.",
+          "This POV remains alive; it is not a self-downed inventory sample."
+        ]
+      },
+      "assets": [
+        "assets/reference/64b6283f6674-For6P_eZ-Ac-0018.447.png"
+      ]
+    },
+    {
+      "id": "For6P_eZ-Ac:1",
+      "source_url": "https://www.youtube.com/watch?v=For6P_eZ-Ac",
+      "scoreboard_date": "01/18/18 (first clip only)",
+      "publication_date": null,
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified textures",
+      "limits": [],
+      "observation": {
+        "file": "images/For6P_eZ-Ac-0021.741.png",
+        "time_seconds": 21.741176,
+        "state": "team_failure",
+        "visible_text": [
+          "Game Over!",
+          "Times Knocked Down - 15",
+          "Deaths - 2",
+          "Zombie Kills - 355",
+          "Players Revived - 10",
+          "Gun Accuracy - 72%",
+          "Headshot Accuracy - 32%"
+        ],
+        "colors": {
+          "title": "red/orange while fading",
+          "statistics_labels": "white bold",
+          "statistics_values": "green"
+        },
+        "hotbar_partial": {
+          "4": "comparator-shaped icon",
+          "7": "paper",
+          "8": "red bed"
+        },
+        "limits": [
+          "Top part of video outside captured viewport; title partially cropped.",
+          "Player controls obscure part of hotbar; full inventory/slot contents not accepted.",
+          "Doors Opened label visible but value partly overlapped, not transcribed.",
+          "Failure summary does not establish mid-round death/spectating state.",
+          "Potion HUD is a mod overlay; do not assert server potion effects/amplifiers."
+        ]
+      },
+      "assets": [
+        "assets/reference/74d16845d562-For6P_eZ-Ac-0021.741.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:0",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-722.956-full-revive-result.png",
+        "video_time_seconds": 722.955885,
+        "state": "round_30_team_machine",
+        "observations": [
+          "首个Full Revive结果：倒地消息随后出现激活消息及You revived 2 players!；此帧余额仍16,997，不能拿它当即时扣款后余额。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/d5eb5957a656-20d6YjS1abs-722.956-full-revive-result.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:1",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-722.887-full-revive-chat.png",
+        "video_time_seconds": 722.887497,
+        "state": "round_30_team_machine",
+        "observations": [
+          "本地被Guardian Zombie击倒的提示、Full Revive激活消息和救起2人提示。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/448548bbe808-20d6YjS1abs-722.887-full-revive-chat.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:2",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-724.365-dragon-wrath-chat.png",
+        "video_time_seconds": 724.365438,
+        "state": "round_30_team_machine",
+        "observations": [
+          "余额14,997；Sangab79触发Dragon's Wrath的聊天；不能据队友购买认定本地购买或扣款。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8d6b053cead1-20d6YjS1abs-724.365-dragon-wrath-chat.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:3",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-724.721-team-machine.png",
+        "video_time_seconds": 724.720875,
+        "state": "round_30_team_machine",
+        "observations": [
+          "27格Team Machine菜单，11箭、13自定义蓝色苹果、15黑色蛋形物、22屏障；玩家主背包27格为空。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/94b5842f6bf8-20d6YjS1abs-724.721-team-machine.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:4",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-725.073-close-tooltip.png",
+        "video_time_seconds": 725.073381,
+        "state": "round_30_team_machine",
+        "observations": [
+          "Close为红色；#0166、minecraft:barrier、NBT: 2 tag(s)属于客户端高级提示。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8ed67d84cca2-20d6YjS1abs-725.073-close-tooltip.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:5",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-725.209-full-revive-tooltip.png",
+        "video_time_seconds": 725.208794,
+        "state": "round_30_team_machine",
+        "observations": [
+          "Full Revive完整英文悬停；物品是golden_apple，普通数据值0。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/ef5664c682e7-20d6YjS1abs-725.209-full-revive-tooltip.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:6",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-725.663-full-revive-tooltip.png",
+        "video_time_seconds": 725.663232,
+        "state": "round_30_team_machine",
+        "observations": [
+          "更清晰的Full Revive完整英文悬停，标价2000 Gold。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/294d88144d83-20d6YjS1abs-725.663-full-revive-tooltip.png"
+      ]
+    },
+    {
+      "id": "20d6YjS1abs:7",
+      "source_url": "https://www.youtube.com/watch?v=20d6YjS1abs",
+      "scoreboard_date": "11/16/18",
+      "publication_date": "2018-11-18",
+      "client_version": null,
+      "language": "English; client locale/version not observed",
+      "resource_pack": "明显自定义蓝色金苹果、蓝色心形及武器纹理；不能作原版纹理参照。",
+      "limits": [
+        "录像有剪辑/加速与配乐；媒体秒数不是游戏秒数。",
+        "已请求并确认1080p60解码，截图仍经过浏览器显示缩放。",
+        "未观察语言/版本设置，不认定1.8.9客户端；计分板日期不是精确服务器构建号。"
+      ],
+      "observation": {
+        "file": "images/20d6YjS1abs-726.246-full-revive-result.png",
+        "video_time_seconds": 726.246333,
+        "state": "round_30_team_machine",
+        "observations": [
+          "本地余额12,997；第二次Full Revive激活及You revived 1 players!；保留原文单复数。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/4b6c5b1516b2-20d6YjS1abs-726.246-full-revive-result.png"
+      ]
+    },
+    {
+      "id": "AHoXkny_EjU:0",
+      "source_url": "https://www.youtube.com/watch?v=AHoXkny_EjU",
+      "scoreboard_date": "02/17/18",
+      "publication_date": "2018-02-20",
+      "client_version": null,
+      "language": "English; exact client locale not observed",
+      "resource_pack": "木纹容器界面、自定义字体/物品纹理",
+      "limits": [
+        "地图名没有出现在已检查计分板；不得归入已确认Dead End故事模式证据。",
+        "最高可用720p60；文字已缩放及压缩，精确颜色代码与NBT数量不从画面补猜。",
+        "作者添加配乐、字幕、放大剪辑；不能作为游戏原始音效或准确延迟测量。"
+      ],
+      "observation": {
+        "file": "images/AHoXkny_EjU-36.463-dragon-wrath-tooltip.png",
+        "video_time_seconds": 36.463136,
+        "state": "endless_normal_round_40",
+        "observations": [
+          "完整英文Dragon's Wrath悬停；当前4000 Gold，零基15槽；木纹GUI和字体均已修改。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/18465a1d1be9-AHoXkny_EjU-36.463-dragon-wrath-tooltip.png"
+      ]
+    },
+    {
+      "id": "AHoXkny_EjU:1",
+      "source_url": "https://www.youtube.com/watch?v=AHoXkny_EjU",
+      "scoreboard_date": "02/17/18",
+      "publication_date": "2018-02-20",
+      "client_version": null,
+      "language": "English; exact client locale not observed",
+      "resource_pack": "木纹容器界面、自定义字体/物品纹理",
+      "limits": [
+        "地图名没有出现在已检查计分板；不得归入已确认Dead End故事模式证据。",
+        "最高可用720p60；文字已缩放及压缩，精确颜色代码与NBT数量不从画面补猜。",
+        "作者添加配乐、字幕、放大剪辑；不能作为游戏原始音效或准确延迟测量。"
+      ],
+      "observation": {
+        "file": "images/AHoXkny_EjU-38.973-activation.png",
+        "video_time_seconds": 38.972555,
+        "state": "endless_normal_round_40",
+        "observations": [
+          "激活聊天已出现，余额3267，剩余敌人106；未精确测量购买时刻或延迟。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/d5ab82f10751-AHoXkny_EjU-38.973-activation.png"
+      ]
+    },
+    {
+      "id": "AHoXkny_EjU:2",
+      "source_url": "https://www.youtube.com/watch?v=AHoXkny_EjU",
+      "scoreboard_date": "02/17/18",
+      "publication_date": "2018-02-20",
+      "client_version": null,
+      "language": "English; exact client locale not observed",
+      "resource_pack": "木纹容器界面、自定义字体/物品纹理",
+      "limits": [
+        "地图名没有出现在已检查计分板；不得归入已确认Dead End故事模式证据。",
+        "最高可用720p60；文字已缩放及压缩，精确颜色代码与NBT数量不从画面补猜。",
+        "作者添加配乐、字幕、放大剪辑；不能作为游戏原始音效或准确延迟测量。"
+      ],
+      "observation": {
+        "file": "images/AHoXkny_EjU-41.380-kill-result.png",
+        "video_time_seconds": 41.380126,
+        "state": "endless_normal_round_40",
+        "observations": [
+          "绿色Killed 104 enemies!；画面是作者放大剪辑，红色104!为后期注释，不是游戏UI。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/2a32ddc4f1e4-AHoXkny_EjU-41.380-kill-result.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:0",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+        "video_time_seconds": 487.856077,
+        "state": "flamethrower_found",
+        "observations": [
+          "火焰发射器获取消息；标明10秒领取时间。",
+          "步枪绿色名称、500金钱浮空字可见。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/555d04a7fbbc-BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:1",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-488.214-flamethrower-found.png",
+        "video_time_seconds": 488.213731,
+        "state": "flamethrower_claim_countdown",
+        "observations": [
+          "幸运箱上方可见8.8s红色倒计时、点击领取和火焰发射器名称。播放器控件覆盖底部部分聊天。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/cdff30c64a74-BV1ZeYYeeEDm-488.214-flamethrower-found.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:2",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-499.086-item-expired.png",
+        "video_time_seconds": 499.086019,
+        "state": "item_expired",
+        "observations": [
+          "红色你的物品消失了提示；底部播放器控件遮挡。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/ea8a7d697850-BV1ZeYYeeEDm-499.086-item-expired.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:3",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-499.711-item-expired-clear.png",
+        "video_time_seconds": 499.711375,
+        "state": "item_expired_clear",
+        "observations": [
+          "红色你的物品消失了提示无遮挡；另一轮抽取正在进行。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/b19935b0c237-BV1ZeYYeeEDm-499.711-item-expired-clear.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:4",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+        "video_time_seconds": 509.493604,
+        "state": "soaker_claimed_and_held",
+        "observations": [
+          "水枪获取、六项参数和领取确认同时可见；零基3槽选中水枪，堆叠数字32，经验等级位置256。",
+          "余额2773，R15剩余4只，击杀387。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/46c4553a60ae-BV1ZeYYeeEDm-509.494-soaker-held.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:5",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-509.897-lucky-chest-price.png",
+        "video_time_seconds": 509.897088,
+        "state": "lucky_chest_idle_price",
+        "observations": [
+          "紫色幸运箱、黄色1,000金钱；余额2773。",
+          "白色至少比火焰发射器好是作者字幕，排除。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/296ae8c27eed-BV1ZeYYeeEDm-509.897-lucky-chest-price.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:6",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-510.526-soaker-claim.png",
+        "video_time_seconds": 510.525505,
+        "state": "next_roll_started",
+        "observations": [
+          "水枪领取消息仍可见；金黄色Doraemonxhm正在抽取浮空字，余额1773。",
+          "多色粒子可见，但来源和ID未确定。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/444269a5d1c9-BV1ZeYYeeEDm-510.526-soaker-claim.png"
+      ]
+    },
+    {
+      "id": "BV1ZeYYeeEDm:7",
+      "source_url": "https://www.bilibili.com/video/BV1ZeYYeeEDm/",
+      "scoreboard_date": "08/08/24",
+      "publication_date": "2024-08-10",
+      "client_version": null,
+      "language": "Simplified Chinese visible in game messages; locale selection not observed",
+      "resource_pack": "modified textures/font visible",
+      "limits": [],
+      "observation": {
+        "file": "images/BV1ZeYYeeEDm-518.113-rolling-zapper.png",
+        "video_time_seconds": 518.113084,
+        "state": "rolling_animation_zapper",
+        "observations": [
+          "正在抽取状态下出现电击枪名称和钻石镐状图标；不是已领取电击枪的证明。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/43891519d608-BV1ZeYYeeEDm-518.113-rolling-zapper.png"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:0",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-008.jpg",
+        "video_time_seconds": 8,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "Office场景与队友倒地25秒提示；无房间名的早期中心倒地提示。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/84340e70974b-easter-georgeuk-008.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:1",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-012.jpg",
+        "video_time_seconds": 12,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "书架交互后聊天连续出现四行Knowledge!；蓝色、斜体外观。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/83e0bd9b77a9-easter-georgeuk-012.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:2",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-023.jpg",
+        "video_time_seconds": 23,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "排水沟绿色僵尸头与四种红色斜体聊天；Sigh.重复。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/1d419f17f82b-easter-georgeuk-023.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:3",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-026.jpg",
+        "video_time_seconds": 26,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "Hotel入口外墙角、箱子旁泥土上的棕色蘑菇外观；纹理由作者资源包影响。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/893ca7519760-easter-georgeuk-026.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:4",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-029.jpg",
+        "video_time_seconds": 29,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "蘑菇消息出现，新增四枚金色心形；已走入Hotel。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/9b8f32aff98e-easter-georgeuk-029.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:5",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-032.jpg",
+        "video_time_seconds": 32,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "Rifle 500 Gold与开关区域；余额1685，蘑菇消息仍在。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/80263922e8e0-easter-georgeuk-032.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:6",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-036.jpg",
+        "video_time_seconds": 36,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "隐藏宝箱室，手臂挥动，+20 Gold与+45 Gold消息；侧栏1705尚未反映第二条。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3927cd441187-easter-georgeuk-036.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:7",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-040.jpg",
+        "video_time_seconds": 40,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "回到Hotel；+20/+45/+49 Gold三条奖励可见，余额1799。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3f435fe4b2ff-easter-georgeuk-040.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:8",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-055.jpg",
+        "video_time_seconds": 55,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "进入Apartments后的按钮区域，余额1059、击杀31。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3c0c86407356-easter-georgeuk-055.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:9",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-059.jpg",
+        "video_time_seconds": 59.268136,
+        "time_precision": "read-only video.currentTime",
+        "observations": [
+          "公寓按钮+100 Gold，余额1159、击杀31。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/a066a3322ac8-easter-georgeuk-059.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:10",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-063.jpg",
+        "video_time_seconds": 63,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "余额1159、击杀31，+100 Gold后连续Not this one!。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/da87b8d46619-easter-georgeuk-063.jpg"
+      ]
+    },
+    {
+      "id": "hCkC3uNin6o:11",
+      "source_url": "https://www.youtube.com/watch?v=hCkC3uNin6o",
+      "scoreboard_date": "07/08/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font, hearts and item/block textures visible",
+      "limits": [
+        "Title says ALL KNOWN but description says found five; not an exhaustive catalogue.",
+        "Forum reply alleges derived from Saeko guide; this is direct visual evidence but not independent discovery of all mechanics.",
+        "Saved frames are samples, not an uninterrupted capture or tick-level timing measurement.",
+        "Player timestamps mostly transcribed to whole seconds; do not derive subsecond cooldowns.",
+        "No confirmed original sound IDs, pitch, volume, exact format codes or official Chinese."
+      ],
+      "observation": {
+        "file": "images/easter-georgeuk-071.jpg",
+        "video_time_seconds": 71,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "购买铁腿靴后余额459，聊天Iron Leggings & Boots!与玩家死亡，非按钮扣费。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/ed85131b566f-easter-georgeuk-071.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:0",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-011.jpg",
+        "video_time_seconds": 11,
+        "time_precision": "whole-second player display",
+        "observations": [
+          "早期开局说明英文、多句排水沟反馈；侧栏Round1/8只，日期08/06/17。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/d0d605b08a65-easter-wevoo-011.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:1",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-025.960.jpg",
+        "video_time_seconds": 25.960304,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "修窗三种反馈及Max Ammo提示；尚无吸收HUD。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/f80db866afa4-easter-wevoo-025.960.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:2",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-030.170.jpg",
+        "video_time_seconds": 30.170084,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "面向Hotel旁蘑菇，未见吸收HUD或额外心形，侧栏0:58。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/4e6cb3e69e8d-easter-wevoo-030.170.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:3",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-031.106.jpg",
+        "video_time_seconds": 31.10559,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "蘑菇发现消息，Absorption II 0:59，四枚额外金色心形，侧栏0:59。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/0e484e63690e-easter-wevoo-031.106.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:4",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-040.jpg",
+        "video_time_seconds": 39.992902,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "同局Absorption II 0:41，侧栏1:17；录像段落存在加速。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/b3d86881ec59-easter-wevoo-040.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:5",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-091.446.jpg",
+        "video_time_seconds": 91.445758,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Hotel开关附近，金币252，击杀17，侧栏3:15。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/270c4c697cb0-easter-wevoo-091.446.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:6",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-092.615.jpg",
+        "video_time_seconds": 92.615141,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "仍在Hotel大厅，手臂向开关挥动，金币252，侧栏3:16。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/7a2a913f15a9-easter-wevoo-092.615.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:7",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-093.785.jpg",
+        "video_time_seconds": 93.784525,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "已在隐藏房间，+24 Gold，侧栏金币仍252，时间3:17。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8428a9df2d23-easter-wevoo-093.785.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:8",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-097.527.jpg",
+        "video_time_seconds": 97.52655,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "隐藏房间角落，金币346，24/37/33 Gold，时间3:21。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/ffd5c81c2f9e-easter-wevoo-097.527.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:9",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-098.462.jpg",
+        "video_time_seconds": 98.462057,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "已返回Hotel大厅，金币346，返回拟声字红色，时间3:22。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/49159e05230f-easter-wevoo-098.462.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:10",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-100.099.jpg",
+        "video_time_seconds": 100.099193,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "返回后的近距离TNT头小怪战斗；隐藏房间奖励三条仍可读。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/ac1f4412accc-easter-wevoo-100.099.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:11",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-175.641.jpg",
+        "video_time_seconds": 175.641342,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "接近巴士，血条明显不足，侧栏5:19。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/fa348f2e3752-easter-wevoo-175.641.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:12",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-176.343.jpg",
+        "video_time_seconds": 176.342972,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "准星指向挂钩下的巴士侧面石按钮；血条不足，5:20。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3fd9e9f7ac09-easter-wevoo-176.343.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:13",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-177.512.jpg",
+        "video_time_seconds": 177.512355,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "已满十枚心形并有红色斜体治疗消息，5:21；HUD显示Regeneration 0:02。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/cdf8a81c4be6-easter-wevoo-177.512.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:14",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-180.319.jpg",
+        "video_time_seconds": 180.318874,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "血条仍满，治疗消息仍可读；HUD恢复Regeneration III，5:24。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/47d0809902e7-easter-wevoo-180.319.jpg"
+      ]
+    },
+    {
+      "id": "GCrF0ews6H8:15",
+      "source_url": "https://www.youtube.com/watch?v=GCrF0ews6H8",
+      "scoreboard_date": "08/06/17",
+      "publication_date": "2017-08-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": "modified font and textures",
+      "limits": [
+        "Edited montage; round/time/player roster changes between sections. Do not treat as one continuous match.",
+        "Playback speed varies; game clock and potion timer diverge from video elapsed time.",
+        "Potion HUD is a client/mod rendering, not original server UI.",
+        "Exact format codes, NBT, hitboxes and sound parameters remain unproven."
+      ],
+      "observation": {
+        "file": "images/easter-wevoo-200.432.jpg",
+        "video_time_seconds": 200.432264,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "另一队友组合的Round3/Gallery画面，So calm and powerful!黄色斜体。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/e72beaafe261-easter-wevoo-200.432.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:0",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/tutorial-gaara-page1-030.jpg",
+        "video_time_seconds": 30.619667,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page 1 of 2 with complete English body, HIDE/CONTROLS labels, Done button.",
+          "Selected first hotbar slot is purple book; red bold Zombies above bar; last slot bed, other seven empty.",
+          "PROTOTYPE, Dead End, 4/4, Starting in 20s, mini14H."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/58ff439be30b-tutorial-gaara-page1-030.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:1",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-before-down-clear-1580.704.jpg",
+        "video_time_seconds": 1580.703768,
+        "state": "alive_round14",
+        "observations": [
+          "08/11/17，Round14，局内14:11，本地金币1213，击杀125。",
+          "零基0刀形物品、1手枪图标计数10、2长枪图标计数5（选中），6黄色技能图标、7白色技能图标、8灰色占位；其他空。",
+          "绿色弹药显示23；HUD有护甲图标和两行心形。资源包改装，不能直接认定技能物品ID或具体护甲部件。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8478ca4161c9-gaara-before-down-clear-1580.704.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:2",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-before-down-1582.677.jpg",
+        "video_time_seconds": 1582.677181,
+        "state": "last_saved_alive_reloading",
+        "observations": [
+          "Round14，局内14:13，本地金币1313，击杀126。",
+          "红色RELOADING，火焰覆盖部分HUD；第二枪计数4，绿色弹药显示22。手枪仍计数10，技能图标6/7仍在。",
+          "这是最后保存的存活帧，不保证实际倒地前最后一tick，也未测服务端弹药字段。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/9ac3ddccbffc-gaara-before-down-1582.677.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:3",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-down-timer-1598.464.jpg",
+        "video_time_seconds": 1598.464484,
+        "state": "downed_countdown",
+        "observations": [
+          "Round14，局内14:29，本地REVIVE；其他玩家一DEAD、一REVIVE、一余额384。",
+          "九格热栏空、选中槽2；上方YOU WILL DIE IN 9.4s!，主体红色，9.4s为黄色，末尾叹号红色。",
+          "中央_JustSilver_ was knocked down!，玩家名青色、剩余文字灰色；这是队友倒地提示，不是本地倒地时刻。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/51546aa0ef9f-gaara-down-timer-1598.464.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:4",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-dead-before-round15-1657.667.jpg",
+        "video_time_seconds": 1657.666873,
+        "state": "dead_round14",
+        "observations": [
+          "Round14剩6，局内15:28，本地DEAD，另外两名队友DEAD，Flurpledur显示1053金币。",
+          "黄色YOU WILL RESPAWN NEXT ROUND!；热栏0指南针、4红石元件、8床，7号为空。与此前2017年7月纸占7格画面有差异，具体原因未定。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/542e1bd97632-gaara-dead-before-round15-1657.667.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:5",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-last-two-before-respawn-1659.640.jpg",
+        "video_time_seconds": 1659.640285,
+        "state": "dead_round14_last_two",
+        "observations": [
+          "Round14剩2，局内15:30，本地及另两人仍DEAD。",
+          "场景队友正在对怪物挥动刀形武器；未见团队机器菜单或激活消息，但稀疏采样不构成穷尽排除。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/b6d0e67b9652-gaara-last-two-before-respawn-1659.640.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:6",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-respawn-round15-1661.614.jpg",
+        "video_time_seconds": 1661.613698,
+        "state": "respawned_round15",
+        "observations": [
+          "Round15中央红色标题，侧栏剩40，局内15:32；本地金币1313、击杀126，其他三人均余额。",
+          "热栏0刀、1手枪计数10（选中）、2第二枪计数4，技能6/7/8均灰色占位；护甲HUD恢复，一行心形。",
+          "所选物品金色Pistol名称，绿色弹药显示300。无死前所选手枪弹药读数，不能证明它因死亡补满。",
+          "画面位置、视角已变化；未确认固定/随机/原地复活规则或精确坐标。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/2207a1d4200e-gaara-respawn-round15-1661.614.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:7",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-shotgun-after-respawn-1665.561.jpg",
+        "video_time_seconds": 1665.560524,
+        "state": "shotgun_selected_after_respawn",
+        "observations": [
+          "Round15，局内15:36，本地金币1313。",
+          "第二枪切换后金色名称Shotgun可读，零基槽2计数4，绿色弹药26。",
+          "枪模型为作者资源包，不能作为原版武器模型验收。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/9d088259d103-gaara-shotgun-after-respawn-1665.561.jpg"
+      ]
+    },
+    {
+      "id": "P6MzqRnPpPw:8",
+      "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "scoreboard_date": "08/11/17 (new match frames; pregame had no date)",
+      "publication_date": "2017-08-12",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese.",
+        "Detailed local death→next-round recovery observations: evidence/current-gaara-round-respawn-observations.json; original client version unknown."
+      ],
+      "observation": {
+        "file": "images/gaara-after-respawn-ammo-1667.534.jpg",
+        "video_time_seconds": 1667.533937,
+        "state": "continued_alive_after_respawn",
+        "observations": [
+          "Round15，局内15:38，本地金币1313，击杀126；所选第二枪仍计数4、绿色弹药26。",
+          "三技能格仍灰色占位；人物在继续移动，不是新一局候场。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/c4b6082f2e3d-gaara-after-respawn-ammo-1667.534.jpg"
+      ]
+    },
+    {
+      "id": "R3Mj-SmtwUA:0",
+      "source_url": "https://www.youtube.com/watch?v=R3Mj-SmtwUA",
+      "scoreboard_date": "07/12/17",
+      "publication_date": "2017-07-16",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "No client-version label or inventory hover captured.",
+        "Chapter labels are uploader/YouTube metadata, not original game UI.",
+        "Transient title is partly faded; full sentence is legible in chat."
+      ],
+      "observation": {
+        "file": "images/tutorial-sirknightj-029.333.jpg",
+        "video_time_seconds": 29.333333,
+        "time_precision": "read-only currentTime",
+        "format_codes": null,
+        "observations": [
+          "Pregame first-slot book, last-slot bed, slots 1–7 empty (zero based), selected slot 1.",
+          "Map Dead End, Players 4/4, Starting in 14s, Server mini171G.",
+          "The game starts in 20 seconds! in chat, yellow words with green numeric countdown."
+        ]
+      },
+      "assets": [
+        "assets/reference/cda4e7067338-tutorial-sirknightj-029.333.jpg"
+      ]
+    },
+    {
+      "id": "R3Mj-SmtwUA:1",
+      "source_url": "https://www.youtube.com/watch?v=R3Mj-SmtwUA",
+      "scoreboard_date": "07/12/17",
+      "publication_date": "2017-07-16",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "No client-version label or inventory hover captured.",
+        "Chapter labels are uploader/YouTube metadata, not original game UI.",
+        "Transient title is partly faded; full sentence is legible in chat."
+      ],
+      "observation": {
+        "file": "images/tutorial-sirknightj-shoot-tip.jpg",
+        "video_time_seconds": 52.857142,
+        "time_precision": "read-only currentTime",
+        "format_codes": null,
+        "observations": [
+          "RIGHT-CLICK with your gun to shoot! repeated in chat; RIGHT-CLICK yellow, remainder light gray.",
+          "Same instruction appears fading across center; no exact duration established.",
+          "Earned 1 Hype to use in the Prototype Lobby! gold/bold, preceded by white arrow.",
+          "Round 1, Zombies Left 8, time 0:10, kills 0, player balances 0.",
+          "Selected pistol-like item in zero-based slot 1, count 10; green experience numeral 300."
+        ]
+      },
+      "assets": [
+        "assets/reference/df120f326d52-tutorial-sirknightj-shoot-tip.jpg"
+      ]
+    },
+    {
+      "id": "LAdkYfyA-dY:0",
+      "source_url": "https://www.youtube.com/watch?v=LAdkYfyA-dY",
+      "scoreboard_date": "06/03/18",
+      "publication_date": "2018-06-09",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom font, GUI, item textures, hearts and crosshair; facecam partly obscures leaderboards.",
+        "Title RIP is not the observed difficulty: scoreboard says Story (Normal).",
+        "Edited recording: lobby countdown jumps; no exact timing or click-event proof."
+      ],
+      "observation": {
+        "file": "images/tutorial-diary-page1-069.985.jpg",
+        "video_time_seconds": 69.985155,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page1of2 complete heading/body/HIDE/CONTROLS, same words as2017Gaara.",
+          "ZOMBIES sidebar, mapDeadEnd,4/4,20s,mini94A.",
+          "Leaderboard lower section Your Position, N/A, Click to toggle!, All Normal Hard RIP; Normal green."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/57b4dc9f78a5-tutorial-diary-page1-069.985.jpg"
+      ]
+    },
+    {
+      "id": "LAdkYfyA-dY:1",
+      "source_url": "https://www.youtube.com/watch?v=LAdkYfyA-dY",
+      "scoreboard_date": "06/03/18",
+      "publication_date": "2018-06-09",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom font, GUI, item textures, hearts and crosshair; facecam partly obscures leaderboards.",
+        "Title RIP is not the observed difficulty: scoreboard says Story (Normal).",
+        "Edited recording: lobby countdown jumps; no exact timing or click-event proof."
+      ],
+      "observation": {
+        "file": "images/tutorial-diary-page2-072.334.jpg",
+        "video_time_seconds": 72.33365,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page2of2, Controls black bold underlined; four action instructions.",
+          "HIDE darkred bold, GO BACK green bold, Done gray below book.",
+          "No hover tooltip visible."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/be1e5e04ebb5-tutorial-diary-page2-072.334.jpg"
+      ]
+    },
+    {
+      "id": "LAdkYfyA-dY:2",
+      "source_url": "https://www.youtube.com/watch?v=LAdkYfyA-dY",
+      "scoreboard_date": "06/03/18",
+      "publication_date": "2018-06-09",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom font, GUI, item textures, hearts and crosshair; facecam partly obscures leaderboards.",
+        "Title RIP is not the observed difficulty: scoreboard says Story (Normal).",
+        "Edited recording: lobby countdown jumps; no exact timing or click-event proof."
+      ],
+      "observation": {
+        "file": "images/tutorial-diary-normal-090.182.jpg",
+        "video_time_seconds": 90.182213,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Date06/03/18,Round1,ZombiesLeft8,Story(Normal),time0:10.",
+          "This is not RIP difficulty despite video title."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3e0db8b60e92-tutorial-diary-normal-090.182.jpg"
+      ]
+    },
+    {
+      "id": "Nj-LNo_YYw4:0",
+      "source_url": "https://www.youtube.com/watch?v=Nj-LNo_YYw4",
+      "scoreboard_date": "07/26/17",
+      "publication_date": "2017-07-26",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Chat is visually transcribed; exact whitespace, separator length and formatting bytes unavailable.",
+        "No complete book, hover or inventory GUI at sampled opening times."
+      ],
+      "observation": {
+        "file": "images/tutorial-king-countdown-004.093.jpg",
+        "video_time_seconds": 4.092887,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Red central1; chat countdown10/5/4/3/2/1; last line uses singularsecond.",
+          "Green leaderboard-toggle confirmation with cyan/boldDeadEnd.",
+          "MapDeadEnd,4/4,1s,mini194S; book0,bed8,selectedempty3 (zero based)."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8ab4ff91c4d5-tutorial-king-countdown-004.093.jpg"
+      ]
+    },
+    {
+      "id": "Nj-LNo_YYw4:1",
+      "source_url": "https://www.youtube.com/watch?v=Nj-LNo_YYw4",
+      "scoreboard_date": "07/26/17",
+      "publication_date": "2017-07-26",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Chat is visually transcribed; exact whitespace, separator length and formatting bytes unavailable.",
+        "No complete book, hover or inventory GUI at sampled opening times."
+      ],
+      "observation": {
+        "file": "images/tutorial-king-intro-011.085.jpg",
+        "video_time_seconds": 11.084996,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Complete yellow bold starting instructions, white boldZombies heading, green separator.",
+          "R1,8remaining,time0:06; yellow/grayRIGHT-CLICK shooting prompt."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/82adbb5144d0-tutorial-king-intro-011.085.jpg"
+      ]
+    },
+    {
+      "id": "3BbiwRnXf-Q:0",
+      "source_url": "https://www.youtube.com/watch?v=3BbiwRnXf-Q",
+      "scoreboard_date": null,
+      "publication_date": "2017-07-14",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Single expanded chat history, not continuous event timing.",
+        "Chat input /achat and usage error are player actions, not Zombies tutorial messages."
+      ],
+      "observation": {
+        "file": "images/tutorial-duo-cancel-007.025.jpg",
+        "video_time_seconds": 7.025296,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Red not-enough-players/start-cancelled message, then quit/join and renewed20s countdown in chat history.",
+          "MapDeadEnd,4/4,12s,mini24A; selectedbook0/bed8."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/e9c70c15ff93-tutorial-duo-cancel-007.025.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:0",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/tutorial-sumo-controls-hover-019.059.jpg",
+        "video_time_seconds": 19.059252,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page1 CONTROLS hover: yellow Click to see a list of / controls."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/57d4bbb51d3b-tutorial-sumo-controls-hover-019.059.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:1",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/tutorial-sumo-page2-019.404.jpg",
+        "video_time_seconds": 19.403665,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page2of2 with four controls and HIDE/GO BACK; follows CONTROLS-hover state."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/6c10202e1c1d-tutorial-sumo-page2-019.404.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:2",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/tutorial-sumo-back-hover-019.943.jpg",
+        "video_time_seconds": 19.942656,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page2 GO BACK hover: yellow Click to go back."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/bb7d1e4205df-tutorial-sumo-back-hover-019.943.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:3",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/tutorial-sumo-returned-020.482.jpg",
+        "video_time_seconds": 20.481647,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page1 restored after GO BACK-hover state."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/7c1f92ec500d-tutorial-sumo-returned-020.482.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:4",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/tutorial-sumo-date-050.126.jpg",
+        "video_time_seconds": 50.126137,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "R1,07/05/17,8remaining,0:16; same teammate roster as pregame."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3caa6c6bac72-tutorial-sumo-date-050.126.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:5",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/sumo-downed-transition-769.679.jpg",
+        "video_time_seconds": 769.67875,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "R12 local knocked-down transition; nine empty hotbar slots, selected2; dismount prompt; sidebar still shows local gold."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/d8abd738fbe3-sumo-downed-transition-769.679.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:6",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/sumo-downed-empty-hotbar-771.835.jpg",
+        "video_time_seconds": 771.834713,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "R12 local REVIVE; nine empty hotbar slots, selected2; gray Press LSHIFT to dismount;25s revive chat; Tab overlay open."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8d68a0faf592-sumo-downed-empty-hotbar-771.835.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:7",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/sumo-failure-start-773.991.jpg",
+        "video_time_seconds": 773.990676,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "Red Game Over title and seven result stats; new hotbar0/4/7/8; sidebar still R12 with three REVIVE statuses and one balance."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/e8f7038521e5-sumo-failure-start-773.991.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:8",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/sumo-gameover-780.459.jpg",
+        "video_time_seconds": 780.458565,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "Red Game Over! sidebar; all four DEAD;21 enemies left;66kills;12:08; result hotbar0/4/7/8."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/23fd75fb730b-sumo-gameover-780.459.jpg"
+      ]
+    },
+    {
+      "id": "aFTTTe-unmc:9",
+      "source_url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+        "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+        "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+      ],
+      "observation": {
+        "file": "images/sumo-gameover-hotbar-787.465.jpg",
+        "video_time_seconds": 787.465444,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "Same result hotbar and all-DEAD sidebar, no item hover or container open."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/61fe0c30a6ee-sumo-gameover-hotbar-787.465.jpg"
+      ]
+    },
+    {
+      "id": "EIV4wqaNmes:0",
+      "source_url": "https://www.youtube.com/watch?v=EIV4wqaNmes",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI, font, items and blue heart textures;5zigModv3.11.2 is not Minecraft version.",
+        "Opening sample is already R6; cannot treat full video as continuous full-match timing.",
+        "Titles overlap sidebar and stats; obscured text and item identities left unresolved."
+      ],
+      "observation": {
+        "file": "images/sumo-r30-revived-1903.147.jpg",
+        "video_time_seconds": 1903.147476,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "R30 one enemy remains; chat local knocked down by The Broodmother,25s warning, then revived by DoubleGsOnMyBelt; local alive with combat hotbar."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/3b89e580658a-sumo-r30-revived-1903.147.jpg"
+      ]
+    },
+    {
+      "id": "EIV4wqaNmes:1",
+      "source_url": "https://www.youtube.com/watch?v=EIV4wqaNmes",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI, font, items and blue heart textures;5zigModv3.11.2 is not Minecraft version.",
+        "Opening sample is already R6; cannot treat full video as continuous full-match timing.",
+        "Titles overlap sidebar and stats; obscured text and item identities left unresolved."
+      ],
+      "observation": {
+        "file": "images/sumo-win-stats-1917.529.jpg",
+        "video_time_seconds": 1917.528852,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "Green You Win title; red Game Over! sidebar; zero enemies;407kills;35:13; lower four stats and completion/personal-best chat; combat items retained."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/deb967c96e40-sumo-win-stats-1917.529.jpg"
+      ]
+    },
+    {
+      "id": "EIV4wqaNmes:2",
+      "source_url": "https://www.youtube.com/watch?v=EIV4wqaNmes",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom GUI, font, items and blue heart textures;5zigModv3.11.2 is not Minecraft version.",
+        "Opening sample is already R6; cannot treat full video as continuous full-match timing.",
+        "Titles overlap sidebar and stats; obscured text and item identities left unresolved."
+      ],
+      "observation": {
+        "file": "images/sumo-win-1921.456.jpg",
+        "video_time_seconds": 1921.455532,
+        "time_precision": "read-only currentTime; paused and readyState4 checked",
+        "observations": [
+          "Same win result with empty slot4 selected; combat items remain in0/1/2/6/7/8; screenshot-save client message is not Zombies server chat."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/700c7bab1c48-sumo-win-1921.456.jpg"
+      ]
+    },
+    {
+      "id": "kc7hHGvHZwI:0",
+      "source_url": "https://www.youtube.com/watch?v=kc7hHGvHZwI",
+      "scoreboard_date": "07/05/17",
+      "publication_date": "2017-07-06",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+        "Starts mid-match; not a full continuous run from pregame.",
+        "No raw sound events, formatted packets or item NBT."
+      ],
+      "observation": {
+        "file": "images/sumo-first-win-2779.323.jpg",
+        "video_time_seconds": 2779.32281,
+        "time_precision": "read-only currentTime; paused readyState4 verified",
+        "observations": [
+          "Green You Win title; red Game Over! sidebar;0remaining;651kills;51:09.",
+          "Letterkenny remains DEAD while other three show balances. Death/disconnect cause unknown.",
+          "Completion chat Round30 in51:09 and NEW PERSONAL BEST; combat icons remain. Upper result stats no longer readable."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/742b5befd4ca-sumo-first-win-2779.323.jpg"
+      ]
+    },
+    {
+      "id": "uxNq0seIuNY:0",
+      "source_url": "https://www.youtube.com/watch?v=uxNq0seIuNY",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+        "Starts mid-match; not a full continuous run from pregame.",
+        "No raw sound events, formatted packets or item NBT."
+      ],
+      "observation": {
+        "file": "images/sumo-second-double-gold-1801.280.jpg",
+        "video_time_seconds": 1801.27952,
+        "time_precision": "read-only currentTime; paused readyState4 verified",
+        "observations": [
+          "R25; chat DoubleGsOnMyBelt activated Double Gold for30s!; gold central Double Gold title.",
+          "Top bar Double Gold -29.1s, gold effect name and green countdown, magenta bar.",
+          "Recent +8Gold and +16Gold lines present; not matched same-target shot measurements."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/10134b9d6e50-sumo-second-double-gold-1801.280.jpg"
+      ]
+    },
+    {
+      "id": "uxNq0seIuNY:1",
+      "source_url": "https://www.youtube.com/watch?v=uxNq0seIuNY",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+        "Starts mid-match; not a full continuous run from pregame.",
+        "No raw sound events, formatted packets or item NBT."
+      ],
+      "observation": {
+        "file": "images/sumo-second-win-stats-2306.016.jpg",
+        "video_time_seconds": 2306.016338,
+        "time_precision": "read-only currentTime; paused readyState4 verified",
+        "observations": [
+          "R30 won40:02; full result stats:down3,deaths0,kills464,revived3,doors3,accuracy69%,headshot28%.",
+          "Header Zombies -40:02 (Round30); boss kill chat LilSumoVert killed The Broodmother!; combat hotbar.",
+          "Title partially obscured by sidebar/hologram. Chat input visible but no exit command readable."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/4d6f96c4562e-sumo-second-win-stats-2306.016.jpg"
+      ]
+    },
+    {
+      "id": "uxNq0seIuNY:2",
+      "source_url": "https://www.youtube.com/watch?v=uxNq0seIuNY",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-07",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [
+        "Custom textures/font and5zigModv3.11.2; not proof of Minecraft1.8.9.",
+        "Starts mid-match; not a full continuous run from pregame.",
+        "No raw sound events, formatted packets or item NBT."
+      ],
+      "observation": {
+        "file": "images/sumo-second-lobby-stats-2317.057.jpg",
+        "video_time_seconds": 2317.057456,
+        "time_precision": "read-only currentTime; paused readyState4 verified",
+        "observations": [
+          "Now in PROTOTYPE lobby; same game result chat remains fully visible with seven stats.",
+          "Lobby inventory and advertising are outside DeadEnd gameplay; transition cause not captured."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/0f132c3e984f-sumo-second-lobby-stats-2317.057.jpg"
+      ]
+    },
+    {
+      "id": "PKyKkfOET1w:0",
+      "source_url": "https://www.youtube.com/watch?v=PKyKkfOET1w",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [],
+      "observation": {
+        "file": "images/cast-downed-805.893.jpg",
+        "video_time_seconds": 805.892543,
+        "state": "local_player_downed_round_10",
+        "observations": [
+          "07/06/17，Round 10，Zombie Kills 42，局内10:18；本地BrickBuilderMC为黄色REVIVE，CooCoo05为红色DEAD，另两人仍有金币余额。",
+          "九格热栏空，零基选中槽4；场景中带金色胸甲外观的人形上方有黄色HOLD SNEAK TO REVIVE!和上下装饰短条。红色倒计时被身体与文字叠加，不录精确值。",
+          "左侧客户端药水HUD写Invisibility 1、Regeneration 3、Mining Fatigue 5；不能当原版HUD、原始药水NBT或确定生命值。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/b25c8971ed74-cast-downed-805.893.jpg"
+      ]
+    },
+    {
+      "id": "PKyKkfOET1w:1",
+      "source_url": "https://www.youtube.com/watch?v=PKyKkfOET1w",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [],
+      "observation": {
+        "file": "images/cast-local-death-817.819.jpg",
+        "video_time_seconds": 817.818601,
+        "state": "local_player_dead_team_still_playing",
+        "observations": [
+          "07/06/17，Round10，局内10:30；本地和另一名玩家DEAD，另外两人699/1066金币，故非团灭结算。",
+          "中央红色You died!；浅灰色副标题可见You will respawn next roun，末尾被计分板叠加，标点不确定。",
+          "热栏上方完整黄色大写YOU WILL RESPAWN NEXT ROUND!。",
+          "聊天BrickBuilderMC was killed by Lil Bombie!：玩家名青色、连接文字浅灰、怪物名与末尾叹号红色；没有反推原始格式码。",
+          "零基槽0指南针、4红石元件外观、7纸、8红床，其余空，选中槽2；4号ID未确定，不能凭通用旁观菜单命名。",
+          "左侧客户端HUD变为Night Vision 1、Speed 4、Invisibility 1。屏幕仍绘制满心与饥饿图标，不据此推断死者实体有20HP。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/733085054f71-cast-local-death-817.819.jpg"
+      ]
+    },
+    {
+      "id": "PKyKkfOET1w:2",
+      "source_url": "https://www.youtube.com/watch?v=PKyKkfOET1w",
+      "scoreboard_date": "07/06/17",
+      "publication_date": "2017-07-08",
+      "client_version": null,
+      "language": "English",
+      "resource_pack": null,
+      "limits": [],
+      "observation": {
+        "file": "images/cast-spectator-826.876.jpg",
+        "video_time_seconds": 826.876374,
+        "state": "dead_spectator_prompt_remains",
+        "observations": [
+          "Round10，局内10:39；本地仍DEAD，热栏0/4/7/8和黄色大写重生提示仍在。",
+          "画面位于室内，与此前巷道位置不同；没有点击指南针、菜单或传送动作，移动方式不确定。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      "assets": [
+        "assets/reference/8e4c7d28f86c-cast-spectator-826.876.jpg"
+      ]
+    }
+  ],
+  "use": "visual_or_state_sequence_acceptance_reference; exact timing not implied",
+  "reference_path_policy": "Cross-references rebased to this kit; byte-identical originals remain in evidence/."
+}

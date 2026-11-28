@@ -1,0 +1,983 @@
+{
+  "entries": [
+    {
+      "id": "weapon_shotgun",
+      "region_id": "library",
+      "anchor": [
+        -25.12,
+        74.6,
+        -44.5
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "shotgun",
+        "goldValue": 500
+      },
+      "icon": "IRON_HOE",
+      "icon_anchor": [
+        -25.12,
+        74.5,
+        -44.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 250
+    },
+    {
+      "id": "weapon_sniper",
+      "region_id": "dungeon",
+      "anchor": [
+        -7.5,
+        68.6,
+        -29.12
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "sniper",
+        "goldValue": 700
+      },
+      "icon": "WOOD_SPADE",
+      "icon_anchor": [
+        -7.5,
+        68.5,
+        -29.12
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 200
+    },
+    {
+      "id": "armor_iron_upper",
+      "region_id": "dungeon",
+      "anchor": [
+        -24.5,
+        67.5,
+        -11.12
+      ],
+      "line_keys": [
+        "armor.IRON.UPPER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 800
+      },
+      "icon": "IRON_CHESTPLATE",
+      "icon_anchor": [
+        -24.5,
+        68.5,
+        -11.35
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "armor.IRON.UPPER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.IRON.UPPER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_gold_lower",
+      "region_id": "library",
+      "anchor": [
+        -3.12,
+        73.5,
+        -32.5
+      ],
+      "line_keys": [
+        "armor.GOLD.LOWER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 400
+      },
+      "icon": "GOLD_LEGGINGS",
+      "icon_anchor": [
+        -3.35,
+        74.5,
+        -32.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "armor.GOLD.LOWER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.GOLD.LOWER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_leather_upper",
+      "region_id": "mansion",
+      "anchor": [
+        -19.88,
+        73.5,
+        14.5
+      ],
+      "line_keys": [
+        "armor.LEATHER.UPPER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 250
+      },
+      "icon": "LEATHER_CHESTPLATE",
+      "icon_anchor": [
+        -19.65,
+        74.5,
+        14.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "armor.LEATHER.UPPER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.LEATHER.UPPER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "armor_iron_lower",
+      "region_id": "crypts",
+      "anchor": [
+        -35.88,
+        67.5,
+        7.5
+      ],
+      "line_keys": [
+        "armor.IRON.LOWER_BODY",
+        "Shop/Armor/NotUnlocked"
+      ],
+      "params": {
+        "goldValue": 700
+      },
+      "icon": "IRON_LEGGINGS",
+      "icon_anchor": [
+        -35.65,
+        68.5,
+        7.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "armor.IRON.LOWER_BODY",
+          "Shop/Armor/NotUnlocked"
+        ],
+        "owned": [
+          "armor.IRON.LOWER_BODY",
+          "Shop/Armor/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "weapon_rifle",
+      "region_id": "crypts",
+      "anchor": [
+        0.88,
+        68.6,
+        11.5
+      ],
+      "line_keys": [
+        "Shop/Weapon/Name",
+        "Shop/Weapon/NotUnlocked"
+      ],
+      "params": {
+        "weaponName": "rifle",
+        "goldValue": 500
+      },
+      "icon": "STONE_HOE",
+      "icon_anchor": [
+        0.88,
+        68.5,
+        11.5
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "unowned": [
+          "Shop/Weapon/Name",
+          "Shop/Weapon/NotUnlocked"
+        ],
+        "owned": [
+          "Shop/Weapon/AmmoName",
+          "Shop/Weapon/NotUnlocked"
+        ]
+      },
+      "owned_price": 250
+    },
+    {
+      "id": "perk_fast_revive",
+      "region_id": "courtyard",
+      "anchor": [
+        9.12,
+        68.6,
+        11.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "fast_revive",
+        "goldValue": 500
+      },
+      "icon": "COOKIE",
+      "icon_anchor": [
+        9.12,
+        68.5,
+        11.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_quick_fire",
+      "region_id": "mansion",
+      "anchor": [
+        -3.12,
+        74.6,
+        -7.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "quick_fire",
+        "goldValue": 1000
+      },
+      "icon": "REDSTONE",
+      "icon_anchor": [
+        -3.12,
+        74.5,
+        -7.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_extra_weapon",
+      "region_id": "library",
+      "anchor": [
+        -12.88,
+        74.6,
+        -12.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "extra_weapon",
+        "goldValue": 1500
+      },
+      "icon": "IRON_INGOT",
+      "icon_anchor": [
+        -12.88,
+        74.5,
+        -12.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_speed",
+      "region_id": "crypts",
+      "anchor": [
+        -17.5,
+        68.6,
+        15.88
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "speed",
+        "goldValue": 500
+      },
+      "icon": "SUGAR",
+      "icon_anchor": [
+        -17.5,
+        68.5,
+        15.88
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_extra_health",
+      "region_id": "dungeon",
+      "anchor": [
+        -16.5,
+        68.6,
+        -42.88
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "extra_health",
+        "goldValue": 1000
+      },
+      "icon": "GOLD_NUGGET",
+      "icon_anchor": [
+        -16.5,
+        68.5,
+        -42.88
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "perk_frozen_bullets",
+      "region_id": "balcony",
+      "anchor": [
+        -40.12,
+        68.6,
+        21.5
+      ],
+      "line_keys": [
+        "Shop/Perks/HologramHeader",
+        "Shop/Perks/ActiveHologramFooter"
+      ],
+      "params": {
+        "perkName": "frozen_bullets",
+        "goldValue": 1000
+      },
+      "icon": "GHAST_TEAR",
+      "icon_anchor": [
+        -40.12,
+        68.5,
+        21.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/InactiveHologramFooter"
+        ],
+        "on": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/ActiveHologramFooter"
+        ],
+        "owned": [
+          "Shop/Perks/HologramHeader",
+          "Shop/Perks/Unlocked"
+        ]
+      }
+    },
+    {
+      "id": "power_switch",
+      "region_id": "balcony",
+      "anchor": [
+        -48.5,
+        74.6,
+        0.88
+      ],
+      "line_keys": [
+        "PowerSwitch/HologramHeader",
+        "PowerSwitch/ActiveHologramFooter"
+      ],
+      "params": {
+        "goldValue": 1000
+      },
+      "icon": null,
+      "icon_anchor": [
+        -48.5,
+        74.5,
+        0.88
+      ],
+      "requires_power": false,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "PowerSwitch/HologramHeader",
+          "PowerSwitch/InactiveHologramFooter"
+        ],
+        "on": [
+          "PowerSwitch/HologramHeader",
+          "PowerSwitch/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "ultimate_machine",
+      "region_id": "graveyard",
+      "anchor": [
+        -15.5,
+        68.6,
+        34.12
+      ],
+      "line_keys": [
+        "UltimateMachine/HologramHeader",
+        "UltimateMachine/ActiveHologramFooter"
+      ],
+      "params": {
+        "goldValue": 1500
+      },
+      "icon": null,
+      "icon_anchor": [
+        -15.5,
+        68.5,
+        34.12
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "UltimateMachine/HologramHeader",
+          "UltimateMachine/InactiveHologramFooter"
+        ],
+        "on": [
+          "UltimateMachine/HologramHeader",
+          "UltimateMachine/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "team_machine",
+      "region_id": "great_hall",
+      "anchor": [
+        -18.12,
+        74.6,
+        7.5
+      ],
+      "line_keys": [
+        "TeamMachine/HologramHeader",
+        "TeamMachine/ActiveHologramFooter"
+      ],
+      "params": {},
+      "icon": null,
+      "icon_anchor": [
+        -18.12,
+        74.5,
+        7.5
+      ],
+      "requires_power": true,
+      "unpowered_footer": "Shop/Perks/InactiveHologramFooter",
+      "state_sets": {
+        "off": [
+          "TeamMachine/HologramHeader",
+          "TeamMachine/InactiveHologramFooter"
+        ],
+        "on": [
+          "TeamMachine/HologramHeader",
+          "TeamMachine/ActiveHologramFooter"
+        ]
+      }
+    },
+    {
+      "id": "door_courtyard_mansion",
+      "anchor": [
+        -2.5,
+        75.0,
+        0.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "mansion",
+        "goldValue": 500
+      }
+    },
+    {
+      "id": "door_mansion_library",
+      "anchor": [
+        -7.5,
+        75.0,
+        -9.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "library",
+        "goldValue": 750
+      }
+    },
+    {
+      "id": "door_mansion_crypts",
+      "anchor": [
+        -6.409090909090909,
+        68.86363636363636,
+        17.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "crypts",
+        "goldValue": 500
+      }
+    },
+    {
+      "id": "door_library_dungeon",
+      "anchor": [
+        -32.5,
+        74.0,
+        -28.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "dungeon",
+        "goldValue": 750
+      },
+      "door_side_y": [
+        74,
+        71
+      ]
+    },
+    {
+      "id": "door_crypts_dungeon",
+      "anchor": [
+        -30.5,
+        69.0,
+        -10.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "dungeon",
+        "goldValue": 750
+      }
+    },
+    {
+      "id": "door_library_balcony",
+      "anchor": [
+        -45.5,
+        75.0,
+        -22.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "balcony",
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "door_crypts_balcony",
+      "anchor": [
+        -37.5,
+        68.5,
+        13.0
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "balcony",
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "door_crypts_graveyard",
+      "anchor": [
+        -23.5,
+        69.0,
+        25.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "graveyard",
+        "goldValue": 750
+      }
+    },
+    {
+      "id": "door_mansion_great_hall",
+      "anchor": [
+        -13.5,
+        75.0,
+        0.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "great_hall",
+        "goldValue": 100000
+      }
+    },
+    {
+      "id": "door_balcony_great_hall",
+      "anchor": [
+        -37.5,
+        75.0,
+        -5.5
+      ],
+      "line_keys": [
+        "door.name",
+        "door.cost"
+      ],
+      "params": {
+        "doorName": "great_hall",
+        "goldValue": 100000
+      }
+    },
+    {
+      "id": "chest_courtyard",
+      "region_id": "courtyard",
+      "idle_y_offset": -0.6,
+      "anchor": [
+        21.0,
+        70.1,
+        12.5
+      ],
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "params": {
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "chest_mansion",
+      "region_id": "mansion",
+      "idle_y_offset": -0.6,
+      "anchor": [
+        -3.5,
+        74.85,
+        -6.0
+      ],
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "params": {
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "chest_library",
+      "region_id": "library",
+      "idle_y_offset": -0.6,
+      "anchor": [
+        -13.0,
+        75.1,
+        -43.5
+      ],
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "params": {
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "chest_dungeon",
+      "region_id": "dungeon",
+      "idle_y_offset": -0.6,
+      "anchor": [
+        -19.5,
+        69.1,
+        -32.0
+      ],
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "params": {
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "chest_crypts",
+      "region_id": "crypts",
+      "idle_y_offset": -0.6,
+      "anchor": [
+        -20.5,
+        69.1,
+        14.0
+      ],
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "params": {
+        "goldValue": 1000
+      }
+    },
+    {
+      "id": "chest_balcony",
+      "region_id": "balcony",
+      "idle_y_offset": -0.6,
+      "anchor": [
+        -48.5,
+        69.1,
+        21.0
+      ],
+      "line_keys": [
+        "WeaponsChest/Inactive/Hologram/0",
+        "WeaponsChest/Inactive/Hologram/1"
+      ],
+      "state_sets": {
+        "Inactive": [
+          "WeaponsChest/Inactive/Hologram/0",
+          "WeaponsChest/Inactive/Hologram/1"
+        ],
+        "Active": [
+          "WeaponsChest/Active/Hologram/0",
+          "WeaponsChest/Active/Hologram/1",
+          "WeaponsChest/Active/Hologram/2"
+        ],
+        "ActiveFinished": [
+          "WeaponsChest/ActiveFinished/Hologram/0",
+          "WeaponsChest/ActiveFinished/Hologram/1",
+          "WeaponsChest/ActiveFinished/Hologram/2",
+          "WeaponsChest/ActiveFinished/Hologram/3",
+          "WeaponsChest/ActiveFinished/Hologram/4"
+        ]
+      },
+      "params": {
+        "goldValue": 1000
+      }
+    }
+  ],
+  "line_spacing": 0.25,
+  "render": "per-viewer packet armor stands; NoGravity,Invisible,Marker,CustomNameVisible; icons are packet item/stand models, no pickup",
+  "icon_rotation_degrees_per_tick": 3,
+  "icon_bob_amplitude": 0.08,
+  "icon_bob_period_ticks": 60,
+  "view_distance": 32,
+  "update_ticks": 5,
+  "static_display_refresh": "only on purchase/power/locale/region/box state change",
+  "name_substitutions": "resolve region/weapon/perk IDs to current locale before formatting",
+  "model_dedup": "disable/remove source template label entities within adopted interactive spots before spawning dynamic labels; retain unrelated decoration; model catalog IDs used for restoration",
+  "remaining": "vanilla1.8.9 image comparison for offsets, icon orientation and glyph wrapping",
+  "chest_prize_render": {
+    "visible_stages": [
+      "ROLLING",
+      "CLAIMABLE"
+    ],
+    "weapon": "RenderView.displayWeapon only",
+    "model": "small invisible armed armor stand, native hand item",
+    "position": "actual paired chest mean x/z, chest base y+.45; bob amplitude.04",
+    "count": 1,
+    "retire_on": [
+      "claim",
+      "expire",
+      "migrate",
+      "leave"
+    ]
+  }
+}

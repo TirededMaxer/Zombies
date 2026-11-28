@@ -1,0 +1,69 @@
+{
+  "id": "DE-2024-06-26-research",
+  "map": "Dead End",
+  "mode": "30-round story",
+  "primary_difficulty": "Normal",
+  "separate_difficulties": [
+    "Hard",
+    "RIP"
+  ],
+  "server_reference": "2024-06-26官方回滚窗口距离公告后的研究目标；不是服务端build ID",
+  "target_client": "vanilla Java 1.8.9",
+  "languages": [
+    "original English",
+    "Hypixel official Simplified Chinese"
+  ],
+  "why": "该节点对窗口距离有明确数字，已包含区域计分板/商店区域校验/队伍机器复活位置；此前大量2022-2024 UI可逐字段作候选，2025改变另列。保留所有早期档，未强制变为新版本。",
+  "full_fidelity_verified": false,
+  "official_values_at_boundary": [
+    {
+      "field": "spawn.window_activation_radius",
+      "value": 50,
+      "unit": "blocks",
+      "source_patch": "prison_followup",
+      "evidence": "explicit_after_value",
+      "unknown": [
+        "distance metric",
+        "vertical component",
+        "< vs <=",
+        "eligible player states",
+        "selection weights"
+      ]
+    }
+  ],
+  "earlier_announcements_for_working_inheritance": [
+    "launch",
+    "rejoin",
+    "v02",
+    "v03",
+    "normal_nerf",
+    "arcade_release",
+    "summer2018",
+    "sep2018",
+    "sep2018_restore",
+    "march2019",
+    "dec2020",
+    "summer2021",
+    "oct2021",
+    "replay2022",
+    "march2023",
+    "jan2024",
+    "jan2024_reply",
+    "prison_release"
+  ],
+  "inheritance_status": "working_assumption_per_field; 未重测的沿用项不是100%已确认",
+  "post_target_changes_excluded": [
+    "sep2025"
+  ],
+  "blocked_as_certified_config": [
+    "地图逐方块与碰撞/区域坐标",
+    "全量英文/官方简中UI和NBT",
+    "三难度各30回合逐怪种配额及AI",
+    "完整金币算法与失败交易",
+    "全部怪物装备/攻击/分裂参数",
+    "每枪实际弹道/音效/粒子",
+    "完整倒地/死亡/重连状态机",
+    "完整聊天/标题格式与时序",
+    "完整声音事件参数"
+  ]
+}

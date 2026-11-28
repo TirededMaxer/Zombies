@@ -1,0 +1,1209 @@
+{
+  "date": "2026-10-04",
+  "source": "data/historical-map-object-candidates.json",
+  "entries": [
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/10b8eb333622ae7de9b53b3602f41f63db9c2528b5be231ac96516611fb1a",
+      "download_url": "https://textures.minecraft.net/texture/10b8eb333622ae7de9b53b3602f41f63db9c2528b5be231ac96516611fb1a",
+      "file": "textures/10b8eb333622ae7de9b53b3602f41f63db9c2528b5be231ac96516611fb1a.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -40.09375,
+            82.5,
+            51.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 904,
+      "sha256": "111aebbfefbb8b839e0613115ece9a67f27490fba4f641948ea8dfa88959edd0",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/14422a82c899a9c1454384d32cc54c4ae7a1c4d72430e6e446d53b8b385e330",
+      "download_url": "https://textures.minecraft.net/texture/14422a82c899a9c1454384d32cc54c4ae7a1c4d72430e6e446d53b8b385e330",
+      "file": "textures/14422a82c899a9c1454384d32cc54c4ae7a1c4d72430e6e446d53b8b385e330.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            18,
+            78,
+            -3
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            12,
+            72,
+            6
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            16,
+            72,
+            0
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            0,
+            71,
+            31
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 925,
+      "sha256": "1adc15f4b4dcbd06d613e533d898b062aa0e8e236f9e4553ea563db021722464",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/15833b5a448843dde256a321062f33879d54bee8917aa13867436df733a3db5",
+      "download_url": "https://textures.minecraft.net/texture/15833b5a448843dde256a321062f33879d54bee8917aa13867436df733a3db5",
+      "file": "textures/15833b5a448843dde256a321062f33879d54bee8917aa13867436df733a3db5.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            17.5,
+            75.0,
+            -3.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17.5,
+            75.5,
+            -3.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17,
+            78,
+            -4
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            17,
+            76,
+            -4
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 377,
+      "sha256": "c349e889b1284b482ef2b16a6a4896ef827068d16901ec52eafb1eee7c6f16ee",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/16bcd180b1c8fc4ca39cf467c345ae83cc16b63cb255703460103a3eeba457",
+      "download_url": "https://textures.minecraft.net/texture/16bcd180b1c8fc4ca39cf467c345ae83cc16b63cb255703460103a3eeba457",
+      "file": "textures/16bcd180b1c8fc4ca39cf467c345ae83cc16b63cb255703460103a3eeba457.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            15.59375,
+            75.09375,
+            -13.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 738,
+      "sha256": "2737186daf65909de18edc3adc339e26135a9f5af647f5af506a6e8e96b9cc05",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/171d8979c1878a05987a7faf21b56d1b744f9d068c74cffcde1ea1edad5852",
+      "download_url": "https://textures.minecraft.net/texture/171d8979c1878a05987a7faf21b56d1b744f9d068c74cffcde1ea1edad5852",
+      "file": "textures/171d8979c1878a05987a7faf21b56d1b744f9d068c74cffcde1ea1edad5852.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            41.90625,
+            74.6875,
+            45.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 452,
+      "sha256": "c8b656591eaf9180f4922a61ea3f8a40f666818e619cca7be78d69ef71a36358",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f",
+      "download_url": "https://textures.minecraft.net/texture/1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f",
+      "file": "textures/1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            48.5,
+            80.5,
+            -2.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 680,
+      "sha256": "cda4d0fb53dec7e66bf65a7346ec2bb63d3da260c6588e28cc6f98229907bdbd",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/1d9bfe5f2bc5a64024f7591b24f95112508d7d66adc998bfd3ce5afdf149ae4f",
+      "download_url": "https://textures.minecraft.net/texture/1d9bfe5f2bc5a64024f7591b24f95112508d7d66adc998bfd3ce5afdf149ae4f",
+      "file": "textures/1d9bfe5f2bc5a64024f7591b24f95112508d7d66adc998bfd3ce5afdf149ae4f.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            25.6875,
+            67.59375,
+            31.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2116,
+      "sha256": "99f453f3aa9c1b0d2d26e09f848cf0ee46db8a8f4df4b35596d8a29c18e34784",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/2232383d46a55b3fa38a3214bea9e96b6377f39ef06613b0d81ab3a86c50c869",
+      "download_url": "https://textures.minecraft.net/texture/2232383d46a55b3fa38a3214bea9e96b6377f39ef06613b0d81ab3a86c50c869",
+      "file": "textures/2232383d46a55b3fa38a3214bea9e96b6377f39ef06613b0d81ab3a86c50c869.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            53.5,
+            70.1875,
+            19.40625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1161,
+      "sha256": "00aa8a700de8404edd58a5f769f653006e5052ddc4532b4ab44a3a8c28728682",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/3beb4a5ebc0da6adc96cc3ecb273e6533ce6a6caae3e747eef9a8ac1e682eb5",
+      "download_url": "https://textures.minecraft.net/texture/3beb4a5ebc0da6adc96cc3ecb273e6533ce6a6caae3e747eef9a8ac1e682eb5",
+      "file": "textures/3beb4a5ebc0da6adc96cc3ecb273e6533ce6a6caae3e747eef9a8ac1e682eb5.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -13,
+            70,
+            23
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            -13,
+            68,
+            24
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 531,
+      "sha256": "d861a88ca6ca807b7fd8d7720adee6a7a31e3bf4b623a2adaabe127aa11234f2",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/3db5182f7d19a03285610c46088959ca2e07755eb72b0ad4df29f86f959888e",
+      "download_url": "https://textures.minecraft.net/texture/3db5182f7d19a03285610c46088959ca2e07755eb72b0ad4df29f86f959888e",
+      "file": "textures/3db5182f7d19a03285610c46088959ca2e07755eb72b0ad4df29f86f959888e.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            48.0,
+            81.0,
+            -7.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            6.90625,
+            82.0,
+            43.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1325,
+      "sha256": "40a0240fce6d586e8b13feb65ac6acfb9f5ea0002fc1ed51f8a1bdc34ed29ef1",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/4053e26867bb57538e9789137dbbb53774e18eda6fef51cb2edf426b37264",
+      "download_url": "https://textures.minecraft.net/texture/4053e26867bb57538e9789137dbbb53774e18eda6fef51cb2edf426b37264",
+      "file": "textures/4053e26867bb57538e9789137dbbb53774e18eda6fef51cb2edf426b37264.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            4.09375,
+            75.03125,
+            -5.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            14.5,
+            75.09375,
+            -5.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2255,
+      "sha256": "740e25fc2faf95f4d87d24cc5e260da0b64afe96fedce1debfff1c81c886f1b2",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/41314c5dd0f3d64b27f54fa4aef83a029805125037af22c459e5fbcfae50",
+      "download_url": "https://textures.minecraft.net/texture/41314c5dd0f3d64b27f54fa4aef83a029805125037af22c459e5fbcfae50",
+      "file": "textures/41314c5dd0f3d64b27f54fa4aef83a029805125037af22c459e5fbcfae50.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            33.5,
+            69.78125,
+            32.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1945,
+      "sha256": "3175a8d0b9d225f04865d9545bb1f592f6f5dd8d5521f12139db1a0b573c0fb2",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/41a6a411b802b22e5324795ce34e3cae4a83796a18d92332666cbf21488c0",
+      "download_url": "https://textures.minecraft.net/texture/41a6a411b802b22e5324795ce34e3cae4a83796a18d92332666cbf21488c0",
+      "file": "textures/41a6a411b802b22e5324795ce34e3cae4a83796a18d92332666cbf21488c0.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -15.09375,
+            81.875,
+            45.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            26.5,
+            67.1875,
+            29.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 969,
+      "sha256": "85db6fd7000540180dfcc5521004839fef0d6cb58a362a10c0bea156a8626fa7",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/422768db6573651626552bb26442609a7279c7843cb69b8e603d2c1db645d0",
+      "download_url": "https://textures.minecraft.net/texture/422768db6573651626552bb26442609a7279c7843cb69b8e603d2c1db645d0",
+      "file": "textures/422768db6573651626552bb26442609a7279c7843cb69b8e603d2c1db645d0.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            17.5,
+            66.375,
+            -31.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17.5,
+            75.78125,
+            -10.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.5,
+            66.5,
+            28.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.5,
+            67.09375,
+            28.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            25.5,
+            66.59375,
+            29.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            25.5,
+            67.1875,
+            29.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1727,
+      "sha256": "0aaf2dd0cc3d552ac4e8d13aca6b921aaf358e641070e8b5ac91920ca42e5883",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/47c1fa361615d8db37183a525ad9bcef55e11e465f4dbe19a71960ad36694e",
+      "download_url": "https://textures.minecraft.net/texture/47c1fa361615d8db37183a525ad9bcef55e11e465f4dbe19a71960ad36694e",
+      "file": "textures/47c1fa361615d8db37183a525ad9bcef55e11e465f4dbe19a71960ad36694e.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            48.0,
+            79.71875,
+            -13.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 614,
+      "sha256": "c9b5cfdef53c3b5a1362f45932a31a8b8c5ffcff07327933927f027fdfebd35b",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/56128e3ec440d0cfe5241a42f2761f3e5b8466b8f9138c4bdd2bd37a66883646",
+      "download_url": "https://textures.minecraft.net/texture/56128e3ec440d0cfe5241a42f2761f3e5b8466b8f9138c4bdd2bd37a66883646",
+      "file": "textures/56128e3ec440d0cfe5241a42f2761f3e5b8466b8f9138c4bdd2bd37a66883646.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -13,
+            70,
+            25
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            -13,
+            70,
+            26
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2590,
+      "sha256": "623fd083da9015694f4ef2d71f05a4cdd1acfbe7433b6fb135752e44b8f8e872",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/5f8e161d5e37adb31f875c43a5dbaf74a93e1bc93054b361f4ce0b54a6744",
+      "download_url": "https://textures.minecraft.net/texture/5f8e161d5e37adb31f875c43a5dbaf74a93e1bc93054b361f4ce0b54a6744",
+      "file": "textures/5f8e161d5e37adb31f875c43a5dbaf74a93e1bc93054b361f4ce0b54a6744.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            43.09375,
+            80.1875,
+            -8.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.78125,
+            80.28125,
+            -2.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            11.09375,
+            67.1875,
+            32.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 637,
+      "sha256": "428ab76dec0d6cb3c87110224247140d00acef95cb920e93909ed287235fe4e7",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/601018c11df6c3de73ca99cd181fcb5ae09a7d0af73cb5c10f9e6831433751e",
+      "download_url": "https://textures.minecraft.net/texture/601018c11df6c3de73ca99cd181fcb5ae09a7d0af73cb5c10f9e6831433751e",
+      "file": "textures/601018c11df6c3de73ca99cd181fcb5ae09a7d0af73cb5c10f9e6831433751e.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            25.78125,
+            66.5,
+            17.40625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            26.5,
+            68.375,
+            31.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2035,
+      "sha256": "7f5e7ffa9587cebb92f1de351193a337ca0f3453f31f96dd272368a093169b1b",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210",
+      "download_url": "https://textures.minecraft.net/texture/647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210",
+      "file": "textures/647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            43.0,
+            80.0,
+            -12.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1618,
+      "sha256": "0c7feb929670f2842a2aa42aebc9dbb59401f3b5302042d83e625713ea08ae83",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/76c0d0459c67f2be82fbe5406ab8d1378da1f28f7a3f82f1dfc47615a955a7",
+      "download_url": "https://textures.minecraft.net/texture/76c0d0459c67f2be82fbe5406ab8d1378da1f28f7a3f82f1dfc47615a955a7",
+      "file": "textures/76c0d0459c67f2be82fbe5406ab8d1378da1f28f7a3f82f1dfc47615a955a7.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            13,
+            78,
+            -14
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            27,
+            70,
+            31
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2616,
+      "sha256": "669be19a71d3325cbca2fa305cf6494b9cab6039be093ac087e904425cca636d",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/8569245371edff63a26913a972f2c44fbe41f75e42668a72599759cf452f3a",
+      "download_url": "https://textures.minecraft.net/texture/8569245371edff63a26913a972f2c44fbe41f75e42668a72599759cf452f3a",
+      "file": "textures/8569245371edff63a26913a972f2c44fbe41f75e42668a72599759cf452f3a.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            47.90625,
+            82.09375,
+            -7.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            7.09375,
+            83.09375,
+            43.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2275,
+      "sha256": "85429a93bd1cfdb2163031a29fb7145273be05fc042593a4548659c50981cafb",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/8963b1d40297ebc467a44d9bb5a921a16c74dce15d5eb808f95b08ac8a84d28",
+      "download_url": "https://textures.minecraft.net/texture/8963b1d40297ebc467a44d9bb5a921a16c74dce15d5eb808f95b08ac8a84d28",
+      "file": "textures/8963b1d40297ebc467a44d9bb5a921a16c74dce15d5eb808f95b08ac8a84d28.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            53.5,
+            69.0,
+            18.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2068,
+      "sha256": "db1f89325029c084dd8116c9e596a1cbcbdcb07f87da92b89cfca9016f31f0b0",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/911f7da84ccc16893432ff90d21c27d44c6d9a455345f716ffd0c18248a1876a",
+      "download_url": "https://textures.minecraft.net/texture/911f7da84ccc16893432ff90d21c27d44c6d9a455345f716ffd0c18248a1876a",
+      "file": "textures/911f7da84ccc16893432ff90d21c27d44c6d9a455345f716ffd0c18248a1876a.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            12.5,
+            75.9375,
+            -13.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            2.5,
+            74.25,
+            10.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 810,
+      "sha256": "bd45453e01a54a2b2cab0f88fd2552c504b8f771c04b72e72a409afc99921d1c",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/93b01fb2f6ba47c9d7638491f37cd8582a937731186df4d1eccd59b65bf37",
+      "download_url": "https://textures.minecraft.net/texture/93b01fb2f6ba47c9d7638491f37cd8582a937731186df4d1eccd59b65bf37",
+      "file": "textures/93b01fb2f6ba47c9d7638491f37cd8582a937731186df4d1eccd59b65bf37.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            11.59375,
+            75.75,
+            -13.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            12.78125,
+            74.5,
+            -12.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            2.6875,
+            74.4375,
+            10.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 645,
+      "sha256": "5e247728d6349ce5dc551a604585277883d579cff6e31448eef92353541c0e44",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/9ed6ff4d0f2fd91847a836e476acf8d4afbadf4d841e0cd48746f7347cf42",
+      "download_url": "https://textures.minecraft.net/texture/9ed6ff4d0f2fd91847a836e476acf8d4afbadf4d841e0cd48746f7347cf42",
+      "file": "textures/9ed6ff4d0f2fd91847a836e476acf8d4afbadf4d841e0cd48746f7347cf42.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            48.0,
+            80.1875,
+            2.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 2497,
+      "sha256": "c19d4452589e4876aed19f84ccf975de14296535780939dbe44c53dccf107ba4",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/a4a1f870f7ff642613db735c8cd5e3bdf8fdfa32808748e434b1adeb6a96256",
+      "download_url": "https://textures.minecraft.net/texture/a4a1f870f7ff642613db735c8cd5e3bdf8fdfa32808748e434b1adeb6a96256",
+      "file": "textures/a4a1f870f7ff642613db735c8cd5e3bdf8fdfa32808748e434b1adeb6a96256.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            8.6875,
+            68.78125,
+            4.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1064,
+      "sha256": "03cb5c6e834855e989cdf13bfc053a500327875bf64b181d45d3d0e87fd44dec",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/a930e656b4838ecedbd1d1d3931ead0f27f16798a592fefd1d1b6f11673417",
+      "download_url": "https://textures.minecraft.net/texture/a930e656b4838ecedbd1d1d3931ead0f27f16798a592fefd1d1b6f11673417",
+      "file": "textures/a930e656b4838ecedbd1d1d3931ead0f27f16798a592fefd1d1b6f11673417.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            3,
+            70,
+            12
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            13
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            14
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            15
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            3,
+            70,
+            16
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 609,
+      "sha256": "e85a8f6b8d88ab7a66cf7060acc8471e6dfc805b806d70c967b55a7c137e3831",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/b0bfc2577f6e26c6c6f7365c2c4076bccee653124989382ce93bca4fc9e39b",
+      "download_url": "https://textures.minecraft.net/texture/b0bfc2577f6e26c6c6f7365c2c4076bccee653124989382ce93bca4fc9e39b",
+      "file": "textures/b0bfc2577f6e26c6c6f7365c2c4076bccee653124989382ce93bca4fc9e39b.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -40.0,
+            81.75,
+            51.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1380,
+      "sha256": "0bb207ffab0865a0ce9a4586c66c3457eeb70b610d6264be24b29e4d2cd894d0",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/b22e534b76fcd3a0cb7e359e2eee595a7d7c401020ac1331fb43afccb1d5563",
+      "download_url": "https://textures.minecraft.net/texture/b22e534b76fcd3a0cb7e359e2eee595a7d7c401020ac1331fb43afccb1d5563",
+      "file": "textures/b22e534b76fcd3a0cb7e359e2eee595a7d7c401020ac1331fb43afccb1d5563.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            47.59375,
+            80.0,
+            -22.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.5,
+            67.5,
+            30.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.0,
+            67.6875,
+            30.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            25.78125,
+            67.59375,
+            31.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            27.09375,
+            67.6875,
+            31.09375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1006,
+      "sha256": "f5c2bc4b434f16617b887016da4062cba174978ea6e80064273050244b0219a4",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/b63a3959c259671f2db33e55422cb9d366fbb4a24291e5fee5ec53fdb15f43fe",
+      "download_url": "https://textures.minecraft.net/texture/b63a3959c259671f2db33e55422cb9d366fbb4a24291e5fee5ec53fdb15f43fe",
+      "file": "textures/b63a3959c259671f2db33e55422cb9d366fbb4a24291e5fee5ec53fdb15f43fe.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            47.59375,
+            80.375,
+            -12.09375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 839,
+      "sha256": "0a25e85f31a8976f5a4e7f5dceafa623cda3891480889e2579a0a01f921e021b",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/b7e38be28dfb3f703f90a4607119fcef94bf3e1c82621c29306f0538219d4e1",
+      "download_url": "https://textures.minecraft.net/texture/b7e38be28dfb3f703f90a4607119fcef94bf3e1c82621c29306f0538219d4e1",
+      "file": "textures/b7e38be28dfb3f703f90a4607119fcef94bf3e1c82621c29306f0538219d4e1.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -13,
+            68,
+            23
+          ],
+          "nbt_path": "/Owner/Properties"
+        },
+        {
+          "location": [
+            -13,
+            68,
+            26
+          ],
+          "nbt_path": "/Owner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 464,
+      "sha256": "d15916a95c89eb362ab1a0cd4eb85f96360c5a30be93e963369c1dd81e51022c",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/c11b865e18df146d340d9adb7639858e89b418179dcca23a86f544909270",
+      "download_url": "https://textures.minecraft.net/texture/c11b865e18df146d340d9adb7639858e89b418179dcca23a86f544909270",
+      "file": "textures/c11b865e18df146d340d9adb7639858e89b418179dcca23a86f544909270.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            23.5,
+            67.28125,
+            46.5
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1105,
+      "sha256": "5636519ae4a0809c528f32b51096ecc9c76f6329768c4775c3eb412d227f3e23",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/c51944b488e11cda65177d5911d651282b3012665e63b8929e1b6a4744b7ca8",
+      "download_url": "https://textures.minecraft.net/texture/c51944b488e11cda65177d5911d651282b3012665e63b8929e1b6a4744b7ca8",
+      "file": "textures/c51944b488e11cda65177d5911d651282b3012665e63b8929e1b6a4744b7ca8.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            42.5,
+            80.0,
+            -17.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            17.5,
+            74.0,
+            -12.09375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            42.5,
+            80.5,
+            -7.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            10.5,
+            67.5,
+            34.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1542,
+      "sha256": "e23391729993e51647807f6bee74623313292f535032f402d20f9fd8993ed04d",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/d7ab62fb77189352541dd95a8ee7e3631f7c1658f463f661680c283493d8a",
+      "download_url": "https://textures.minecraft.net/texture/d7ab62fb77189352541dd95a8ee7e3631f7c1658f463f661680c283493d8a",
+      "file": "textures/d7ab62fb77189352541dd95a8ee7e3631f7c1658f463f661680c283493d8a.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            16.3125,
+            75.75,
+            -13.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            13.5,
+            74.4375,
+            2.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1394,
+      "sha256": "1ab3a6edc1916778f7f548807331bee62c2ee2bae0c98dc0c5b13ddd30a3757a",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/da3f476ab7dff9225426df81e544983ce19812c8d7ebbe56990045fc9a8365",
+      "download_url": "https://textures.minecraft.net/texture/da3f476ab7dff9225426df81e544983ce19812c8d7ebbe56990045fc9a8365",
+      "file": "textures/da3f476ab7dff9225426df81e544983ce19812c8d7ebbe56990045fc9a8365.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            -40.5,
+            81.5,
+            50.90625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 909,
+      "sha256": "b24a80fe04a86c82c586946ffa3b583457489ac9ab7b53686f44cc6619ddbc31",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/edc3060cf7524ae3eb4dfd2b58980395d23f7e3695514154b1e4a80d29c9f3f",
+      "download_url": "https://textures.minecraft.net/texture/edc3060cf7524ae3eb4dfd2b58980395d23f7e3695514154b1e4a80d29c9f3f",
+      "file": "textures/edc3060cf7524ae3eb4dfd2b58980395d23f7e3695514154b1e4a80d29c9f3f.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            10.78125,
+            66.0,
+            30.90625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1655,
+      "sha256": "8e0491eeaa0276a870afb86975963959db7f29afb8b08670ee42c1bed714f90c",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/f1af46febd45c0f4d81e8fa1b66b275d89e272b2ad55c978553a99c733e1ff",
+      "download_url": "https://textures.minecraft.net/texture/f1af46febd45c0f4d81e8fa1b66b275d89e272b2ad55c978553a99c733e1ff",
+      "file": "textures/f1af46febd45c0f4d81e8fa1b66b275d89e272b2ad55c978553a99c733e1ff.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            42.5,
+            81.0,
+            -18.3125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 732,
+      "sha256": "b36fbc9f7d89c6372a3492cc82d42f2a0ea1e346cb1d0742651ba64943b50531",
+      "width": 64,
+      "height": 32,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/f2f3a2dfce0c3dab7ee10db385e5229f1a39534a8ba2646178e37c4fa93b",
+      "download_url": "https://textures.minecraft.net/texture/f2f3a2dfce0c3dab7ee10db385e5229f1a39534a8ba2646178e37c4fa93b",
+      "file": "textures/f2f3a2dfce0c3dab7ee10db385e5229f1a39534a8ba2646178e37c4fa93b.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            48.0,
+            81.0,
+            2.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            2.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.59375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            81.0,
+            1.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            47.5625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            47.5625
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            47.21875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            15.0,
+            75.0,
+            48.0
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 1219,
+      "sha256": "f21662d656a9f039a72f136d04b6748c3d97ad3e4ee4029af3a6958b744f13b3",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    },
+    {
+      "nbt_url": "http://textures.minecraft.net/texture/fcaf4473372364426444e49676f6e3372438afa3a6eb04a38af8e412965c1b8",
+      "download_url": "https://textures.minecraft.net/texture/fcaf4473372364426444e49676f6e3372438afa3a6eb04a38af8e412965c1b8",
+      "file": "textures/fcaf4473372364426444e49676f6e3372438afa3a6eb04a38af8e412965c1b8.png",
+      "archive_occurrences": [
+        {
+          "location": [
+            42.3125,
+            81.78125,
+            -18.4375
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            42.40625,
+            81.5,
+            -11.6875
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        },
+        {
+          "location": [
+            48.0,
+            80.59375,
+            -7.78125
+          ],
+          "nbt_path": "/ArmorItems/3/tag/SkullOwner/Properties"
+        }
+      ],
+      "use_scope": "Unverified historical map head decoration; not classified as enemy skin",
+      "bytes": 580,
+      "sha256": "5bbc7e92dd816b2f99c6bbe06a8cdf1d5f46803ab7c8296bb2ab3ef655e17df7",
+      "width": 64,
+      "height": 64,
+      "status": "downloaded"
+    }
+  ]
+}

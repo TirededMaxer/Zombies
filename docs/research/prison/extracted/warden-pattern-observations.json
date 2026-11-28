@@ -1,0 +1,82 @@
+{
+  "status": "original_normal_warden_pattern_observations_not_complete_parameters",
+  "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "source_video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "url": "https://www.bilibili.com/video/BV1U4421S71a/",
+  "frames": [
+    {
+      "frame": {
+        "ordinal": 1,
+        "source_frame": 89640,
+        "seconds": 2988.0,
+        "file": "build/prison/warden-first-patterns/frame-0001.png",
+        "sha256": "8c065e19c26fb5c0f2e64bebf6d3b51100b9d66ced1fb4b5f35567304e0996d0"
+      },
+      "observation": "Warden spawn announcement and BOSS fate line are visible; source timing does not establish the exact entity registration tick."
+    },
+    {
+      "frame": {
+        "ordinal": 4,
+        "source_frame": 90090,
+        "seconds": 3003.0,
+        "file": "build/prison/warden-first-patterns/frame-0004.png",
+        "sha256": "d23a2436ba9c562aa9b879d76a941694f7fc6777f6e5314c7f79008b4205bbf9"
+      },
+      "observation": "Summon Minions warning visible; only boss remains in HUD at this sampled frame."
+    },
+    {
+      "frame": {
+        "ordinal": 5,
+        "source_frame": 90180,
+        "seconds": 3006.0,
+        "file": "build/prison/warden-first-patterns/frame-0005.png",
+        "sha256": "8c7193152b7417d582ab97d8236a514194ec25daf0b65b5351b5576e65f601ea"
+      },
+      "observation": "Guard/Wolf group visible after warning; HUD includes multiple enemies. This frame alone does not certify exact spawn counts."
+    },
+    {
+      "frame": {
+        "ordinal": 6,
+        "source_frame": 90630,
+        "seconds": 3021.0,
+        "file": "build/prison/warden-first-patterns/frame-0006.png",
+        "sha256": "c851c71faa446363fa6792d76d4640605f7b204a40839036144a1b12b46cb4a6"
+      },
+      "observation": "Fireball Mania warning visible."
+    },
+    {
+      "frame": {
+        "ordinal": 8,
+        "source_frame": 91260,
+        "seconds": 3042.0,
+        "file": "build/prison/warden-first-patterns/frame-0008.png",
+        "sha256": "53d4481c9e0290c7685f85cd0fb3a9b41e5d47210a4edca6e3e2e693839e0c62"
+      },
+      "observation": "Lightning Armageddon warning visible."
+    },
+    {
+      "frame": {
+        "ordinal": 10,
+        "source_frame": 91890,
+        "seconds": 3063.0,
+        "file": "build/prison/warden-first-patterns/frame-0010.png",
+        "sha256": "35f6d90cc652705d4f3bb1f0977407139c69b8e7c89ae8faff85514b63855f64"
+      },
+      "observation": "Summon Minions warning visible again."
+    }
+  ],
+  "source_facts": [
+    "JP and KR agree first pattern is Summon Minions, six Guards plus six Drowned Wolves.",
+    "Subsequent patterns include Fireball Mania and Lightning Armageddon. KR describes random subsequent selection and roughly 20 seconds between patterns.",
+    "KR describes roughly six seconds of Lightning warning; exact delay still needs decoded event boundaries.",
+    "KR footnote55 states RIP round30 spawns two Wardens."
+  ],
+  "unverified": [
+    "First cast and post-cast cooldown in simulation ticks; do not equate sampled warning spacing with a fixed timer.",
+    "Fireball count, spacing, speed, damage and collision",
+    "Lightning radius, damage, anchor and warning sound cadence",
+    "Hard/RIP timing change and escape-stage differences"
+  ],
+  "native_boss_behavior_validated": false,
+  "released": false
+}

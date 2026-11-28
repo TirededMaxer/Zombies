@@ -1,0 +1,170 @@
+{
+  "status": "six_native_center_landings_measured",
+  "pads": [
+    {
+      "id": "teleporter_shower_room",
+      "region_id": "shower_room",
+      "center_landing": [
+        51.5,
+        72.0,
+        9.5
+      ],
+      "native_safe": true,
+      "native_tall_safe": true,
+      "interaction_bounds_verified": false,
+      "passenger_bounds_verified": false,
+      "saved_model_entities": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "teleporter_yard",
+      "region_id": "yard",
+      "center_landing": [
+        55.5,
+        72.0,
+        22.5
+      ],
+      "native_safe": true,
+      "native_tall_safe": true,
+      "interaction_bounds_verified": false,
+      "passenger_bounds_verified": false,
+      "saved_model_entities": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "teleporter_the_courts",
+      "region_id": "the_courts",
+      "center_landing": [
+        97.5,
+        72.0,
+        66.5
+      ],
+      "native_safe": true,
+      "native_tall_safe": true,
+      "interaction_bounds_verified": false,
+      "passenger_bounds_verified": false,
+      "saved_model_entities": [
+        59,
+        60,
+        61,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "id": "teleporter_basement_corridor",
+      "region_id": "basement_corridor",
+      "center_landing": [
+        119.5,
+        65.0,
+        8.5
+      ],
+      "native_safe": true,
+      "native_tall_safe": true,
+      "interaction_bounds_verified": false,
+      "passenger_bounds_verified": false,
+      "saved_model_entities": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "teleporter_corridors",
+      "region_id": "corridors",
+      "center_landing": [
+        122.5,
+        79.0,
+        11.5
+      ],
+      "native_safe": true,
+      "native_tall_safe": true,
+      "interaction_bounds_verified": false,
+      "passenger_bounds_verified": false,
+      "saved_model_entities": [
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "teleporter_the_deep",
+      "region_id": "the_deep",
+      "center_landing": [
+        93.5,
+        63.0,
+        -17.5
+      ],
+      "native_safe": true,
+      "native_tall_safe": true,
+      "interaction_bounds_verified": false,
+      "passenger_bounds_verified": false,
+      "saved_model_entities": [
+        109,
+        110,
+        111,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ]
+    }
+  ],
+  "shared_passenger_radius": null,
+  "charge_ticks": null,
+  "native_transport_tested": false
+}

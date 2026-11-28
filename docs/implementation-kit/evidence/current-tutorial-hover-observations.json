@@ -1,0 +1,120 @@
+{
+  "video_source": {
+    "id": "aFTTTe-unmc",
+    "url": "https://www.youtube.com/watch?v=aFTTTe-unmc",
+    "title": "FIRST ZOMBIES GAME (Minecraft Hypixel Zombies #4)",
+    "uploader": "strangersumo3",
+    "publication_date": "2017-07-08",
+    "scoreboard_date_visible": "07/05/17",
+    "map": "Dead End",
+    "difficulty": null,
+    "duration_seconds": 794.001,
+    "client_version": null,
+    "language": "English",
+    "video_downloaded": false,
+    "audio_extracted": false,
+    "limitations": [
+      "Custom GUI/font/item/heart textures;5zigModv3.11.2 andArmorHUD are client overlays, not Minecraft version labels.",
+      "Unrelated guild/party chat and ads are not game-generated Zombies messages.",
+      "Video shows transitions and tooltips, not rawclick packets, exact formatting bytes or account-wide setting persistence."
+    ],
+    "observations": [
+      {
+        "file": "images/tutorial-sumo-controls-hover-019.059.jpg",
+        "video_time_seconds": 19.059252,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page1 CONTROLS hover: yellow Click to see a list of / controls."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/tutorial-sumo-page2-019.404.jpg",
+        "video_time_seconds": 19.403665,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page2of2 with four controls and HIDE/GO BACK; follows CONTROLS-hover state."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/tutorial-sumo-back-hover-019.943.jpg",
+        "video_time_seconds": 19.942656,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page2 GO BACK hover: yellow Click to go back."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/tutorial-sumo-returned-020.482.jpg",
+        "video_time_seconds": 20.481647,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "Page1 restored after GO BACK-hover state."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/tutorial-sumo-date-050.126.jpg",
+        "video_time_seconds": 50.126137,
+        "time_precision": "read-only currentTime",
+        "observations": [
+          "R1,07/05/17,8remaining,0:16; same teammate roster as pregame."
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      }
+    ]
+  },
+  "controls_hover": {
+    "frame": "images/tutorial-sumo-controls-hover-019.059.jpg",
+    "visible_lines": [
+      "Click to see a list of",
+      "controls."
+    ],
+    "color_family": "yellow",
+    "candidate_match": true
+  },
+  "back_hover": {
+    "frame": "images/tutorial-sumo-back-hover-019.943.jpg",
+    "visible_lines": [
+      "Click to go back."
+    ],
+    "color_family": "yellow",
+    "candidate_match": true
+  },
+  "observed_navigation": [
+    {
+      "before": "images/tutorial-sumo-controls-hover-019.059.jpg",
+      "after": "images/tutorial-sumo-page2-019.404.jpg",
+      "result": "Page1→Page2 after hoveringCONTROLS"
+    },
+    {
+      "before": "images/tutorial-sumo-back-hover-019.943.jpg",
+      "after": "images/tutorial-sumo-returned-020.482.jpg",
+      "result": "Page2→Page1 after hoveringGO BACK"
+    }
+  ],
+  "navigation_boundary": "Supports advertised user-visible page navigation in this recorded build. Does not authenticate rawchange_page JSON, precise click instant, latency or implementation.",
+  "existing_candidates": "data/tutorial-book-candidates.json",
+  "newly_supported": [
+    "CONTROLS hover wording and yellow appearance",
+    "GO BACK hover wording and yellow appearance",
+    "Both forward and return page transitions in one early recording",
+    "Complete second page present in07/05/17 footage"
+  ],
+  "still_unproven": [
+    "HIDE hover wording, /hidetutorials command, acknowledgement and persistence",
+    "raw color/style codes and component JSON",
+    "book item hover/author/lore",
+    "bed name/lore/leave behavior in original gameplay",
+    "official Simplified Chinese",
+    "client1.8.9"
+  ],
+  "archive_inventory_audit": "data/archive-pregame-inventory-audit.json"
+}

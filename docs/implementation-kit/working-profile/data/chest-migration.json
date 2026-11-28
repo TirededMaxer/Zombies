@@ -1,0 +1,283 @@
+{
+  "status": "user_trigger_with_project_transaction_design",
+  "original_verified": false,
+  "runtime_integrated": false,
+  "trigger": "each nonterminal round_clear",
+  "exclude_current_region": true,
+  "destination_region_must_be_open": true,
+  "selection": "uniform among eligible other open regions with configured chest sites, then uniform among valid sites in that region",
+  "no_candidate": "keep current site",
+  "initial_site": "chest_hotel; initial box may be in locked Hotel and becomes usable after opening it",
+  "candidate_sites": [
+    {
+      "site_id": "chest_hotel",
+      "region_id": "hotel",
+      "position": {
+        "x": -9,
+        "y": 67,
+        "z": 23
+      },
+      "pair_blocks": [
+        {
+          "position": [
+            -9,
+            67,
+            23
+          ],
+          "id": 54,
+          "data": 5
+        },
+        {
+          "position": [
+            -9,
+            67,
+            24
+          ],
+          "id": 54,
+          "data": 5
+        }
+      ],
+      "interaction_stand": [
+        -8.5,
+        67,
+        22.5
+      ],
+      "gold": 1000,
+      "origin": "actual paired blocks in historical world + anchored region component",
+      "original_server_location_certified": false
+    },
+    {
+      "site_id": "chest_apartments",
+      "region_id": "apartments",
+      "position": {
+        "x": -8,
+        "y": 75,
+        "z": 49
+      },
+      "pair_blocks": [
+        {
+          "position": [
+            -8,
+            75,
+            49
+          ],
+          "id": 54,
+          "data": 5
+        },
+        {
+          "position": [
+            -8,
+            75,
+            50
+          ],
+          "id": 54,
+          "data": 5
+        }
+      ],
+      "interaction_stand": [
+        -7.5,
+        75,
+        48.5
+      ],
+      "gold": 1000,
+      "origin": "actual paired blocks in historical world + anchored region component",
+      "original_server_location_certified": false
+    },
+    {
+      "site_id": "chest_office",
+      "region_id": "office",
+      "position": {
+        "x": 34,
+        "y": 75,
+        "z": 47
+      },
+      "pair_blocks": [
+        {
+          "position": [
+            34,
+            75,
+            47
+          ],
+          "id": 54,
+          "data": 5
+        },
+        {
+          "position": [
+            34,
+            75,
+            48
+          ],
+          "id": 54,
+          "data": 5
+        }
+      ],
+      "interaction_stand": [
+        34.5,
+        75,
+        46.5
+      ],
+      "gold": 1000,
+      "origin": "actual paired blocks in historical world + anchored region component",
+      "original_server_location_certified": false
+    },
+    {
+      "site_id": "chest_gallery",
+      "region_id": "gallery",
+      "position": {
+        "x": 39,
+        "y": 75,
+        "z": 65
+      },
+      "pair_blocks": [
+        {
+          "position": [
+            39,
+            75,
+            65
+          ],
+          "id": 54,
+          "data": 4
+        },
+        {
+          "position": [
+            39,
+            75,
+            66
+          ],
+          "id": 54,
+          "data": 4
+        }
+      ],
+      "interaction_stand": [
+        37.5,
+        76,
+        64.5
+      ],
+      "gold": 1000,
+      "origin": "actual paired blocks in historical world + anchored region component",
+      "original_server_location_certified": false
+    },
+    {
+      "site_id": "chest_power_station",
+      "region_id": "power_station",
+      "position": {
+        "x": 5,
+        "y": 82,
+        "z": 49
+      },
+      "pair_blocks": [
+        {
+          "position": [
+            5,
+            82,
+            49
+          ],
+          "id": 54,
+          "data": 4
+        },
+        {
+          "position": [
+            5,
+            82,
+            50
+          ],
+          "id": 54,
+          "data": 4
+        }
+      ],
+      "interaction_stand": [
+        4.5,
+        82,
+        49.5
+      ],
+      "gold": 1000,
+      "origin": "actual paired blocks in historical world + anchored region component",
+      "original_server_location_certified": false
+    }
+  ],
+  "region_binding": "bound to spatial-adopted region IDs; all selected locations contain an actual pair of chests",
+  "transaction": {
+    "round_clear": "set pending migration keyed by match_id/round_id; stop accepting new rolls",
+    "in_flight": "finish already-paid roll and existing claim window; never delete awarded item during migration",
+    "after_transaction_closed": "select destination using current unlocks, remove old display/click target, atomically set location, recreate display, reopen rolls",
+    "duration_ticks": 20,
+    "cooldown_begins": "after transaction closed",
+    "claim_window_ticks": 200,
+    "claim_expiry": "remove prize and display; send chest.expired privately to owner, then close transaction",
+    "duplicate_event": "idempotent by match_id/round_id",
+    "match_terminal": "cancel pending migration; final round goes directly to match cleanup",
+    "claim_window_origin": "user_confirmed",
+    "claim_start": "award is displayed at roll tick80; interval [award_tick,award_tick+200)",
+    "offline_notification": "queue one expiry message per transaction for next rejoin to this match; never send externally; discard at match teardown"
+  },
+  "roll_presentation": {
+    "update_at_ticks": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      46,
+      52,
+      60,
+      70
+    ],
+    "award_at_ticks": 80,
+    "visual_items": "presentation only; actual prize chosen once by pool rules; sounds do not reroll prize"
+  },
+  "remaining": [],
+  "prize_pool": {
+    "weapons": [
+      "blow_dart",
+      "elder_gun",
+      "flamethrower",
+      "gold_digger",
+      "the_puncher",
+      "zombie_soaker",
+      "zombie_zapper"
+    ],
+    "weights": {
+      "blow_dart": 1,
+      "elder_gun": 1,
+      "flamethrower": 1,
+      "gold_digger": 1,
+      "the_puncher": 1,
+      "zombie_soaker": 1,
+      "zombie_zapper": 1
+    },
+    "direct_purchase_weapons": [
+      "rifle",
+      "shotgun",
+      "sniper",
+      "rocket_launcher"
+    ],
+    "selection": "uniform integer index in sorted eligible list; choose once after debit; no pity/duplicate filtering/forced reroll",
+    "explicit_starter_exclusions": [
+      "pistol",
+      "knife",
+      "practice_gun"
+    ],
+    "starter_interpretation": "用户最新明确排除初始手枪、小刀、练习枪；其余无法直接购买的正式武器等概率入池。",
+    "upgrade_level_on_award": 0
+  },
+  "transaction_rules": {
+    "price_gold": 1000,
+    "eligible": "connected ALIVE arena member in current chest open region, <=3blocks 3D from box center, right-click",
+    "lock": "one transaction per active box; first accepted server event owns it",
+    "dedupe": "player_id/chest_id/interaction_sequence; rate limit same player4ticks",
+    "debit": "validate state, selected slot, ownership and balance, then debit once and store roll seed/prize before animation",
+    "owner_downed": "roll continues and expiry continues; cannot claim until revived",
+    "owner_dead_or_offline": "roll/prize continues until fixed expiry; reconnect never bypasses DEAD state; no reroll/refund",
+    "claim": "only original owner, ALIVE, in range before deadline; apply item and clear award atomically",
+    "duplicate_weapon": "keep existing upgrade level; fill magazine/reserve to its existing capacities, consume award; no duplicate inventory weapon",
+    "knife_or_puncher": "replace melee slot0; preserve gun slots",
+    "gun": "use selected valid gun slot, or first empty unlocked gun slot; otherwise require selecting slot1/2/3 and clicking again",
+    "refund": "only internal failure before committing a valid prize; player leaving/dying/expiry gives no refund"
+  }
+}

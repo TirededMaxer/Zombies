@@ -1,0 +1,150 @@
+{
+  "status": "video_and_downloaded_geometry_aligned_block_candidates",
+  "source_url": "https://www.bilibili.com/video/BV1U4421S71a/",
+  "source_video": "docs/research/prison/video/normal-playthrough-original.mp4",
+  "source_video_sha256": "bea853f581e02218847b5e1d48bfe148cc8a1d991e95213c1f53bf233f5b9230",
+  "source_game_date": "2024-06-21",
+  "scope": "Four source views show the inactive Cell Block double chest under a wall camera beside the Corridors entrance. The matching archive camera is at93,75,5 above a lever and grey glass pane on the cyan wall. The block pair is aligned to these landmarks, with exact original coordinates still a measured candidate.",
+  "frames": [
+    {
+      "ordinal": 12,
+      "source_frame": 990,
+      "seconds": 33.0,
+      "file": "build/prison/part-video-early/frame-0012.png",
+      "sha256": "2e8c8b7ebcc200ac1a4d292568df1c800c858cd220a353858f7f8586300f835f"
+    },
+    {
+      "ordinal": 26,
+      "source_frame": 2250,
+      "seconds": 75.0,
+      "file": "build/prison/part-video-early/frame-0026.png",
+      "sha256": "c467e16ceba3e78ae95fc6e27a0ef16071237a713ae9ce700581a904d715366b"
+    },
+    {
+      "ordinal": 41,
+      "source_frame": 3600,
+      "seconds": 120.0,
+      "file": "build/prison/part-video-early/frame-0041.png",
+      "sha256": "5dc9ff6909e7867cd15c898981092dc6dcdced16adf3e7f1478aefce3c4a2379"
+    },
+    {
+      "ordinal": 46,
+      "source_frame": 4050,
+      "seconds": 135.0,
+      "file": "build/prison/part-video-early/frame-0046.png",
+      "sha256": "1f9013355ce365802b7abb7f52bd2b803cebd694b3c17dd96b00cbfc405abf1b"
+    }
+  ],
+  "sites": [
+    {
+      "site_id": "chest_cell_block",
+      "region_id": "cell_block",
+      "position": {
+        "x": 93,
+        "y": 71,
+        "z": 5
+      },
+      "interaction_stand": [
+        91.5,
+        71,
+        6
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            93,
+            71,
+            5
+          ],
+          "id": 54,
+          "data": 4
+        },
+        {
+          "position": [
+            93,
+            71,
+            6
+          ],
+          "id": 54,
+          "data": 4
+        }
+      ],
+      "gold": 1000,
+      "camera_block": [
+        93,
+        75,
+        5
+      ],
+      "camera_lever_block": [
+        93,
+        74,
+        5
+      ],
+      "wall_pane_block": [
+        94,
+        72,
+        5
+      ],
+      "source_position_exact_original_proven": false,
+      "origin": "Cell Block source-video landmark alignment to downloaded camera/lever/glass-pane geometry beside Corridors. Two chest blocks face west under that camera. Measured block candidate; exact original coordinates remain unverified."
+    },
+    {
+      "site_id": "chest_stockage",
+      "region_id": "stockage",
+      "position": {
+        "x": 98,
+        "y": 64,
+        "z": -19
+      },
+      "interaction_stand": [
+        100.5,
+        64,
+        -18.5
+      ],
+      "pair_blocks": [
+        {
+          "position": [
+            98,
+            64,
+            -19
+          ],
+          "id": 54,
+          "data": 5
+        },
+        {
+          "position": [
+            98,
+            64,
+            -18
+          ],
+          "id": 54,
+          "data": 5
+        }
+      ],
+      "gold": 1000,
+      "source_url": "https://www.bilibili.com/video/BV1Vr421F7dg/",
+      "source_video": "docs/research/prison/video/black-hole-original.mp4",
+      "source_video_sha256": "9fbf44fddbcb04678005969bfa84fb41deab64a7b0de25e754c4ad411190f581",
+      "source_game_date": "2024-06-28",
+      "source_frames": [
+        {
+          "ordinal": 5,
+          "source_frame": 2550,
+          "seconds": 85.0,
+          "requested_seconds": [
+            85.0
+          ],
+          "file": "build/prison/chest-reference-stockage/frame-0005.png",
+          "sha256": "45009d77e469004b01944a263802e31031e35af9cdab9a0c81cc540c0016c5ac"
+        }
+      ],
+      "secret_wall_reference": [
+        99,
+        65,
+        -21
+      ],
+      "source_position_exact_original_proven": false,
+      "origin": "Stockage source-video85s shows a double chest along the left wall beside the secret cracked wall. Aligned to downloaded secret wall z=-21 and west wall x=97. Measured block candidate; exact original coordinates remain unverified."
+    }
+  ]
+}

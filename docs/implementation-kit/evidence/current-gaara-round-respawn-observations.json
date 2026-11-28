@@ -1,0 +1,161 @@
+{
+  "accessed": "2026-10-04",
+  "source_url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+  "uploader": "Gaara Of Benton",
+  "publication_date": "2017-08-12",
+  "publication_date_kind": "YouTube livestream start",
+  "scoreboard_date_visible": "08/11/17",
+  "map": "Dead End (city and room geometry; pregame map name already observed in source)",
+  "client_version": null,
+  "difficulty": "not stated in sampled scoreboard",
+  "decoded_video_size": [
+    1280,
+    720
+  ],
+  "resource_pack": "Modified weapons, mobs, font and HUD appearance; description explicitly links a custom texture pack.",
+  "observations": [
+    {
+      "file": "images/gaara-before-down-clear-1580.704.jpg",
+      "video_time_seconds": 1580.703768,
+      "state": "alive_round14",
+      "observations": [
+        "08/11/17，Round14，局内14:11，本地金币1213，击杀125。",
+        "零基0刀形物品、1手枪图标计数10、2长枪图标计数5（选中），6黄色技能图标、7白色技能图标、8灰色占位；其他空。",
+        "绿色弹药显示23；HUD有护甲图标和两行心形。资源包改装，不能直接认定技能物品ID或具体护甲部件。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-before-down-1582.677.jpg",
+      "video_time_seconds": 1582.677181,
+      "state": "last_saved_alive_reloading",
+      "observations": [
+        "Round14，局内14:13，本地金币1313，击杀126。",
+        "红色RELOADING，火焰覆盖部分HUD；第二枪计数4，绿色弹药显示22。手枪仍计数10，技能图标6/7仍在。",
+        "这是最后保存的存活帧，不保证实际倒地前最后一tick，也未测服务端弹药字段。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-down-timer-1598.464.jpg",
+      "video_time_seconds": 1598.464484,
+      "state": "downed_countdown",
+      "observations": [
+        "Round14，局内14:29，本地REVIVE；其他玩家一DEAD、一REVIVE、一余额384。",
+        "九格热栏空、选中槽2；上方YOU WILL DIE IN 9.4s!，主体红色，9.4s为黄色，末尾叹号红色。",
+        "中央_JustSilver_ was knocked down!，玩家名青色、剩余文字灰色；这是队友倒地提示，不是本地倒地时刻。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-dead-before-round15-1657.667.jpg",
+      "video_time_seconds": 1657.666873,
+      "state": "dead_round14",
+      "observations": [
+        "Round14剩6，局内15:28，本地DEAD，另外两名队友DEAD，Flurpledur显示1053金币。",
+        "黄色YOU WILL RESPAWN NEXT ROUND!；热栏0指南针、4红石元件、8床，7号为空。与此前2017年7月纸占7格画面有差异，具体原因未定。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-last-two-before-respawn-1659.640.jpg",
+      "video_time_seconds": 1659.640285,
+      "state": "dead_round14_last_two",
+      "observations": [
+        "Round14剩2，局内15:30，本地及另两人仍DEAD。",
+        "场景队友正在对怪物挥动刀形武器；未见团队机器菜单或激活消息，但稀疏采样不构成穷尽排除。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-respawn-round15-1661.614.jpg",
+      "video_time_seconds": 1661.613698,
+      "state": "respawned_round15",
+      "observations": [
+        "Round15中央红色标题，侧栏剩40，局内15:32；本地金币1313、击杀126，其他三人均余额。",
+        "热栏0刀、1手枪计数10（选中）、2第二枪计数4，技能6/7/8均灰色占位；护甲HUD恢复，一行心形。",
+        "所选物品金色Pistol名称，绿色弹药显示300。无死前所选手枪弹药读数，不能证明它因死亡补满。",
+        "画面位置、视角已变化；未确认固定/随机/原地复活规则或精确坐标。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-shotgun-after-respawn-1665.561.jpg",
+      "video_time_seconds": 1665.560524,
+      "state": "shotgun_selected_after_respawn",
+      "observations": [
+        "Round15，局内15:36，本地金币1313。",
+        "第二枪切换后金色名称Shotgun可读，零基槽2计数4，绿色弹药26。",
+        "枪模型为作者资源包，不能作为原版武器模型验收。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/gaara-after-respawn-ammo-1667.534.jpg",
+      "video_time_seconds": 1667.533937,
+      "state": "continued_alive_after_respawn",
+      "observations": [
+        "Round15，局内15:38，本地金币1313，击杀126；所选第二枪仍计数4、绿色弹药26。",
+        "三技能格仍灰色占位；人物在继续移动，不是新一局候场。"
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    }
+  ],
+  "supported_in_this_observed_case": {
+    "state_chain": "R14 alive → downed → DEAD while teammate survives → R15 alive, same teammates/date and increasing match clock",
+    "gold": {
+      "last_saved_alive": 1313,
+      "after_respawn": 1313,
+      "boundary": "No observed net loss in this case; not a universal proof that no hidden gain/penalty could offset."
+    },
+    "hotbar": "Weapon icons return to slots0/1/2; two perk icons in6/7 replaced by gray placeholders; item NBT/lore and enchantments not captured.",
+    "armor": "Armor HUD visible before and after; exact pieces and NBT not established.",
+    "health": "Two-row display before death, one row after respawn; exact max/currentHP and hidden status effects not established.",
+    "ammo": {
+      "last_alive_second_weapon_count": 4,
+      "last_alive_green_display": 22,
+      "after_second_weapon_count": 4,
+      "after_green_display": 26,
+      "boundary": "Death occurred during RELOADING; observed displays differ. Do not infer a general refill, ammo preservation formula, or total/reserve accounting from this case."
+    }
+  },
+  "timing_boundary": {
+    "dead_at_video_seconds": 1659.640285,
+    "alive_round15_at_video_seconds": 1661.613698,
+    "note": "Sampling bounds only. Not server tick time, exact title duration, or proof of unedited continuous packets."
+  },
+  "limits": [
+    "No full inventory hover before/after; perk names from graphics not certified.",
+    "No official Simplified Chinese text or1.8.9client proof.",
+    "No raw packet log or audio extraction.",
+    "Revive/respawn spawn coordinates and direction not measured.",
+    "Does not establish TeamMachine, disconnect/rejoin, ExtraWeapon, upgraded guns or all difficulty branches."
+  ],
+  "comparison_alerts": [
+    "Cast07/06/17spectator slot7 paper exists; this08/11/17spectator slot7 appears empty. Keep both snapshots; no declared change date or universal layout.",
+    "Do not adopt modded monster/weapon shapes from this video into original models."
+  ],
+  "unproductive_candidate_checked": {
+    "url": "https://www.youtube.com/watch?v=xFQU2SEvooc",
+    "samples_seconds": [
+      1897.447527,
+      1700.327902,
+      1200.54673,
+      799.917854,
+      900.410047,
+      830.73546,
+      600.273365,
+      815.996605,
+      680.667119
+    ],
+    "result": "Multiple matches and lobby segments; first match local DEAD atR11 then all-deadGameOver11:46, followed by lobby. No local respawn captured; facecam obscures chat. Sampled only, not entire video exhausted."
+  }
+}

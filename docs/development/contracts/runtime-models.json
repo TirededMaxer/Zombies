@@ -1,0 +1,3540 @@
+{
+  "schema_version": 1,
+  "status": "design_only_not_implemented",
+  "models": [
+    {
+      "name": "CommandEnvelope",
+      "owner": "ArenaEventLoop",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "commandId",
+          "type": "uuid",
+          "initial": "new UUID",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "unique"
+        },
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "bound arena",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "server supplied"
+        },
+        {
+          "name": "arenaGeneration",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "actor",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ArenaEventLoop",
+          "invariant": "system only may be null"
+        },
+        {
+          "name": "connectionGeneration",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ArenaEventLoop",
+          "invariant": "required for player command"
+        },
+        {
+          "name": "inputSequence",
+          "type": "long",
+          "initial": "assigned",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "strictly increasing per server input"
+        },
+        {
+          "name": "receivedServiceTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "action",
+          "type": "Action",
+          "initial": "parsed",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "operations registry only"
+        },
+        {
+          "name": "payload",
+          "type": "object",
+          "initial": "validated",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "per action contract"
+        },
+        {
+          "name": "expectedObjectRevision",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ArenaEventLoop",
+          "invariant": "revalidate before commit"
+        }
+      ]
+    },
+    {
+      "name": "ArenaSession",
+      "owner": "ArenaEventLoop",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "new UUID",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "never reused"
+        },
+        {
+          "name": "arenaId",
+          "type": "id",
+          "initial": "configured",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "registered arena"
+        },
+        {
+          "name": "generation",
+          "type": "long",
+          "initial": "1",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "increment on teardown"
+        },
+        {
+          "name": "profileRevision",
+          "type": "string",
+          "initial": "manifest hash",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "immutable"
+        },
+        {
+          "name": "state",
+          "type": "ArenaState",
+          "initial": "PREPARING",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "state machine"
+        },
+        {
+          "name": "pausedState",
+          "type": "ArenaState?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ArenaEventLoop",
+          "invariant": "only during technical pause"
+        },
+        {
+          "name": "stateAge",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "reset on state transition"
+        },
+        {
+          "name": "simulationTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "active or intermission only"
+        },
+        {
+          "name": "roundTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "active round only"
+        },
+        {
+          "name": "round",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "0 before start then1..30"
+        },
+        {
+          "name": "difficulty",
+          "type": "Difficulty",
+          "initial": "normal",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "locked at countdown"
+        },
+        {
+          "name": "roster",
+          "type": "map<uuid,PlayerSession>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "max4 seats"
+        },
+        {
+          "name": "seedStreams",
+          "type": "map<id,RngState>",
+          "initial": "derived",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "independent named streams"
+        },
+        {
+          "name": "openedRegions",
+          "type": "set<id>",
+          "initial": "alley",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "monotone per match"
+        },
+        {
+          "name": "powerOn",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "monotone per match"
+        },
+        {
+          "name": "wrathPurchases",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "successful purchase count"
+        },
+        {
+          "name": "teamMachineReadyTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "success plus20"
+        },
+        {
+          "name": "pendingRoundStart",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "only intermission"
+        },
+        {
+          "name": "terminal",
+          "type": "TerminalRecord?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ArenaEventLoop",
+          "invariant": "set once"
+        },
+        {
+          "name": "resources",
+          "type": "ResourceRegistry",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "match owned"
+        }
+      ]
+    },
+    {
+      "name": "PlayerSession",
+      "owner": "LifeStateMachine",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "uuid",
+          "type": "uuid",
+          "initial": "joining player",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "immutable"
+        },
+        {
+          "name": "restoreId",
+          "type": "uuid",
+          "initial": "new ingress",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "references durable original snapshot"
+        },
+        {
+          "name": "connectionGeneration",
+          "type": "long",
+          "initial": "1",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "increment each join"
+        },
+        {
+          "name": "seat",
+          "type": "int",
+          "initial": "lowest free",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "0..3 retained on temporary quit"
+        },
+        {
+          "name": "present",
+          "type": "boolean",
+          "initial": "true",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "false after permanent leave"
+        },
+        {
+          "name": "rejoinEligible",
+          "type": "boolean",
+          "initial": "true",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "false after permanent leave"
+        },
+        {
+          "name": "connected",
+          "type": "boolean",
+          "initial": "true",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "network state independent of life"
+        },
+        {
+          "name": "life",
+          "type": "LifeState",
+          "initial": "ALIVE",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "WAITING separate arena gate"
+        },
+        {
+          "name": "wallet",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "loadout",
+          "type": "Loadout",
+          "initial": "initial at R1",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "never vanilla inventory authority"
+        },
+        {
+          "name": "ownedPerks",
+          "type": "list<id>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "unique max3"
+        },
+        {
+          "name": "effectivePerks",
+          "type": "set<id>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "empty while DEAD"
+        },
+        {
+          "name": "hp",
+          "type": "double",
+          "initial": "20",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "clamp0..maxHp"
+        },
+        {
+          "name": "maxHp",
+          "type": "double",
+          "initial": "20",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "20 or30 derived"
+        },
+        {
+          "name": "lastDamageTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "positive applied only"
+        },
+        {
+          "name": "damageReadyTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "last hit plus10"
+        },
+        {
+          "name": "immunityEnd",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "exclusive"
+        },
+        {
+          "name": "downGeneration",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "increment per down"
+        },
+        {
+          "name": "downAnchor",
+          "type": "Pose?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "LifeStateMachine",
+          "invariant": "immutable during down"
+        },
+        {
+          "name": "downTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "LifeStateMachine",
+          "invariant": "first down tick"
+        },
+        {
+          "name": "bleedRemaining",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "set500 when down"
+        },
+        {
+          "name": "rescueOwner",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "LifeStateMachine",
+          "invariant": "one owner"
+        },
+        {
+          "name": "lastSafe",
+          "type": "Pose",
+          "initial": "spawn",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "validated floor"
+        },
+        {
+          "name": "locale",
+          "type": "Locale",
+          "initial": "config default",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "zh_cn/en_us"
+        },
+        {
+          "name": "stats",
+          "type": "PlayerStats",
+          "initial": "zero",
+          "nullable": false,
+          "writer": "LifeStateMachine",
+          "invariant": "per match"
+        }
+      ]
+    },
+    {
+      "name": "Loadout",
+      "owner": "WeaponService",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "melee",
+          "type": "WeaponInstance",
+          "initial": "knife0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "slot0"
+        },
+        {
+          "name": "guns",
+          "type": "list<WeaponInstance?>",
+          "initial": "pistol0 null null",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "slots1..3"
+        },
+        {
+          "name": "selectedSlot",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "0..8"
+        },
+        {
+          "name": "armor",
+          "type": "list<ItemSnapshot?>",
+          "initial": "four null",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "boots legs chest helmet fixed"
+        },
+        {
+          "name": "perkSlots",
+          "type": "list<id?>",
+          "initial": "three null",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "slots6..8"
+        },
+        {
+          "name": "revision",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "increment on authoritative change"
+        }
+      ]
+    },
+    {
+      "name": "WeaponInstance",
+      "owner": "WeaponService",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "instanceId",
+          "type": "long",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "positive arena unique"
+        },
+        {
+          "name": "definitionId",
+          "type": "id",
+          "initial": "selected",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "13 formal families only"
+        },
+        {
+          "name": "level",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "contiguous valid definition level"
+        },
+        {
+          "name": "clip",
+          "type": "int?",
+          "initial": "capacity",
+          "nullable": true,
+          "writer": "WeaponService",
+          "invariant": "null for melee"
+        },
+        {
+          "name": "reserve",
+          "type": "int?",
+          "initial": "capacity",
+          "nullable": true,
+          "writer": "WeaponService",
+          "invariant": "null for melee"
+        },
+        {
+          "name": "nextAttackTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "persists on switch"
+        },
+        {
+          "name": "reloadEndTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "WeaponService",
+          "invariant": "complete before same tick fire"
+        },
+        {
+          "name": "reloadGeneration",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "increment on cancel"
+        },
+        {
+          "name": "skillReadyTick",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "Puncher independent"
+        },
+        {
+          "name": "burstGeneration",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WeaponService",
+          "invariant": "cancel unlaunched child shots"
+        }
+      ]
+    },
+    {
+      "name": "RescueAttempt",
+      "owner": "ReviveService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "target",
+          "type": "uuid",
+          "initial": "requested",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "DOWNED"
+        },
+        {
+          "name": "owner",
+          "type": "uuid",
+          "initial": "accepted",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "connected ALIVE"
+        },
+        {
+          "name": "targetDownGeneration",
+          "type": "long",
+          "initial": "snapshot",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "must match"
+        },
+        {
+          "name": "startedTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "first progress counts this tick"
+        },
+        {
+          "name": "inputSequence",
+          "type": "long",
+          "initial": "accepted",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "tie order"
+        },
+        {
+          "name": "requiredTicks",
+          "type": "int",
+          "initial": "30",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "6 if owner FastRevive at start"
+        },
+        {
+          "name": "progress",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ReviveService",
+          "invariant": "0..requiredTicks"
+        },
+        {
+          "name": "cancelReason",
+          "type": "ReasonCode?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ReviveService",
+          "invariant": "reset releases both mappings"
+        }
+      ]
+    },
+    {
+      "name": "MobState",
+      "owner": "MobController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "id",
+          "type": "long",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "positive"
+        },
+        {
+          "name": "familyId",
+          "type": "id",
+          "initial": "from token",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "compiled family"
+        },
+        {
+          "name": "origin",
+          "type": "MobOrigin",
+          "initial": "PRIMARY",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "PRIMARY or CHILD"
+        },
+        {
+          "name": "parentId",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "required for child"
+        },
+        {
+          "name": "spawnTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "first melee plus10"
+        },
+        {
+          "name": "spawnRound",
+          "type": "int",
+          "initial": "current",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "1..30"
+        },
+        {
+          "name": "spawnWave",
+          "type": "int",
+          "initial": "token",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "positive"
+        },
+        {
+          "name": "visualId",
+          "type": "id",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "28 variants"
+        },
+        {
+          "name": "hp",
+          "type": "double",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "0..maxHp"
+        },
+        {
+          "name": "maxHp",
+          "type": "double",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "difficulty applied once"
+        },
+        {
+          "name": "armor",
+          "type": "double",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "0..20 effective clamp"
+        },
+        {
+          "name": "movement",
+          "type": "double",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "difficulty once"
+        },
+        {
+          "name": "windowId",
+          "type": "id?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "normal primary window"
+        },
+        {
+          "name": "windowPhase",
+          "type": "WindowPhase",
+          "initial": "APPROACH",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "boss starts INSIDE"
+        },
+        {
+          "name": "target",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "only online ALIVE"
+        },
+        {
+          "name": "attackReadyTick",
+          "type": "long",
+          "initial": "spawn plus10",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "ordinary interval10"
+        },
+        {
+          "name": "skill",
+          "type": "SkillState",
+          "initial": "READY",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "action lock"
+        },
+        {
+          "name": "statusEffects",
+          "type": "map<StatusKind,StatusState>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "one per kind"
+        },
+        {
+          "name": "stuckStartTick",
+          "type": "long",
+          "initial": "spawnTick",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "reset only real progress"
+        },
+        {
+          "name": "recoveries",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "nonnegative diagnostic count; no lifetime abort threshold"
+        },
+        {
+          "name": "lifetimeEnd",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "child spawn plus600"
+        },
+        {
+          "name": "removedReason",
+          "type": "RemovalReason?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "set once"
+        },
+        {
+          "name": "nextTargetTick",
+          "type": "long",
+          "initial": "spawnTick",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "retarget20; invalid target replaced immediately"
+        },
+        {
+          "name": "nextPathTick",
+          "type": "long",
+          "initial": "spawnTick",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "normal10/off-path15; topology revision invalidates"
+        },
+        {
+          "name": "navigationRevision",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "last applied topology revision, never display revision"
+        },
+        {
+          "name": "progressFeet",
+          "type": "Vec3",
+          "initial": "actual spawned feet",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "reference displacement squared>=0.0625 resets watchdog"
+        },
+        {
+          "name": "progressDamageTick",
+          "type": "long",
+          "initial": "spawnTick",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "last own positive dealt/received damage; zero hits do not update"
+        },
+        {
+          "name": "recoveryDueTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "600 no progress then repath plus20; cleared on actual progress"
+        },
+        {
+          "name": "nextVaultRetryTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "MobController",
+          "invariant": "VAULT_PENDING retry every20; does not exempt watchdog"
+        },
+        {
+          "name": "vaultStep",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "1..12 controlled steps; terminal landing physically applied"
+        },
+        {
+          "name": "nativeWidth",
+          "type": "double",
+          "initial": "actual controlled native entity width",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "finite positive; never guessed; current collision adapter remains geometry authority"
+        },
+        {
+          "name": "nativeHeight",
+          "type": "double",
+          "initial": "actual controlled native entity length",
+          "nullable": false,
+          "writer": "MobController",
+          "invariant": "finite positive; after baby/size setters; full-body placement validation"
+        }
+      ]
+    },
+    {
+      "name": "SpawnToken",
+      "owner": "RoundController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "id",
+          "type": "long",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "one per quota entity"
+        },
+        {
+          "name": "round",
+          "type": "int",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "1..30"
+        },
+        {
+          "name": "wave",
+          "type": "int",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "positive"
+        },
+        {
+          "name": "mobId",
+          "type": "id",
+          "initial": "quota",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "known family"
+        },
+        {
+          "name": "visualId",
+          "type": "id",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "known variant"
+        },
+        {
+          "name": "origin",
+          "type": "MobOrigin",
+          "initial": "PRIMARY",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "child separate pool"
+        },
+        {
+          "name": "status",
+          "type": "SpawnStatus",
+          "initial": "UNRELEASED",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "never loses token"
+        },
+        {
+          "name": "plannedAt",
+          "type": "long",
+          "initial": "wave tick",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "round clock"
+        },
+        {
+          "name": "retryAt",
+          "type": "long",
+          "initial": "plannedAt",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "simulation clock after release"
+        },
+        {
+          "name": "retryCount",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "spawn exceptions only max10"
+        },
+        {
+          "name": "reserved",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "RoundController",
+          "invariant": "capacity accounted before create"
+        },
+        {
+          "name": "parentId",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "RoundController",
+          "invariant": "child linkage"
+        },
+        {
+          "name": "logicalMobId",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "RoundController",
+          "invariant": "reserved positive logical ID retained across precommit failures; released only on commit/cancel"
+        },
+        {
+          "name": "preferredWindowId",
+          "type": "id?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "RoundController",
+          "invariant": "first nonempty eligible draw retained across retries; null for boss/child"
+        },
+        {
+          "name": "parentAnchor",
+          "type": "Vec3?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "RoundController",
+          "invariant": "required captured parent feet for CHILD; not replaced by preferred offset; null for PRIMARY"
+        }
+      ]
+    },
+    {
+      "name": "ProjectileState",
+      "owner": "ProjectileService",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "id",
+          "type": "long",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "unique"
+        },
+        {
+          "name": "shotId",
+          "type": "long",
+          "initial": "source",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "dedupe"
+        },
+        {
+          "name": "owner",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ProjectileService",
+          "invariant": "player or emitterId"
+        },
+        {
+          "name": "emitterId",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ProjectileService",
+          "invariant": "mob source"
+        },
+        {
+          "name": "position",
+          "type": "Vec3",
+          "initial": "origin",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "finite"
+        },
+        {
+          "name": "velocity",
+          "type": "Vec3",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "finite"
+        },
+        {
+          "name": "radius",
+          "type": "double",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "travelled",
+          "type": "double",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "range",
+          "type": "double",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "positive"
+        },
+        {
+          "name": "spawnTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "simulation clock"
+        },
+        {
+          "name": "endTick",
+          "type": "long",
+          "initial": "bounded",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "exclusive expiry"
+        },
+        {
+          "name": "damageSnapshot",
+          "type": "DamageIntent",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "no live item lookup"
+        },
+        {
+          "name": "hitIds",
+          "type": "set<long>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "once per target"
+        },
+        {
+          "name": "generation",
+          "type": "long",
+          "initial": "1",
+          "nullable": false,
+          "writer": "ProjectileService",
+          "invariant": "invalidate on terminal"
+        }
+      ]
+    },
+    {
+      "name": "StatusState",
+      "owner": "StatusService",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "StatusKind",
+          "initial": "applied",
+          "nullable": false,
+          "writer": "StatusService",
+          "invariant": "fire poison slow stun"
+        },
+        {
+          "name": "sourcePlayer",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "StatusService",
+          "invariant": "updated on refresh"
+        },
+        {
+          "name": "sourceShot",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "StatusService",
+          "invariant": "attribution"
+        },
+        {
+          "name": "appliedTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "StatusService",
+          "invariant": "first application"
+        },
+        {
+          "name": "endTick",
+          "type": "long",
+          "initial": "current plus duration",
+          "nullable": false,
+          "writer": "StatusService",
+          "invariant": "refresh maximum"
+        },
+        {
+          "name": "nextPulse",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "StatusService",
+          "invariant": "DoT only"
+        },
+        {
+          "name": "interval",
+          "type": "int?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "StatusService",
+          "invariant": "20 for fire poison"
+        },
+        {
+          "name": "magnitude",
+          "type": "double",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "StatusService",
+          "invariant": "HP or multiplier"
+        },
+        {
+          "name": "generation",
+          "type": "long",
+          "initial": "1",
+          "nullable": false,
+          "writer": "StatusService",
+          "invariant": "cancel on death"
+        }
+      ]
+    },
+    {
+      "name": "DamageIntent",
+      "owner": "DamageService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "intentId",
+          "type": "uuid",
+          "initial": "new UUID",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "dedupe"
+        },
+        {
+          "name": "sourcePlayer",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "DamageService",
+          "invariant": "mode provenance"
+        },
+        {
+          "name": "emitterId",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "DamageService",
+          "invariant": "mob attack origin"
+        },
+        {
+          "name": "shotId",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "DamageService",
+          "invariant": "projectile family"
+        },
+        {
+          "name": "pelletIndex",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "per pellet"
+        },
+        {
+          "name": "targetId",
+          "type": "string",
+          "initial": "requested",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "validated registry"
+        },
+        {
+          "name": "rawHp",
+          "type": "double",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "finite nonnegative"
+        },
+        {
+          "name": "kind",
+          "type": "DamageKind",
+          "initial": "DIRECT",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "enum"
+        },
+        {
+          "name": "hitPoint",
+          "type": "Vec3",
+          "initial": "collision",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "finite"
+        },
+        {
+          "name": "headshot",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "actual box only"
+        },
+        {
+          "name": "goldEligible",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "only direct weapon"
+        },
+        {
+          "name": "sourceTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "DamageService",
+          "invariant": "replay attribution"
+        }
+      ]
+    },
+    {
+      "name": "ChestTransaction",
+      "owner": "ChestController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "receiptId",
+          "type": "uuid",
+          "initial": "commit",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "unique"
+        },
+        {
+          "name": "actor",
+          "type": "uuid",
+          "initial": "buyer",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "only claimant"
+        },
+        {
+          "name": "siteId",
+          "type": "id",
+          "initial": "current site",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "immutable during roll"
+        },
+        {
+          "name": "round",
+          "type": "int",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "origin round"
+        },
+        {
+          "name": "prizeId",
+          "type": "id",
+          "initial": "selected once",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "eight prize IDs"
+        },
+        {
+          "name": "debit",
+          "type": "long",
+          "initial": "1000",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "once"
+        },
+        {
+          "name": "stage",
+          "type": "ChestStage",
+          "initial": "ROLLING",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "exclusive stages"
+        },
+        {
+          "name": "startedTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "roll t0"
+        },
+        {
+          "name": "awardTick",
+          "type": "long",
+          "initial": "start plus80",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "fixed"
+        },
+        {
+          "name": "deadlineTick",
+          "type": "long",
+          "initial": "award plus200",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "exclusive"
+        },
+        {
+          "name": "seedDraw",
+          "type": "long",
+          "initial": "recorded",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "no reroll"
+        },
+        {
+          "name": "finalizedTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ChestController",
+          "invariant": "claim or expire"
+        },
+        {
+          "name": "messageState",
+          "type": "MessageState",
+          "initial": "NONE",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "queued delivered discarded"
+        }
+      ]
+    },
+    {
+      "name": "ChestController",
+      "owner": "ChestController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "activeSite",
+          "type": "id",
+          "initial": "hotel",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "five valid sites"
+        },
+        {
+          "name": "transaction",
+          "type": "ChestTransaction?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ChestController",
+          "invariant": "at most one"
+        },
+        {
+          "name": "pendingMigrationRound",
+          "type": "int?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ChestController",
+          "invariant": "nonterminal clear"
+        },
+        {
+          "name": "stage",
+          "type": "ChestControllerStage",
+          "initial": "IDLE",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "idle rolling claimable migrating"
+        },
+        {
+          "name": "migrationTarget",
+          "type": "id?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ChestController",
+          "invariant": "other open region or stay"
+        },
+        {
+          "name": "migrationEnd",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "ChestController",
+          "invariant": "start plus20"
+        },
+        {
+          "name": "revision",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ChestController",
+          "invariant": "changes on transitions"
+        }
+      ]
+    },
+    {
+      "name": "WindowState",
+      "owner": "WindowService",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "id",
+          "type": "id",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "WindowService",
+          "invariant": "thirty windows"
+        },
+        {
+          "name": "presentBoards",
+          "type": "bitset",
+          "initial": "all set",
+          "nullable": false,
+          "writer": "WindowService",
+          "invariant": "exact count"
+        },
+        {
+          "name": "breakOwner",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "WindowService",
+          "invariant": "one mob"
+        },
+        {
+          "name": "breakProgress",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WindowService",
+          "invariant": "0..19"
+        },
+        {
+          "name": "repairOwner",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "WindowService",
+          "invariant": "one player"
+        },
+        {
+          "name": "repairBoard",
+          "type": "int?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "WindowService",
+          "invariant": "lowest missing in sorted list"
+        },
+        {
+          "name": "repairProgress",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WindowService",
+          "invariant": "0..29"
+        },
+        {
+          "name": "revision",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "WindowService",
+          "invariant": "each committed block update"
+        }
+      ]
+    },
+    {
+      "name": "PowerupDrop",
+      "owner": "PowerupController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "id",
+          "type": "long",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "unique"
+        },
+        {
+          "name": "kind",
+          "type": "PowerupKind",
+          "initial": "selected",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "three types"
+        },
+        {
+          "name": "position",
+          "type": "Vec3",
+          "initial": "death plusY.7",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "safe clamp"
+        },
+        {
+          "name": "round",
+          "type": "int",
+          "initial": "current",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "drop allowance once"
+        },
+        {
+          "name": "spawnTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "simulation"
+        },
+        {
+          "name": "blinkAt",
+          "type": "long",
+          "initial": "spawn plus1000",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "interval5"
+        },
+        {
+          "name": "endTick",
+          "type": "long",
+          "initial": "spawn plus1200",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "exclusive"
+        },
+        {
+          "name": "claimedBy",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "PowerupController",
+          "invariant": "first accepted"
+        },
+        {
+          "name": "stage",
+          "type": "DropStage",
+          "initial": "AVAILABLE",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "claimed expired destroyed"
+        }
+      ]
+    },
+    {
+      "name": "TeamBuff",
+      "owner": "PowerupController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "PowerupKind",
+          "initial": "pickup",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "insta_kill or double_gold"
+        },
+        {
+          "name": "startedTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "simulation"
+        },
+        {
+          "name": "duration",
+          "type": "int",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "200 or600"
+        },
+        {
+          "name": "endTick",
+          "type": "long",
+          "initial": "current plus duration",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "refresh not multiply"
+        },
+        {
+          "name": "sourcePickupId",
+          "type": "long",
+          "initial": "drop",
+          "nullable": false,
+          "writer": "PowerupController",
+          "invariant": "once"
+        }
+      ]
+    },
+    {
+      "name": "CorpseState",
+      "owner": "CorpseService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "owner",
+          "type": "uuid",
+          "initial": "down player",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "one per downGeneration"
+        },
+        {
+          "name": "downGeneration",
+          "type": "long",
+          "initial": "snapshot",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "must match"
+        },
+        {
+          "name": "pose",
+          "type": "Pose",
+          "initial": "down plusY.05",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "immutable"
+        },
+        {
+          "name": "profile",
+          "type": "SkinSnapshot",
+          "initial": "player",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "actual textures"
+        },
+        {
+          "name": "held",
+          "type": "ItemSnapshot?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "CorpseService",
+          "invariant": "snapshot"
+        },
+        {
+          "name": "armor",
+          "type": "list<ItemSnapshot?>",
+          "initial": "four",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "immutable"
+        },
+        {
+          "name": "fakeUuid",
+          "type": "uuid",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "not real player UUID"
+        },
+        {
+          "name": "logicalId",
+          "type": "long",
+          "initial": "allocated",
+          "nullable": false,
+          "writer": "CorpseService",
+          "invariant": "packet mapping external"
+        }
+      ]
+    },
+    {
+      "name": "ViewerState",
+      "owner": "UiService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "uuid",
+          "type": "uuid",
+          "initial": "viewer",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "online"
+        },
+        {
+          "name": "connectionGeneration",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "reset on rejoin"
+        },
+        {
+          "name": "world",
+          "type": "WorldRef",
+          "initial": "current",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "same match"
+        },
+        {
+          "name": "visibleIds",
+          "type": "map<long,int>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "logical to packet ID"
+        },
+        {
+          "name": "virtualBlocks",
+          "type": "map<BlockPos,VirtualBlockRef>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "reference counted"
+        },
+        {
+          "name": "fakeTabEntries",
+          "type": "set<uuid>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "never include real UUID"
+        },
+        {
+          "name": "uiRevisions",
+          "type": "map<id,long>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "per object"
+        },
+        {
+          "name": "actionbar",
+          "type": "string",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "one final string"
+        },
+        {
+          "name": "titlePriority",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "terminal highest"
+        },
+        {
+          "name": "scoreboardHandle",
+          "type": "string?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "UiService",
+          "invariant": "self-owned"
+        },
+        {
+          "name": "bossbarId",
+          "type": "int?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "UiService",
+          "invariant": "one fake Wither"
+        }
+      ]
+    },
+    {
+      "name": "VirtualBlockRef",
+      "owner": "PacketAdapter",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "position",
+          "type": "BlockPos",
+          "initial": "chosen",
+          "nullable": false,
+          "writer": "PacketAdapter",
+          "invariant": "viewer world"
+        },
+        {
+          "name": "users",
+          "type": "set<long>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "PacketAdapter",
+          "invariant": "logical corpse IDs"
+        },
+        {
+          "name": "sentState",
+          "type": "BlockState",
+          "initial": "virtual bed",
+          "nullable": false,
+          "writer": "PacketAdapter",
+          "invariant": "head or foot"
+        },
+        {
+          "name": "worldGeneration",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "PacketAdapter",
+          "invariant": "restore live world on final release"
+        }
+      ]
+    },
+    {
+      "name": "Receipt",
+      "owner": "TransactionService",
+      "persistence": "journal",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "initial": "commandId",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "idempotent"
+        },
+        {
+          "name": "actor",
+          "type": "uuid",
+          "initial": "buyer",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "current roster"
+        },
+        {
+          "name": "objectId",
+          "type": "id",
+          "initial": "requested",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "registry"
+        },
+        {
+          "name": "debit",
+          "type": "long",
+          "initial": "price",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "refund",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "at most debit"
+        },
+        {
+          "name": "beforeRevision",
+          "type": "long",
+          "initial": "observed",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "plan base"
+        },
+        {
+          "name": "afterRevision",
+          "type": "long",
+          "initial": "committed",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "greater on success"
+        },
+        {
+          "name": "committedTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "simulation"
+        },
+        {
+          "name": "effectIds",
+          "type": "list<uuid>",
+          "initial": "created",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "never replay business"
+        },
+        {
+          "name": "presentationPending",
+          "type": "boolean",
+          "initial": "true",
+          "nullable": false,
+          "writer": "TransactionService",
+          "invariant": "does not affect commitment"
+        }
+      ]
+    },
+    {
+      "name": "PlayerStats",
+      "owner": "StatsService",
+      "persistence": "result",
+      "fields": [
+        {
+          "name": "zombiesKilled",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "combat attribution only"
+        },
+        {
+          "name": "roundsSurvived",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "max30 per match"
+        },
+        {
+          "name": "doorsOpened",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "paid unlock"
+        },
+        {
+          "name": "windowsRepaired",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "boards not windows"
+        },
+        {
+          "name": "teammatesRevived",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "manual rescue only"
+        },
+        {
+          "name": "deaths",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "fully dead transitions"
+        },
+        {
+          "name": "timeSurvivedTicks",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "StatsService",
+          "invariant": "connected active or intermission"
+        }
+      ]
+    },
+    {
+      "name": "RestoreRecord",
+      "owner": "PlayerRestoreStore",
+      "persistence": "critical",
+      "fields": [
+        {
+          "name": "restoreId",
+          "type": "uuid",
+          "initial": "new ingress",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "stable per protected stay"
+        },
+        {
+          "name": "playerUuid",
+          "type": "uuid",
+          "initial": "joining",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "immutable"
+        },
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "reserved",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "arena binding"
+        },
+        {
+          "name": "schemaVersion",
+          "type": "int",
+          "initial": "1",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "reject unknown"
+        },
+        {
+          "name": "stage",
+          "type": "RestoreStage",
+          "initial": "SNAPSHOT_PREPARING",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "monotonic"
+        },
+        {
+          "name": "original",
+          "type": "PlayerSnapshot",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "never overwrite with game items"
+        },
+        {
+          "name": "payloadSha256",
+          "type": "string",
+          "initial": "computed",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "64hex"
+        },
+        {
+          "name": "lastDurableSequence",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "monotone"
+        },
+        {
+          "name": "playerDataSaved",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "before RESTORED mark"
+        },
+        {
+          "name": "releasedAtUtc",
+          "type": "string?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "PlayerRestoreStore",
+          "invariant": "only fully released"
+        }
+      ]
+    },
+    {
+      "name": "TerminalRecord",
+      "owner": "TerminalArbiter",
+      "persistence": "critical",
+      "fields": [
+        {
+          "name": "resultId",
+          "type": "uuid",
+          "initial": "matchId",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "unique"
+        },
+        {
+          "name": "outcome",
+          "type": "Outcome",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "WON LOST ABORTED"
+        },
+        {
+          "name": "reason",
+          "type": "TerminalReason",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "priority fixed"
+        },
+        {
+          "name": "simulationTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "frozen"
+        },
+        {
+          "name": "serviceTick",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "result return clock"
+        },
+        {
+          "name": "ranked",
+          "type": "boolean",
+          "initial": "true",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "false debug/aborted"
+        },
+        {
+          "name": "profileRevision",
+          "type": "string",
+          "initial": "current",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "immutable"
+        },
+        {
+          "name": "rosterResults",
+          "type": "map<uuid,PlayerStats>",
+          "initial": "snapshot",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "no later mutation"
+        },
+        {
+          "name": "completedAtUtc",
+          "type": "string",
+          "initial": "current",
+          "nullable": false,
+          "writer": "TerminalArbiter",
+          "invariant": "ISO8601"
+        }
+      ]
+    },
+    {
+      "name": "RngState",
+      "owner": "ArenaEventLoop",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "stream",
+          "type": "id",
+          "initial": "derived",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "spawn chestPrize chestMove powerup spread visual"
+        },
+        {
+          "name": "state64",
+          "type": "long",
+          "initial": "derived",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "unsigned bitpattern serialized hex"
+        },
+        {
+          "name": "drawCount",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "monotonic"
+        },
+        {
+          "name": "algorithm",
+          "type": "string",
+          "initial": "splitmix64-v1",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "fixed algorithm"
+        }
+      ]
+    },
+    {
+      "name": "ResourceRegistry",
+      "owner": "ArenaSession",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "serverEntities",
+          "type": "set<long>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "only own handles"
+        },
+        {
+          "name": "packetEntities",
+          "type": "set<long>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "viewer mappings"
+        },
+        {
+          "name": "taskTokens",
+          "type": "set<uuid>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "generation scoped"
+        },
+        {
+          "name": "chunkLocks",
+          "type": "set<string>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "world UUID plus x z"
+        },
+        {
+          "name": "worldDirectory",
+          "type": "string",
+          "initial": "managed",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "manifest validated"
+        },
+        {
+          "name": "pendingIo",
+          "type": "set<uuid>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "bounded"
+        },
+        {
+          "name": "closed",
+          "type": "boolean",
+          "initial": "false",
+          "nullable": false,
+          "writer": "ArenaSession",
+          "invariant": "idempotent cleanup"
+        }
+      ]
+    },
+    {
+      "name": "Vec3",
+      "owner": "ValueFactory",
+      "persistence": "value",
+      "fields": [
+        {
+          "name": "x",
+          "type": "double",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "finite"
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "finite"
+        },
+        {
+          "name": "z",
+          "type": "double",
+          "initial": "0",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "finite"
+        }
+      ]
+    },
+    {
+      "name": "BlockPos",
+      "owner": "ValueFactory",
+      "persistence": "value",
+      "fields": [
+        {
+          "name": "x",
+          "type": "int",
+          "initial": "floor x",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "integer"
+        },
+        {
+          "name": "y",
+          "type": "int",
+          "initial": "floor y",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "integer"
+        },
+        {
+          "name": "z",
+          "type": "int",
+          "initial": "floor z",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "integer"
+        }
+      ]
+    },
+    {
+      "name": "Pose",
+      "owner": "ValueFactory",
+      "persistence": "value",
+      "fields": [
+        {
+          "name": "world",
+          "type": "WorldRef",
+          "initial": "source",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "same arena"
+        },
+        {
+          "name": "feet",
+          "type": "Vec3",
+          "initial": "source",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "finite"
+        },
+        {
+          "name": "yaw",
+          "type": "double",
+          "initial": "source",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "-180 inclusive to180 exclusive"
+        },
+        {
+          "name": "pitch",
+          "type": "double",
+          "initial": "source",
+          "nullable": false,
+          "writer": "ValueFactory",
+          "invariant": "-90..90"
+        }
+      ]
+    },
+    {
+      "name": "WorldRef",
+      "owner": "WorldTemplateService",
+      "persistence": "value",
+      "fields": [
+        {
+          "name": "worldUuid",
+          "type": "uuid",
+          "initial": "loaded",
+          "nullable": false,
+          "writer": "WorldTemplateService",
+          "invariant": "unique"
+        },
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "owner",
+          "nullable": false,
+          "writer": "WorldTemplateService",
+          "invariant": "immutable"
+        },
+        {
+          "name": "generation",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "WorldTemplateService",
+          "invariant": "reject stale"
+        }
+      ]
+    },
+    {
+      "name": "BlockState",
+      "owner": "WorldAdapter",
+      "persistence": "value",
+      "fields": [
+        {
+          "name": "legacyId",
+          "type": "int",
+          "initial": "template",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "valid1.8 material"
+        },
+        {
+          "name": "data",
+          "type": "int",
+          "initial": "template",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "0..15"
+        },
+        {
+          "name": "nbt",
+          "type": "base64?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "WorldAdapter",
+          "invariant": "full tile entity when present"
+        }
+      ]
+    },
+    {
+      "name": "ItemSnapshot",
+      "owner": "WorldAdapter",
+      "persistence": "critical",
+      "fields": [
+        {
+          "name": "materialName",
+          "type": "string",
+          "initial": "source",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "1.8 enum"
+        },
+        {
+          "name": "legacyId",
+          "type": "int",
+          "initial": "source",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "data",
+          "type": "int",
+          "initial": "source",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "legacy subtype"
+        },
+        {
+          "name": "amount",
+          "type": "int",
+          "initial": "source",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "valid item count"
+        },
+        {
+          "name": "damage",
+          "type": "int",
+          "initial": "source",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "durability"
+        },
+        {
+          "name": "nbt",
+          "type": "base64",
+          "initial": "source",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "full serialized NBT"
+        },
+        {
+          "name": "sha256",
+          "type": "string",
+          "initial": "computed",
+          "nullable": false,
+          "writer": "WorldAdapter",
+          "invariant": "64hex"
+        }
+      ]
+    },
+    {
+      "name": "SkinSnapshot",
+      "owner": "PacketAdapter",
+      "persistence": "value",
+      "fields": [
+        {
+          "name": "profileName",
+          "type": "string",
+          "initial": "source",
+          "nullable": false,
+          "writer": "PacketAdapter",
+          "invariant": "actual player"
+        },
+        {
+          "name": "textureValue",
+          "type": "string?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "PacketAdapter",
+          "invariant": "copy actual profile property"
+        },
+        {
+          "name": "textureSignature",
+          "type": "string?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "PacketAdapter",
+          "invariant": "copy actual signature"
+        },
+        {
+          "name": "sourceUuid",
+          "type": "uuid",
+          "initial": "player",
+          "nullable": false,
+          "writer": "PacketAdapter",
+          "invariant": "never authenticate externally"
+        }
+      ]
+    },
+    {
+      "name": "PlayerSnapshot",
+      "owner": "PlayerRestoreStore",
+      "persistence": "critical",
+      "fields": [
+        {
+          "name": "inventory",
+          "type": "list<ItemSnapshot?>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "36 slots"
+        },
+        {
+          "name": "armor",
+          "type": "list<ItemSnapshot?>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "four slots"
+        },
+        {
+          "name": "heldSlot",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "0..8"
+        },
+        {
+          "name": "hp",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "maxHp",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "positive"
+        },
+        {
+          "name": "food",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "0..20"
+        },
+        {
+          "name": "saturation",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "exp",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "0..1"
+        },
+        {
+          "name": "level",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "totalExp",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "potions",
+          "type": "list<PotionSnapshot>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exact duration amplifier flags"
+        },
+        {
+          "name": "gamemode",
+          "type": "GameMode",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "1.8 enum"
+        },
+        {
+          "name": "allowFlight",
+          "type": "boolean",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "restore before flying"
+        },
+        {
+          "name": "flying",
+          "type": "boolean",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "legal with allowFlight"
+        },
+        {
+          "name": "flySpeed",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "platform range"
+        },
+        {
+          "name": "walkSpeed",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "platform range"
+        },
+        {
+          "name": "location",
+          "type": "Pose",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "safe restore or lobby"
+        },
+        {
+          "name": "fireTicks",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exact signed platform int; native nonburning cooldown may be negative"
+        },
+        {
+          "name": "fallDistance",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "finite"
+        },
+        {
+          "name": "absorption",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "restore external original"
+        },
+        {
+          "name": "scoreboard",
+          "type": "ScoreboardSnapshot",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "runtime handle plus reconstructible snapshot"
+        },
+        {
+          "name": "hiddenByPlugin",
+          "type": "set<uuid>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "only reverse own hide"
+        },
+        {
+          "name": "restoreId",
+          "type": "uuid",
+          "initial": "created",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "bind file ownership"
+        },
+        {
+          "name": "attributesNbt",
+          "type": "base64",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "complete fixed-version native attribute map, including base values and modifiers; restore without duplicate potion modifiers"
+        },
+        {
+          "name": "attributesSha256",
+          "type": "string",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "SHA256 of decoded attribute snapshot bytes"
+        },
+        {
+          "name": "exhaustion",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "finite nonnegative original hunger exhaustion; restore independently of food/saturation"
+        },
+        {
+          "name": "healthScaled",
+          "type": "boolean",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "original Bukkit display scaling toggle; independent of native maxHP"
+        },
+        {
+          "name": "healthScale",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "finite positive original Bukkit display scale; restore scale then original toggle"
+        },
+        {
+          "name": "remainingAir",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exact signed native air ticks; drowning countdown may be negative"
+        },
+        {
+          "name": "maximumAir",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative original maximum air; restore before remainingAir"
+        },
+        {
+          "name": "noDamageTicks",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative original native damage cooldown; distinct from arena immunity"
+        },
+        {
+          "name": "maximumNoDamageTicks",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative original native damage window; restore before noDamageTicks"
+        },
+        {
+          "name": "lastDamage",
+          "type": "double",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "finite nonnegative original native last damage used by damage window"
+        },
+        {
+          "name": "invulnerableTicks",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exact signed native EntityPlayer counter; decremented unconditionally and may be negative; separate from noDamageTicks and arena immunity"
+        },
+        {
+          "name": "velocity",
+          "type": "Vec3",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "finite original native motion; restore after protected teleport; do not leave arena knockback on returned player"
+        }
+      ]
+    },
+    {
+      "name": "PotionSnapshot",
+      "owner": "PlayerRestoreStore",
+      "persistence": "critical",
+      "fields": [
+        {
+          "name": "type",
+          "type": "string",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "1.8 enum"
+        },
+        {
+          "name": "amplifier",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "durationTicks",
+          "type": "int",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "ambient",
+          "type": "boolean",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exact"
+        },
+        {
+          "name": "particles",
+          "type": "boolean",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exact if platform supports"
+        }
+      ]
+    },
+    {
+      "name": "ScoreboardSnapshot",
+      "owner": "PlayerRestoreStore",
+      "persistence": "critical",
+      "fields": [
+        {
+          "name": "originalHandleId",
+          "type": "string?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "PlayerRestoreStore",
+          "invariant": "runtime only"
+        },
+        {
+          "name": "objectives",
+          "type": "list<object>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "name, exact registered criteria, display name, integer/hearts render mode; no fallback to dummy"
+        },
+        {
+          "name": "scores",
+          "type": "list<object>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "only existing entry/objective pairs; signed integer and trigger Locked flag; support readonly criteria"
+        },
+        {
+          "name": "teams",
+          "type": "list<object>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "name/display/prefix/suffix, friendly flags, name/death visibility, color and unique membership"
+        },
+        {
+          "name": "externalOwner",
+          "type": "string?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "PlayerRestoreStore",
+          "invariant": "integration hint not authority"
+        },
+        {
+          "name": "displaySlots",
+          "type": "list<id?>",
+          "initial": "captured",
+          "nullable": false,
+          "writer": "PlayerRestoreStore",
+          "invariant": "exactly 19 native slots; null is empty; an objective can occupy multiple slots"
+        }
+      ]
+    },
+    {
+      "name": "SkillState",
+      "owner": "SkillController",
+      "persistence": "diagnostic",
+      "fields": [
+        {
+          "name": "phase",
+          "type": "SkillPhase",
+          "initial": "READY",
+          "nullable": false,
+          "writer": "SkillController",
+          "invariant": "exclusive"
+        },
+        {
+          "name": "skillId",
+          "type": "id",
+          "initial": "definition",
+          "nullable": false,
+          "writer": "SkillController",
+          "invariant": "known type"
+        },
+        {
+          "name": "startedTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "SkillController",
+          "invariant": "windup start"
+        },
+        {
+          "name": "nextEmitTick",
+          "type": "long?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "SkillController",
+          "invariant": "burst schedule"
+        },
+        {
+          "name": "emitted",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "SkillController",
+          "invariant": "0..count"
+        },
+        {
+          "name": "cooldownEnd",
+          "type": "long",
+          "initial": "0",
+          "nullable": false,
+          "writer": "SkillController",
+          "invariant": "last emission or cancel plus duration"
+        },
+        {
+          "name": "target",
+          "type": "uuid?",
+          "initial": "null",
+          "nullable": true,
+          "writer": "SkillController",
+          "invariant": "current snapshot"
+        },
+        {
+          "name": "generation",
+          "type": "long",
+          "initial": "1",
+          "nullable": false,
+          "writer": "SkillController",
+          "invariant": "invalidate on parent death"
+        }
+      ]
+    },
+    {
+      "name": "PresentationBatch",
+      "owner": "UiService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "viewer",
+          "type": "uuid",
+          "initial": "destination",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "same arena"
+        },
+        {
+          "name": "connectionGeneration",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "drop stale"
+        },
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "current",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "listener isolation"
+        },
+        {
+          "name": "revision",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "render read view"
+        },
+        {
+          "name": "commands",
+          "type": "list<PresentationCommand>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "ordered"
+        },
+        {
+          "name": "dedupeKeys",
+          "type": "set<string>",
+          "initial": "empty",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "one event output"
+        }
+      ]
+    },
+    {
+      "name": "PresentationCommand",
+      "owner": "UiService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "PresentationKind",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "packet intent not raw packet"
+        },
+        {
+          "name": "objectId",
+          "type": "string",
+          "initial": "logical",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "registered mapping"
+        },
+        {
+          "name": "payload",
+          "type": "object",
+          "initial": "typed",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "factory contract"
+        },
+        {
+          "name": "priority",
+          "type": "int",
+          "initial": "resolved",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "budget precedence"
+        },
+        {
+          "name": "costParticles",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "actual count"
+        },
+        {
+          "name": "costPackets",
+          "type": "int",
+          "initial": "1",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "positive"
+        },
+        {
+          "name": "costSounds",
+          "type": "int",
+          "initial": "0",
+          "nullable": false,
+          "writer": "UiService",
+          "invariant": "0or1"
+        }
+      ]
+    },
+    {
+      "name": "TaskToken",
+      "owner": "ArenaEventLoop",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "initial": "new UUID",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "unique"
+        },
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "arena",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "bound"
+        },
+        {
+          "name": "arenaGeneration",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "must match"
+        },
+        {
+          "name": "ownerId",
+          "type": "string",
+          "initial": "logical",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "resource owner"
+        },
+        {
+          "name": "ownerGeneration",
+          "type": "long",
+          "initial": "current",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "must match"
+        },
+        {
+          "name": "clock",
+          "type": "ClockType",
+          "initial": "SIMULATION",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "explicit"
+        },
+        {
+          "name": "dueTick",
+          "type": "long",
+          "initial": "scheduled",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "action",
+          "type": "Action",
+          "initial": "system",
+          "nullable": false,
+          "writer": "ArenaEventLoop",
+          "invariant": "registry whitelist"
+        }
+      ]
+    },
+    {
+      "name": "EnemyProjectileState",
+      "owner": "EnemyCombatService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "id",
+          "type": "long",
+          "initial": "next positive sequence",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "never reused within match"
+        },
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "spawn plan",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "must remain same match"
+        },
+        {
+          "name": "arenaGeneration",
+          "type": "long",
+          "initial": "current arena generation",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "invalidated on terminal"
+        },
+        {
+          "name": "sourceId",
+          "type": "long",
+          "initial": "emitter logical ID",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "emitter death does not cancel flight"
+        },
+        {
+          "name": "familyId",
+          "type": "id",
+          "initial": "emitter family",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "frozen"
+        },
+        {
+          "name": "bornTick",
+          "type": "long",
+          "initial": "emission tick",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "lifetime begins this tick"
+        },
+        {
+          "name": "endTick",
+          "type": "long",
+          "initial": "bornTick+100",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "exclusive; no impact on expiry"
+        },
+        {
+          "name": "position",
+          "type": "Vec3",
+          "initial": "actual emitter eye",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "updated only after swept segment"
+        },
+        {
+          "name": "velocity",
+          "type": "Vec3",
+          "initial": "aim*speed",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "move first then subtract gravity"
+        },
+        {
+          "name": "radius",
+          "type": "double",
+          "initial": "0.15",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "precise sphere/AABB collision"
+        },
+        {
+          "name": "rawHp",
+          "type": "double",
+          "initial": "skill damage*difficulty",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "no round growth; never reread emitter"
+        },
+        {
+          "name": "blastRadius",
+          "type": "double",
+          "initial": "skill definition",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "0 means direct only"
+        },
+        {
+          "name": "gravity",
+          "type": "double",
+          "initial": "skill definition",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "nonnegative; fixed"
+        },
+        {
+          "name": "fireTicks",
+          "type": "int",
+          "initial": "skill definition",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "positive applied hit and ALIVE target only"
+        }
+      ]
+    },
+    {
+      "name": "PlayerCombatFire",
+      "owner": "EnemyCombatService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "playerId",
+          "type": "uuid",
+          "initial": "positive hit target",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "actual original roster object"
+        },
+        {
+          "name": "sourceId",
+          "type": "long",
+          "initial": "latest positive ignition source",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "may refer to removed emitter"
+        },
+        {
+          "name": "downGeneration",
+          "type": "long",
+          "initial": "target current generation",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "mismatch clears"
+        },
+        {
+          "name": "reviveEpoch",
+          "type": "long",
+          "initial": "target current immunity end",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "revival mismatch clears"
+        },
+        {
+          "name": "endTick",
+          "type": "long",
+          "initial": "appliedTick+duration",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "refresh max, tail pulse inclusive"
+        },
+        {
+          "name": "nextPulseTick",
+          "type": "long",
+          "initial": "appliedTick+20",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "refresh never postpones; rejected pulse consumed"
+        }
+      ]
+    },
+    {
+      "name": "EnemyDamageEvent",
+      "owner": "EnemyCombatService",
+      "persistence": "transient",
+      "fields": [
+        {
+          "name": "matchId",
+          "type": "uuid",
+          "initial": "owner match",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "event dedupe includes match and stream kind"
+        },
+        {
+          "name": "sequence",
+          "type": "long",
+          "initial": "next positive event sequence",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "only committed positive damage"
+        },
+        {
+          "name": "tick",
+          "type": "long",
+          "initial": "actual simulated damage tick",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "not backdated service time"
+        },
+        {
+          "name": "sourceId",
+          "type": "long",
+          "initial": "emitter logical ID",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "not Bukkit entity ID"
+        },
+        {
+          "name": "playerId",
+          "type": "uuid",
+          "initial": "target UUID",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "original roster"
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "initial": "MELEE/PROJECTILE/BLAST/FIRE",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "closed four-value set"
+        },
+        {
+          "name": "rawHp",
+          "type": "double",
+          "initial": "frozen attack input",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "positive finite"
+        },
+        {
+          "name": "appliedHp",
+          "type": "double",
+          "initial": "actual LifeStateMachine result",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "positive and<=HP before"
+        },
+        {
+          "name": "remainingHp",
+          "type": "double",
+          "initial": "postcommit player HP",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "nonnegative"
+        },
+        {
+          "name": "life",
+          "type": "LifeState",
+          "initial": "postcommit life",
+          "nullable": false,
+          "writer": "EnemyCombatService",
+          "invariant": "ALIVE or DOWNED"
+        }
+      ]
+    }
+  ]
+}

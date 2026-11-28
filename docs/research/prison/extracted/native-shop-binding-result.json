@@ -1,0 +1,432 @@
+{
+  "status": "native32_shop_access_and_six_working_chest_overlays_passed",
+  "probe": "build/prison/native-profile-shop-scene-v2",
+  "closed": true,
+  "result": {
+    "status": "passed",
+    "total": 32,
+    "passed": 32,
+    "chest_candidates": 6,
+    "chest_candidates_passed": 6,
+    "chest_cases": [
+      {
+        "id": "chest_cell_block",
+        "standing_safe": true,
+        "native_double_inventory": true,
+        "region_matches": true,
+        "within_radius": true,
+        "visible_half_rays": 2,
+        "passed": true
+      },
+      {
+        "id": "chest_library",
+        "standing_safe": true,
+        "native_double_inventory": true,
+        "region_matches": true,
+        "within_radius": true,
+        "visible_half_rays": 2,
+        "passed": true
+      },
+      {
+        "id": "chest_offices",
+        "standing_safe": true,
+        "native_double_inventory": true,
+        "region_matches": true,
+        "within_radius": true,
+        "visible_half_rays": 2,
+        "passed": true
+      },
+      {
+        "id": "chest_shower_room",
+        "standing_safe": true,
+        "native_double_inventory": true,
+        "region_matches": true,
+        "within_radius": true,
+        "visible_half_rays": 2,
+        "passed": true
+      },
+      {
+        "id": "chest_the_deep",
+        "standing_safe": true,
+        "native_double_inventory": true,
+        "region_matches": true,
+        "within_radius": true,
+        "visible_half_rays": 2,
+        "passed": true
+      },
+      {
+        "id": "chest_yard",
+        "standing_safe": true,
+        "native_double_inventory": true,
+        "region_matches": true,
+        "within_radius": true,
+        "visible_half_rays": 2,
+        "passed": true
+      }
+    ],
+    "scene_blocks": 12,
+    "native_purchase_validated": false,
+    "client_input_validated": false,
+    "cases": [
+      {
+        "id": "armor_chainmail_chest_and_boots",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_chainmail_helmet_and_leggings",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_diamond_boots",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_diamond_chestplate",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_diamond_helmet",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_diamond_leggings",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_iron_chest_and_boots",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_iron_helmet_and_leggings",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_leather_chest_and_boots",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "armor_leather_helmet_and_leggings",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "perk_extra_health",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_extra_weapon",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_fast_revive",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_flame_bullets",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_frozen_bullets",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_golden_bullets",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_mega_critical_bullets",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "perk_quick_fire",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "power_switch",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 6,
+        "passed": true
+      },
+      {
+        "id": "skill_deployable_turret",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 6,
+        "passed": true
+      },
+      {
+        "id": "team_machine",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "ultimate_machine",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 1,
+        "passed": true
+      },
+      {
+        "id": "weapon_black_hole_gun",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 6,
+        "passed": true
+      },
+      {
+        "id": "weapon_double_barrel_shotgun",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_nail_gun",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_rail_gun",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_rifle",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_rocket_launcher",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_shotgun_corridors",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 6,
+        "passed": true
+      },
+      {
+        "id": "weapon_shotgun_shower_room",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_sniper",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      },
+      {
+        "id": "weapon_the_baller",
+        "standing_safe": true,
+        "region_matches": true,
+        "within_three_block_radius": true,
+        "visible_click_rays": 4,
+        "passed": true
+      }
+    ],
+    "all_scene_substrates_restored": true
+  },
+  "scope": "Production native collision/standing/ray queries on32candidate interactions, after installing12air-substrate blocks as6native54slot double chests. Chest half-face rays, reach, region and standing checks pass. All scene substrate blocks restored. This is not a purchase/player-input, original shop identity/count/placement, actual BukkitArenaGraph creation or full native match acceptance.",
+  "original_shop_identities_certified": false,
+  "original_chest_sites_certified": false,
+  "full_native_arena_validated": false,
+  "client_validated": false,
+  "released": false,
+  "probe_jar_sha256": "5e50d9f1ea70ff306f58e45ef31ccdbb807bc9353a80b9aff8863eb6cd66556a",
+  "result_sha256": "cfb4488109a936365d588ef018e272bd48e96a36070407a51f5f30a2c5ac7e62",
+  "inputs": [
+    {
+      "path": "tools/prison/native-survey/prepare.py",
+      "sha256": "72b2301c68ed2a87fbc118cd29b504e683900d7a3779a0a2921e36d24a94a8dd"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWorkbenchSurvey.java",
+      "sha256": "e79f234a472aea1a5b9807c7bc5947a33706f4a45e8b1e94a665cd3136ebc7ba"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+      "sha256": "653f6f273d95cc9b0ce50289b51d1d0db6500ae3a72a4182e06e0d037b314ca1"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonWindowMotionSurvey.java",
+      "sha256": "eea966d0dfd61bf8ba3c8a4f0a98f2f2e6fbc099495a53868156bcd18ddff445"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonPartsSurvey.java",
+      "sha256": "13ce494d1bf72d279cbaa2cb72662f07c2f39d3bc38f749c0de739b2f280ab20"
+    },
+    {
+      "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+      "sha256": "f628135a1b729c5a99ea20337c8024b20d0eae9310cc46ae5e1021778cc46d47"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+      "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+      "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+      "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+      "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+      "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+      "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "b18336e8d1567fb530420f12c8bdbc5c4f0113a6e8c457cc5efd854fb894e344"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+      "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+      "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+    },
+    {
+      "path": "tools/prison/native-shops/prepare.py",
+      "sha256": "abc84a45fa6e33277d30749032182a8504e202262c36996fe9fc08653783e0c7"
+    },
+    {
+      "path": "tools/prison/native-shops/PrisonShopSurvey.java",
+      "sha256": "314121e29c8a630e926b86878bddc93aad9fb77b3e4035d0cf8c496884e00008"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/spatial-adopted.json",
+      "sha256": "3e7309b80d9da2a2093cc0c4dfb0684a8cc27e44941d3d7631ec3132aafdb491"
+    },
+    {
+      "path": "docs/research/prison/extracted/map-interaction-bindings.json",
+      "sha256": "13cc3806eed1783b62e867982e8dd28fa14a1237fb6624e5921691430e369851"
+    },
+    {
+      "path": "tools/prison/build-shop-bindings.py",
+      "sha256": "eeba2fdd8e44d97d00a28b1872f0e6fdf22b2d77f4caa79c9b9621d77007c3fa"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/RayQuery.java",
+      "sha256": "dd837f926369ab8aba8aba9d385344f526ee4d9e08c09e9c1580f94c9506c681"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCollisionWorld.java",
+      "sha256": "7f785f380e195f4c1134c072ed77ca115702e3882fa71828f36f12804d831c8a"
+    }
+  ]
+}

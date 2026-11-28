@@ -1,0 +1,204 @@
+{
+  "scope": "Dead End early July 2017 visual samples; no complete build selected",
+  "source_record": "sources/easter-egg-access.json",
+  "observed": [
+    {
+      "system": "Office bookshelf",
+      "text": [
+        "Knowledge!"
+      ],
+      "appearance": "blue, italic in video; exact codes null",
+      "frames": [
+        "images/easter-georgeuk-012.jpg",
+        "images/easter-egg-saeko-630995.jpg",
+        "images/easter-egg-saeko-631044.jpg"
+      ],
+      "repeat_evidence": "Four rows visible; no exact click interval or guaranteed unlimited-use rule.",
+      "player_overlay_position_candidate": [
+        50.38,
+        75,
+        45.31
+      ],
+      "facing": "East (+X)",
+      "boundary": "Coordinate overlay belongs to player, not clicked block. Saeko scoreboard recolored; do not extract server colors from it."
+    },
+    {
+      "system": "drain zombie",
+      "text": [
+        "Leave me alone! I'm trying to hide.",
+        "Seriously, don't bring any attention to me!",
+        "Alright pal, that's enough.",
+        "Sigh."
+      ],
+      "appearance": "red italic appearance",
+      "frames": [
+        "images/easter-georgeuk-023.jpg"
+      ],
+      "repeat_evidence": "Two Sigh. lines after earlier three messages.",
+      "boundary": "Does not establish per-player/global counters, reset, range or physical entity implementation."
+    },
+    {
+      "system": "Alley mushroom",
+      "text": [
+        "Oh, a Morchella esculenta. What a fantastic discovery!"
+      ],
+      "appearance": "gold/yellow italic message; four extra gold heart icons",
+      "frames": [
+        "images/easter-georgeuk-026.jpg",
+        "images/easter-georgeuk-029.jpg",
+        "images/easter-georgeuk-032.jpg"
+      ],
+      "model": "brown/beige small mushroom-like shape beside Hotel entrance; custom textures",
+      "boundary": "Absorption II label and duration not shown. Four displayed hearts do not independently establish potion ID/amplifier, damage absorption semantics, expiration or one-use scope."
+    },
+    {
+      "system": "Hotel lever and chest room",
+      "frames": [
+        "images/easter-egg-saeko-631078.jpg",
+        "images/easter-georgeuk-032.jpg",
+        "images/easter-georgeuk-036.jpg",
+        "images/easter-georgeuk-040.jpg"
+      ],
+      "player_overlay_position_candidate": [
+        -8.7,
+        67,
+        25.39
+      ],
+      "facing": "North (-Z)",
+      "chat_rewards": [
+        20,
+        45,
+        49
+      ],
+      "currency": "Gold",
+      "balance_before": 1685,
+      "balance_after": 1799,
+      "sum_rewards": 114,
+      "balance_difference": 114,
+      "chat_appearance": "gold/yellow reward lines",
+      "teleport_text": "W...sh. visible on entry/exit; exact o count not certified",
+      "boundary": "Reward sum matches balance difference in these samples. Not a distribution/range or fixed per-chest amount; no exact countdown or once-per-player proof. At36s chat/scoreboard timing differs. No chest inventory GUI visible; do not assume container opens."
+    },
+    {
+      "system": "Apartments buttons",
+      "frames": [
+        "images/easter-egg-saeko-631074.jpg",
+        "images/easter-georgeuk-055.jpg",
+        "images/easter-georgeuk-059.jpg",
+        "images/easter-georgeuk-063.jpg"
+      ],
+      "reward_text": "+100 Gold",
+      "failure_text": "Not this one!",
+      "reward_appearance": "gold/yellow",
+      "failure_appearance": "red",
+      "balance_before": 1059,
+      "balance_after": 1159,
+      "kill_count_before_after": [
+        31,
+        31
+      ],
+      "player_overlay_position_candidate": [
+        -3.25,
+        75,
+        48.31
+      ],
+      "facing": "West (-X)",
+      "boundary": "100 Gold is one observed transaction. No proof of randomness, six total buttons, per-game seed, double gold, scope or repeatability. Saeko position belongs to screenshot player, not exact button block."
+    },
+    {
+      "system": "bus button",
+      "frames": [
+        "images/easter-egg-saeko-649607.jpg"
+      ],
+      "scoreboard_date_literal": "07/24/17",
+      "text": [
+        "There you go, sir! Fully healed."
+      ],
+      "appearance": "red italic",
+      "boundary": "Single screenshot shows message and full visible hearts, not measured damage-to-full sequence or cooldown; original client version unknown."
+    }
+  ],
+  "author_claims_only": [
+    {
+      "system": "Gallery painting",
+      "texts": [
+        "So calm and powerful!",
+        "Truly a masterpiece!",
+        "Sublime!",
+        "Bold, yet tasteful."
+      ],
+      "claim": "Repeated four-line cycle; painting brown.",
+      "source": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/",
+      "boundary": "Original image unavailable; no measured order/reset/colors."
+    },
+    {
+      "system": "Office drinking fountain",
+      "texts": [
+        "Wow, this water is poisoned!",
+        "Yikes, disgusting!",
+        "The quality of this establishment is terrible!"
+      ],
+      "claim": "Messages cycle with different colors.",
+      "source": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/",
+      "boundary": "No demonstrated damage/poison potion or verified individual colors."
+    },
+    {
+      "system": "buttons",
+      "claim": "100 Gold correct button changes each game; another reply has 100/200; wrong buttons may say Nope.",
+      "source": "https://hypixel.net/threads/guide-easter-eggs-and-how-to-do-them.1215210/",
+      "boundary": "Only100 and Not this one! directly observed here; no verified Nope punctuation or double-gold rule."
+    },
+    {
+      "system": "hidden room timer",
+      "claim": "Saeko approximately10s; LittlePhilip explicitly says could be only3s.",
+      "source": [
+        "https://hypixel.net/threads/guide-easter-eggs-and-how-to-do-them.1215210/",
+        "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/"
+      ],
+      "boundary": "Do not implement fixed10s from this prose. Need uninterrupted input/entry/exit timing and reason."
+    },
+    {
+      "system": "instant reload",
+      "claim": "Shooting garbage cans reloads immediately, Jstt post10065295; reply calls it probably a bug.",
+      "source": "https://hypixel.net/threads/guide-easter-eggs-and-how-to-do-them.1215210/post-10065295",
+      "boundary": "Video unavailable; not accepted as an Easter egg or implemented behavior."
+    },
+    {
+      "system": "bus release",
+      "claim": "Added in Rejoin update, not in changelog.",
+      "source": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/",
+      "boundary": "Community attribution only; not an official release-date proof."
+    }
+  ],
+  "conflicts": [
+    {
+      "field": "button failure punctuation",
+      "guide": "Not this one.",
+      "video": "Not this one!",
+      "decision": "Video transcript retained for this dated sample."
+    },
+    {
+      "field": "mushroom color",
+      "guide": "purple",
+      "video": "brown/beige",
+      "decision": "Custom resource pack prevents inferring original texture/ID from discrepancy."
+    }
+  ],
+  "unresolved": [
+    "all exact interaction block/entity positions",
+    "input button and reach checks",
+    "per-player vs team/global use and reset",
+    "mushroom absorption duration and stacking",
+    "chest reward distribution and double-gold interaction",
+    "precise hidden-room timer/exit trigger",
+    "bus heal limits/cooldown",
+    "all sounds",
+    "complete official Simplified Chinese",
+    "one coherent server build"
+  ],
+  "map_boundary": "Historical map Bookshelf-named decorative skull armor stands are not automatically the Office interaction. Player XYZ overlays are spatial clues only.",
+  "subsequent_followup": {
+    "file": "data/wevoo-easter-followup.json",
+    "progress": "One gallery line now visually confirmed; potion HUD and bus before/after acquired; only candidate duration and map location checks."
+  }
+}

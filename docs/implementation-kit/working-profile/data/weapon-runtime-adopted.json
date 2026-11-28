@@ -1,0 +1,882 @@
+{
+  "status": "implementation_inputs_selected_not_original_measurements",
+  "weapons": [
+    {
+      "weapon_id": "blow_dart",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 10.0,
+          "magazine_capacity": 10,
+          "reserve_capacity": 100,
+          "fire_ticks": 10,
+          "reload_ticks": 60,
+          "upgrade_price": 0,
+          "source_fixture": "skyline-22",
+          "source_stats": {
+            "damage_hp_display": 10.0,
+            "ammo_display": 100,
+            "clip_display": 10,
+            "fire_interval_seconds_display": 0.5,
+            "reload_seconds_display": 3.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 10.0,
+          "magazine_capacity": 10,
+          "reserve_capacity": 150,
+          "fire_ticks": 6,
+          "reload_ticks": 36,
+          "upgrade_price": 1500,
+          "source_fixture": "skyline-23",
+          "source_stats": {
+            "damage_hp_display": 10.0,
+            "ammo_display": 150,
+            "clip_display": 10,
+            "fire_interval_seconds_display": 0.3,
+            "reload_seconds_display": 1.8
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "poison_hp_per_tick": 1,
+      "poison_interval_ticks": 20,
+      "poison_duration_ticks": 60,
+      "poison_stack": "refresh, no stacking; may kill; no additional gold",
+      "slow_multiplier": 0.75,
+      "slow_ticks": 40,
+      "boss_status_immune": true
+    },
+    {
+      "weapon_id": "elder_gun",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 15,
+          "magazine_capacity": 4,
+          "reserve_capacity": 60,
+          "fire_ticks": 18,
+          "reload_ticks": 40,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-05",
+          "source_stats": {
+            "damage_hp_display": 15,
+            "ammo_display": 60,
+            "clip_display": 4,
+            "fire_interval_seconds_display": 0.9,
+            "reload_seconds_display": 2.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 20,
+          "magazine_capacity": 4,
+          "reserve_capacity": 100,
+          "fire_ticks": 16,
+          "reload_ticks": 40,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-05",
+          "source_stats": {
+            "damage_hp_display": 20,
+            "ammo_display": 100,
+            "clip_display": 4,
+            "fire_interval_seconds_display": 0.8,
+            "reload_seconds_display": 2.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 5,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "stun_ticks": 20,
+      "stun_refresh": "max remaining,20; bosses immune",
+      "beam_radius": 0.12
+    },
+    {
+      "weapon_id": "flamethrower",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 2,
+          "magazine_capacity": 50,
+          "reserve_capacity": 350,
+          "fire_ticks": 2,
+          "reload_ticks": 60,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-02",
+          "source_stats": {
+            "damage_hp_display": 2,
+            "ammo_display": 350,
+            "clip_display": 50,
+            "fire_interval_seconds_display": 0.1,
+            "reload_seconds_display": 3.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 2,
+          "magazine_capacity": 50,
+          "reserve_capacity": 500,
+          "fire_ticks": 2,
+          "reload_ticks": 36,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-02",
+          "source_stats": {
+            "damage_hp_display": 2,
+            "ammo_display": 500,
+            "clip_display": 50,
+            "fire_interval_seconds_display": 0.1,
+            "reload_seconds_display": 1.8
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 8,
+      "pellets": 1,
+      "cone_degrees": 10,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "fire_ticks": 40,
+      "fire_damage_hp": 1,
+      "fire_damage_interval_ticks": 20,
+      "fire_family_multiplier": 0.5
+    },
+    {
+      "weapon_id": "gold_digger",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 6,
+          "magazine_capacity": 7,
+          "reserve_capacity": 70,
+          "fire_ticks": 10,
+          "reload_ticks": 30,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-06",
+          "source_stats": {
+            "damage_hp_display": 6,
+            "ammo_display": 70,
+            "clip_display": 7,
+            "fire_interval_seconds_display": 0.5,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 8,
+          "magazine_capacity": 10,
+          "reserve_capacity": 100,
+          "fire_ticks": 10,
+          "reload_ticks": 28,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-07",
+          "source_stats": {
+            "damage_hp_display": 8,
+            "ammo_display": 100,
+            "clip_display": 10,
+            "fire_interval_seconds_display": 0.5,
+            "reload_seconds_display": 1.4
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 2,
+          "damage_hp": 10,
+          "magazine_capacity": 13,
+          "reserve_capacity": 130,
+          "fire_ticks": 8,
+          "reload_ticks": 26,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-08",
+          "source_stats": {
+            "damage_hp_display": 10,
+            "ammo_display": 130,
+            "clip_display": 13,
+            "fire_interval_seconds_display": 0.4,
+            "reload_seconds_display": 1.3
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 3,
+          "damage_hp": 12,
+          "magazine_capacity": 16,
+          "reserve_capacity": 160,
+          "fire_ticks": 6,
+          "reload_ticks": 24,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-09",
+          "source_stats": {
+            "damage_hp_display": 12,
+            "ammo_display": 160,
+            "clip_display": 16,
+            "fire_interval_seconds_display": 0.3,
+            "reload_seconds_display": 1.2
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 4,
+          "damage_hp": 15,
+          "magazine_capacity": 20,
+          "reserve_capacity": 200,
+          "fire_ticks": 6,
+          "reload_ticks": 22,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-10",
+          "source_stats": {
+            "damage_hp_display": 15,
+            "ammo_display": 200,
+            "clip_display": 20,
+            "fire_interval_seconds_display": 0.3,
+            "reload_seconds_display": 1.1
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 5,
+          "damage_hp": 20,
+          "magazine_capacity": 25,
+          "reserve_capacity": 250,
+          "fire_ticks": 4,
+          "reload_ticks": 20,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-10 upgrade",
+          "source_stats": {
+            "damage_hp_display": 20,
+            "ammo_display": 250,
+            "clip_display": 25,
+            "fire_interval_seconds_display": 0.2,
+            "reload_seconds_display": 1.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true
+    },
+    {
+      "weapon_id": "knife",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 6,
+          "magazine_capacity": null,
+          "reserve_capacity": null,
+          "fire_ticks": 10,
+          "reload_ticks": 0,
+          "upgrade_price": 0,
+          "source_fixture": "skyline-07",
+          "source_stats": {},
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 6,
+          "magazine_capacity": null,
+          "reserve_capacity": null,
+          "fire_ticks": 10,
+          "reload_ticks": 0,
+          "upgrade_price": 1500,
+          "source_fixture": "skyline-08",
+          "source_stats": {},
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 3,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.35,
+      "knockback_vertical": 0.2,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "undead_bonus_at_level1": 3,
+      "bonus_origin": "Adopt Hypixel Zombies effective melee progression 6 base / 9 ultimate against undead (2021 detailed weapon statistics); do not recompute vanilla Smite II +5 on top. Smite II remains the recorded visual enchantment.",
+      "material": "IRON_SWORD",
+      "melee_source": "https://hypixel.net/threads/detailed-statistics-of-all-zombies-weapons-except-rr-and-db.4724719/; https://hypixel.net/threads/useful-notes-for-zombies.1758197/"
+    },
+    {
+      "weapon_id": "pistol",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 6.0,
+          "magazine_capacity": 10,
+          "reserve_capacity": 300,
+          "fire_ticks": 10,
+          "reload_ticks": 30,
+          "upgrade_price": 0,
+          "source_fixture": "skyline-03",
+          "source_stats": {
+            "damage_hp_display": 6.0,
+            "ammo_display": 300,
+            "clip_display": 10,
+            "fire_interval_seconds_display": 0.5,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 6.0,
+          "magazine_capacity": 14,
+          "reserve_capacity": 448,
+          "fire_ticks": 8,
+          "reload_ticks": 20,
+          "upgrade_price": 1500,
+          "source_fixture": "skyline-04",
+          "source_stats": {
+            "damage_hp_display": 6.0,
+            "ammo_display": 448,
+            "clip_display": 14,
+            "fire_interval_seconds_display": 0.4,
+            "reload_seconds_display": 1.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "ultimate_burst": {
+        "shots": 2,
+        "offset_ticks": [
+          0,
+          1
+        ],
+        "ammo_each": 1,
+        "one_remaining": "fire1 only",
+        "damage_each": 6,
+        "break_on_down": true
+      }
+    },
+    {
+      "weapon_id": "rifle",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 6,
+          "magazine_capacity": 32,
+          "reserve_capacity": 288,
+          "fire_ticks": 4,
+          "reload_ticks": 30,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-00",
+          "source_stats": {
+            "damage_hp_display": 6,
+            "ammo_display": 288,
+            "clip_display": 32,
+            "fire_interval_seconds_display": 0.2,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 8,
+          "magazine_capacity": 35,
+          "reserve_capacity": 315,
+          "fire_ticks": 4,
+          "reload_ticks": 20,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-00",
+          "source_stats": {
+            "damage_hp_display": 8,
+            "ammo_display": 315,
+            "clip_display": 35,
+            "fire_interval_seconds_display": 0.2,
+            "reload_seconds_display": 1.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true
+    },
+    {
+      "weapon_id": "rocket_launcher",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 13.0,
+          "magazine_capacity": 4,
+          "reserve_capacity": 20,
+          "fire_ticks": 40,
+          "reload_ticks": 60,
+          "upgrade_price": 0,
+          "source_fixture": "skyline-11",
+          "source_stats": {
+            "damage_hp_display": 13.0,
+            "ammo_display": 20,
+            "clip_display": 4,
+            "fire_interval_seconds_display": 2.0,
+            "reload_seconds_display": 3.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 18.0,
+          "magazine_capacity": 4,
+          "reserve_capacity": 32,
+          "fire_ticks": 30,
+          "reload_ticks": 40,
+          "upgrade_price": 1500,
+          "source_fixture": "skyline-12",
+          "source_stats": {
+            "damage_hp_display": 18.0,
+            "ammo_display": 32,
+            "clip_display": 4,
+            "fire_interval_seconds_display": 1.5,
+            "reload_seconds_display": 2.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 40,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "flight_blocks_per_tick": 1.0,
+      "gravity": 0,
+      "blast_radius": 3,
+      "blast_falloff": "linear max(0,1-distance/3); direct target receives level damage once without an additional blast stack",
+      "blast_los": true,
+      "terrain_damage": false,
+      "explode_on_expiry": false,
+      "flight_max_ticks": 80
+    },
+    {
+      "weapon_id": "shotgun",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 4.5,
+          "magazine_capacity": 5,
+          "reserve_capacity": 65,
+          "fire_ticks": 28,
+          "reload_ticks": 30,
+          "upgrade_price": 0,
+          "source_fixture": "skyline-05",
+          "source_stats": {
+            "damage_hp_display": 4.5,
+            "ammo_display": 65,
+            "clip_display": 5,
+            "fire_interval_seconds_display": 1.4,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 4.5,
+          "magazine_capacity": 5,
+          "reserve_capacity": 80,
+          "fire_ticks": 20,
+          "reload_ticks": 20,
+          "upgrade_price": 1500,
+          "source_fixture": "skyline-06",
+          "source_stats": {
+            "damage_hp_display": 4.5,
+            "ammo_display": 80,
+            "clip_display": 5,
+            "fire_interval_seconds_display": 1.0,
+            "reload_seconds_display": 1.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 12,
+      "pellets": 8,
+      "cone_degrees": 6,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.025,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true
+    },
+    {
+      "weapon_id": "sniper",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 30,
+          "magazine_capacity": 4,
+          "reserve_capacity": 40,
+          "fire_ticks": 20,
+          "reload_ticks": 40,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-01",
+          "source_stats": {
+            "damage_hp_display": 30,
+            "ammo_display": 40,
+            "clip_display": 4,
+            "fire_interval_seconds_display": 1.0,
+            "reload_seconds_display": 2.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 40,
+          "magazine_capacity": 5,
+          "reserve_capacity": 60,
+          "fire_ticks": 20,
+          "reload_ticks": 30,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-01",
+          "source_stats": {
+            "damage_hp_display": 40,
+            "ammo_display": 60,
+            "clip_display": 5,
+            "fire_interval_seconds_display": 1.0,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 64,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 5,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true
+    },
+    {
+      "weapon_id": "the_puncher",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 6,
+          "magazine_capacity": null,
+          "reserve_capacity": null,
+          "fire_ticks": 10,
+          "reload_ticks": 0,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-11",
+          "source_stats": {
+            "enemies_affected_display": 3,
+            "knockback_cooldown_seconds_display": 5.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": 100
+        },
+        {
+          "level": 1,
+          "damage_hp": 6,
+          "magazine_capacity": null,
+          "reserve_capacity": null,
+          "fire_ticks": 10,
+          "reload_ticks": 0,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-11",
+          "source_stats": {
+            "enemies_affected_display": 5,
+            "knockback_cooldown_seconds_display": 3.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": 60
+        }
+      ],
+      "range_blocks": 3,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.3,
+      "knockback_vertical": 0.2,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "targets_by_level": [
+        3,
+        5
+      ],
+      "skill_horizontal": 1.4,
+      "skill_vertical": 0.45,
+      "selection": "nearest hostile to player feet; distance then entity ID; cone-free sphere",
+      "normal_hit": "6HP to up to3/5 enemies every10ticks; area damage independent of knockback cooldown100/60ticks",
+      "melee_source": "https://hypixel.net/threads/detailed-statistics-of-all-zombies-weapons-except-rr-and-db.4724719/; https://hypixel.net/threads/useful-notes-for-zombies.1758197/"
+    },
+    {
+      "weapon_id": "zombie_soaker",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 5,
+          "magazine_capacity": 32,
+          "reserve_capacity": 256,
+          "fire_ticks": 4,
+          "reload_ticks": 30,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-03",
+          "source_stats": {
+            "damage_hp_display": 5,
+            "ammo_display": 256,
+            "clip_display": 32,
+            "fire_interval_seconds_display": 0.2,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 8,
+          "magazine_capacity": 32,
+          "reserve_capacity": 320,
+          "fire_ticks": 4,
+          "reload_ticks": 20,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-03",
+          "source_stats": {
+            "damage_hp_display": 8,
+            "ammo_display": 320,
+            "clip_display": 32,
+            "fire_interval_seconds_display": 0.2,
+            "reload_seconds_display": 1.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "fire_family_multiplier": 3,
+      "fire_family": [
+        "Fire Zombie",
+        "Magma Zombie",
+        "Magma Cube",
+        "Blaze",
+        "Inferno"
+      ],
+      "source_conflict": "3x chosen from visible historical lore, not inferred from3/4block recognizer token"
+    },
+    {
+      "weapon_id": "zombie_zapper",
+      "levels": [
+        {
+          "level": 0,
+          "damage_hp": 12,
+          "magazine_capacity": 10,
+          "reserve_capacity": 100,
+          "fire_ticks": 10,
+          "reload_ticks": 40,
+          "upgrade_price": 0,
+          "source_fixture": "littlephilip-04",
+          "source_stats": {
+            "damage_hp_display": 12,
+            "ammo_display": 100,
+            "clip_display": 10,
+            "fire_interval_seconds_display": 0.5,
+            "reload_seconds_display": 2.0
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        },
+        {
+          "level": 1,
+          "damage_hp": 18,
+          "magazine_capacity": 10,
+          "reserve_capacity": 120,
+          "fire_ticks": 10,
+          "reload_ticks": 30,
+          "upgrade_price": 1500,
+          "source_fixture": "littlephilip-04",
+          "source_stats": {
+            "damage_hp_display": 18,
+            "ammo_display": 120,
+            "clip_display": 10,
+            "fire_interval_seconds_display": 0.5,
+            "reload_seconds_display": 1.5
+          },
+          "adoption": "display numbers adopted as working combat inputs by authorization, not runtime measurement",
+          "knockback_skill_ticks": null
+        }
+      ],
+      "range_blocks": 48,
+      "pellets": 1,
+      "cone_degrees": 0,
+      "penetration_targets": 1,
+      "penetration_damage_multiplier": 1,
+      "headshot_multiplier": 1.5,
+      "headshot_bypass_armor": true,
+      "projectile_radius": 0.05,
+      "knockback_horizontal": 0.12,
+      "knockback_vertical": 0.05,
+      "upgraded_same_effects": true,
+      "stats_selection": "later dated image pairs where present; otherwise Skyline; official Pistol448/14 override; all values held fixed across difficulty",
+      "runtime_integrated": true,
+      "chain_radius": 5,
+      "chain_extra_targets": 5,
+      "chain_damage_multiplier": 0.5,
+      "chain_headshot": false,
+      "chain_recursive": false,
+      "chain_dedupe": "direct target excluded; sort distance then ID; walls block secondary chain"
+    }
+  ],
+  "common": {
+    "input": "each right-click packet requests one attack; accept only when current gun cooldown elapsed; no server autofire after input stops",
+    "cooldown": "per weapon instance, persists across switch; first shot immediate",
+    "reload": "left-click or empty trigger; if reserve>0 and clip not full; switch/down/death/upgrade cancels timer and keeps existing ammo; no ammo moved until completion; missing clip rounds subtracted from reserve",
+    "ammo_semantics": "Ammo is total capacity including the loaded magazine, per confirmed gameplay rule. Historical key reserve_capacity stores that total; compiled reserveCapacity = totalCapacity - clipCapacity.",
+    "reload_boundary": "completion before fire in same tick; death/damage state transition before item input",
+    "ray_origin": "player eye location at event; no client-provided origin",
+    "collision": "analytic ray vs1.8 world block collision AABBs, nearest positive intersection; transparent window panes designated board blocks ignored only from inside gameplay; doors/walls stop shots; players/corpses/holograms/shop stands skipped",
+    "head_box": "upper30percent of living entity current hitbox; floor/ceiling boundary inclusive; small child mobs no headshot; helmets/guardian decoration do not alter box",
+    "spread": "seeded independent uniform yaw/pitch in±cone_degrees per pellet; visual beam follows same ray",
+    "damage_order": [
+      "base per projectile/pellet",
+      "family and headshot multiplier",
+      "armor reduction unless headshot bypass",
+      "explicit elemental immunity/resistance",
+      "apply HP double precision, clamp0; no damage rounding",
+      "award integer gold once via economy contract"
+    ],
+    "armor": "damage * (1-min(20,armor_points)/25); use resolved mob armor once, no vanilla second reduction",
+    "invulnerability": "hostile noDamageTicks=0 for gun system; process distinct same-tick shots sequentially, skip dead targets; player damage cooldown10ticks shared except revival60tick invulnerability",
+    "knockback": "Ordinary melee uses native1.8 knockback only; plugin HP damage once. Puncher uses its own impulse, no extra vanilla impulse. Direct Puncher hit may move a walking boss; adjacent bosses and stationary mobs are excluded. Ranged impulses sum per tick, cap horizontal1.5/vertical.5, boss immunity retained.",
+    "ultimate": "right-click machine with held supported gun/knife/puncher, power and1500gold required; debit and increment1level, refill new capacity, cancel reload; reject max/invalid/insufficient without debit"
+  },
+  "uncertainty": "Gun sizes/ranges/spread/skill values not present in source are deliberate project defaults. This does not certify a common historic Hypixel version.",
+  "source_order": [
+    "official update override",
+    "later dated complete display pair",
+    "older complete display fixture",
+    "explicit project edge fallback"
+  ]
+}

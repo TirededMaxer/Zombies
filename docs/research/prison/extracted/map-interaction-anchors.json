@@ -1,0 +1,431 @@
+{
+  "status": "ten_map_and_source_anchor_candidates_not_full_interaction_profile",
+  "anchors": [
+    {
+      "machine_block": [
+        112,
+        72,
+        36
+      ],
+      "button_block": [
+        112,
+        72,
+        35
+      ],
+      "click_blocks": [
+        [
+          112,
+          73,
+          35
+        ],
+        [
+          112,
+          72,
+          35
+        ],
+        [
+          112,
+          72,
+          36
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "id": "cafeteria/flame_bullets",
+      "kind": "perk",
+      "region_id": "cafeteria",
+      "price_gold": 750,
+      "block": [
+        112,
+        73,
+        35
+      ],
+      "block_state": [
+        68,
+        2
+      ],
+      "stand": [
+        112.5,
+        71.0,
+        34.5
+      ],
+      "map_label": "Flame Bullets",
+      "evidence": "Exact saved-map sign text plus named native room and retained JP wiki row.",
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "machine_block": [
+        133,
+        72,
+        34
+      ],
+      "button_block": [
+        132,
+        72,
+        34
+      ],
+      "click_blocks": [
+        [
+          132,
+          73,
+          34
+        ],
+        [
+          132,
+          72,
+          34
+        ],
+        [
+          133,
+          72,
+          34
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "id": "kitchen/frozen_bullets",
+      "kind": "perk",
+      "region_id": "kitchen",
+      "price_gold": 1000,
+      "block": [
+        132,
+        73,
+        34
+      ],
+      "block_state": [
+        68,
+        4
+      ],
+      "stand": [
+        131.5,
+        71.0,
+        34.5
+      ],
+      "map_label": "Frozen Bullets",
+      "evidence": "Exact saved-map sign text plus named native room and retained JP wiki row.",
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "stockage/black_hole_gun",
+      "kind": "weapon",
+      "item_id": "black_hole_gun",
+      "wiki_region_id": "stockage",
+      "region_id": "secret_room",
+      "price_gold": 2150,
+      "wall_refill_price_displayed_gold": 400,
+      "block": [
+        99,
+        62,
+        -38
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "machine_block": [
+        99,
+        62,
+        -38
+      ],
+      "click_blocks": [
+        [
+          98,
+          62,
+          -38
+        ],
+        [
+          98,
+          63,
+          -38
+        ],
+        [
+          99,
+          62,
+          -38
+        ],
+        [
+          99,
+          63,
+          -38
+        ],
+        [
+          100,
+          62,
+          -38
+        ],
+        [
+          100,
+          63,
+          -38
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        99.5,
+        61.0,
+        -36.5
+      ],
+      "source_frame": {
+        "ordinal": 4,
+        "source_frame": 2820,
+        "seconds": 94.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0004.png",
+        "sha256": "b90b749cdb743161597228bba934d9614e8cace6ccde6cf0bc65e9151a4f46fd"
+      },
+      "evidence": "Original labelled Black Hole Gun terminal and downloaded unique end-passage glass/quartz/grey-wool panel. Wiki groups the hidden room under Stockage; native region is secret_room.",
+      "original_center_or_label_pose_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_deep/power_switch",
+      "kind": "machine",
+      "item_id": "power_switch",
+      "region_id": "the_deep",
+      "price_gold": 1000,
+      "block": [
+        95,
+        61,
+        -2
+      ],
+      "block_state": [
+        159,
+        4
+      ],
+      "machine_block": [
+        95,
+        61,
+        -2
+      ],
+      "click_blocks": [
+        [
+          95,
+          60,
+          -3
+        ],
+        [
+          95,
+          60,
+          -2
+        ],
+        [
+          95,
+          61,
+          -3
+        ],
+        [
+          95,
+          61,
+          -2
+        ],
+        [
+          95,
+          62,
+          -3
+        ],
+        [
+          95,
+          62,
+          -2
+        ],
+        [
+          94,
+          61,
+          -3
+        ],
+        [
+          94,
+          61,
+          -2
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        93.5,
+        60.0,
+        -2.5
+      ],
+      "source_frame": {
+        "ordinal": 5,
+        "source_frame": 6270,
+        "seconds": 104.5,
+        "requested_seconds": [
+          104.5
+        ],
+        "file": "build/prison/power-switch-tight-transition/frame-0005.png",
+        "sha256": "ac9a55c503d0fb613db98c8586723c2e1fbffbf72beca8819f39d942765fcb1e"
+      },
+      "evidence": "Actual2026 Power Switch label/1,000 Gold and unique paired yellow/hay/lamp device beside wood scaffold match saved native geometry. Exact click extents and floating label pose are candidates; no source coordinate HUD.",
+      "original_center_or_label_pose_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "shower_room/teleporter",
+      "kind": "teleporter",
+      "region_id": "shower_room",
+      "price_gold": 250,
+      "stand": [
+        51.5,
+        72.0,
+        9.5
+      ],
+      "map_model": "teleporter_shower_room",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "yard/teleporter",
+      "kind": "teleporter",
+      "region_id": "yard",
+      "price_gold": 250,
+      "stand": [
+        55.5,
+        72.0,
+        22.5
+      ],
+      "map_model": "teleporter_yard",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_courts/teleporter",
+      "kind": "teleporter",
+      "region_id": "the_courts",
+      "price_gold": 250,
+      "stand": [
+        97.5,
+        72.0,
+        66.5
+      ],
+      "map_model": "teleporter_the_courts",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "basement_corridor/teleporter",
+      "kind": "teleporter",
+      "region_id": "basement_corridor",
+      "price_gold": 250,
+      "stand": [
+        119.5,
+        65.0,
+        8.5
+      ],
+      "map_model": "teleporter_basement_corridor",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "corridors/teleporter",
+      "kind": "teleporter",
+      "region_id": "corridors",
+      "price_gold": 250,
+      "stand": [
+        122.5,
+        79.0,
+        11.5
+      ],
+      "map_model": "teleporter_corridors",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_deep/teleporter",
+      "kind": "teleporter",
+      "region_id": "the_deep",
+      "price_gold": 250,
+      "stand": [
+        93.5,
+        63.0,
+        -17.5
+      ],
+      "map_model": "teleporter_the_deep",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    }
+  ],
+  "unresolved_shop_ids": [
+    "alleyway/team_machine",
+    "basement_corridor/rail_gun",
+    "boiler_room/boiler",
+    "cafeteria/leather_helmet_and_leggings",
+    "cell_block/fast_revive",
+    "cell_block/rifle",
+    "corridors/leather_chest_and_boots",
+    "corridors/shotgun",
+    "corridors/sniper",
+    "guards_gunroom/deployable_turret",
+    "guards_gunroom/diamond_helmet",
+    "guards_quarters/iron_chest_and_boots",
+    "head_managers_office/helicopter",
+    "isolation/iron_helmet_and_leggings",
+    "library/chainmail_chest_and_boots",
+    "medical_bay/extra_health",
+    "medical_bay/nail_gun",
+    "monitor_room/extra_weapon",
+    "offices/diamond_chestplate",
+    "offices/diamond_leggings",
+    "shower_room/shotgun",
+    "shower_room/ultimate_machine",
+    "the_courts/double_barrel_shotgun",
+    "the_courts/golden_bullets",
+    "the_courts/the_baller",
+    "the_deep/diamond_boots",
+    "visitors_room/quick_fire",
+    "yard/chainmail_helmet_and_leggings",
+    "yard/mega_critical_bullets",
+    "yard/rocket_launcher"
+  ],
+  "source_hashes": [
+    {
+      "path": "docs/research/prison/extracted/downloaded-map-signs.json",
+      "sha256": "3cd06a404bf98cdb4d9cd5c69bffd49d40960eb8694c82234de1bfb075e0381e"
+    },
+    {
+      "path": "docs/research/prison/extracted/map-teleporter-survey.json",
+      "sha256": "463eee4cc3258f0c47abe639006ffc262bc102394cf827081d2bda98ef28a740"
+    },
+    {
+      "path": "docs/research/prison/extracted/prison-map-content-candidates.json",
+      "sha256": "c86396292539fc7ef51375bebd7749066e4b2115cacadb62e1ecd897a67db976"
+    },
+    {
+      "path": "docs/research/prison/extracted/black-hole-combat-observations.json",
+      "sha256": "3fbceecc0c3bc6d9fbdada27c8b6d30e562311042a8f08f4135b1d412bc3fa9d"
+    },
+    {
+      "path": "docs/research/prison/extracted/power-switch-observations.json",
+      "sha256": "7c8b57eb44a89208d9e3573a96a77074b16eec9719d53785c23b78e94c34c987"
+    }
+  ],
+  "runtime_shops_bound": false
+}

@@ -1,0 +1,266 @@
+{
+  "status": "community_detection_only",
+  "source": "https://github.com/Seosean/ShowSpawnTime/blob/d38fb005596f828ca9cb06413f16f60df6838d58/src/main/resources/assets/showspawntime/lang/showspawntime.lang",
+  "warning": "包含片段和备用匹配；不证明完整句子、颜色、换行、版本或全部官方译文。缺失的语言值保持缺失。",
+  "entries": [
+    {
+      "key": "zombies.map.deadend",
+      "text": {
+        "EN_US": "Dead End",
+        "ZH_CN": "穷途末路"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.round",
+      "text": {
+        "EN_US": "Round",
+        "ZH_CN": "回合"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.revive",
+      "text": {
+        "EN_US": "revived",
+        "ZH_CN": "救援了"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.down.1",
+      "text": {
+        "EN_US": "is down",
+        "ZH_CN": "被击倒"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.knockdown.1",
+      "text": {
+        "EN_US": "was knocked down",
+        "ZH_CN": "击倒了"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.knockdown.2",
+      "text": {
+        "EN_US": "was knocked down",
+        "ZH_CN": "击倒"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.knockdown.3",
+      "text": {
+        "EN_US": "was knocked down",
+        "ZH_CN": "被击倒"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.knockdown.4",
+      "text": {
+        "EN_US": "was knocked down",
+        "ZH_CN": "被击倒"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.ultimate",
+      "text": {
+        "EN_US": "Ultimate",
+        "ZH_CN": "终极强化"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.gold",
+      "text": {
+        "EN_US": "Gold",
+        "ZH_CN": "金钱"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.criticalhit",
+      "text": {
+        "EN_US": "Critical Hit",
+        "ZH_CN": "暴击"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.hasspawned",
+      "text": {
+        "EN_US": "has spawned",
+        "ZH_CN": "已生成"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.activated",
+      "text": {
+        "EN_US": "activated",
+        "ZH_CN": "激活了"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.activated.2",
+      "text": {
+        "ZH_CN": "启用了"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.youwin",
+      "text": {
+        "EN_US": "You Win",
+        "ZH_CN": "你赢了"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.gameover",
+      "text": {
+        "EN_US": "Game Over",
+        "ZH_CN": "游戏结束"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.instakill.upper",
+      "text": {
+        "EN_US": "INSTA KILL",
+        "ZH_CN": "瞬间击杀"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.instakill.lower",
+      "text": {
+        "EN_US": "Insta Kill",
+        "ZH_CN": "瞬间击杀"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.maxammo.upper",
+      "text": {
+        "EN_US": "MAX AMMO",
+        "ZH_CN": "弹药满载"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.maxammo.lower",
+      "text": {
+        "EN_US": "Max Ammo",
+        "ZH_CN": "弹药满载"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.doublegold.upper",
+      "text": {
+        "EN_US": "DOUBLE GOLD",
+        "ZH_CN": "双倍金钱"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.doublegold.lower",
+      "text": {
+        "EN_US": "Double Gold",
+        "ZH_CN": "双倍金钱"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.carpenter.upper",
+      "text": {
+        "EN_US": "CARPENTER",
+        "ZH_CN": "木匠"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.carpenter.lower",
+      "text": {
+        "EN_US": "Carpenter",
+        "ZH_CN": "木匠"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.difficulty.rip",
+      "text": {
+        "EN_US": "RIP",
+        "ZH_CN": "安息"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    },
+    {
+      "key": "zombies.game.difficulty.hard",
+      "text": {
+        "EN_US": "Hard",
+        "ZH_CN": "Hard"
+      },
+      "format_codes": null,
+      "server_version": null,
+      "verified_screenshot": null
+    }
+  ]
+}

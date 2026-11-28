@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "interaction_reach": 4.5,
+  "tables": [
+    {
+      "id": "workbench_01",
+      "region_id": "guards_gunroom",
+      "position": [
+        17,
+        73,
+        33
+      ]
+    },
+    {
+      "id": "workbench_02",
+      "region_id": "guards_quarters",
+      "position": [
+        30,
+        73,
+        32
+      ]
+    },
+    {
+      "id": "workbench_03",
+      "region_id": "isolation",
+      "position": [
+        38,
+        71,
+        55
+      ]
+    },
+    {
+      "id": "workbench_04",
+      "region_id": "yard",
+      "position": [
+        44,
+        71,
+        27
+      ]
+    },
+    {
+      "id": "workbench_05",
+      "region_id": "offices",
+      "position": [
+        50,
+        71,
+        81
+      ]
+    },
+    {
+      "id": "workbench_06",
+      "region_id": "yard",
+      "position": [
+        52,
+        71,
+        47
+      ]
+    },
+    {
+      "id": "workbench_07",
+      "region_id": "yard",
+      "position": [
+        52,
+        72,
+        47
+      ]
+    },
+    {
+      "id": "workbench_08",
+      "region_id": "yard",
+      "position": [
+        52,
+        71,
+        48
+      ]
+    },
+    {
+      "id": "workbench_09",
+      "region_id": "yard",
+      "position": [
+        52,
+        72,
+        48
+      ]
+    },
+    {
+      "id": "workbench_10",
+      "region_id": "yard",
+      "position": [
+        53,
+        71,
+        47
+      ]
+    },
+    {
+      "id": "workbench_11",
+      "region_id": "yard",
+      "position": [
+        53,
+        72,
+        47
+      ]
+    },
+    {
+      "id": "workbench_12",
+      "region_id": "yard",
+      "position": [
+        53,
+        71,
+        48
+      ]
+    },
+    {
+      "id": "workbench_13",
+      "region_id": "yard",
+      "position": [
+        53,
+        72,
+        48
+      ]
+    },
+    {
+      "id": "workbench_14",
+      "region_id": "boiler_room",
+      "position": [
+        58,
+        62,
+        9
+      ]
+    },
+    {
+      "id": "workbench_15",
+      "region_id": "the_deep",
+      "position": [
+        72,
+        64,
+        -18
+      ]
+    },
+    {
+      "id": "workbench_16",
+      "region_id": "the_deep",
+      "position": [
+        72,
+        62,
+        3
+      ]
+    },
+    {
+      "id": "workbench_17",
+      "region_id": "cell_block",
+      "position": [
+        75,
+        71,
+        4
+      ]
+    },
+    {
+      "id": "workbench_18",
+      "region_id": "head_managers_office",
+      "position": [
+        79,
+        78,
+        81
+      ]
+    },
+    {
+      "id": "workbench_19",
+      "region_id": "yard",
+      "position": [
+        89,
+        71,
+        39
+      ]
+    },
+    {
+      "id": "workbench_20",
+      "region_id": "basement_corridor",
+      "position": [
+        98,
+        64,
+        8
+      ]
+    },
+    {
+      "id": "workbench_21",
+      "region_id": "stockage",
+      "position": [
+        106,
+        64,
+        2
+      ]
+    },
+    {
+      "id": "workbench_22",
+      "region_id": "stockage",
+      "position": [
+        106,
+        65,
+        2
+      ]
+    },
+    {
+      "id": "workbench_23",
+      "region_id": "stockage",
+      "position": [
+        106,
+        64,
+        3
+      ]
+    },
+    {
+      "id": "workbench_24",
+      "region_id": "stockage",
+      "position": [
+        106,
+        65,
+        3
+      ]
+    },
+    {
+      "id": "workbench_25",
+      "region_id": "stockage",
+      "position": [
+        107,
+        64,
+        2
+      ]
+    },
+    {
+      "id": "workbench_26",
+      "region_id": "stockage",
+      "position": [
+        107,
+        65,
+        2
+      ]
+    },
+    {
+      "id": "workbench_27",
+      "region_id": "stockage",
+      "position": [
+        107,
+        64,
+        3
+      ]
+    },
+    {
+      "id": "workbench_28",
+      "region_id": "stockage",
+      "position": [
+        107,
+        65,
+        3
+      ]
+    },
+    {
+      "id": "workbench_29",
+      "region_id": "corridors",
+      "position": [
+        110,
+        72,
+        6
+      ]
+    },
+    {
+      "id": "workbench_30",
+      "region_id": "corridors",
+      "position": [
+        110,
+        72,
+        7
+      ]
+    },
+    {
+      "id": "workbench_31",
+      "region_id": "the_courts",
+      "position": [
+        110,
+        72,
+        71
+      ]
+    },
+    {
+      "id": "workbench_32",
+      "region_id": "corridors",
+      "position": [
+        113,
+        79,
+        12
+      ]
+    },
+    {
+      "id": "workbench_33",
+      "region_id": "the_courts",
+      "position": [
+        126,
+        72,
+        71
+      ]
+    },
+    {
+      "id": "workbench_34",
+      "region_id": "corridors",
+      "position": [
+        133,
+        79,
+        25
+      ]
+    }
+  ],
+  "source_notes": "Actual ID 58 blocks. Wiki says right-click crafting tables; 4.5-block selection is the vanilla interaction reach used by this adapter. Native reachability is checked separately; original eligibility of every decorative table remains to be compared."
+}

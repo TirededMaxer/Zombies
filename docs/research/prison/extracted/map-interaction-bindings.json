@@ -1,0 +1,3858 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "all41_source_records_bound_to_explicit_native_geometry_candidates",
+  "anchors": [
+    {
+      "machine_block": [
+        112,
+        72,
+        36
+      ],
+      "button_block": [
+        112,
+        72,
+        35
+      ],
+      "click_blocks": [
+        [
+          112,
+          73,
+          35
+        ],
+        [
+          112,
+          72,
+          35
+        ],
+        [
+          112,
+          72,
+          36
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "id": "cafeteria/flame_bullets",
+      "kind": "perk",
+      "region_id": "cafeteria",
+      "price_gold": 750,
+      "block": [
+        112,
+        73,
+        35
+      ],
+      "block_state": [
+        68,
+        2
+      ],
+      "stand": [
+        112.5,
+        71.0,
+        34.5
+      ],
+      "map_label": "Flame Bullets",
+      "evidence": "Exact saved-map sign text plus named native room and retained JP wiki row.",
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "machine_block": [
+        133,
+        72,
+        34
+      ],
+      "button_block": [
+        132,
+        72,
+        34
+      ],
+      "click_blocks": [
+        [
+          132,
+          73,
+          34
+        ],
+        [
+          132,
+          72,
+          34
+        ],
+        [
+          133,
+          72,
+          34
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "id": "kitchen/frozen_bullets",
+      "kind": "perk",
+      "region_id": "kitchen",
+      "price_gold": 1000,
+      "block": [
+        132,
+        73,
+        34
+      ],
+      "block_state": [
+        68,
+        4
+      ],
+      "stand": [
+        131.5,
+        71.0,
+        34.5
+      ],
+      "map_label": "Frozen Bullets",
+      "evidence": "Exact saved-map sign text plus named native room and retained JP wiki row.",
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "stockage/black_hole_gun",
+      "kind": "weapon",
+      "item_id": "black_hole_gun",
+      "wiki_region_id": "stockage",
+      "region_id": "secret_room",
+      "price_gold": 2150,
+      "wall_refill_price_displayed_gold": 400,
+      "block": [
+        99,
+        62,
+        -38
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "machine_block": [
+        99,
+        62,
+        -38
+      ],
+      "click_blocks": [
+        [
+          98,
+          62,
+          -38
+        ],
+        [
+          98,
+          63,
+          -38
+        ],
+        [
+          99,
+          62,
+          -38
+        ],
+        [
+          99,
+          63,
+          -38
+        ],
+        [
+          100,
+          62,
+          -38
+        ],
+        [
+          100,
+          63,
+          -38
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        99.5,
+        61.0,
+        -36.5
+      ],
+      "source_frame": {
+        "ordinal": 4,
+        "source_frame": 2820,
+        "seconds": 94.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0004.png",
+        "sha256": "b90b749cdb743161597228bba934d9614e8cace6ccde6cf0bc65e9151a4f46fd"
+      },
+      "evidence": "Original labelled Black Hole Gun terminal and downloaded unique end-passage glass/quartz/grey-wool panel. Wiki groups the hidden room under Stockage; native region is secret_room.",
+      "original_center_or_label_pose_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_deep/power_switch",
+      "kind": "machine",
+      "item_id": "power_switch",
+      "region_id": "the_deep",
+      "price_gold": 1000,
+      "block": [
+        95,
+        61,
+        -2
+      ],
+      "block_state": [
+        159,
+        4
+      ],
+      "machine_block": [
+        95,
+        61,
+        -2
+      ],
+      "click_blocks": [
+        [
+          95,
+          60,
+          -3
+        ],
+        [
+          95,
+          60,
+          -2
+        ],
+        [
+          95,
+          61,
+          -3
+        ],
+        [
+          95,
+          61,
+          -2
+        ],
+        [
+          95,
+          62,
+          -3
+        ],
+        [
+          95,
+          62,
+          -2
+        ],
+        [
+          94,
+          61,
+          -3
+        ],
+        [
+          94,
+          61,
+          -2
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        93.5,
+        60.0,
+        -2.5
+      ],
+      "source_frame": {
+        "ordinal": 5,
+        "source_frame": 6270,
+        "seconds": 104.5,
+        "requested_seconds": [
+          104.5
+        ],
+        "file": "build/prison/power-switch-tight-transition/frame-0005.png",
+        "sha256": "ac9a55c503d0fb613db98c8586723c2e1fbffbf72beca8819f39d942765fcb1e"
+      },
+      "evidence": "Actual2026 Power Switch label/1,000 Gold and unique paired yellow/hay/lamp device beside wood scaffold match saved native geometry. Exact click extents and floating label pose are candidates; no source coordinate HUD.",
+      "original_center_or_label_pose_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "shower_room/teleporter",
+      "kind": "teleporter",
+      "region_id": "shower_room",
+      "price_gold": 250,
+      "stand": [
+        51.5,
+        72.0,
+        9.5
+      ],
+      "map_model": "teleporter_shower_room",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "yard/teleporter",
+      "kind": "teleporter",
+      "region_id": "yard",
+      "price_gold": 250,
+      "stand": [
+        55.5,
+        72.0,
+        22.5
+      ],
+      "map_model": "teleporter_yard",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_courts/teleporter",
+      "kind": "teleporter",
+      "region_id": "the_courts",
+      "price_gold": 250,
+      "stand": [
+        97.5,
+        72.0,
+        66.5
+      ],
+      "map_model": "teleporter_the_courts",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "basement_corridor/teleporter",
+      "kind": "teleporter",
+      "region_id": "basement_corridor",
+      "price_gold": 250,
+      "stand": [
+        119.5,
+        65.0,
+        8.5
+      ],
+      "map_model": "teleporter_basement_corridor",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "corridors/teleporter",
+      "kind": "teleporter",
+      "region_id": "corridors",
+      "price_gold": 250,
+      "stand": [
+        122.5,
+        79.0,
+        11.5
+      ],
+      "map_model": "teleporter_corridors",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_deep/teleporter",
+      "kind": "teleporter",
+      "region_id": "the_deep",
+      "price_gold": 250,
+      "stand": [
+        93.5,
+        63.0,
+        -17.5
+      ],
+      "map_model": "teleporter_the_deep",
+      "evidence": "Saved checker pad and pearl model plus native safe center and retained JP wiki row.",
+      "passenger_bounds_verified": false,
+      "charge_delay_verified": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "cell_block/rifle",
+      "kind": "weapon",
+      "item_id": "rifle",
+      "region_id": "cell_block",
+      "price_gold": 500,
+      "block": [
+        54,
+        79,
+        4
+      ],
+      "machine_block": [
+        54,
+        79,
+        4
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          54,
+          79,
+          4
+        ],
+        [
+          54,
+          79,
+          5
+        ],
+        [
+          54,
+          80,
+          4
+        ],
+        [
+          54,
+          80,
+          5
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "stand": [
+        55.5,
+        79.0,
+        3.5
+      ],
+      "display_center": [
+        54.5,
+        80.0,
+        5.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "corridors/shotgun",
+      "kind": "weapon",
+      "item_id": "shotgun",
+      "region_id": "corridors",
+      "price_gold": 500,
+      "block": [
+        124,
+        65,
+        7
+      ],
+      "machine_block": [
+        124,
+        65,
+        7
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          124,
+          65,
+          7
+        ],
+        [
+          124,
+          66,
+          7
+        ],
+        [
+          125,
+          65,
+          7
+        ],
+        [
+          125,
+          66,
+          7
+        ],
+        [
+          126,
+          65,
+          7
+        ],
+        [
+          126,
+          66,
+          7
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        125.5,
+        64.0,
+        8.5
+      ],
+      "display_center": [
+        125.5,
+        66.0,
+        7.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "corridors/sniper",
+      "kind": "weapon",
+      "item_id": "sniper",
+      "region_id": "corridors",
+      "price_gold": 800,
+      "block": [
+        133,
+        79,
+        9
+      ],
+      "machine_block": [
+        133,
+        79,
+        9
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          133,
+          79,
+          9
+        ],
+        [
+          133,
+          79,
+          10
+        ],
+        [
+          133,
+          80,
+          9
+        ],
+        [
+          133,
+          80,
+          10
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        132.5,
+        78.0,
+        9.5
+      ],
+      "display_center": [
+        133.5,
+        80.0,
+        10.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "corridors/leather_chest_and_boots",
+      "kind": "armor",
+      "item_id": "leather_chest_and_boots",
+      "region_id": "corridors",
+      "price_gold": 300,
+      "block": [
+        109,
+        72,
+        -2
+      ],
+      "machine_block": [
+        109,
+        72,
+        -2
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          109,
+          72,
+          -2
+        ],
+        [
+          109,
+          73,
+          -2
+        ],
+        [
+          110,
+          72,
+          -2
+        ],
+        [
+          110,
+          73,
+          -2
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        109.5,
+        71.0,
+        -0.5
+      ],
+      "display_center": [
+        110.0,
+        73.0,
+        -1.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "cafeteria/leather_helmet_and_leggings",
+      "kind": "armor",
+      "item_id": "leather_helmet_and_leggings",
+      "region_id": "cafeteria",
+      "price_gold": 300,
+      "block": [
+        106,
+        72,
+        15
+      ],
+      "machine_block": [
+        106,
+        72,
+        15
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          106,
+          72,
+          15
+        ],
+        [
+          106,
+          73,
+          15
+        ],
+        [
+          107,
+          72,
+          15
+        ],
+        [
+          107,
+          73,
+          15
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        106.5,
+        71.0,
+        16.5
+      ],
+      "display_center": [
+        107.0,
+        73.0,
+        15.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "shower_room/shotgun",
+      "kind": "weapon",
+      "item_id": "shotgun",
+      "region_id": "shower_room",
+      "price_gold": 500,
+      "block": [
+        51,
+        72,
+        -11
+      ],
+      "machine_block": [
+        51,
+        72,
+        -11
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          51,
+          72,
+          -11
+        ],
+        [
+          51,
+          72,
+          -10
+        ],
+        [
+          51,
+          73,
+          -11
+        ],
+        [
+          51,
+          73,
+          -10
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        50.5,
+        71.0,
+        -10.5
+      ],
+      "display_center": [
+        51.5,
+        73.0,
+        -10.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "library/chainmail_chest_and_boots",
+      "kind": "armor",
+      "item_id": "chainmail_chest_and_boots",
+      "region_id": "library",
+      "price_gold": 550,
+      "block": [
+        122,
+        79,
+        -15
+      ],
+      "machine_block": [
+        122,
+        79,
+        -15
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          122,
+          79,
+          -15
+        ],
+        [
+          122,
+          79,
+          -14
+        ],
+        [
+          122,
+          80,
+          -15
+        ],
+        [
+          122,
+          80,
+          -14
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "stand": [
+        123.5,
+        78.0,
+        -14.5
+      ],
+      "display_center": [
+        122.5,
+        80.0,
+        -14.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "medical_bay/nail_gun",
+      "kind": "weapon",
+      "item_id": "nail_gun",
+      "region_id": "medical_bay",
+      "price_gold": 820,
+      "block": [
+        107,
+        79,
+        15
+      ],
+      "machine_block": [
+        107,
+        79,
+        15
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          107,
+          79,
+          15
+        ],
+        [
+          107,
+          80,
+          15
+        ],
+        [
+          108,
+          79,
+          15
+        ],
+        [
+          108,
+          80,
+          15
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        107.5,
+        78.0,
+        16.5
+      ],
+      "display_center": [
+        108.0,
+        80.0,
+        15.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "yard/rocket_launcher",
+      "kind": "weapon",
+      "item_id": "rocket_launcher",
+      "region_id": "yard",
+      "price_gold": 900,
+      "block": [
+        46,
+        72,
+        14
+      ],
+      "machine_block": [
+        46,
+        72,
+        14
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          46,
+          72,
+          14
+        ],
+        [
+          46,
+          73,
+          14
+        ],
+        [
+          47,
+          72,
+          14
+        ],
+        [
+          47,
+          73,
+          14
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        46.5,
+        71.0,
+        15.5
+      ],
+      "display_center": [
+        47.0,
+        73.0,
+        14.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "working_same_room_panel_assignment",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "yard/chainmail_helmet_and_leggings",
+      "kind": "armor",
+      "item_id": "chainmail_helmet_and_leggings",
+      "region_id": "yard",
+      "price_gold": 450,
+      "block": [
+        92,
+        72,
+        15
+      ],
+      "machine_block": [
+        92,
+        72,
+        15
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          92,
+          72,
+          15
+        ],
+        [
+          92,
+          73,
+          15
+        ],
+        [
+          93,
+          72,
+          15
+        ],
+        [
+          93,
+          73,
+          15
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        92.5,
+        71.0,
+        16.5
+      ],
+      "display_center": [
+        93.0,
+        73.0,
+        15.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "working_same_room_panel_assignment",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_courts/double_barrel_shotgun",
+      "kind": "weapon",
+      "item_id": "double_barrel_shotgun",
+      "region_id": "the_courts",
+      "price_gold": 1330,
+      "block": [
+        98,
+        72,
+        39
+      ],
+      "machine_block": [
+        98,
+        72,
+        39
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          98,
+          72,
+          39
+        ],
+        [
+          98,
+          73,
+          39
+        ],
+        [
+          99,
+          72,
+          39
+        ],
+        [
+          99,
+          73,
+          39
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        98.5,
+        71.0,
+        40.5
+      ],
+      "display_center": [
+        99.0,
+        73.0,
+        39.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "working_same_room_panel_assignment",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_courts/the_baller",
+      "kind": "weapon",
+      "item_id": "the_baller",
+      "region_id": "the_courts",
+      "price_gold": 1200,
+      "block": [
+        131,
+        72,
+        58
+      ],
+      "machine_block": [
+        131,
+        72,
+        58
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          131,
+          72,
+          58
+        ],
+        [
+          131,
+          72,
+          59
+        ],
+        [
+          131,
+          73,
+          58
+        ],
+        [
+          131,
+          73,
+          59
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        130.5,
+        71.0,
+        58.5
+      ],
+      "display_center": [
+        131.5,
+        73.0,
+        59.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "working_same_room_panel_assignment",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "basement_corridor/rail_gun",
+      "kind": "weapon",
+      "item_id": "rail_gun",
+      "region_id": "basement_corridor",
+      "price_gold": 820,
+      "block": [
+        98,
+        65,
+        9
+      ],
+      "machine_block": [
+        98,
+        65,
+        9
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          98,
+          65,
+          9
+        ],
+        [
+          98,
+          65,
+          10
+        ],
+        [
+          98,
+          66,
+          9
+        ],
+        [
+          98,
+          66,
+          10
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "stand": [
+        99.5,
+        64.0,
+        9.5
+      ],
+      "display_center": [
+        98.5,
+        66.0,
+        10.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_deep/diamond_boots",
+      "kind": "armor",
+      "item_id": "diamond_boots",
+      "region_id": "the_deep",
+      "price_gold": 1800,
+      "block": [
+        74,
+        63,
+        11
+      ],
+      "machine_block": [
+        74,
+        63,
+        11
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          74,
+          63,
+          11
+        ],
+        [
+          74,
+          64,
+          11
+        ],
+        [
+          75,
+          63,
+          11
+        ],
+        [
+          75,
+          64,
+          11
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "stand": [
+        74.5,
+        62.0,
+        10.5
+      ],
+      "display_center": [
+        75.0,
+        64.0,
+        11.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "guards_gunroom/diamond_helmet",
+      "kind": "armor",
+      "item_id": "diamond_helmet",
+      "region_id": "guards_gunroom",
+      "price_gold": 1800,
+      "block": [
+        24,
+        72,
+        20
+      ],
+      "machine_block": [
+        24,
+        72,
+        20
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          24,
+          72,
+          20
+        ],
+        [
+          24,
+          72,
+          21
+        ],
+        [
+          24,
+          73,
+          20
+        ],
+        [
+          24,
+          73,
+          21
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        23.5,
+        71.0,
+        20.5
+      ],
+      "display_center": [
+        24.5,
+        73.0,
+        21.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "guards_gunroom/deployable_turret",
+      "kind": "skill",
+      "item_id": "deployable_turret",
+      "region_id": "guards_gunroom",
+      "price_gold": 1450,
+      "block": [
+        32,
+        63,
+        9
+      ],
+      "machine_block": [
+        32,
+        63,
+        9
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          32,
+          63,
+          9
+        ],
+        [
+          32,
+          63,
+          10
+        ],
+        [
+          32,
+          63,
+          11
+        ],
+        [
+          32,
+          64,
+          9
+        ],
+        [
+          32,
+          64,
+          10
+        ],
+        [
+          32,
+          64,
+          11
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "stand": [
+        33.5,
+        62.0,
+        10.5
+      ],
+      "display_center": [
+        32.5,
+        64.0,
+        10.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "guards_quarters/iron_chest_and_boots",
+      "kind": "armor",
+      "item_id": "iron_chest_and_boots",
+      "region_id": "guards_quarters",
+      "price_gold": 1150,
+      "block": [
+        37,
+        74,
+        16
+      ],
+      "machine_block": [
+        37,
+        74,
+        16
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          37,
+          74,
+          16
+        ],
+        [
+          37,
+          75,
+          16
+        ],
+        [
+          38,
+          74,
+          16
+        ],
+        [
+          38,
+          75,
+          16
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        37.5,
+        73.0,
+        17.5
+      ],
+      "display_center": [
+        38.0,
+        75.0,
+        16.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "isolation/iron_helmet_and_leggings",
+      "kind": "armor",
+      "item_id": "iron_helmet_and_leggings",
+      "region_id": "isolation",
+      "price_gold": 1050,
+      "block": [
+        17,
+        72,
+        52
+      ],
+      "machine_block": [
+        17,
+        72,
+        52
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          17,
+          72,
+          52
+        ],
+        [
+          17,
+          72,
+          53
+        ],
+        [
+          17,
+          73,
+          52
+        ],
+        [
+          17,
+          73,
+          53
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "stand": [
+        18.5,
+        71.0,
+        52.5
+      ],
+      "display_center": [
+        17.5,
+        73.0,
+        53.0
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "unique_room_display_candidate",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "offices/diamond_leggings",
+      "kind": "armor",
+      "item_id": "diamond_leggings",
+      "region_id": "offices",
+      "price_gold": 2250,
+      "block": [
+        82,
+        72,
+        80
+      ],
+      "machine_block": [
+        82,
+        72,
+        80
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          82,
+          72,
+          80
+        ],
+        [
+          82,
+          73,
+          80
+        ],
+        [
+          83,
+          72,
+          80
+        ],
+        [
+          83,
+          73,
+          80
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        82.5,
+        71.0,
+        81.5
+      ],
+      "display_center": [
+        83.0,
+        73.0,
+        80.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "working_same_room_panel_assignment",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "offices/diamond_chestplate",
+      "kind": "armor",
+      "item_id": "diamond_chestplate",
+      "region_id": "offices",
+      "price_gold": 2500,
+      "block": [
+        63,
+        72,
+        78
+      ],
+      "machine_block": [
+        63,
+        72,
+        78
+      ],
+      "block_state": [
+        95,
+        0
+      ],
+      "click_blocks": [
+        [
+          63,
+          72,
+          78
+        ],
+        [
+          63,
+          73,
+          78
+        ],
+        [
+          64,
+          72,
+          78
+        ],
+        [
+          64,
+          73,
+          78
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "stand": [
+        63.5,
+        71.0,
+        77.5
+      ],
+      "display_center": [
+        64.0,
+        73.0,
+        78.5
+      ],
+      "evidence": "Actual saved glass display component in the source-named room and matching source shop roster/location prose.",
+      "identity_assignment": "working_same_room_panel_assignment",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "cell_block/fast_revive",
+      "kind": "perk",
+      "item_id": "fast_revive",
+      "region_id": "cell_block",
+      "price_gold": 500,
+      "block": [
+        91,
+        71,
+        -6
+      ],
+      "machine_block": [
+        92,
+        71,
+        -6
+      ],
+      "block_state": [
+        77,
+        2
+      ],
+      "click_blocks": [
+        [
+          91,
+          71,
+          -6
+        ],
+        [
+          92,
+          71,
+          -6
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        90.5,
+        71.0,
+        -5.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "visitors_room/quick_fire",
+      "kind": "perk",
+      "item_id": "quick_fire",
+      "region_id": "visitors_room",
+      "price_gold": 1000,
+      "block": [
+        131,
+        72,
+        -19
+      ],
+      "machine_block": [
+        131,
+        72,
+        -20
+      ],
+      "block_state": [
+        77,
+        3
+      ],
+      "click_blocks": [
+        [
+          131,
+          72,
+          -19
+        ],
+        [
+          131,
+          72,
+          -20
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        131.5,
+        71.0,
+        -17.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "monitor_room/extra_weapon",
+      "kind": "perk",
+      "item_id": "extra_weapon",
+      "region_id": "monitor_room",
+      "price_gold": 1500,
+      "block": [
+        109,
+        79,
+        11
+      ],
+      "machine_block": [
+        109,
+        79,
+        12
+      ],
+      "block_state": [
+        77,
+        4
+      ],
+      "click_blocks": [
+        [
+          109,
+          79,
+          11
+        ],
+        [
+          109,
+          79,
+          12
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "stand": [
+        109.5,
+        78.0,
+        10.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "medical_bay/extra_health",
+      "kind": "perk",
+      "item_id": "extra_health",
+      "region_id": "medical_bay",
+      "price_gold": null,
+      "block": [
+        115,
+        79,
+        26
+      ],
+      "machine_block": [
+        115,
+        79,
+        27
+      ],
+      "block_state": [
+        77,
+        4
+      ],
+      "click_blocks": [
+        [
+          115,
+          79,
+          26
+        ],
+        [
+          115,
+          79,
+          27
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "stand": [
+        115.5,
+        78.0,
+        25.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "yard/mega_critical_bullets",
+      "kind": "perk",
+      "item_id": "mega_critical_bullets",
+      "region_id": "yard",
+      "price_gold": 2500,
+      "block": [
+        61,
+        72,
+        57
+      ],
+      "machine_block": [
+        61,
+        72,
+        58
+      ],
+      "block_state": [
+        77,
+        4
+      ],
+      "click_blocks": [
+        [
+          61,
+          72,
+          57
+        ],
+        [
+          61,
+          72,
+          58
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "stand": [
+        61.5,
+        71.0,
+        56.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "the_courts/golden_bullets",
+      "kind": "perk",
+      "item_id": "golden_bullets",
+      "region_id": "the_courts",
+      "price_gold": 1000,
+      "block": [
+        114,
+        72,
+        76
+      ],
+      "machine_block": [
+        113,
+        72,
+        76
+      ],
+      "block_state": [
+        77,
+        1
+      ],
+      "click_blocks": [
+        [
+          114,
+          72,
+          76
+        ],
+        [
+          113,
+          72,
+          76
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "stand": [
+        115.5,
+        71.0,
+        76.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "shower_room/ultimate_machine",
+      "kind": "machine",
+      "item_id": "ultimate_machine",
+      "region_id": "shower_room",
+      "price_gold": 1500,
+      "block": [
+        37,
+        72,
+        10
+      ],
+      "machine_block": [
+        37,
+        72,
+        11
+      ],
+      "block_state": [
+        77,
+        4
+      ],
+      "click_blocks": [
+        [
+          37,
+          72,
+          10
+        ],
+        [
+          37,
+          72,
+          11
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "stand": [
+        37.5,
+        71.0,
+        9.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "alleyway/team_machine",
+      "kind": "machine",
+      "item_id": "team_machine",
+      "region_id": "alleyway",
+      "price_gold": null,
+      "block": [
+        61,
+        72,
+        62
+      ],
+      "machine_block": [
+        61,
+        72,
+        61
+      ],
+      "block_state": [
+        77,
+        3
+      ],
+      "click_blocks": [
+        [
+          61,
+          72,
+          62
+        ],
+        [
+          61,
+          72,
+          61
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "stand": [
+        61.5,
+        71.0,
+        63.5
+      ],
+      "evidence": "Retained button/body and source room/location prose. Named machine identity is a working selection, not an authenticated source coordinate.",
+      "original_shop_identity_certified": false,
+      "video_position_validated": false,
+      "native_click_validated": false
+    },
+    {
+      "id": "boiler_room/boiler",
+      "kind": "machine",
+      "item_id": "boiler",
+      "region_id": "boiler_room",
+      "block": [
+        68,
+        65,
+        9
+      ],
+      "stand": [
+        67.5,
+        62,
+        9.5
+      ],
+      "evidence": "Existing Boiler candidate access binding; original switch remains unconfirmed."
+    },
+    {
+      "id": "head_managers_office/helicopter",
+      "kind": "machine",
+      "item_id": "helicopter",
+      "region_id": "head_managers_office",
+      "block": [
+        64,
+        78,
+        95
+      ],
+      "stand": [
+        64.5,
+        78,
+        93.5
+      ],
+      "evidence": "Existing Escape desk candidate access binding; original terminal remains unconfirmed."
+    },
+    {
+      "id": "corridors/speed",
+      "kind": "perk",
+      "item_id": "speed",
+      "region_id": "corridors",
+      "price_gold": 500,
+      "block": [
+        117,
+        72,
+        1
+      ],
+      "machine_block": [
+        118,
+        72,
+        1
+      ],
+      "block_state": [
+        77,
+        2
+      ],
+      "click_blocks": [
+        [
+          117,
+          72,
+          1
+        ],
+        [
+          118,
+          72,
+          1
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "stand": [
+        116.5,
+        71,
+        1.5
+      ],
+      "evidence": "Original normal film2466s shows迅捷500金币 above the white wool/anvil machine, matching its retained button and corridor closet geometry.",
+      "original_shop_identity_certified": true,
+      "video_position_validated": true,
+      "native_click_validated": false
+    }
+  ],
+  "interactions": [
+    {
+      "id": "perk_flame_bullets",
+      "kind": "perk",
+      "region_id": "cafeteria",
+      "position": [
+        112,
+        72,
+        36
+      ],
+      "stand": [
+        112.5,
+        71.0,
+        34.5
+      ],
+      "click_blocks": [
+        [
+          112,
+          73,
+          35
+        ],
+        [
+          112,
+          72,
+          35
+        ],
+        [
+          112,
+          72,
+          36
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "perk": "FLAME_BULLETS",
+        "gold": 750
+      },
+      "evidence": {
+        "wiki_record": "cafeteria/flame_bullets",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_frozen_bullets",
+      "kind": "perk",
+      "region_id": "kitchen",
+      "position": [
+        133,
+        72,
+        34
+      ],
+      "stand": [
+        131.5,
+        71.0,
+        34.5
+      ],
+      "click_blocks": [
+        [
+          132,
+          73,
+          34
+        ],
+        [
+          132,
+          72,
+          34
+        ],
+        [
+          133,
+          72,
+          34
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "perk": "FROZEN_BULLETS",
+        "gold": 1000
+      },
+      "evidence": {
+        "wiki_record": "kitchen/frozen_bullets",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_black_hole_gun",
+      "kind": "weapon",
+      "region_id": "secret_room",
+      "position": [
+        99,
+        62,
+        -38
+      ],
+      "stand": [
+        99.5,
+        61.0,
+        -36.5
+      ],
+      "click_blocks": [
+        [
+          98,
+          62,
+          -38
+        ],
+        [
+          98,
+          63,
+          -38
+        ],
+        [
+          99,
+          62,
+          -38
+        ],
+        [
+          99,
+          63,
+          -38
+        ],
+        [
+          100,
+          62,
+          -38
+        ],
+        [
+          100,
+          63,
+          -38
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "weaponType": "BLACK_HOLE_GUN",
+        "purchasePrice": 2150,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "stockage/black_hole_gun",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "power_switch",
+      "kind": "power_switch",
+      "region_id": "the_deep",
+      "position": [
+        95,
+        61,
+        -2
+      ],
+      "stand": [
+        93.5,
+        60.0,
+        -2.5
+      ],
+      "click_blocks": [
+        [
+          95,
+          60,
+          -3
+        ],
+        [
+          95,
+          60,
+          -2
+        ],
+        [
+          95,
+          61,
+          -3
+        ],
+        [
+          95,
+          61,
+          -2
+        ],
+        [
+          95,
+          62,
+          -3
+        ],
+        [
+          95,
+          62,
+          -2
+        ],
+        [
+          94,
+          61,
+          -3
+        ],
+        [
+          94,
+          61,
+          -2
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "price": 1000
+      },
+      "evidence": {
+        "wiki_record": "the_deep/power_switch",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_rifle",
+      "kind": "weapon",
+      "region_id": "cell_block",
+      "position": [
+        54,
+        79,
+        4
+      ],
+      "stand": [
+        55.5,
+        79.0,
+        3.5
+      ],
+      "click_blocks": [
+        [
+          54,
+          79,
+          4
+        ],
+        [
+          54,
+          79,
+          5
+        ],
+        [
+          54,
+          80,
+          4
+        ],
+        [
+          54,
+          80,
+          5
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "source": {
+        "weaponType": "RIFLE",
+        "purchasePrice": 500,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "cell_block/rifle",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_shotgun_corridors",
+      "kind": "weapon",
+      "region_id": "corridors",
+      "position": [
+        124,
+        65,
+        7
+      ],
+      "stand": [
+        125.5,
+        64.0,
+        8.5
+      ],
+      "click_blocks": [
+        [
+          124,
+          65,
+          7
+        ],
+        [
+          124,
+          66,
+          7
+        ],
+        [
+          125,
+          65,
+          7
+        ],
+        [
+          125,
+          66,
+          7
+        ],
+        [
+          126,
+          65,
+          7
+        ],
+        [
+          126,
+          66,
+          7
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "weaponType": "SHOTGUN",
+        "purchasePrice": 500,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "corridors/shotgun",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_sniper",
+      "kind": "weapon",
+      "region_id": "corridors",
+      "position": [
+        133,
+        79,
+        9
+      ],
+      "stand": [
+        132.5,
+        78.0,
+        9.5
+      ],
+      "click_blocks": [
+        [
+          133,
+          79,
+          9
+        ],
+        [
+          133,
+          79,
+          10
+        ],
+        [
+          133,
+          80,
+          9
+        ],
+        [
+          133,
+          80,
+          10
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "weaponType": "SNIPER",
+        "purchasePrice": 800,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "corridors/sniper",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_leather_chest_and_boots",
+      "kind": "armor",
+      "region_id": "corridors",
+      "position": [
+        109,
+        72,
+        -2
+      ],
+      "stand": [
+        109.5,
+        71.0,
+        -0.5
+      ],
+      "click_blocks": [
+        [
+          109,
+          72,
+          -2
+        ],
+        [
+          109,
+          73,
+          -2
+        ],
+        [
+          110,
+          72,
+          -2
+        ],
+        [
+          110,
+          73,
+          -2
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "position": {
+          "x": 109,
+          "y": 72,
+          "z": -2
+        },
+        "quality": "LEATHER",
+        "part": "CHEST_AND_BOOTS",
+        "price": 300
+      },
+      "evidence": {
+        "wiki_record": "corridors/leather_chest_and_boots",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_leather_helmet_and_leggings",
+      "kind": "armor",
+      "region_id": "cafeteria",
+      "position": [
+        106,
+        72,
+        15
+      ],
+      "stand": [
+        106.5,
+        71.0,
+        16.5
+      ],
+      "click_blocks": [
+        [
+          106,
+          72,
+          15
+        ],
+        [
+          106,
+          73,
+          15
+        ],
+        [
+          107,
+          72,
+          15
+        ],
+        [
+          107,
+          73,
+          15
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "position": {
+          "x": 106,
+          "y": 72,
+          "z": 15
+        },
+        "quality": "LEATHER",
+        "part": "HELMET_AND_LEGGINGS",
+        "price": 300
+      },
+      "evidence": {
+        "wiki_record": "cafeteria/leather_helmet_and_leggings",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_shotgun_shower_room",
+      "kind": "weapon",
+      "region_id": "shower_room",
+      "position": [
+        51,
+        72,
+        -11
+      ],
+      "stand": [
+        50.5,
+        71.0,
+        -10.5
+      ],
+      "click_blocks": [
+        [
+          51,
+          72,
+          -11
+        ],
+        [
+          51,
+          72,
+          -10
+        ],
+        [
+          51,
+          73,
+          -11
+        ],
+        [
+          51,
+          73,
+          -10
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "weaponType": "SHOTGUN",
+        "purchasePrice": 500,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "shower_room/shotgun",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_chainmail_chest_and_boots",
+      "kind": "armor",
+      "region_id": "library",
+      "position": [
+        122,
+        79,
+        -15
+      ],
+      "stand": [
+        123.5,
+        78.0,
+        -14.5
+      ],
+      "click_blocks": [
+        [
+          122,
+          79,
+          -15
+        ],
+        [
+          122,
+          79,
+          -14
+        ],
+        [
+          122,
+          80,
+          -15
+        ],
+        [
+          122,
+          80,
+          -14
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "source": {
+        "position": {
+          "x": 122,
+          "y": 79,
+          "z": -15
+        },
+        "quality": "CHAINMAIL",
+        "part": "CHEST_AND_BOOTS",
+        "price": 550
+      },
+      "evidence": {
+        "wiki_record": "library/chainmail_chest_and_boots",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_nail_gun",
+      "kind": "weapon",
+      "region_id": "medical_bay",
+      "position": [
+        107,
+        79,
+        15
+      ],
+      "stand": [
+        107.5,
+        78.0,
+        16.5
+      ],
+      "click_blocks": [
+        [
+          107,
+          79,
+          15
+        ],
+        [
+          107,
+          80,
+          15
+        ],
+        [
+          108,
+          79,
+          15
+        ],
+        [
+          108,
+          80,
+          15
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "weaponType": "NAIL_GUN",
+        "purchasePrice": 820,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "medical_bay/nail_gun",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_rocket_launcher",
+      "kind": "weapon",
+      "region_id": "yard",
+      "position": [
+        46,
+        72,
+        14
+      ],
+      "stand": [
+        46.5,
+        71.0,
+        15.5
+      ],
+      "click_blocks": [
+        [
+          46,
+          72,
+          14
+        ],
+        [
+          46,
+          73,
+          14
+        ],
+        [
+          47,
+          72,
+          14
+        ],
+        [
+          47,
+          73,
+          14
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "weaponType": "ROCKET_LAUNCHER",
+        "purchasePrice": 900,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "yard/rocket_launcher",
+        "identity_assignment": "working_same_room_panel_assignment",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_chainmail_helmet_and_leggings",
+      "kind": "armor",
+      "region_id": "yard",
+      "position": [
+        92,
+        72,
+        15
+      ],
+      "stand": [
+        92.5,
+        71.0,
+        16.5
+      ],
+      "click_blocks": [
+        [
+          92,
+          72,
+          15
+        ],
+        [
+          92,
+          73,
+          15
+        ],
+        [
+          93,
+          72,
+          15
+        ],
+        [
+          93,
+          73,
+          15
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "position": {
+          "x": 92,
+          "y": 72,
+          "z": 15
+        },
+        "quality": "CHAINMAIL",
+        "part": "HELMET_AND_LEGGINGS",
+        "price": 450
+      },
+      "evidence": {
+        "wiki_record": "yard/chainmail_helmet_and_leggings",
+        "identity_assignment": "working_same_room_panel_assignment",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_double_barrel_shotgun",
+      "kind": "weapon",
+      "region_id": "the_courts",
+      "position": [
+        98,
+        72,
+        39
+      ],
+      "stand": [
+        98.5,
+        71.0,
+        40.5
+      ],
+      "click_blocks": [
+        [
+          98,
+          72,
+          39
+        ],
+        [
+          98,
+          73,
+          39
+        ],
+        [
+          99,
+          72,
+          39
+        ],
+        [
+          99,
+          73,
+          39
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "weaponType": "DOUBLE_BARREL_SHOTGUN",
+        "purchasePrice": 1330,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "the_courts/double_barrel_shotgun",
+        "identity_assignment": "working_same_room_panel_assignment",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_the_baller",
+      "kind": "weapon",
+      "region_id": "the_courts",
+      "position": [
+        131,
+        72,
+        58
+      ],
+      "stand": [
+        130.5,
+        71.0,
+        58.5
+      ],
+      "click_blocks": [
+        [
+          131,
+          72,
+          58
+        ],
+        [
+          131,
+          72,
+          59
+        ],
+        [
+          131,
+          73,
+          58
+        ],
+        [
+          131,
+          73,
+          59
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "weaponType": "THE_BALLER",
+        "purchasePrice": 1200,
+        "refillPrice": 0,
+        "requires_buildable": "the_baller"
+      },
+      "evidence": {
+        "wiki_record": "the_courts/the_baller",
+        "identity_assignment": "working_same_room_panel_assignment",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "weapon_rail_gun",
+      "kind": "weapon",
+      "region_id": "basement_corridor",
+      "position": [
+        98,
+        65,
+        9
+      ],
+      "stand": [
+        99.5,
+        64.0,
+        9.5
+      ],
+      "click_blocks": [
+        [
+          98,
+          65,
+          9
+        ],
+        [
+          98,
+          65,
+          10
+        ],
+        [
+          98,
+          66,
+          9
+        ],
+        [
+          98,
+          66,
+          10
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "source": {
+        "weaponType": "RAIL_GUN",
+        "purchasePrice": 820,
+        "refillPrice": 400
+      },
+      "evidence": {
+        "wiki_record": "basement_corridor/rail_gun",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_diamond_boots",
+      "kind": "armor",
+      "region_id": "the_deep",
+      "position": [
+        74,
+        63,
+        11
+      ],
+      "stand": [
+        74.5,
+        62.0,
+        10.5
+      ],
+      "click_blocks": [
+        [
+          74,
+          63,
+          11
+        ],
+        [
+          74,
+          64,
+          11
+        ],
+        [
+          75,
+          63,
+          11
+        ],
+        [
+          75,
+          64,
+          11
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "position": {
+          "x": 74,
+          "y": 63,
+          "z": 11
+        },
+        "quality": "DIAMOND",
+        "part": "BOOTS",
+        "price": 1800
+      },
+      "evidence": {
+        "wiki_record": "the_deep/diamond_boots",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_diamond_helmet",
+      "kind": "armor",
+      "region_id": "guards_gunroom",
+      "position": [
+        24,
+        72,
+        20
+      ],
+      "stand": [
+        23.5,
+        71.0,
+        20.5
+      ],
+      "click_blocks": [
+        [
+          24,
+          72,
+          20
+        ],
+        [
+          24,
+          72,
+          21
+        ],
+        [
+          24,
+          73,
+          20
+        ],
+        [
+          24,
+          73,
+          21
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "position": {
+          "x": 24,
+          "y": 72,
+          "z": 20
+        },
+        "quality": "DIAMOND",
+        "part": "HELMET",
+        "price": 1800
+      },
+      "evidence": {
+        "wiki_record": "guards_gunroom/diamond_helmet",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "skill_deployable_turret",
+      "kind": "skill",
+      "region_id": "guards_gunroom",
+      "position": [
+        32,
+        63,
+        9
+      ],
+      "stand": [
+        33.5,
+        62.0,
+        10.5
+      ],
+      "click_blocks": [
+        [
+          32,
+          63,
+          9
+        ],
+        [
+          32,
+          63,
+          10
+        ],
+        [
+          32,
+          63,
+          11
+        ],
+        [
+          32,
+          64,
+          9
+        ],
+        [
+          32,
+          64,
+          10
+        ],
+        [
+          32,
+          64,
+          11
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "source": {
+        "skillType": "deployable_turret",
+        "purchasePrice": 1450,
+        "requires_buildable": "deployable_turret"
+      },
+      "evidence": {
+        "wiki_record": "guards_gunroom/deployable_turret",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_iron_chest_and_boots",
+      "kind": "armor",
+      "region_id": "guards_quarters",
+      "position": [
+        37,
+        74,
+        16
+      ],
+      "stand": [
+        37.5,
+        73.0,
+        17.5
+      ],
+      "click_blocks": [
+        [
+          37,
+          74,
+          16
+        ],
+        [
+          37,
+          75,
+          16
+        ],
+        [
+          38,
+          74,
+          16
+        ],
+        [
+          38,
+          75,
+          16
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "position": {
+          "x": 37,
+          "y": 74,
+          "z": 16
+        },
+        "quality": "IRON",
+        "part": "CHEST_AND_BOOTS",
+        "price": 1150
+      },
+      "evidence": {
+        "wiki_record": "guards_quarters/iron_chest_and_boots",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_iron_helmet_and_leggings",
+      "kind": "armor",
+      "region_id": "isolation",
+      "position": [
+        17,
+        72,
+        52
+      ],
+      "stand": [
+        18.5,
+        71.0,
+        52.5
+      ],
+      "click_blocks": [
+        [
+          17,
+          72,
+          52
+        ],
+        [
+          17,
+          72,
+          53
+        ],
+        [
+          17,
+          73,
+          52
+        ],
+        [
+          17,
+          73,
+          53
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "source": {
+        "position": {
+          "x": 17,
+          "y": 72,
+          "z": 52
+        },
+        "quality": "IRON",
+        "part": "HELMET_AND_LEGGINGS",
+        "price": 1050
+      },
+      "evidence": {
+        "wiki_record": "isolation/iron_helmet_and_leggings",
+        "identity_assignment": "unique_room_display_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_diamond_leggings",
+      "kind": "armor",
+      "region_id": "offices",
+      "position": [
+        82,
+        72,
+        80
+      ],
+      "stand": [
+        82.5,
+        71.0,
+        81.5
+      ],
+      "click_blocks": [
+        [
+          82,
+          72,
+          80
+        ],
+        [
+          82,
+          73,
+          80
+        ],
+        [
+          83,
+          72,
+          80
+        ],
+        [
+          83,
+          73,
+          80
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "position": {
+          "x": 82,
+          "y": 72,
+          "z": 80
+        },
+        "quality": "DIAMOND",
+        "part": "LEGGINGS",
+        "price": 2250
+      },
+      "evidence": {
+        "wiki_record": "offices/diamond_leggings",
+        "identity_assignment": "working_same_room_panel_assignment",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "armor_diamond_chestplate",
+      "kind": "armor",
+      "region_id": "offices",
+      "position": [
+        63,
+        72,
+        78
+      ],
+      "stand": [
+        63.5,
+        71.0,
+        77.5
+      ],
+      "click_blocks": [
+        [
+          63,
+          72,
+          78
+        ],
+        [
+          63,
+          73,
+          78
+        ],
+        [
+          64,
+          72,
+          78
+        ],
+        [
+          64,
+          73,
+          78
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "position": {
+          "x": 63,
+          "y": 72,
+          "z": 78
+        },
+        "quality": "DIAMOND",
+        "part": "CHESTPLATE",
+        "price": 2500
+      },
+      "evidence": {
+        "wiki_record": "offices/diamond_chestplate",
+        "identity_assignment": "working_same_room_panel_assignment",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_fast_revive",
+      "kind": "perk",
+      "region_id": "cell_block",
+      "position": [
+        92,
+        71,
+        -6
+      ],
+      "stand": [
+        90.5,
+        71.0,
+        -5.5
+      ],
+      "click_blocks": [
+        [
+          91,
+          71,
+          -6
+        ],
+        [
+          92,
+          71,
+          -6
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "perk": "FAST_REVIVE",
+        "gold": 500
+      },
+      "evidence": {
+        "wiki_record": "cell_block/fast_revive",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_quick_fire",
+      "kind": "perk",
+      "region_id": "visitors_room",
+      "position": [
+        131,
+        72,
+        -20
+      ],
+      "stand": [
+        131.5,
+        71.0,
+        -17.5
+      ],
+      "click_blocks": [
+        [
+          131,
+          72,
+          -19
+        ],
+        [
+          131,
+          72,
+          -20
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {
+        "perk": "QUICK_FIRE",
+        "gold": 1000
+      },
+      "evidence": {
+        "wiki_record": "visitors_room/quick_fire",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_extra_weapon",
+      "kind": "perk",
+      "region_id": "monitor_room",
+      "position": [
+        109,
+        79,
+        12
+      ],
+      "stand": [
+        109.5,
+        78.0,
+        10.5
+      ],
+      "click_blocks": [
+        [
+          109,
+          79,
+          11
+        ],
+        [
+          109,
+          79,
+          12
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "perk": "EXTRA_WEAPON",
+        "gold": 1500
+      },
+      "evidence": {
+        "wiki_record": "monitor_room/extra_weapon",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_extra_health",
+      "kind": "perk",
+      "region_id": "medical_bay",
+      "position": [
+        115,
+        79,
+        27
+      ],
+      "stand": [
+        115.5,
+        78.0,
+        25.5
+      ],
+      "click_blocks": [
+        [
+          115,
+          79,
+          26
+        ],
+        [
+          115,
+          79,
+          27
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "perk": "EXTRA_HEALTH",
+        "gold": 500
+      },
+      "evidence": {
+        "wiki_record": "medical_bay/extra_health",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_mega_critical_bullets",
+      "kind": "perk",
+      "region_id": "yard",
+      "position": [
+        61,
+        72,
+        58
+      ],
+      "stand": [
+        61.5,
+        71.0,
+        56.5
+      ],
+      "click_blocks": [
+        [
+          61,
+          72,
+          57
+        ],
+        [
+          61,
+          72,
+          58
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "perk": "MEGA_CRITICAL_BULLETS",
+        "gold": 2500
+      },
+      "evidence": {
+        "wiki_record": "yard/mega_critical_bullets",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_golden_bullets",
+      "kind": "perk",
+      "region_id": "the_courts",
+      "position": [
+        113,
+        72,
+        76
+      ],
+      "stand": [
+        115.5,
+        71.0,
+        76.5
+      ],
+      "click_blocks": [
+        [
+          114,
+          72,
+          76
+        ],
+        [
+          113,
+          72,
+          76
+        ]
+      ],
+      "panel_normal": [
+        1,
+        0,
+        0
+      ],
+      "source": {
+        "perk": "GOLDEN_BULLETS",
+        "gold": 1000
+      },
+      "evidence": {
+        "wiki_record": "the_courts/golden_bullets",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "ultimate_machine",
+      "kind": "ultimate_machine",
+      "region_id": "shower_room",
+      "position": [
+        37,
+        72,
+        11
+      ],
+      "stand": [
+        37.5,
+        71.0,
+        9.5
+      ],
+      "click_blocks": [
+        [
+          37,
+          72,
+          10
+        ],
+        [
+          37,
+          72,
+          11
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        -1
+      ],
+      "source": {
+        "price": 1500
+      },
+      "evidence": {
+        "wiki_record": "shower_room/ultimate_machine",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "team_machine",
+      "kind": "team_machine",
+      "region_id": "alleyway",
+      "position": [
+        61,
+        72,
+        61
+      ],
+      "stand": [
+        61.5,
+        71.0,
+        63.5
+      ],
+      "click_blocks": [
+        [
+          61,
+          72,
+          62
+        ],
+        [
+          61,
+          72,
+          61
+        ]
+      ],
+      "panel_normal": [
+        0,
+        0,
+        1
+      ],
+      "source": {},
+      "evidence": {
+        "wiki_record": "alleyway/team_machine",
+        "identity_assignment": "retained_machine_candidate",
+        "original_shop_identity_certified": false
+      }
+    },
+    {
+      "id": "perk_speed",
+      "kind": "perk",
+      "region_id": "corridors",
+      "position": [
+        118,
+        72,
+        1
+      ],
+      "stand": [
+        116.5,
+        71,
+        1.5
+      ],
+      "click_blocks": [
+        [
+          117,
+          72,
+          1
+        ],
+        [
+          118,
+          72,
+          1
+        ]
+      ],
+      "panel_normal": [
+        -1,
+        0,
+        0
+      ],
+      "source": {
+        "perk": "SPEED",
+        "gold": 500
+      },
+      "evidence": {
+        "wiki_record": "corridors/speed",
+        "identity_assignment": "matched_original_video_machine",
+        "original_shop_identity_certified": true
+      }
+    }
+  ],
+  "source_record_count": 41,
+  "shop_interaction_count": 33,
+  "unresolved_shop_ids": [],
+  "unverified_same_room_panel_assignments": [
+    "offices/diamond_chestplate",
+    "offices/diamond_leggings",
+    "the_courts/double_barrel_shotgun",
+    "the_courts/the_baller",
+    "yard/chainmail_helmet_and_leggings",
+    "yard/rocket_launcher"
+  ],
+  "inputs": [
+    {
+      "path": "docs/research/prison/extracted/prison-map-content-candidates.json",
+      "sha256": "686abafeaf99f83eceefb0b0f816dff30027b5f865cc55d29225867d5cf91d68"
+    },
+    {
+      "path": "docs/research/prison/extracted/map-interaction-anchors.json",
+      "sha256": "44cb031ebddb04d6e8003d4b8da9112d89563a05fca545b1524a4227780bdc20"
+    },
+    {
+      "path": "docs/research/prison/extracted/region-floor-samples.json",
+      "sha256": "8c5488f1e555876f653677f43fd21bfaad0adc54f16f2bcb99df76a294a10789"
+    },
+    {
+      "path": "build/prison/native-prepared-map-survey/native-blocks.csv",
+      "sha256": "6b90dc35045f766ef0f5661aeb694cf33593f79f3d9ef5beea934456a877d0bf"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-boiler-candidate.json",
+      "sha256": "646ee0f72b53b40164f01012a02dd7a44c31eb0b71b6a2ddbb8d4581f3898520"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/prison-escape-candidate.json",
+      "sha256": "7401608b356057153682eeec2ef870c35a73db21c629448ceaf63af70abb5d91"
+    }
+  ],
+  "source_scope": "Source rooms/products/prices are retained. Speed uses its matched original-film machine. Other candidate coordinates and six same-room panel assignments retain their recorded source limits.",
+  "native_complete_shop_flow_validated": false,
+  "full_profile_compiled": false,
+  "released": false
+}

@@ -1,0 +1,23 @@
+{
+  "status": "measured_prison_cell_block_waiting_display_candidates",
+  "sites": {
+    "rounds": [
+      72.5,
+      76.8,
+      -2.5
+    ],
+    "winspeed": [
+      78.5,
+      77.35,
+      3.5
+    ],
+    "practice": [
+      88.5,
+      71.0,
+      0.5
+    ]
+  },
+  "source": "downloaded native-blocks.csv and measured Cell Block floor samples",
+  "origin": "Project placement candidates. Original Prison pregame display/dummy locations are unverified. No building blocks changed.",
+  "render_verified": false
+}

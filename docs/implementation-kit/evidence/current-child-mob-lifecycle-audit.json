@@ -1,0 +1,282 @@
+{
+  "scope": "Dead End child-mob lifecycle; claims, not implementation configuration",
+  "sources": [
+    {
+      "id": "tobalodon",
+      "author": "Tobalodon",
+      "date": "2018-02-25",
+      "last_edit": "2018-03-11",
+      "url": "https://hypixel.net/threads/hypixel-zombies-tutorial-wip.1568808/post-12275333",
+      "files": [
+        "tobalodon-mob-tutorial-visible.txt"
+      ],
+      "class": "community_author_observation"
+    },
+    {
+      "id": "mees20",
+      "author": "Mees20",
+      "date": "2018-12-09",
+      "last_edit": "2018-12-26",
+      "url": "https://hypixel.net/threads/guide-wip-a-guide-into-zombies-speedrunning.1896036/post-14450076",
+      "files": [
+        "mees20-child-mobs-visible.txt",
+        "mees20-child-mobs-page2-visible.txt",
+        "mees20-child-image-status.json"
+      ],
+      "class": "community_guide"
+    },
+    {
+      "id": "slime_builder",
+      "author": "Slime_Builder",
+      "date": "2018-07-21",
+      "last_edit": "2018-07-24",
+      "url": "https://hypixel.net/threads/useful-notes-for-zombies.1758197/post-13534938",
+      "files": [
+        "slime-builder-mobs-visible.txt"
+      ],
+      "class": "community_guide"
+    },
+    {
+      "id": "bawoo",
+      "author": "bawoo_revision",
+      "date": "2018-06-26",
+      "url": "https://hypixel.net/threads/zombies-guide.1717933/post-13313080",
+      "files": [
+        "bawoo-mob-reply-visible.txt"
+      ],
+      "class": "community_reply"
+    },
+    {
+      "id": "arcade_2017",
+      "author": "ConnorLinfoot",
+      "date": "2017-07-25",
+      "url": "https://hypixel.net/threads/arcade-bug-fix-patch-july-2017.1251478/",
+      "files": [
+        "arcade-2017-scope-visible.txt"
+      ],
+      "class": "official_other_game_scope"
+    },
+    {
+      "id": "general_2022",
+      "author": "OrangeMarshall",
+      "date": "2022-06-28",
+      "url": "https://hypixel.net/threads/bug-fixes-june-2022.4995586/post-35952811",
+      "files": [
+        "general-ai-2022-visible.txt"
+      ],
+      "class": "official_general_scope"
+    }
+  ],
+  "claims": [
+    {
+      "id": "magma_death",
+      "parent": "Magma Zombie",
+      "event": "death",
+      "child": "Magma Cube",
+      "claimed_count": 3,
+      "sources": [
+        "tobalodon",
+        "mees20",
+        "slime_builder"
+      ],
+      "claim": "三份历史作者文字称死亡生成三只岩浆怪。",
+      "boundary": "没有孤立单个父怪死亡的连续画面或实体创建包；来源之间独立性未认证。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "magma_window",
+      "parent": "Magma Zombie",
+      "event": "death_before_window_exit",
+      "child": "Magma Cube",
+      "claimed_count": 0,
+      "sources": [
+        "tobalodon",
+        "slime_builder"
+      ],
+      "claim": "突破木板/离开窗口前死亡不生成子怪。Tobalodon明确写为自己的发现。",
+      "boundary": "未区分木板剩余量、怪物坐标与服务端已进场标记；不能用任意几何阈值替代。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "magma_gold",
+      "parent": "Magma Zombie",
+      "event": "child_hit_or_kill",
+      "child": "Magma Cube",
+      "sources": [
+        "mees20",
+        "slime_builder"
+      ],
+      "claim": "岩浆怪不提供金币。",
+      "boundary": "未区分身体命中、爆头、击杀、双倍、刀与不同武器；未用余额画面核实。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "magma_lifetime",
+      "child": "Magma Cube",
+      "event": "lifetime_expiry",
+      "claimed_seconds": 30,
+      "sources": [
+        "mees20"
+      ],
+      "claim": "存活超过半分钟会死。",
+      "boundary": "原文为自然语言概数；起点、服务端tick、远离/无目标、暂停及回合清理条件未测量。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "silverfish_trigger",
+      "parent": "Skelefish / Skeleton",
+      "child": "Silverfish",
+      "event": null,
+      "sources": [
+        "slime_builder",
+        "bawoo",
+        "mees20"
+      ],
+      "claim": "Slime_Builder称每5秒生成；bawoo说随时间生成；Mees20只说会生成。",
+      "boundary": "与检索到的Fandom“箭命中玩家生成”说明相冲突。未知是否同时存在多个触发；不能断言死亡分裂。",
+      "secondary_conflict_url": "https://hypixel.fandom.com/wiki/Zombies",
+      "claimed_period_seconds": 5,
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "silverfish_lifetime",
+      "child": "Silverfish",
+      "event": "lifetime_expiry",
+      "claimed_seconds": 30,
+      "sources": [
+        "mees20"
+      ],
+      "claim": "存活超过半分钟会死。",
+      "boundary": "没有持续追踪同一实体的测量；不确定掉血/消失/死亡事件区别。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "ender_death",
+      "parent": "Ender Zombie",
+      "child": "Endermite",
+      "event": "death",
+      "claimed_count": null,
+      "sources": [
+        "mees20",
+        "slime_builder",
+        "bawoo"
+      ],
+      "claim": "末影僵尸死后生成末影螨。",
+      "boundary": "单复数措辞不是精确数量测量；窗口内例外和父子属性继承未说明。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "endermite_damage",
+      "child": "Endermite",
+      "event": "contact_attack",
+      "sources": [
+        "slime_builder",
+        "mees20",
+        "bawoo"
+      ],
+      "claim": "Slime_Builder称只有击退而无伤害；Mees20称伤害很低；bawoo描述伤害导致干扰。",
+      "boundary": "保留冲突。旧Namu表attack_attribute=2与力量效果也不是玩家最终损血。不能据任一文本设为0或固定值。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "endermite_teleport",
+      "child": "Endermite",
+      "event": "target_teleport",
+      "sources": [
+        "mees20",
+        "bawoo"
+      ],
+      "claim": "会向目标传送。",
+      "boundary": "触发距离、周期、落点偏移、视线要求、跨房间与倒地目标资格均未测。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    },
+    {
+      "id": "silverfish_teleport",
+      "child": "Silverfish",
+      "event": "target_teleport",
+      "sources": [
+        "bawoo"
+      ],
+      "claim": "回复将蠹虫与末影螨共同描述为可传送至玩家。",
+      "boundary": "未提供独立画面；不能只按另一类子怪复制传送参数。",
+      "verified_server_rule": false,
+      "server_build": null,
+      "difficulty": null
+    }
+  ],
+  "health_crosscheck": [
+    {
+      "mob": "Magma Cube",
+      "mees20_normal": 4,
+      "mees20_hard": 12,
+      "previous_namu_normal": 4
+    },
+    {
+      "mob": "Silverfish",
+      "mees20_normal": 5,
+      "mees20_hard": 15,
+      "previous_namu_normal": 5
+    },
+    {
+      "mob": "Endermite",
+      "mees20_normal": 10,
+      "mees20_hard": 20,
+      "previous_namu_normal": 10
+    }
+  ],
+  "health_crosscheck_boundary": "普通值与旧community-mob-attribute-changes.json一致；两者均无附带测量方法/数据包，不提升证据等级。Hard三值仅Mees20文字，不能推广为统一难度公式。",
+  "official_scope_audit": [
+    {
+      "source": "arcade_2017",
+      "finding": "追踪死者修复属于Hypixel Says；岩浆怪调大小属于Build Battle。",
+      "dead_end_applicable": false
+    },
+    {
+      "source": "general_2022",
+      "finding": "General栏目修复史莱姆/岩浆怪攻击不该攻击的玩家，公告说明汇总过去几个月修复。",
+      "dead_end_applicable": null,
+      "boundary": "不提供受影响游戏、玩家状态或发布当天上线证明，不建立Dead End特定AI版本分界。"
+    }
+  ],
+  "image_check": {
+    "source": "mees20",
+    "result": "Magma相关y1.png/y.png及Guardian lzwctl实际加载32×32红叉占位；未作为怪物外观或动态实证。",
+    "evidence": "sources/mees20-child-image-status.json"
+  },
+  "crosscheck_appearance_conflict": {
+    "source": "slime_builder",
+    "claim": "Inferno持烈焰棒。",
+    "existing_visual": "images/mob-guide-954278.jpg",
+    "finding": "既存2018文件名图中手持剑状物。未证明两个来源构建一致，不解释成已知更新。"
+  },
+  "broodmother_name_collision": "检索出现SkyBlock同名蜘蛛Boss死亡生洞穴蜘蛛，与Zombies Dead End首领不同，排除。",
+  "required_next_evidence": [
+    "隔离父怪，连续记录一次死亡前后，统计新实体身份及数量，覆盖窗口内/越界后和所有难度。",
+    "对存活Skeleton分别观察未射箭、箭未命中、箭命中场景，追踪子怪出生时刻以区分周期与命中触发。",
+    "持续追踪同一个子怪超过30秒，区分自动死亡、回合清场与队友击杀。",
+    "记录子怪击中玩家前后血量/护甲/状态，隔离同期敌人和火伤；同步核对金币、击杀及回合剩余数。",
+    "确认子怪是否阻止回合结束、是否可再次分裂、是否受瞬杀/巨龙之怒/范围武器影响。"
+  ],
+  "subsequent_public_document_followup": {
+    "evidence": "data/kaisheng-public-guide-observations.json",
+    "result": "Kaisheng21正文已通过页面视觉阅读；只有定性子怪叙述，未解除触发/数量/寿命冲突。"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "source_status": "functional_layout_candidate_not_original_menu_screenshot_match",
+  "size": 27,
+  "close_slot": 22,
+  "title": {
+    "en_US": "Buildable Items",
+    "zh_CN": "可合成物品"
+  },
+  "text": {
+    "parts": {
+      "en_US": "Required Parts",
+      "zh_CN": "所需部件"
+    },
+    "ready": {
+      "en_US": "Click to craft!",
+      "zh_CN": "点击合成！"
+    },
+    "missing": {
+      "en_US": "Missing parts",
+      "zh_CN": "部件不足"
+    },
+    "crafted": {
+      "en_US": "Crafted",
+      "zh_CN": "已合成"
+    },
+    "close": {
+      "en_US": "Close",
+      "zh_CN": "关闭"
+    }
+  },
+  "names": {
+    "yellow_key_pass": {
+      "en_US": "Yellow Key Pass",
+      "zh_CN": "黄色通行卡"
+    },
+    "red_key_pass": {
+      "en_US": "Red Key Pass",
+      "zh_CN": "红色通行卡"
+    },
+    "black_key_pass": {
+      "en_US": "Black Key Pass",
+      "zh_CN": "黑色通行卡"
+    },
+    "deployable_turret": {
+      "en_US": "Deployable Turret",
+      "zh_CN": "可部署炮塔"
+    },
+    "the_baller": {
+      "en_US": "Baller",
+      "zh_CN": "篮球手"
+    },
+    "faded_yellow_key_pass": {
+      "en_US": "Faded Yellow Key Pass",
+      "zh_CN": "褪色的黄色通行卡"
+    },
+    "yellow_ink": {
+      "en_US": "Yellow Ink",
+      "zh_CN": "黄色墨水"
+    },
+    "sharpened_tool": {
+      "en_US": "Sharpened \"Tool\"",
+      "zh_CN": "锋利的“工具”"
+    },
+    "key_pass_blueprint": {
+      "en_US": "Key Pass Blueprint",
+      "zh_CN": "通行卡蓝图"
+    },
+    "old_key_pass_printer": {
+      "en_US": "Old Key Pass Printer",
+      "zh_CN": "旧通行卡打印机"
+    },
+    "red_ink": {
+      "en_US": "Red Ink",
+      "zh_CN": "红色墨水"
+    },
+    "broken_key_pass": {
+      "en_US": "Broken Key Pass",
+      "zh_CN": "损坏的通行卡"
+    },
+    "black_key_pass_fragment": {
+      "en_US": "Black Key Pass Fragment",
+      "zh_CN": "黑色通行卡碎片"
+    },
+    "prison_grade_key_pass_glue": {
+      "en_US": "Prison Grade Key Pass Glue",
+      "zh_CN": "监狱级通行卡胶水"
+    },
+    "nfc_chip": {
+      "en_US": "NFC Chip",
+      "zh_CN": "NFC 芯片"
+    },
+    "turret_base": {
+      "en_US": "Turret Base",
+      "zh_CN": "炮塔底座"
+    },
+    "turret_zombie_sensor": {
+      "en_US": "Turret Zombie Sensor",
+      "zh_CN": "炮塔僵尸传感器"
+    },
+    "turret_muzzle": {
+      "en_US": "Turret Muzzle",
+      "zh_CN": "炮塔枪口"
+    },
+    "turret_head": {
+      "en_US": "Turret Head",
+      "zh_CN": "炮塔头部"
+    },
+    "orange_basketball": {
+      "en_US": "Orange Basketball",
+      "zh_CN": "橙色篮球"
+    },
+    "striped_basketball": {
+      "en_US": "Striped Basketball",
+      "zh_CN": "条纹篮球"
+    },
+    "basketball_flavored_basketball": {
+      "en_US": "Basketball Flavored Basketball",
+      "zh_CN": "篮球味的篮球"
+    },
+    "basketball": {
+      "en_US": "Basketball",
+      "zh_CN": "篮球"
+    },
+    "green_key_pass": {
+      "en_US": "Green Key Pass",
+      "zh_CN": "绿色通行卡"
+    }
+  },
+  "recipes": [
+    {
+      "id": "yellow_key_pass",
+      "slot": 11,
+      "material": "GOLD_RECORD"
+    },
+    {
+      "id": "red_key_pass",
+      "slot": 12,
+      "material": "RECORD_4"
+    },
+    {
+      "id": "black_key_pass",
+      "slot": 13,
+      "material": "RECORD_8"
+    },
+    {
+      "id": "deployable_turret",
+      "slot": 14,
+      "material": "IRON_INGOT"
+    }
+  ],
+  "feedback": {
+    "source_scope": "English wording transcribed from original playthrough exact 57, 138, 444, 465 and 760 seconds. Chinese translations and unshown colors remain candidates. Periodic ready reminder and nearby prompt radius are not implemented by this batch.",
+    "colors": {
+      "green_key_pass": "&a",
+      "yellow_key_pass": "&e",
+      "red_key_pass": "&c",
+      "black_key_pass": "&8",
+      "deployable_turret": "&b",
+      "the_baller": "&6"
+    },
+    "entries": [
+      {
+        "key": "prison.part_collected",
+        "en_us": "&7%displayName% collected %partName%! &8(%collected%/%required%)",
+        "zh_cn": "&7%displayName% 收集了%partName%！&8（%collected%/%required%）"
+      },
+      {
+        "key": "prison.parts_complete",
+        "en_us": "&7%displayName% has collected all the pieces for the %buildableName%&7!",
+        "zh_cn": "&7%displayName% 已集齐%buildableName%&7的全部部件！"
+      },
+      {
+        "key": "prison.buildable_collected",
+        "en_us": "&7%displayName% collected a %buildableName%&7 for the team!",
+        "zh_cn": "&7%displayName% 为团队收集了%buildableName%&7！"
+      },
+      {
+        "key": "prison.buildable_crafted",
+        "en_us": "&7%displayName% built a %buildableName%&7 for the team!",
+        "zh_cn": "&7%displayName% 为团队制作了%buildableName%&7！"
+      }
+    ]
+  },
+  "descriptions": {
+    "yellow_key_pass": {
+      "en_US": "Allows the team to open yellow-card doors.\nUnlocks the upper Corridors, Shower Room and Yard routes.",
+      "zh_CN": "允许全队购买开启黄色通行卡门。\n可通往走廊上层、淋浴间及庭院路线。"
+    },
+    "red_key_pass": {
+      "en_US": "Allows the team to open red-card doors.\nOpens routes through the guard and underground areas.",
+      "zh_CN": "允许全队购买开启红色通行卡门。\n可开通警卫区及地下区域的红卡路线。"
+    },
+    "black_key_pass": {
+      "en_US": "Allows the team to buy access to the Head Manager's Office.",
+      "zh_CN": "允许全队购买开启总管办公室的门。"
+    },
+    "deployable_turret": {
+      "en_US": "Unlocks the 1,450 Gold turret skill in Guards' Gunroom.\nDeploy a turret that fires at nearby zombies for 20 seconds.",
+      "zh_CN": "解锁狱警枪械室中售价 1,450 金币的炮塔技能。\n部署后自动攻击附近僵尸，持续 20 秒。"
+    }
+  }
+}

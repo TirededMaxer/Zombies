@@ -1,0 +1,599 @@
+{
+  "status": "measured_geometry_candidate_native_bindings_in_progress",
+  "regions": 22,
+  "doors": 25,
+  "windows": 62,
+  "region_floor_samples": 12428,
+  "floor_proxies": 12428,
+  "perk_interaction_candidates": 2,
+  "weapon_interaction_candidates": 1,
+  "power_interaction_candidates": 1,
+  "region_counts": {
+    "cell_block": 1401,
+    "corridors": 803,
+    "shower_room": 674,
+    "yard": 1958,
+    "the_courts": 1559,
+    "basement_corridor": 255,
+    "the_deep": 505,
+    "boiler_room": 353,
+    "guards_gunroom": 379,
+    "guards_quarters": 277,
+    "isolation": 283,
+    "offices": 1098,
+    "head_managers_office": 557,
+    "alleyway": 263,
+    "stockage": 298,
+    "library": 220,
+    "visitors_room": 288,
+    "kitchen": 173,
+    "cafeteria": 458,
+    "medical_bay": 449,
+    "monitor_room": 129,
+    "secret_room": 48
+  },
+  "window_notes": [
+    {
+      "id": "window_01",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_02",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_03",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_04",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_05",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_06",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_07",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_08",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_09",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_10",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_11",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_12",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_13",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_14",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_15",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_16",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_17",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_18",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_19",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_20",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_21",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_22",
+      "spawn_source": "native_exterior_candidate_replaces_unsafe_community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_23",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_24",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_25",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_26",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_27",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_28",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_29",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_30",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_31",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_32",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_33",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_34",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_35",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_36",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_37",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_38",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_39",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_40",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_41",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_42",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_43",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_44",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_45",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_46",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_47",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_48",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": false,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_49",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_50",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_51",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_52",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_53",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_54",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_55",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_56",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_57",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_58",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_59",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_60",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_61",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    },
+    {
+      "id": "window_62",
+      "spawn_source": "community_reference",
+      "approach_native_grid_center_correction": true,
+      "native_supported_sides": true,
+      "native_throat_clear": true,
+      "constant_height_crossing_clear": true,
+      "engine_route_parameters": "12/.5 are candidate legacy short-body sampling parameters, not original timing measurements."
+    }
+  ],
+  "native_region_resolution_tested": true,
+  "native_door_mutation_tested": true,
+  "released": false,
+  "native_evidence": "native-spatial-verification.json"
+}

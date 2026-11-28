@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "price": 1450,
+  "required_buildable": "deployable_turret",
+  "damage_hp": 5,
+  "shots_per_second": 5,
+  "quantum_shots_per_second": 6,
+  "range_blocks": 5,
+  "active_ticks": 400,
+  "cooldown_ticks": 1200,
+  "sources": {
+    "damage_and_rates": "https://hypixel.net/threads/june-arcade-zombies-prison-patch-notes.5701277/",
+    "price_range_duration_cooldown": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+    "visual_reference": "https://www.bilibili.com/video/BV1Vr421F7dg/"
+  },
+  "adopted_edges": {
+    "range_measurement": "Turret placement point to hostile feet; exact original range metric remains unmeasured.",
+    "selection": "Retain a valid visible target, otherwise choose nearest visible target with entity ID as tie-breaker. Exact original priority remains unmeasured.",
+    "first_shot": "May fire on the deployment simulation tick when a valid target exists.",
+    "quantum_change": "The native progression adapter supplies the tier; a tier change starts a new shot interval without a free extra shot."
+  },
+  "integration_gaps": [
+    "Native placement, model, projectile presentation and actual skill purchase/slot binding.",
+    "Turret damage armor interaction, hit gold and kill-credit evidence; the required combat port owns these decisions.",
+    "Secret progression conditions, owner death/disconnect behavior and round-boundary behavior."
+  ]
+}

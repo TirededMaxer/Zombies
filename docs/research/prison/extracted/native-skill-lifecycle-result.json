@@ -1,0 +1,470 @@
+{
+  "status": "production_managed_graph_and35_native_candidate_bodies_passed",
+  "probe": "build/prison/native-skill-lifecycle-v1",
+  "result": {
+    "graph_ready": true,
+    "profile_revision": "780f262481753715ecbc126ded7ac31ef42a716991d42d1f78f891b9df8dcb19",
+    "managed_world": "zombies_336691e8-1b70-4431-b399-3a5fe1c37fcd",
+    "source_model_uuids_retained": 96,
+    "actual_graph_chest_blocks": 12,
+    "native_teleporter_centers": 6,
+    "native_teleporter_input_models": 72,
+    "native_teleporter_input_blocks": 54,
+    "native_body_stable_ticks": 20,
+    "native_family_bodies": 35,
+    "native_encounter_cleanup": true,
+    "lifecycle_fixture": "Two actually admitted47clients start round1. Skill instance grants/replacement, admin regeneration and frozen foes isolate lifecycle; no acquired-skill/full-game/renderer claim. Both deployment attempts are actual duplicate air-use packets. The actor socket closes and reconnects with a fresh login; production durable recovery performs dead rebind, without direct LifeStateMachine.disconnect/reconnect calls. Deployed turret lifetime and owner cooldown are not reset.",
+    "native_lifecycle_current": 6,
+    "native_replacement_turret_cooldown_retained": true,
+    "native_disconnected_owner_turret_continues": true,
+    "native_reconnect_cleared_skill_stayed_dead": true,
+    "native_reconnect_old_generation": 1,
+    "native_reconnect_new_generation": 3,
+    "native_disconnected_turret_lifetime_ticks": 400,
+    "native_skill_lifecycle_validated": true,
+    "graph_retired": true,
+    "status": "passed",
+    "native_player_game_validated": false,
+    "client_render_validated": false
+  },
+  "source_snapshot": [
+    {
+      "path": "tools/prison/native-arena/prepare.py",
+      "sha256": "462ec340e1c15621092d010c9e87208f41a3766beb149ba6ee2cbaacec88eb3c"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonArenaProbe.java",
+      "sha256": "8151997211abb9e05a94383d78cfaca14933adc36f0b4dfc529b5e12c1818b55"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/bootstrap/RuntimeConfiguration.java",
+      "sha256": "e5b67bee55241c8b444b378dffb2ca756f4216ed219a5c0b1589d44fd2e9bdd9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "b67246cc002b928f096d90232bdec2b3b043da86a2b1e05e6321e225ae5906f0"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/resources/profiles/prison_v1/profile-manifest.json",
+      "sha256": "ce3e1b34a6832ef2e66805868019f5e501d013573907a64b2e1cca59564c1c21"
+    },
+    {
+      "path": "docs/implementation-kit/prison/template-manifest.json",
+      "sha256": "07b1fc699fcfbb6b4f3d2acbf1cb98b2134b530b70177e48f8776407cf95dd51"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonProgressionProbe.java",
+      "sha256": "8d41a86309fe5ab3b436e4a9f8b4c98c48e5494ada5a0f9e71410a528e5f6336"
+    },
+    {
+      "path": "docs/research/prison/extracted/native-gate-motion-result.json",
+      "sha256": "c711a65ab8a29316002b92c071220ae2e7e403cacc0838c1feb59cb1f66da757"
+    },
+    {
+      "path": "docs/research/prison/extracted/native-workbench-result.json",
+      "sha256": "a860d9fc21366625da4811734b793fa5cb76acb6b5f67ec594e826d10dde5f94"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonCommerceProbe.java",
+      "sha256": "22211a61ebfc52d2c201525b679aecd62064496046df171f5a1ac2ac8a5b1a42"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/ArenaEconomyServices.java",
+      "sha256": "3dbc27b58afc4b9dee4aa6d492ebf3b4e26bb93c83d92efb8194a4a7d3bced22"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/ChestController.java",
+      "sha256": "7c82234788fec5baeebf29a9f16d5ddf939280531fb731060608e9ef3ff26d98"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/TeamMachineService.java",
+      "sha256": "1d6d2ed89aab089837e11ed57a1156168780d7174e688f260bb2595283d6eb5e"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonSecretProbe.java",
+      "sha256": "394a8e190e3a98cafa9742f47b445ad307cb8139a16905f79095e598322df093"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonLifecycleProbe.java",
+      "sha256": "0450d832f55ddb696573e0e307744037c469f43c86b3c82e92a3f96a48ef21d3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/LifeStateMachine.java",
+      "sha256": "7f2ccb76c3cc5690921b6c2e6334ad81788dfea991047c543cb425f04b22d3bc"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/Loadout.java",
+      "sha256": "767a202691abf5e82c10ecde0044f4ee990f171abdbcde71feb1515b9fd996a4"
+    },
+    {
+      "path": "tools/prison/native-arena/clients.py",
+      "sha256": "599f017a6dfc50034b80669e07d860fc51680d8bdbad98f261e679bad8f1dfc6"
+    },
+    {
+      "path": "tools/prison/build-teleporters.py",
+      "sha256": "8edfd801af01db46f81f296f12a978efc5161d9eb7fa4d5b57de43de78a2d360"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonTeleporterContent.java",
+      "sha256": "61ce7710c3e8323de9affb19890651d5dd7c59e0aa6fa1b899a717af9a9fdaf9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonTeleporterAccess.java",
+      "sha256": "0cfd5ab003959593ae5e40a081c731d2e6f261e3331147b68549f44dd4dd1f13"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonTeleporters.java",
+      "sha256": "5b328a62ae09f4c2bef4453dc2e4914de486dd69a607f99ae1914751ec862720"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonTeleporters.java",
+      "sha256": "d7cc976cd950090f1cf53346c361ea71242b20aee15df7740f61036c16bf1a0a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaPlayers.java",
+      "sha256": "68250220426c04c8ee17298582dff7261fa1eabf7c14ea4ce529aad1b0254794"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaInput.java",
+      "sha256": "77675199e2cddf7788fe594b0569d694b00f2e25bfe57f6692098c309e02c6c5"
+    },
+    {
+      "path": "tools/prison/build-boiler.py",
+      "sha256": "a37ba6a680dfba98c1153555333ca226fcda6646edee0249f6baa949270b724f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonElectrocution.java",
+      "sha256": "eaad275e0649191858bedd1f9875dcdf412aefdf14f51e8c9eca159843f2104a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/StandingSpace.java",
+      "sha256": "833bfc1eac0157efea47045de27dc14cf48b4ee1c4e3f930c6944928425cc7f6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/ArenaPlayerBridge.java",
+      "sha256": "08256d28b761c1b5c3b4f18a8918544aa8e063f18c01877fcbf715e28d32e7b6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonBoiler.java",
+      "sha256": "aef8bf38216353dc8e6350a10d4277e4a1c6f8ec27e974afa3f4baaee513ef35"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaMessages.java",
+      "sha256": "0b3c455dffc1b0dc6b6c0a6c690ad69fb6116309b37705d66517c61d8d968b9c"
+    },
+    {
+      "path": "tools/prison/build-skill-runtime.py",
+      "sha256": "377a006a5817eb7f26d125f3a9666478d24edded936358eec14bc685581c4aec"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonSkillRuntimeContent.java",
+      "sha256": "10902339d82443462a9f179cf4f4ab07b71b9a09c75f437c21a0b4864623cd2d"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonLightning.java",
+      "sha256": "5c16ba663618e5eba5658f57d5246f4e02dc4834111de6bb0379d19a3822b8ef"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonHeal.java",
+      "sha256": "7a7047badc6c75b8fbcf530fe075e058674e4c8704459bbca8678ac0f18dc7ad"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonTurrets.java",
+      "sha256": "1a38582d2b8585b66c67e8eb29cb36971ce60bebcaf77036e78909b46b4486a6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonTurretProgress.java",
+      "sha256": "495c8527e2556b95dbd5c0e99715468ad50846b29863ccba000f123bc1e37fd2"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/DamageService.java",
+      "sha256": "2ed1e23f049b01a5f4409ab2b12f18720fa7e71f7e625a2bcde4b77cdf0fc669"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/ArenaCombatServices.java",
+      "sha256": "b74d458924aaebe4b76f0cdf7ab944bb318692ce770c93d99674bee1797dcad8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonSkills.java",
+      "sha256": "4309d81f753849dd00c79090bf6eb37ed3d63886ece2bb8d07f0b5b488ae7130"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaPresentation.java",
+      "sha256": "d9a4d3b39bc7caedb861b9fb43f16bba2f25c0d9c35a185c55bad3770cd4af95"
+    }
+  ],
+  "current_sources_match": true,
+  "artifacts": [
+    {
+      "path": "plugins/ZombiesCandidate.jar",
+      "sha256": "17f0841f96739534a8a0f8ab896666106bc63595476e2ebe9c9127be7875f4e3"
+    },
+    {
+      "path": "plugins/ProtocolLib.jar",
+      "sha256": "95d73b881b5184bbc9629b8b1a6828f0996b754bcaa37197f2d478031cce1683"
+    },
+    {
+      "path": "plugins/PrisonArenaProbe.jar",
+      "sha256": "c14fa90d004db711be874b115477cf269026b8d07820ba1838bfd1cfd8dce662"
+    }
+  ],
+  "current_production_sources_match": true,
+  "completed_secret_milestone_only": false,
+  "whole_probe_passed": true,
+  "graph_retirement_flag_recorded": true,
+  "result_sha256": "18bf439d58370b375cb38703b8612f216cb05215360bb4e5994a0a5c73251415",
+  "closed": true,
+  "owned_world_removed": true,
+  "clients": [
+    {
+      "path": "build/prison/native-skill-lifecycle-v1/PrisonProbeA-client.json",
+      "sha256": "e529ebb7912241ad91bab1d210661a826e0edc83c721ebded522924469441c4b",
+      "result": {
+        "name": "PrisonProbeA",
+        "connection_attempt": 1,
+        "login": true,
+        "pose_receipts": [
+          [
+            75.5,
+            71.0,
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            74.5,
+            88.0,
+            1.5,
+            0.0,
+            0.0
+          ],
+          [
+            74.5,
+            88.0,
+            1.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "interactions": 0,
+        "skill_inputs": [],
+        "teleporter_inputs": [],
+        "progression_inputs": [],
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA joined the game\"}],\"text\":\"\"}",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§7You rejoined as a spectator.\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"§e§lYOU WILL RESPAWN NEXT ROUND!\"",
+          "\"\"",
+          "\"§cThe match could not continue.\""
+        ],
+        "disconnect": "\u0012\"Survey completed\""
+      }
+    },
+    {
+      "path": "build/prison/native-skill-lifecycle-v1/PrisonProbeB-client.json",
+      "sha256": "9bb9e0c532a7abda3c9dc9a2a9161f809a121017042d113d76a475803fe65d9e",
+      "result": {
+        "name": "PrisonProbeB",
+        "connection_attempt": 0,
+        "login": true,
+        "pose_receipts": [
+          [
+            71.5,
+            88.0,
+            -3.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            76.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            76.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            71.5,
+            88.0,
+            -3.5,
+            0.0,
+            0.0
+          ],
+          [
+            71.5,
+            88.0,
+            -3.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "interactions": 0,
+        "skill_inputs": [],
+        "teleporter_inputs": [],
+        "progression_inputs": [],
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeB joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"Preparing the map...\"}],\"text\":\"\"}",
+          "\"\"",
+          "\"§eThe game starts in 20 §eseconds!\"",
+          "{\"extra\":[{\"color\":\"green\",\"text\":\"Joined prison_1.\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA left the game.\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA joined the game\"}],\"text\":\"\"}",
+          "\"§cThe match could not continue.\"",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA left the game.\"}],\"text\":\"\"}"
+        ],
+        "disconnect": null,
+        "error": "ConnectionResetError(54, 'Connection reset by peer')"
+      }
+    },
+    {
+      "path": "build/prison/native-skill-lifecycle-v1/PrisonProbeA-first-client.json",
+      "sha256": "7367dc700ebf78a67d6abf069b3ce06d292114da6fe9f3a801e138e0d81c9798",
+      "result": {
+        "name": "PrisonProbeA",
+        "connection_attempt": 0,
+        "login": true,
+        "pose_receipts": [
+          [
+            74.5,
+            88.0,
+            1.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ]
+        ],
+        "interactions": 0,
+        "skill_inputs": [
+          {
+            "step": 3000,
+            "skill": "deployable_turret",
+            "packets": 2
+          },
+          {
+            "step": 3001,
+            "skill": "deployable_turret",
+            "packets": 2
+          }
+        ],
+        "teleporter_inputs": [],
+        "progression_inputs": [],
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeB joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"Preparing the map...\"}],\"text\":\"\"}",
+          "\"\"",
+          "\"§eThe game starts in 20 §eseconds!\"",
+          "{\"extra\":[{\"color\":\"green\",\"text\":\"Joined prison_1.\"}],\"text\":\"\"}",
+          "\"§c§lCOOLDOWN\""
+        ],
+        "disconnect": null,
+        "requested_disconnect": true
+      }
+    }
+  ],
+  "scope": "Actual ZombiesPlugin+ProtocolLib, production factory and managed-world ownership;96 original model UUIDs,12 chest scene blocks,35 native ENCOUNTER bodies/equipment/armor/movement/custom HP/disabled native attack stable20ticks, encounter cleanup and graph retirement. If native_player_transport_validated=true, two real headless47connections joined through the admin room entrance and started round1; source wire right-click,250debit/duplicate-gesture defense,60tick same-destination group movement and second-passenger cancellation rollback passed. Region unlock/power/wallet/source-pose are explicit test setup. stopRoom intentionally records TECHNICAL_ERROR/ABORTED. No renderer, full combat/route/wave or whole-game acceptance.",
+  "electrical_scope": "If native_electrocution_stopped_after_drain=true: both admitted players remain inside declared native water and lose4HP after adopted entry grace; one remains immersed untilDOWNED, dry teammate staysALIVE, native chat receives source warning and localized environmental revive cause, direct native drain stops damage. Owned-water traversal and dry-safe destinations are separate. Original damage/cadence, exact flood geometry and actual boiler-button progression remain unverified.",
+  "skill_scope": "If native_three_skill_inputs_validated=true: actual duplicate BLOCK_PLACE air-use packets with server-published skill NBT cast Heal16/8 with existing independent regeneration accounted for, Lightning ordinary-armor80base with50Gold once, and a native textured turret killing that armored foe and expiring at400ticks. Six additional duplicate USE_ENTITY charges with own active turrets debit1500, unlock per-owner Quantum and a final deployment opens12secret-wall blocks plus shared region/navigation. Skill grants, HP setup, frozen foe movement, owner cooldown resets between quest deployments and native source relocations are explicit fixtures. Original ranges/falloff/owner progression/Quantum model and full acquisition/gameplay/renderer remain unverified.",
+  "acquisition_scope": "If native_acquisition_progression_validated=true: two real47clients start with only Cell Block open and no keys/parts/recipes/power/skills granted. Actual duplicate native-part clicks collect19types and credit1900Gold to each teammate; actual crafting-table GUI clicks craft4recipes, with Green Key and Baller unlocked automatically. Actual source gate clicks buy24regular doors; actual boiler button spawns9Blaze and drains176candidate flood cells after300ticks, then power is purchased. Thirty unique nonsecret products commit with exact prices, correct weapon/melee/skill slots, armor pairs, perk replacement and Ultimate level. Funds100000each, admin regeneration, frozen foes and native-safe owned relocations in already-open rooms are fixtures. Secret quest/BHG, chests, team machine, full combat/route/game and renderer are separate acceptance.",
+  "commerce_scope": "If native_team_menu_commerce_validated=true: continues the actual acquisition run, paid random chest draws use80tick animation and200tick claim window; actual duplicate virtual-entity prize clicks equip at least one base-level gun and both Heal/Lightning in the proper slots. No result is forced. Actual team-menu clicks debit1000/2000/3000/4000 for two-player ammo refill, downed teammate revival at buyer and two40tick Wrath casts removing actual native Tanks. Ammo depletion, teammate injury and Tank target spawns are explicit fixtures, alongside safe source relocation/frozen foe movement/admin regeneration. No full combat/game/renderer claim.",
+  "acquired_secret_scope": "If native_acquired_secret_progression_validated=true: the actually crafted/purchased turret completes six actual paid pad charges and a final Quantum deployment at the secret wall, preserving ordinary1200tick owner cooldowns between all seven deployments. No skill grants, cooldown resets or direct quest/door unlock. Twelve wall blocks and shared region open, then actual2150Gold BHG wall purchase equips1loaded/7reserve(total8), real air-use fires a native black hole configured140ticks, and wall refill rejects without debit or ammunition gain. The raw lifetime field is the Bukkit observer delay from authoritative bornTick;139..141is allowed for observer scheduling, not an altered production lifetime. Funding/regeneration/frozen foes and safe relocations within open regions remain fixtures. Chest/team commerce follows this run when enabled; full walking combat/game/renderer remain separate.",
+  "lifecycle_scope": "If native_skill_lifecycle_validated=true: two real47clients start round1; actual duplicate air-use packets deploy an owned native turret, then a newly granted replacement instance cannot bypass its owner cooldown. The owner socket closes and makes a fresh offline login; actual production durable recovery rebinds a higher connection generation, clears the skill and keeps the player DEAD. The deployed native turret survives disconnect/rebind and expires at its original400tick deadline; owner cooldown remains. Skill grants/replacement, admin regeneration and frozen foes are explicit fixtures. Native next-round skill cleanup, admin-round boundaries, full games and renderer are not certified by this probe.",
+  "full_gameplay_validated": false,
+  "client_validated": false,
+  "released": false
+}

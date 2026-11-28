@@ -1,0 +1,17 @@
+{
+  "source": "Verified official Minecraft1.8 language asset minecraft/lang/zh_CN.lang",
+  "sha1": "99b470341f0ae1a62c7d50dcaede34a907db7af6",
+  "labels": {
+    "armor.LEATHER.CHEST_AND_BOOTS": "皮革外套与皮革靴子",
+    "armor.LEATHER.HELMET_AND_LEGGINGS": "皮革帽子与皮革裤子",
+    "armor.CHAINMAIL.CHEST_AND_BOOTS": "锁链胸甲与锁链靴子",
+    "armor.CHAINMAIL.HELMET_AND_LEGGINGS": "锁链头盔与锁链护腿",
+    "armor.IRON.CHEST_AND_BOOTS": "铁胸甲与铁靴子",
+    "armor.IRON.HELMET_AND_LEGGINGS": "铁头盔与铁护腿",
+    "armor.DIAMOND.CHESTPLATE": "钻石胸甲",
+    "armor.DIAMOND.HELMET": "钻石头盔",
+    "armor.DIAMOND.LEGGINGS": "钻石护腿",
+    "armor.DIAMOND.BOOTS": "钻石靴子"
+  },
+  "scope": "Minecraft component item names composed for project Prison shop labels; original Hypixel literal Chinese wording unverified."
+}

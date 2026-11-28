@@ -1,0 +1,4584 @@
+{
+  "status": "production_managed_graph_and35_native_candidate_bodies_passed",
+  "probe": "build/prison/native-escape-game-rip-v1",
+  "result": {
+    "graph_ready": true,
+    "profile_revision": "4acb15bf91acef8b5e086f71bb3a26edf0bd5f8ee78dbacd3049d5e567347749",
+    "managed_world": "zombies_5ac9c5b1-5675-4e98-a57f-1810d04154f5",
+    "source_model_uuids_retained": 96,
+    "actual_graph_chest_blocks": 12,
+    "native_teleporter_centers": 6,
+    "native_teleporter_input_models": 72,
+    "native_teleporter_input_blocks": 54,
+    "native_body_stable_ticks": 20,
+    "native_family_bodies": 35,
+    "native_encounter_cleanup": true,
+    "native_test_difficulty": "rip",
+    "native_progression_steps": [
+      {
+        "kind": "part",
+        "id": "green_key_pass",
+        "balance_before": 100000,
+        "balance_after": 100100,
+        "other_balance_before": 100000,
+        "other_balance_after": 100100,
+        "stand": [
+          89.5,
+          71.0,
+          9.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_cell_block_corridors",
+        "balance_before": 100100,
+        "balance_after": 99600,
+        "other_balance_before": 100100,
+        "other_balance_after": 100100,
+        "stand": [
+          101.5,
+          71.0,
+          0.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "faded_yellow_key_pass",
+        "balance_before": 99600,
+        "balance_after": 99700,
+        "other_balance_before": 100100,
+        "other_balance_after": 100200,
+        "stand": [
+          106.5,
+          71.0,
+          6.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_corridors_visitors_room",
+        "balance_before": 99700,
+        "balance_after": 98950,
+        "other_balance_before": 100200,
+        "other_balance_after": 100200,
+        "stand": [
+          119.5,
+          71.0,
+          -4.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "yellow_ink",
+        "balance_before": 98950,
+        "balance_after": 99050,
+        "other_balance_before": 100200,
+        "other_balance_after": 100300,
+        "stand": [
+          128.5,
+          71.0,
+          -0.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_corridors_cafeteria",
+        "balance_before": 99050,
+        "balance_after": 98300,
+        "other_balance_before": 100300,
+        "other_balance_after": 100300,
+        "stand": [
+          116.5,
+          71.0,
+          12.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "sharpened_tool",
+        "balance_before": 98300,
+        "balance_after": 98400,
+        "other_balance_before": 100300,
+        "other_balance_after": 100400,
+        "stand": [
+          112.5,
+          71.0,
+          15.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_cafeteria_kitchen",
+        "balance_before": 98400,
+        "balance_after": 97900,
+        "other_balance_before": 100400,
+        "other_balance_after": 100400,
+        "stand": [
+          121.5,
+          71.0,
+          32.5
+        ]
+      },
+      {
+        "kind": "craft",
+        "id": "yellow_key_pass",
+        "balance_before": 97900,
+        "balance_after": 97900,
+        "other_balance_before": 100400,
+        "other_balance_after": 100400,
+        "stand": [
+          74.5,
+          71.0,
+          4.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_shower_room_cell_block",
+        "balance_before": 97900,
+        "balance_after": 97400,
+        "other_balance_before": 100400,
+        "other_balance_after": 100400,
+        "stand": [
+          53.5,
+          71.0,
+          -3.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_corridors_library",
+        "balance_before": 97400,
+        "balance_after": 96650,
+        "other_balance_before": 100400,
+        "other_balance_after": 100400,
+        "stand": [
+          119.5,
+          78.0,
+          -3.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "key_pass_blueprint",
+        "balance_before": 96650,
+        "balance_after": 96750,
+        "other_balance_before": 100400,
+        "other_balance_after": 100500,
+        "stand": [
+          130.5,
+          80.0,
+          -16.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_monitor_room_corridors",
+        "balance_before": 96750,
+        "balance_after": 96000,
+        "other_balance_before": 100500,
+        "other_balance_after": 100500,
+        "stand": [
+          113.5,
+          78.0,
+          8.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "old_key_pass_printer",
+        "balance_before": 96000,
+        "balance_after": 96100,
+        "other_balance_before": 100500,
+        "other_balance_after": 100600,
+        "stand": [
+          103.5,
+          78.0,
+          4.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_medical_bay_corridors",
+        "balance_before": 96100,
+        "balance_after": 95350,
+        "other_balance_before": 100600,
+        "other_balance_after": 100600,
+        "stand": [
+          127.5,
+          78.0,
+          30.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "red_ink",
+        "balance_before": 95350,
+        "balance_after": 95450,
+        "other_balance_before": 100600,
+        "other_balance_after": 100700,
+        "stand": [
+          123.5,
+          78.5625,
+          24.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_medical_yard_north",
+        "balance_before": 95450,
+        "balance_after": 95200,
+        "other_balance_before": 100700,
+        "other_balance_after": 100700,
+        "stand": [
+          98.5,
+          80.0,
+          20.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_medical_courts",
+        "balance_before": 95200,
+        "balance_after": 94950,
+        "other_balance_before": 100700,
+        "other_balance_after": 100700,
+        "stand": [
+          120.5,
+          78.5,
+          36.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "broken_key_pass",
+        "balance_before": 94950,
+        "balance_after": 95050,
+        "other_balance_before": 100700,
+        "other_balance_after": 100800,
+        "stand": [
+          53.5,
+          71.0,
+          49.5
+        ]
+      },
+      {
+        "kind": "craft",
+        "id": "red_key_pass",
+        "balance_before": 95050,
+        "balance_after": 95050,
+        "other_balance_before": 100800,
+        "other_balance_after": 100800,
+        "stand": [
+          44.5,
+          71.0,
+          28.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_guards_quarters_yard",
+        "balance_before": 95050,
+        "balance_after": 93800,
+        "other_balance_before": 100800,
+        "other_balance_after": 100800,
+        "stand": [
+          43.5,
+          73.0,
+          22.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_guards_gunroom_guards_quarters",
+        "balance_before": 93800,
+        "balance_after": 92550,
+        "other_balance_before": 100800,
+        "other_balance_after": 100800,
+        "stand": [
+          27.5,
+          73.0,
+          37.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_guards_gunroom_boiler_room",
+        "balance_before": 92550,
+        "balance_after": 91300,
+        "other_balance_before": 100800,
+        "other_balance_after": 100800,
+        "stand": [
+          52.5,
+          62.0,
+          7.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "turret_zombie_sensor",
+        "balance_before": 91300,
+        "balance_after": 91400,
+        "other_balance_before": 100800,
+        "other_balance_after": 100900,
+        "stand": [
+          64.5,
+          62.0,
+          1.5
+        ]
+      },
+      {
+        "kind": "boiler",
+        "id": "boiler",
+        "balance_before": 91400,
+        "balance_after": 91400,
+        "other_balance_before": 100900,
+        "other_balance_after": 100900,
+        "stand": [
+          67.5,
+          62.0,
+          9.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_boiler_room_the_deep",
+        "balance_before": 91400,
+        "balance_after": 90150,
+        "other_balance_before": 100900,
+        "other_balance_after": 100900,
+        "stand": [
+          69.5,
+          62.0,
+          1.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "power_switch",
+        "balance_before": 90150,
+        "balance_after": 89150,
+        "other_balance_before": 100900,
+        "other_balance_after": 100900,
+        "stand": [
+          93.5,
+          60.0,
+          -2.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_offices_the_courts",
+        "balance_before": 89150,
+        "balance_after": 87650,
+        "other_balance_before": 100900,
+        "other_balance_after": 100900,
+        "stand": [
+          92.5,
+          72.0,
+          87.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "black_key_pass_fragment",
+        "balance_before": 87650,
+        "balance_after": 87750,
+        "other_balance_before": 100900,
+        "other_balance_after": 101000,
+        "stand": [
+          68.5,
+          71.0,
+          95.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "prison_grade_key_pass_glue",
+        "balance_before": 87750,
+        "balance_after": 87850,
+        "other_balance_before": 101000,
+        "other_balance_after": 101100,
+        "stand": [
+          49.5,
+          72.5,
+          84.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "nfc_chip",
+        "balance_before": 87850,
+        "balance_after": 87950,
+        "other_balance_before": 101100,
+        "other_balance_after": 101200,
+        "stand": [
+          71.5,
+          71.0,
+          84.5
+        ]
+      },
+      {
+        "kind": "craft",
+        "id": "black_key_pass",
+        "balance_before": 87950,
+        "balance_after": 87950,
+        "other_balance_before": 101200,
+        "other_balance_after": 101200,
+        "stand": [
+          17.5,
+          73.0,
+          34.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_offices_head_managers_office",
+        "balance_before": 87950,
+        "balance_after": 86450,
+        "other_balance_before": 101200,
+        "other_balance_after": 101200,
+        "stand": [
+          64.5,
+          78.0,
+          78.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_basement_corridor_corridors",
+        "balance_before": 86450,
+        "balance_after": 85700,
+        "other_balance_before": 101200,
+        "other_balance_after": 101200,
+        "stand": [
+          123.5,
+          64.0,
+          11.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_stockage_basement_corridor",
+        "balance_before": 85700,
+        "balance_after": 84950,
+        "other_balance_before": 101200,
+        "other_balance_after": 101200,
+        "stand": [
+          114.5,
+          64.0,
+          6.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_yard_isolation",
+        "balance_before": 84950,
+        "balance_after": 83700,
+        "other_balance_before": 101200,
+        "other_balance_after": 101200,
+        "stand": [
+          47.5,
+          71.0,
+          39.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "turret_head",
+        "balance_before": 83700,
+        "balance_after": 83800,
+        "other_balance_before": 101200,
+        "other_balance_after": 101300,
+        "stand": [
+          40.5,
+          71.0,
+          51.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_alley_courts",
+        "balance_before": 83800,
+        "balance_after": 83300,
+        "other_balance_before": 101300,
+        "other_balance_after": 101300,
+        "stand": [
+          92.5,
+          71.0,
+          66.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "turret_base",
+        "balance_before": 83300,
+        "balance_after": 83400,
+        "other_balance_before": 101300,
+        "other_balance_after": 101400,
+        "stand": [
+          86.5,
+          71.0,
+          68.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "turret_muzzle",
+        "balance_before": 83400,
+        "balance_after": 83500,
+        "other_balance_before": 101400,
+        "other_balance_after": 101500,
+        "stand": [
+          40.5,
+          73.0,
+          37.5
+        ]
+      },
+      {
+        "kind": "craft",
+        "id": "deployable_turret",
+        "balance_before": 83500,
+        "balance_after": 83500,
+        "other_balance_before": 101500,
+        "other_balance_after": 101500,
+        "stand": [
+          17.5,
+          73.0,
+          34.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "skill_deployable_turret",
+        "balance_before": 83500,
+        "balance_after": 82050,
+        "other_balance_before": 101500,
+        "other_balance_after": 101500,
+        "stand": [
+          33.5,
+          62.0,
+          10.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "orange_basketball",
+        "balance_before": 82050,
+        "balance_after": 82150,
+        "other_balance_before": 101500,
+        "other_balance_after": 101600,
+        "stand": [
+          104.5,
+          71.0,
+          40.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "striped_basketball",
+        "balance_before": 82150,
+        "balance_after": 82250,
+        "other_balance_before": 101600,
+        "other_balance_after": 101700,
+        "stand": [
+          97.5,
+          78.0,
+          39.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "basketball_flavored_basketball",
+        "balance_before": 82250,
+        "balance_after": 82350,
+        "other_balance_before": 101700,
+        "other_balance_after": 101800,
+        "stand": [
+          134.5,
+          71.0,
+          40.5
+        ]
+      },
+      {
+        "kind": "part",
+        "id": "basketball",
+        "balance_before": 82350,
+        "balance_after": 82450,
+        "other_balance_before": 101800,
+        "other_balance_after": 101900,
+        "stand": [
+          96.5,
+          71.0,
+          89.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_yard_cafeteria",
+        "balance_before": 82450,
+        "balance_after": 81450,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          97.5,
+          71.0,
+          32.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_medical_yard_south",
+        "balance_before": 81450,
+        "balance_after": 81200,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          98.5,
+          79.5,
+          32.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_yard_courts",
+        "balance_before": 81200,
+        "balance_after": 79950,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          91.5,
+          72.0,
+          49.5
+        ]
+      },
+      {
+        "kind": "door",
+        "id": "door_the_deep_basement_corridor",
+        "balance_before": 79950,
+        "balance_after": 78950,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          97.5,
+          64.0,
+          -11.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_the_baller",
+        "balance_before": 78950,
+        "balance_after": 77750,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          130.5,
+          71.0,
+          58.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_double_barrel_shotgun",
+        "balance_before": 77750,
+        "balance_after": 76420,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          98.5,
+          71.0,
+          40.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_nail_gun",
+        "balance_before": 76420,
+        "balance_after": 75600,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          107.5,
+          78.0,
+          16.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_rail_gun",
+        "balance_before": 75600,
+        "balance_after": 74780,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          99.5,
+          64.0,
+          9.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_rifle",
+        "balance_before": 74780,
+        "balance_after": 74280,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          55.5,
+          79.0,
+          3.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_rocket_launcher",
+        "balance_before": 74280,
+        "balance_after": 73380,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          46.5,
+          71.0,
+          15.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_shotgun_corridors",
+        "balance_before": 73380,
+        "balance_after": 72880,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          125.5,
+          64.0,
+          8.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_rifle",
+        "balance_before": 72880,
+        "balance_after": 72380,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          55.5,
+          79.0,
+          3.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_shotgun_shower_room",
+        "balance_before": 72380,
+        "balance_after": 71880,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          50.5,
+          71.0,
+          -10.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "weapon_sniper",
+        "balance_before": 71880,
+        "balance_after": 71080,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          132.5,
+          78.0,
+          9.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_leather_chest_and_boots",
+        "balance_before": 71080,
+        "balance_after": 70780,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          109.5,
+          71.0,
+          -0.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_leather_helmet_and_leggings",
+        "balance_before": 70780,
+        "balance_after": 70480,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          106.5,
+          71.0,
+          16.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_chainmail_chest_and_boots",
+        "balance_before": 70480,
+        "balance_after": 69930,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          123.5,
+          78.0,
+          -14.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_chainmail_helmet_and_leggings",
+        "balance_before": 69930,
+        "balance_after": 69480,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          92.5,
+          71.0,
+          16.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_iron_chest_and_boots",
+        "balance_before": 69480,
+        "balance_after": 68330,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          37.5,
+          73.0,
+          17.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_iron_helmet_and_leggings",
+        "balance_before": 68330,
+        "balance_after": 67280,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          18.5,
+          71.0,
+          52.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_diamond_boots",
+        "balance_before": 67280,
+        "balance_after": 65480,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          74.5,
+          62.0,
+          10.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_diamond_chestplate",
+        "balance_before": 65480,
+        "balance_after": 62980,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          63.5,
+          71.0,
+          77.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_diamond_helmet",
+        "balance_before": 62980,
+        "balance_after": 61180,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          23.5,
+          71.0,
+          20.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "armor_diamond_leggings",
+        "balance_before": 61180,
+        "balance_after": 58930,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          82.5,
+          71.0,
+          81.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_extra_health",
+        "balance_before": 58930,
+        "balance_after": 58430,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          115.5,
+          78.0,
+          25.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_extra_weapon",
+        "balance_before": 58430,
+        "balance_after": 56930,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          109.5,
+          78.0,
+          10.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_fast_revive",
+        "balance_before": 56930,
+        "balance_after": 56430,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          90.5,
+          71.0,
+          -5.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_flame_bullets",
+        "balance_before": 56430,
+        "balance_after": 55680,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          112.5,
+          71.0,
+          34.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_frozen_bullets",
+        "balance_before": 55680,
+        "balance_after": 54680,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          131.5,
+          71.0,
+          34.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_golden_bullets",
+        "balance_before": 54680,
+        "balance_after": 53680,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          115.5,
+          71.0,
+          76.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_mega_critical_bullets",
+        "balance_before": 53680,
+        "balance_after": 51180,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          61.5,
+          71.0,
+          56.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "perk_quick_fire",
+        "balance_before": 51180,
+        "balance_after": 50180,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          131.5,
+          71.0,
+          -17.5
+        ]
+      },
+      {
+        "kind": "shop",
+        "id": "ultimate_machine",
+        "balance_before": 50180,
+        "balance_after": 48680,
+        "other_balance_before": 101900,
+        "other_balance_after": 101900,
+        "stand": [
+          37.5,
+          71.0,
+          9.5
+        ]
+      }
+    ],
+    "progression_fixture": "Original closed-room state. Funds100000 each, built-in admin regeneration, owned native relocation only to currently open safe source/survey stands, frozen foe movement. No keys/parts/recipes/doors/power/skills are directly granted. All pickups, gates, craft-menu clicks and purchases arrive from actual47 protocol clients.",
+    "native_progression_current": "78/shop/ultimate_machine/2",
+    "native_progression_completed": 79,
+    "native_boiler_drain_ticks": 300,
+    "native_boiler_blazes": 9,
+    "native_parts_collected": 19,
+    "native_part_team_gold_per_player": 1900,
+    "native_manual_recipes_crafted": 4,
+    "native_keyed_and_paid_doors": 24,
+    "native_progression_shop_ids": "armor_chainmail_chest_and_boots,armor_chainmail_helmet_and_leggings,armor_diamond_boots,armor_diamond_chestplate,armor_diamond_helmet,armor_diamond_leggings,armor_iron_chest_and_boots,armor_iron_helmet_and_leggings,armor_leather_chest_and_boots,armor_leather_helmet_and_leggings,perk_extra_health,perk_extra_weapon,perk_fast_revive,perk_flame_bullets,perk_frozen_bullets,perk_golden_bullets,perk_mega_critical_bullets,perk_quick_fire,power_switch,skill_deployable_turret,ultimate_machine,weapon_double_barrel_shotgun,weapon_nail_gun,weapon_rail_gun,weapon_rifle,weapon_rocket_launcher,weapon_shotgun_corridors,weapon_shotgun_shower_room,weapon_sniper,weapon_the_baller",
+    "native_progression_shop_count": 30,
+    "native_acquisition_progression_validated": true,
+    "native_escape_game_locales": {
+      "PrisonProbeA": "en_us",
+      "PrisonProbeB": "zh_cn"
+    },
+    "escape_game_fixture": "Continues real closed-room79step acquisition. Funds/admin regeneration/safe source relocations were acquisition fixtures. Escape equips both players with base-identity Ultimate Zombie Zapper, diamond armor, Extra Health7/Quick Fire/Fast Revive as explicit loadout fixtures. Original native foe movement is restored; no enemy freeze, direct damage/kill, spawn quotas, timer or ammo mutations during battle. Clients aim and fire actual held NBT packets. At elapsed2300ticks the teammate is directly injured to verify a DOWNED participant remains included in victory. Not original-server balance or rendered-client acceptance.",
+    "native_escape_game_samples": [
+      {
+        "age": 71,
+        "waves": 1,
+        "encounters": 20,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 120,
+        "ammo_b": 120
+      },
+      {
+        "age": 171,
+        "waves": 1,
+        "encounters": 20,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 117,
+        "ammo_b": 117
+      },
+      {
+        "age": 272,
+        "waves": 1,
+        "encounters": 20,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 109,
+        "ammo_b": 109
+      },
+      {
+        "age": 371,
+        "waves": 2,
+        "encounters": 40,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 105,
+        "ammo_b": 105
+      },
+      {
+        "age": 472,
+        "waves": 2,
+        "encounters": 40,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 98,
+        "ammo_b": 98
+      },
+      {
+        "age": 571,
+        "waves": 2,
+        "encounters": 40,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 89,
+        "ammo_b": 89
+      },
+      {
+        "age": 672,
+        "waves": 3,
+        "encounters": 60,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 84,
+        "ammo_b": 84
+      },
+      {
+        "age": 771,
+        "waves": 3,
+        "encounters": 60,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 78,
+        "ammo_b": 78
+      },
+      {
+        "age": 872,
+        "waves": 3,
+        "encounters": 60,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 69,
+        "ammo_b": 69
+      },
+      {
+        "age": 971,
+        "waves": 4,
+        "encounters": 80,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 63,
+        "ammo_b": 63
+      },
+      {
+        "age": 1072,
+        "waves": 4,
+        "encounters": 80,
+        "pending": 0,
+        "actor_hp": 46.44,
+        "other_hp": 48.0,
+        "ammo_a": 56,
+        "ammo_b": 56
+      },
+      {
+        "age": 1171,
+        "waves": 4,
+        "encounters": 80,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 47,
+        "ammo_b": 47
+      },
+      {
+        "age": 1271,
+        "waves": 5,
+        "encounters": 101,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 38,
+        "ammo_b": 38
+      },
+      {
+        "age": 1372,
+        "waves": 5,
+        "encounters": 101,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 30,
+        "ammo_b": 29
+      },
+      {
+        "age": 1472,
+        "waves": 5,
+        "encounters": 101,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 20,
+        "ammo_b": 20
+      },
+      {
+        "age": 1571,
+        "waves": 6,
+        "encounters": 121,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 12,
+        "ammo_b": 12
+      },
+      {
+        "age": 1671,
+        "waves": 6,
+        "encounters": 121,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 6,
+        "ammo_b": 6
+      },
+      {
+        "age": 1771,
+        "waves": 6,
+        "encounters": 121,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 0,
+        "ammo_b": 0
+      },
+      {
+        "age": 1871,
+        "waves": 7,
+        "encounters": 141,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 0,
+        "ammo_b": 0
+      },
+      {
+        "age": 1971,
+        "waves": 7,
+        "encounters": 141,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 48.0,
+        "ammo_a": 0,
+        "ammo_b": 0
+      },
+      {
+        "age": 2071,
+        "waves": 7,
+        "encounters": 141,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 47.012,
+        "ammo_a": 0,
+        "ammo_b": 0
+      },
+      {
+        "age": 2171,
+        "waves": 8,
+        "encounters": 161,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 47.012,
+        "ammo_a": 0,
+        "ammo_b": 0
+      },
+      {
+        "age": 2271,
+        "waves": 8,
+        "encounters": 161,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 47.012,
+        "ammo_a": 0,
+        "ammo_b": 0
+      },
+      {
+        "age": 2351,
+        "waves": 8,
+        "encounters": 161,
+        "pending": 0,
+        "actor_hp": 48.0,
+        "other_hp": 1.0,
+        "ammo_a": 0,
+        "ammo_b": 0
+      }
+    ],
+    "native_escape_game_current": "2/elapsed2400/encounters161/pending0",
+    "native_escape_purchase_price": 7500,
+    "native_escape_seal_blocks": 12,
+    "native_escape_game_observed_ticks": 2400,
+    "native_escape_game_encounters": 161,
+    "native_escape_game_wardens": 1,
+    "native_escape_game_waves": 8,
+    "native_escape_downed_teammate_won": true,
+    "native_escape_encounter_keys": [
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/0/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/1/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/2/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/3/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/4/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/warden",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/5/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/6/window_29/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_11/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_11/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_11/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_11/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_11/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_12/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_12/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_12/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_12/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_12/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_28/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_28/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_28/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_28/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_28/4",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_29/0",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_29/1",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_29/2",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_29/3",
+      "prison/escape/58c893e0-4c0b-4369-847a-62dec1f0aaac/7/window_29/4"
+    ],
+    "native_escape_match_record": {
+      "schemaVersion": 1,
+      "matchId": "5ac9c5b1-5675-4e98-a57f-1810d04154f5",
+      "profileId": "prison_v1",
+      "profileRevision": "4acb15bf91acef8b5e086f71bb3a26edf0bd5f8ee78dbacd3049d5e567347749",
+      "difficulty": "rip",
+      "seed": -1338097456493679857,
+      "startUtc": "2026-11-03T10:56:17.235Z",
+      "endUtc": "2026-11-03T11:00:02.976Z",
+      "durationTicks": 4334,
+      "terminalReason": "PRISON_ESCAPE",
+      "outcome": "WON",
+      "ranked": false,
+      "roster": [
+        {
+          "uuid": "974ab72c-1f7a-360b-877f-5e389e95c93b",
+          "name": "PrisonProbeA",
+          "zombiesKilled": 52,
+          "roundsSurvived": 0,
+          "doorsOpened": 20,
+          "windowsRepaired": 0,
+          "teammatesRevived": 0,
+          "deaths": 0,
+          "timeSurvivedTicks": 4334
+        },
+        {
+          "uuid": "2ee0ef23-20c1-3951-9237-b6e446b34dde",
+          "name": "PrisonProbeB",
+          "zombiesKilled": 63,
+          "roundsSurvived": 0,
+          "doorsOpened": 0,
+          "windowsRepaired": 0,
+          "teammatesRevived": 0,
+          "deaths": 0,
+          "timeSurvivedTicks": 4334
+        }
+      ]
+    },
+    "native_escape_game_validated": true,
+    "graph_retired": true,
+    "status": "passed",
+    "native_player_game_validated": false,
+    "client_render_validated": false
+  },
+  "source_snapshot": [
+    {
+      "path": "tools/prison/native-arena/prepare.py",
+      "sha256": "7cdebfd8f9cbf23c95a3886ca4e91e778e307dbd2077bfe408f234f0579e4f79"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonArenaProbe.java",
+      "sha256": "b00f620952c064c84b9afd4c0032976934b1640ce3fb567eefdc4b972123d578"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/bootstrap/RuntimeConfiguration.java",
+      "sha256": "e5b67bee55241c8b444b378dffb2ca756f4216ed219a5c0b1589d44fd2e9bdd9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "b67246cc002b928f096d90232bdec2b3b043da86a2b1e05e6321e225ae5906f0"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/resources/profiles/prison_v1/profile-manifest.json",
+      "sha256": "53a1ce440d2bf1458f058597d6179f6e644fee8fc454ff4d2f23a79ffead0150"
+    },
+    {
+      "path": "docs/implementation-kit/prison/template-manifest.json",
+      "sha256": "07b1fc699fcfbb6b4f3d2acbf1cb98b2134b530b70177e48f8776407cf95dd51"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonProgressionProbe.java",
+      "sha256": "8d41a86309fe5ab3b436e4a9f8b4c98c48e5494ada5a0f9e71410a528e5f6336"
+    },
+    {
+      "path": "docs/research/prison/extracted/native-gate-motion-result.json",
+      "sha256": "c711a65ab8a29316002b92c071220ae2e7e403cacc0838c1feb59cb1f66da757"
+    },
+    {
+      "path": "docs/research/prison/extracted/native-workbench-result.json",
+      "sha256": "a860d9fc21366625da4811734b793fa5cb76acb6b5f67ec594e826d10dde5f94"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonCommerceProbe.java",
+      "sha256": "22211a61ebfc52d2c201525b679aecd62064496046df171f5a1ac2ac8a5b1a42"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/ArenaEconomyServices.java",
+      "sha256": "3dbc27b58afc4b9dee4aa6d492ebf3b4e26bb93c83d92efb8194a4a7d3bced22"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/ChestController.java",
+      "sha256": "7c82234788fec5baeebf29a9f16d5ddf939280531fb731060608e9ef3ff26d98"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/TeamMachineService.java",
+      "sha256": "1d6d2ed89aab089837e11ed57a1156168780d7174e688f260bb2595283d6eb5e"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonSecretProbe.java",
+      "sha256": "394a8e190e3a98cafa9742f47b445ad307cb8139a16905f79095e598322df093"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonLifecycleProbe.java",
+      "sha256": "0450d832f55ddb696573e0e307744037c469f43c86b3c82e92a3f96a48ef21d3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/LifeStateMachine.java",
+      "sha256": "7f2ccb76c3cc5690921b6c2e6334ad81788dfea991047c543cb425f04b22d3bc"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/Loadout.java",
+      "sha256": "767a202691abf5e82c10ecde0044f4ee990f171abdbcde71feb1515b9fd996a4"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonEscapeGameProbe.java",
+      "sha256": "db2528cf1de06264d58c354fdc3563a6593e070f84beeee81f41ed4e0be9153e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonEscape.java",
+      "sha256": "5b56104dfbaf835bd91c19f9328d0c24fd7b27f906f9220512117ba6d50c543e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonEscape.java",
+      "sha256": "793fc7d1e9623e840bf428f0a8f8344e30935baa0819bc7e203f7bf51663911e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/HudRenderer.java",
+      "sha256": "241932e90d6025f22902317a626bd71f77ca285fd428281ea62e8dad03dd70d8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/SidebarLine.java",
+      "sha256": "c02af0cee1f106d6decdc03d200434ffffed77addd189460c3553b1c89b339a3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/TextCatalog.java",
+      "sha256": "3a97f5e8bce30e06a32453452f37e58ae7039c7c7cf02f55ddc924f82be834aa"
+    },
+    {
+      "path": "tools/prison/build-profile.py",
+      "sha256": "07ff1cf79ef4f3a8271c46801ab0a97aa7fd6ba9319fe87275fda2df0c4dd9ef"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonSurvivalGameProbe.java",
+      "sha256": "3fdbba5a1094218994468c5588769ff718b2e3de82250bbe52ab112c4ccc8ebd"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonPreferenceFixture.java",
+      "sha256": "0b7e42a64386fe8ea916b5a8483da64e26ec9650f93737d04ca11d7e92e9a71e"
+    },
+    {
+      "path": "tools/prison/native-arena/clients.py",
+      "sha256": "7aeb483eb5f1cb15063a4379d5690cef3594c3ab869623102ef034ff6f321b53"
+    },
+    {
+      "path": "tools/prison/build-teleporters.py",
+      "sha256": "8edfd801af01db46f81f296f12a978efc5161d9eb7fa4d5b57de43de78a2d360"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonTeleporterContent.java",
+      "sha256": "61ce7710c3e8323de9affb19890651d5dd7c59e0aa6fa1b899a717af9a9fdaf9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonTeleporterAccess.java",
+      "sha256": "0cfd5ab003959593ae5e40a081c731d2e6f261e3331147b68549f44dd4dd1f13"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonTeleporters.java",
+      "sha256": "5b328a62ae09f4c2bef4453dc2e4914de486dd69a607f99ae1914751ec862720"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonTeleporters.java",
+      "sha256": "d7cc976cd950090f1cf53346c361ea71242b20aee15df7740f61036c16bf1a0a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaPlayers.java",
+      "sha256": "1558928d8fe36d0664f651992e3ce43183e26444bf3c6d42d20ef87ef4c3f6d0"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaInput.java",
+      "sha256": "77675199e2cddf7788fe594b0569d694b00f2e25bfe57f6692098c309e02c6c5"
+    },
+    {
+      "path": "tools/prison/build-boiler.py",
+      "sha256": "a37ba6a680dfba98c1153555333ca226fcda6646edee0249f6baa949270b724f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonElectrocution.java",
+      "sha256": "eaad275e0649191858bedd1f9875dcdf412aefdf14f51e8c9eca159843f2104a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/StandingSpace.java",
+      "sha256": "833bfc1eac0157efea47045de27dc14cf48b4ee1c4e3f930c6944928425cc7f6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/ArenaPlayerBridge.java",
+      "sha256": "08256d28b761c1b5c3b4f18a8918544aa8e063f18c01877fcbf715e28d32e7b6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonBoiler.java",
+      "sha256": "aef8bf38216353dc8e6350a10d4277e4a1c6f8ec27e974afa3f4baaee513ef35"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaMessages.java",
+      "sha256": "608c36744aa7d90a6d220f1bae9b4fda5febe4717200777a3e12d9cefbd3b8c2"
+    },
+    {
+      "path": "tools/prison/build-skill-runtime.py",
+      "sha256": "377a006a5817eb7f26d125f3a9666478d24edded936358eec14bc685581c4aec"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonSkillRuntimeContent.java",
+      "sha256": "10902339d82443462a9f179cf4f4ab07b71b9a09c75f437c21a0b4864623cd2d"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonLightning.java",
+      "sha256": "5c16ba663618e5eba5658f57d5246f4e02dc4834111de6bb0379d19a3822b8ef"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonHeal.java",
+      "sha256": "7a7047badc6c75b8fbcf530fe075e058674e4c8704459bbca8678ac0f18dc7ad"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonTurrets.java",
+      "sha256": "1a38582d2b8585b66c67e8eb29cb36971ce60bebcaf77036e78909b46b4486a6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/PrisonTurretProgress.java",
+      "sha256": "495c8527e2556b95dbd5c0e99715468ad50846b29863ccba000f123bc1e37fd2"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/DamageService.java",
+      "sha256": "2ed1e23f049b01a5f4409ab2b12f18720fa7e71f7e625a2bcde4b77cdf0fc669"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/ArenaCombatServices.java",
+      "sha256": "b74d458924aaebe4b76f0cdf7ab944bb318692ce770c93d99674bee1797dcad8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonSkills.java",
+      "sha256": "4309d81f753849dd00c79090bf6eb37ed3d63886ece2bb8d07f0b5b488ae7130"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaPresentation.java",
+      "sha256": "d9a4d3b39bc7caedb861b9fb43f16bba2f25c0d9c35a185c55bad3770cd4af95"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/ZombiesPlugin.java",
+      "sha256": "523422582b0bce9ec65685e749f7b953558961c89621d5c380719bee1ec5190e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/api/ZombiesJoinEvent.java",
+      "sha256": "5af928dfbb58d0696cbdd526f0da5b936928eb99a14a7918602d4e573fe6c072"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/CombatMath.java",
+      "sha256": "a3fbdf3e1311195f9b434837908e8b3bb1cb5b01bdd9b71f90a01006240a31d8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/EnemyCombatService.java",
+      "sha256": "ff4512a5df9096facfc3830a2f846bf6ea4607f23501fa5b3f5d7eccd0bae69b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/Hostile.java",
+      "sha256": "a747057767d9c8aeb260bdc39b619c78bff244fa042a9a1e258d08d42f445d5a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/PrisonWardenAbilities.java",
+      "sha256": "5f0f4529f778dc7c70c2d3127c290616e6ed9e4661ef687d5b29dd62bca4d095"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/RayQuery.java",
+      "sha256": "dd837f926369ab8aba8aba9d385344f526ee4d9e08c09e9c1580f94c9506c681"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/SphereSweep.java",
+      "sha256": "c754d8267242abce94d512466727caed33af259010e6d01484d77d424a616333"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/combat/StatusService.java",
+      "sha256": "cdc67dfddbe8bed52d396715016a014105696a8687afe3ae1cece698c546ecbb"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/ArenaClock.java",
+      "sha256": "1d9fdf975504e2ff4fb62b22d4d8f81527b5714d5115814d3a1bf8b4d988b9f9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/BlockPos.java",
+      "sha256": "0e1c8c098e5574b00451cc500f20388cf904252326387e9ee91bc9ae9e6d953e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/Bounds.java",
+      "sha256": "b3bd395598dfe58b96c48ccae9db7c8d6ac424f91d75ed328142aa4e0769ab50"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/Checks.java",
+      "sha256": "795e32570dd1bfa71d3b5040d2955a7cc241d910f25bf03b6ecb21c2a65019f4"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/DeterministicRandom.java",
+      "sha256": "03619370e16a2a0d3981f7d3cbca08a5f927ff715b24b47799bf13a27f27354f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/GameMap.java",
+      "sha256": "c08d5634c58ca915d4f261c16bbd6ba154985daa6fa52d959b7bd0dce254f4da"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/InputQueue.java",
+      "sha256": "d86fd08e8851e11415e8908fd9c070d1f8ee369b76b9dccab26cbdb196be11df"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/MainThreadDispatcher.java",
+      "sha256": "b4602fdccabc545388a0b46df8146a57a3a7fdd38f45d62d7c57e9536a7e6715"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/ReasonCode.java",
+      "sha256": "866a3e71122a8b7c95b15d5005b5dbb0872f27764b8bb9d5331b046b2d70d03e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/core/Vec3.java",
+      "sha256": "9112c61d9fad0a3c1ee2efe98c756a6d4d1241f7000f4ca0b4609cbdbea66265"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ArchiveModelContent.java",
+      "sha256": "2c7e205d77a59c8b50960df236532ffb2ccc0ffb038fd4cd0fc124b05692bf6f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/BadBloodContent.java",
+      "sha256": "140038d3d817c0466b7b6368b12cb12a24f8bb09d4512973a147823dd91121c3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ChestContent.java",
+      "sha256": "57bc9d62cd03b6b100578d4605e4fc7226503edd878c180acfb846e1a41c924e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ConfigSchema.java",
+      "sha256": "cded353a7acc317faaf3a0920687e2720bf600fd4c8b3e2532efe4e03e3a702a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/DefinitionCompiler.java",
+      "sha256": "e801e470112849a0a34ddc255e1e99b92469dd6565427d7d8639cce3c26f3d17"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/DefinitionException.java",
+      "sha256": "a9a757d17a9414bfe0b1d03c739ef1ad661951f9f2150c6dbf67a06383ea01f6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/DefinitionSource.java",
+      "sha256": "2a23ec35c452aec3a1ffd9ff90e2c5c7dd03d5f42febfa30ba3d3db540d3e845"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/EffectContent.java",
+      "sha256": "365ecfffb817ed2580fd8313dda7f658c17bb59d944762a9a9fb7ab227f3a65f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/HologramContent.java",
+      "sha256": "80aca6d9b4af44d0fd9c52705b7d389335a73d170df4bb0235ac23bc48fac130"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/JsonFields.java",
+      "sha256": "c5d62bb6c4ca952fc15a9f0f88493d92bd318f328c15cfb0498e0ddb0888b135"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/MobAppearance.java",
+      "sha256": "5edfbf7e45eed952c40aaa922c5d3d9c22477d52fb3cd191bfd4f713ebedb6c7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/MobContent.java",
+      "sha256": "eb6535378394627f85b40e02777403df00141fad165f7368c2c4a94521c02438"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/MobDefinition.java",
+      "sha256": "68430860fc2c13b30206dc9f699f15386d2faf08d149bb7b7549b57cdcfcd204"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/MobSkill.java",
+      "sha256": "98c92b5259af53f72280d503e75396743015febb684e759664baafec71e69201"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/MobSpawnRule.java",
+      "sha256": "01c305be677825f477eab9ea6d54fcd0b3803fd7b14735fb578ce5098df4e2c9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PowerupContent.java",
+      "sha256": "5d097ed373c68a17f783286213e1e3929b53c608a8535e26f8d69a73ea556101"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonBlackHoleContent.java",
+      "sha256": "06953a149172105b5d36d060a9b7a514fa40ddbee8f7aac26f7589ab08dc7fd5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonBoilerContent.java",
+      "sha256": "3f2df2976dd7bee9ab11f5d7e37e5c358babab918d6a85226f4c851299dcc32b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonBuildableContent.java",
+      "sha256": "2104a8ebc64f68f9e720b280f34f1c3b48fdb69d26669fc07e32a795b58dec94"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonCraftingContent.java",
+      "sha256": "7f660e90d109cb5f88577775ff437ca5c141b2a10124940b7505eb8f036b094b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonEnemyContent.java",
+      "sha256": "c5a6c7619f34d40d10f56488a1743ac661c327f0ffa28f6c8dedaa9878eea356"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonEscapeContent.java",
+      "sha256": "5e541ad542cf9fd9188f34098b39d8897a1756e97ad5880fdd66b3bb8579bd22"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+      "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonTurretContent.java",
+      "sha256": "15c6f9e0bb3be554e0945fe9e1b6c7a71cceae91ca1540d86de429723f3eaa34"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWardenContent.java",
+      "sha256": "101bdfe43bb1ddd63265195571a833635da26fcd4ee95a1a03e3ddfa06537130"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+      "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ProfileCatalog.java",
+      "sha256": "7cee75b158f731b0b42ae0825cf5281b458276cb3bf220012f3326090c0bb7fa"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ProfileCheck.java",
+      "sha256": "82a36f908fcb3f409728a5c7dceb4ec9a5194bc0964af4483799b41d5a80ed20"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ProfileSnapshot.java",
+      "sha256": "0e493c04bab2b0d3da6371d6110898396fb5db5be9ee5a3630d48a7b110f5a11"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/RoundDefinition.java",
+      "sha256": "b4371b4265344f9eaf4dd42ea7a8d14f72fca60838a856c0111a178434314353"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/ShopContent.java",
+      "sha256": "2c34d11de884bf8957d93c8b205b73624b42d680e58b01f4da67959b65e08926"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/SkillDefinition.java",
+      "sha256": "f1570205c99b2fceaa5a66a42fcedc39f265951be150d557f7a1be0f8c64179e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/SpatialDefinition.java",
+      "sha256": "e9d519f39d0260cae5cd8a5b70ef93a07357574726a9885043bb86e2d04add00"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/TeamMachineContent.java",
+      "sha256": "3a57cbb5f3a3c3abb87c5b1cc8d676485cb71b3384ef36ff69ff436d322cb3b3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/UiContent.java",
+      "sha256": "11289242625f34b3ad2d6146d614ed75b8d74adcc65af28f9923ff8ad1a2cad2"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/WeaponDefinition.java",
+      "sha256": "d663be4307758188bed6109755dbd903f9b5d803b9ae27a1b870647a314508d9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PowerupController.java",
+      "sha256": "3a3c9ce4fd5b8f0fe84208743bfc408fa56f5b36bcc3f9edec671ddc63d93b46"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+      "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/ShopService.java",
+      "sha256": "d1639dbbe90ebc4bebc67086155ef3849ab5dd365f10668aeb030acb99a725f6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/TransactionService.java",
+      "sha256": "28ed8f3ad0a38a8ba343e48da0e64731889ee46b3b3d05e3a92004681e354a18"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/economy/Wallet.java",
+      "sha256": "9d11dad0342ad929f85228fb63efdf419f806152ea0cbdc861b41448ec7433a1"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/ArenaEventLoop.java",
+      "sha256": "68929d2d39f76d562ccacd218c69546ab288d68bb52ced07e9b4f242d84ab652"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/ArenaManager.java",
+      "sha256": "f81ac224132d7f1c0d254c270d89499f66790d798116c7b46b3b73c126a8b659"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/MatchStateMachine.java",
+      "sha256": "855094fa394a706391fb90383a13a843d05824fadeb5f55cd7a5073908d2c4d4"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/match/RoundScheduler.java",
+      "sha256": "2998bcc34b4bc5bae66e724f2d2ae3991ed506df459e73cf2e75daf3e4621ff4"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/mob/MobAiService.java",
+      "sha256": "c7ff667a5c553a1073959e3a00c26718c19b607e91472c771486a12a3e560404"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/mob/MobLifecycleService.java",
+      "sha256": "2b2a97a648bdede5b255ac7c1aab320dbd348a54c6fb5a786e0b96172298d23f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/mob/MobSpawnPlacement.java",
+      "sha256": "543d51cd5e73939025dc3ab3b89f9a1ca77b723e20b284d375431046cf25d387"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/AtomicJsonStore.java",
+      "sha256": "29c71c4a97d0fdfee8f60e7c2110fceea775e84d7b8c3888044d690e92d4e057"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/BinarySnapshot.java",
+      "sha256": "68965e7f04a7df2889d4267f4ec570496e3b0d73df9cb8d594dae1c53cc861a3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/CanonicalJson.java",
+      "sha256": "66fcb2ab469b83273635c943d6af0387b306978f95a2b22f8d87ce4bb201e038"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/ItemSnapshot.java",
+      "sha256": "ee4d3504797dd3ebefa9180d834117cfc1ac74a5d42a6546f2f28e5941b0b463"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/MatchRecordStore.java",
+      "sha256": "62af21c4258e92fb7f59f22e44cb67d1097820d24fd504b813a2b38ea961f5dd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/OperationsLog.java",
+      "sha256": "0313d3ffa98728856c53e780f6d677ca728bace48420a5e054c942c57bb8ad14"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/OriginalStateComparison.java",
+      "sha256": "e3c9a34a7c84af4dd0d923bae20bfd747d1fa5d04eff541a30eea38593bed759"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/PlayerRestoreStore.java",
+      "sha256": "5bc317a0bebb28efbcca4ecc49a34f1bba32299534e6e69f249b639da427be25"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/PlayerSnapshot.java",
+      "sha256": "560febf584d0a780222bb1ae58e4c5579a4d040086635c95fa1651d1cbebba84"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/RecoverySupervisor.java",
+      "sha256": "7ff5942372914c34dc3bb906f5bb481fb22201a0b0aa828ef9c30d4e5554cbbb"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/RestoreCoordinator.java",
+      "sha256": "3204169960ccb2f6edc9f41f4512c433fd8da757dbe6e01642b297c2b7b2d821"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/RestoreRecord.java",
+      "sha256": "dceec049bd43b0b5b9aac433f6111d2bd2e6b7b0b204b38ef4fc771dea701e56"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/RoundLeaderboardTotals.java",
+      "sha256": "2c4942b0eaa139f6348742102a9cd4abcfc796332158531cf83c8fa5104da8ed"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/persistence/SnapshotJson.java",
+      "sha256": "377ba20eabac8327c61c54fedf51ea1ddec9298d722710771520b6ce632e08f9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/CollisionWorld.java",
+      "sha256": "63ede190e0ebd5cde90e35a083a026945b4ef30393efe4aa43c763e49126d81d"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/AcknowledgedPacketOutput.java",
+      "sha256": "bf6b69f8712428a34a7b47566d9b0308df7b5d02c8e7f400a31e9e94ffc5e6f7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArchiveModels.java",
+      "sha256": "8db8267fe202f716e25de6702b27aa664e58b6f27636c2e515e6b2420de32cb2"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaDirectory.java",
+      "sha256": "4a3762d03ed40b9552d0b9286475cc214d7022b147c362412413894be39d1618"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaDisplays.java",
+      "sha256": "f0bb6226947336aa34ff522acfcc745609a96bb77f3a81faed6f1807158be957"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaFactory.java",
+      "sha256": "809750842bb57529af0c725619ebc6523f851d1dbfe3384ce66ea175a33960d9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaMenus.java",
+      "sha256": "1fe48e110786c29f7def4f136355ced4e9e8eed899102477e91ac9a4a5de3794"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaRecords.java",
+      "sha256": "3409599005d3eb36b839d24570cc8a9f44504a5a284c726776f689effebb3093"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaViewers.java",
+      "sha256": "d7a683c8e18d725c8b840e4f6035a42fc9581dad1d0da361878dfab628d67844"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitBookCommand.java",
+      "sha256": "df957b0413795686e5ec40c5d01d60902f442a3ed933aee8c4830382d0d4d02a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitBookPort.java",
+      "sha256": "892ac836ef03e370a6c6ada3d095000abf1f4fe7f79d3860d0a1e2d821f331bd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCollisionWorld.java",
+      "sha256": "7f785f380e195f4c1134c072ed77ca115702e3882fa71828f36f12804d831c8a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCombatPort.java",
+      "sha256": "b07308fb521359d6cb4ffcb6a73398ec2d2e9c06a032d7b5bc87405613eb16e8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCorpseAccess.java",
+      "sha256": "013c98de6f92430a46820a510910f46ced1a2405e8a7d66c98929cff9222f555"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitCorpseCapture.java",
+      "sha256": "0c708549f398187ca24a7d68475178c81fdcfa462ca22b7c1e3f92b05ec46471"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitEconomyPort.java",
+      "sha256": "b41df6400d048599862b81c09fd06553ad27ac35ff49bc618f2fb5f0f52a9049"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitExternalLocations.java",
+      "sha256": "dfb0b423dfb0487e00b8b8be7262e3f036eac4c6977bb3f37d05832d07396180"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitMapMenu.java",
+      "sha256": "cc95bd03912dbfdee825de5877eaa4e375109d2190b4e13495722a8daaf68146"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPlayerSnapshots.java",
+      "sha256": "5fd4787aa382ed3344d358d1c2461518a4e44ae8331d62aca7f56b630a92db74"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+      "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitRecoveryManager.java",
+      "sha256": "b474788d00191c1bc35c982f197359978439f22c955f2a2024e1c12f7211d718"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitRestorePlatform.java",
+      "sha256": "7b82bbe3edd0d4a4be917fc0bffbe01122113fa86cf2ecb948e509b6041ce55b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitSelfConcealment.java",
+      "sha256": "603deb18624e2143987ec77fb72c3b441adbc5a45772fb4eec75747afd22e9d3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitSpectatorMenuPort.java",
+      "sha256": "55448f6810736ce6a44e4e1c66955250f79d69dac67619bbd4104a48b08d29bc"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitUiProjection.java",
+      "sha256": "c36822c34a10e19da9fdfc2d568b93256de0e66ec214190877bd6fbfcb38bbb4"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitVirtualBlockPort.java",
+      "sha256": "bf2da21a112fdd3d324ebf14101dacbf462db85d68257f96d155da3db9fc23af"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitVisibilityPort.java",
+      "sha256": "2e42f3484c3f645baacdc0fccae7240b26477f3c338c383a3d5b67a79b0e90df"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+      "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitZombiesRuntime.java",
+      "sha256": "dcfddd70f7db25111e4cf38c55341f367979540a9675220f9a07a2d6dde6e615"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/ClientChunkTracker.java",
+      "sha256": "dd824c5c0f3c431b2614386ba6691edf7aeabc1dd763bdac1fc75fa48cb2f327"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/ConfirmedChunkWrites.java",
+      "sha256": "6dd045e84f2c4fb40d9cbc14ec8bedc1dc345b500d42e1888085fb97d37ec416"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyCorpseProjection.java",
+      "sha256": "8ca7ea7f22e5c5f3ba20ab96cf7833242977a398f2a5ffbb00e15d8449d88e2a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyCorpseScene.java",
+      "sha256": "cd9f8aa7a0e58013247a7eefdf0f5c0bf8a484881814647027877bb50b47c072"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyCorpseView.java",
+      "sha256": "fae3c7375fda94587028ddb6bacab844e1f22c7a75d5cf02fd9ebb9ef675adef"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyEffectPort.java",
+      "sha256": "53406a3c25f4fcde9936b957ceec1fd91b189dcdb1169d49f77a15707271609d"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyEntityIdAllocator.java",
+      "sha256": "e82f5a513d3851fc7c96d61e0e29359ecd25aaab408e9007426dd53d106badee"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyHologramPort.java",
+      "sha256": "02b6348795675cdd7115c512c644e9a9bd094e14ace831e9fe8c4036e33e1043"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyHudPort.java",
+      "sha256": "a765ac46c853fcd9b026ea1197905da7ce69dcdd10ca495d710bbe7fcecd4c71"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyMapAttributes.java",
+      "sha256": "e95a7a4d7214b258e31204cd2801a21f440cba28de20b6f52001546f241fb68f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyPacketFactory.java",
+      "sha256": "c9780b939cafe1a065f31db898a974219f5aa6abe4e4016daf75c3ab3a0d7dde"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyPacketSender.java",
+      "sha256": "c260839ff205ca699dd85f3a00ee3e3575c442e0a98a9240904477746f7fdbd3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyPlayerMetadataMask.java",
+      "sha256": "b9daa8420f94118c579ce66e9061f84dd6536c64e648b263ab5e7309eb45a3c9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacySidebar.java",
+      "sha256": "6ffffbfa16afb7163203ed03d1358fc9341ea390b7e949997603b5ac743df3b7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/LegacyViewerResources.java",
+      "sha256": "7104f102bdac2aec99edd2e12bfc2e06756e4ebfd02442f3ce9e6dd560c32b53"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeChunkPackets.java",
+      "sha256": "1e7614322e9294172507e84997ea703ec0949f7d927f2c6eb54490f3eaee5978"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeCollisionBinding.java",
+      "sha256": "efd90c912de61f86543b13943798e11a23af6df60d1551032482a2004c69ffec"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobEquipment.java",
+      "sha256": "0d8aaba1e55a4c2445e6ab34b0ea5bc070b0ca5b28d6407088f16142cb91a6a7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobTypeAliases.java",
+      "sha256": "a5690626c04673b2ac0e30eca63b0d6e8dcce643277fc4fca903b2efddb5e421"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativePlayerAssets.java",
+      "sha256": "0b9e27344f5e75c959caa23e1cdf8732ba5a14a315ddfccc527f865947c8f3aa"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeScoreboardSnapshot.java",
+      "sha256": "3a7521080e2bfc068f1c8025d5688b284f97a677d32182b68114a2586e3c6e03"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeUiItems.java",
+      "sha256": "6287bf0839bcdf2a74554102e460c16bf67e82ff38988cad3d34dd0076b004b7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/PacketWriteReceipt.java",
+      "sha256": "d06021ad8f1878a77ad1bc4a0255841a7afc4f4879255af4383bdbe39e3489b3"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/PlayerAssetListener.java",
+      "sha256": "5453c7d6b2db904de65bfe5e11384aa8617da6669a533963542a3d6f56edff97"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/PlayerVisibilityLeases.java",
+      "sha256": "d62acf275cb73fdcd5fc1e50f72d1e82b6ee04b60ef196f52844ce91d8a8c9fa"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/ProtocolChunkTracker.java",
+      "sha256": "db0e84a8de2434a242512c85664a36e8eb9da107d6291d1682a9008a8943df5f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/ProtocolPacketOutput.java",
+      "sha256": "e000a987ced77f3d25611a053507ab20331d3e46c0d112f5a3cf04cfb2c3bada"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/ReceiptWriteObserver.java",
+      "sha256": "7d9808ce171fcb6a403837d3a079f13d6d8a8a8c26b1c99a1f35603efe63c618"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/VirtualBedLayout.java",
+      "sha256": "23955273ba7f02f2252146f1b51ef50af04d9a43112e8dfcc9c6a2a1d8e1e14f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/VirtualBlockOverlay.java",
+      "sha256": "340d2910203ff655a89636d9cc3c6559b3a7103308a93307b457911245e67e36"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+      "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/ConnectionRegistry.java",
+      "sha256": "f1ede06ec1999d17d9e76045c74339a91c3484d9d771ee0bef4569c47b00a8ee"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/PlayerAssetGate.java",
+      "sha256": "45a1ea4d89bcd6b15b5c89bb27d2ed4beea1ef4645524af349db2205e3bfe339"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/PlayerRules.java",
+      "sha256": "adf9abfaaa687d651c4f6ab74c21d2908b16fcada09a5ce10bac7b21bb8fd70a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/PlayerSession.java",
+      "sha256": "162e1ee8391fb4b0543a0769cbe24a8cdc47a944590dbd4e10b18c7675e5ecc7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/SkillInstance.java",
+      "sha256": "63bf55de69aa734d75bdb0c61064bf1c5d0d06107c18a7a407f45906ffa556e8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ArenaEffectScene.java",
+      "sha256": "ddf977e20351d8d3d647135528564b242f15c2e68d4ec8ac5ac6a805ce2f08d0"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ArenaHologramScene.java",
+      "sha256": "e7c4672720d151f7dcfc78abf27a766d4fe8547d06db6524837495e73cd0f520"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ArenaHudScene.java",
+      "sha256": "cae48901148ba826f2b199e793c76d0ae3a3bbb93e53dc0da5a504a294faba8b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ArenaMobEffects.java",
+      "sha256": "4f1fc34fa9deda7a5ba2fe66e9172c80ee5426a94b15316f86eead8f399aa57c"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ArenaStatusScene.java",
+      "sha256": "314623328090ff4eaaf9a863e72f5e729fe1db20b274da60c9067bda433fc472"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ArenaWeaponEffects.java",
+      "sha256": "d5ebb350dbc775f2f2ae8492d998d5a769ad6027c7faf67858668b29c86e6c3d"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/BookController.java",
+      "sha256": "75d347f505a53149aa5581c4cd7b27a5899b2cdb985a55a84beec9d3dd7d2b69"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/BookView.java",
+      "sha256": "7b540c079349f0555d5a5294c0cd3b74ff89b1053fe0a3c53c10ace681665f07"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/EffectGeometry.java",
+      "sha256": "6d37725ac7ea2de9476c6e46e00351d7cbdee685658c0ced7ba2895dbf55a906"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/EffectRequest.java",
+      "sha256": "3ca3372c9a0e15dffb12913f6ccdcb9fda79dd174b7a645711b8dacda8c2c41e"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/HologramRenderer.java",
+      "sha256": "289bc27a88c2e53bbda6da68405db7b042962957e39c4cf0dd0a3e567ddaf2c7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/ItemView.java",
+      "sha256": "1739045987d92238d6b05adeedfb6d8770b81b7c7472693bedb8ceade5bf9c70"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/LeaderboardRenderer.java",
+      "sha256": "60689d04852374c7fec0aedd0dc240da9a2992226a5ac521e04b9b4abcf9603a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/PlayerMenuActions.java",
+      "sha256": "f56a82a4c87adeae7ac96d1b270ca60852e8295c1a16a67662fc80e09b467d9f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/PrisonBuildableFeedback.java",
+      "sha256": "7876597726fb38ca1649386e152f210cb1227865688d9105d5cc5f9638356588"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/PrisonCraftingActions.java",
+      "sha256": "0c432e5457d617b1327ad7655e6b97890d2948bbb1e48cc9bab713fe8fb53b69"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/PrisonCraftingMenu.java",
+      "sha256": "0904dfebaac6846e736339dafd0948fa1eb8d586d8f37313cb1220f68f7356c5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/StatusRenderer.java",
+      "sha256": "329f089df21fc4c00cda122155b5a3c8d8b43fed7304a8f7a95c252ac0a39b4b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/TeamMenuActions.java",
+      "sha256": "e2ef328a220982f19231a97d1b219e09c69b4e6c0a4d016c4a333ae36393ee52"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/UiMenuSessions.java",
+      "sha256": "463e177ac56b7d16adf67929ea63493077d46d39dd90be3536851179543be08c"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/presentation/UiRenderer.java",
+      "sha256": "a598431e25f9bd4fa3e16b1d7872715fc0b8adccd7b970078165ea0a98a01fed"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/WeaponCombatService.java",
+      "sha256": "5cc76f4255a27e0471c985ce9a67c5b19a6b46eb567a10a235e6d615aa822e96"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/weapon/WeaponInstance.java",
+      "sha256": "fbc9a76fe8fc9952706fae39811bf7b6030350c95aee478c080968ac96196d48"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/ArchiveModelPreparation.java",
+      "sha256": "44be1f8bcf18d8bf42f3bc5a5f1570e78f137ce38de538020e9778ba101753fd"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/BadBloodEvents.java",
+      "sha256": "a83bc60a8dc25522663f792c33a5828ee8627a27e0d2ab99368e5a99b6ae8bda"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/ChunkDiskIndex.java",
+      "sha256": "051814b3b8fd4477699fd3939eec1c967fcba67269f44437f35473cf45ebaa2b"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/ChunkPreloader.java",
+      "sha256": "8720d1189dcbc52e439e75cf9abab091f3994e095b821eaa4e39c3563af4f178"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+      "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorService.java",
+      "sha256": "c429577ee46aa99f3ae2aa30fcb0041c1e6da63f15f4275734d4e5365d003968"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/EconomyWorldAccess.java",
+      "sha256": "2be721b915e26cadef88b4c249712ffa48808e96549beee7d891618cc5ddc281"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/ExternalSafePositionQuery.java",
+      "sha256": "a45b6816ee021acae60e93893085933e65f9f2ea3fc6b683273bff09ee4d0cb6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/LegacyBlockState.java",
+      "sha256": "04410dae61112f3c47e8fcd99b1d5e53b90f415a2d229732ad0867d05f4ab430"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/NavigationLeg.java",
+      "sha256": "2eb43a133910442dbd041269d325c7639ebcf5ee3e7124fcf3d031c0e1aff4e7"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonBoiler.java",
+      "sha256": "e34d3b38d7a1182599c344cfcef403ce01bd32f904ba5b6a6335f3422ea5716a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonBoilerAccess.java",
+      "sha256": "4628f09405459a0a5e612725892f5e958dfbc6ff5927e05e18c83669f52f1c5d"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonEscapeAccess.java",
+      "sha256": "3a24ebd6a975196ecb8d98261afca1d87c2e31867483df2deb76a0f733ea8c96"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonEscapeSeal.java",
+      "sha256": "34abe10111578decb9ac0f172bdd65571f6c10010e7da17c9956ef0199b4e19f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonFlood.java",
+      "sha256": "0c78e77b100630c8c17564cd75b2f2ae4a2fc9d885f04fe2c1605abc48270718"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+      "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/RegionGraph.java",
+      "sha256": "c48cc08d7dd194528b604d5056d9df4241fbc228e2577134cb1379856be77849"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/SafePositionQuery.java",
+      "sha256": "4e436b81bd820df380421f764cf6eebe3ac6700d0c482fdf0cc468739a440381"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/TemplateManifest.java",
+      "sha256": "1b09d92cdb44d49bdeb8e970fd313b41acfd0f198b146c03be3ccfa182d250f5"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/WindowBulletPolicy.java",
+      "sha256": "a818ac2db5d864bdbd73b88c1ce3201816a395cadc55583a20cdf27255bbccee"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/WindowService.java",
+      "sha256": "515793274f6c4f85cc23382091363a7584da7268d567f99bc699ea0e981a6e0f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/WorldTemplateService.java",
+      "sha256": "5861ae4b395506d40f66c505cbc3e93d348859628e56216477776fa3a2b9007f"
+    }
+  ],
+  "current_sources_match": true,
+  "artifacts": [
+    {
+      "path": "plugins/ZombiesCandidate.jar",
+      "sha256": "f98cfd2731f04ad6427b846d7ddb030e2f0262cdee4e90837ec75a5363422c9d"
+    },
+    {
+      "path": "plugins/ProtocolLib.jar",
+      "sha256": "95d73b881b5184bbc9629b8b1a6828f0996b754bcaa37197f2d478031cce1683"
+    },
+    {
+      "path": "plugins/PrisonArenaProbe.jar",
+      "sha256": "4817bbce3744d48b1117c4ef9528dc8b8ed701d6eb9078e528d5d91997d7607c"
+    },
+    {
+      "path": "plugins/Zombies/state/preferences/2ee0ef23-20c1-3951-9237-b6e446b34dde.json",
+      "sha256": "ee2e280d55f42a3638bb492c1cbd3d250b5d66571d875d6f16ddd09c87e3d807"
+    }
+  ],
+  "current_production_sources_match": true,
+  "completed_secret_milestone_only": false,
+  "whole_probe_passed": true,
+  "graph_retirement_flag_recorded": true,
+  "result_sha256": "9f31ae4fed1c396e9a3d00b1c74f7ef3271a2106b2a9c59a7641a1a75b5abe85",
+  "closed": true,
+  "owned_world_removed": true,
+  "clients": [
+    {
+      "path": "build/prison/native-escape-game-rip-v1/PrisonProbeA-client.json",
+      "sha256": "515655a8aec853571c15c0d72ccc259a27a4ab93def32cb0e15acc23d34e552b",
+      "result": {
+        "name": "PrisonProbeA",
+        "connection_attempt": 0,
+        "login": true,
+        "pose_receipts": [
+          [
+            75.5,
+            88.0,
+            -4.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            89.5,
+            71.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            101.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            106.5,
+            71.0,
+            6.5,
+            -90.0,
+            0.0
+          ],
+          [
+            119.5,
+            71.0,
+            -4.5,
+            -90.0,
+            0.0
+          ],
+          [
+            128.5,
+            71.0,
+            -0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            116.5,
+            71.0,
+            12.5,
+            -90.0,
+            0.0
+          ],
+          [
+            112.5,
+            71.0,
+            15.5,
+            -90.0,
+            0.0
+          ],
+          [
+            121.5,
+            71.0,
+            32.5,
+            -90.0,
+            0.0
+          ],
+          [
+            74.5,
+            71.0,
+            4.5,
+            -90.0,
+            0.0
+          ],
+          [
+            53.5,
+            71.0,
+            -3.5,
+            -90.0,
+            0.0
+          ],
+          [
+            119.5,
+            78.0,
+            -3.5,
+            -90.0,
+            0.0
+          ],
+          [
+            130.5,
+            80.0,
+            -16.5,
+            -90.0,
+            0.0
+          ],
+          [
+            113.5,
+            78.0,
+            8.5,
+            -90.0,
+            0.0
+          ],
+          [
+            103.5,
+            78.0,
+            4.5,
+            -90.0,
+            0.0
+          ],
+          [
+            127.5,
+            78.0,
+            30.5,
+            -90.0,
+            0.0
+          ],
+          [
+            123.5,
+            78.5625,
+            24.5,
+            -90.0,
+            0.0
+          ],
+          [
+            98.5,
+            80.0,
+            20.5,
+            -90.0,
+            0.0
+          ],
+          [
+            120.5,
+            78.5,
+            36.5,
+            -90.0,
+            0.0
+          ],
+          [
+            53.5,
+            71.0,
+            49.5,
+            -90.0,
+            0.0
+          ],
+          [
+            44.5,
+            71.0,
+            28.5,
+            -90.0,
+            0.0
+          ],
+          [
+            43.5,
+            73.0,
+            22.5,
+            -90.0,
+            0.0
+          ],
+          [
+            27.5,
+            73.0,
+            37.5,
+            -90.0,
+            0.0
+          ],
+          [
+            52.5,
+            62.0,
+            7.5,
+            -90.0,
+            0.0
+          ],
+          [
+            64.5,
+            62.0,
+            1.5,
+            -90.0,
+            0.0
+          ],
+          [
+            67.5,
+            62.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            69.5,
+            62.0,
+            1.5,
+            -90.0,
+            0.0
+          ],
+          [
+            93.5,
+            60.0,
+            -2.5,
+            -90.0,
+            0.0
+          ],
+          [
+            92.5,
+            72.0,
+            87.5,
+            -90.0,
+            0.0
+          ],
+          [
+            68.5,
+            71.0,
+            95.5,
+            -90.0,
+            0.0
+          ],
+          [
+            49.5,
+            72.5,
+            84.5,
+            -90.0,
+            0.0
+          ],
+          [
+            71.5,
+            71.0,
+            84.5,
+            -90.0,
+            0.0
+          ],
+          [
+            17.5,
+            73.0,
+            34.5,
+            -90.0,
+            0.0
+          ],
+          [
+            64.5,
+            78.0,
+            78.5,
+            -90.0,
+            0.0
+          ],
+          [
+            123.5,
+            64.0,
+            11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            114.5,
+            64.0,
+            6.5,
+            -90.0,
+            0.0
+          ],
+          [
+            47.5,
+            71.0,
+            39.5,
+            -90.0,
+            0.0
+          ],
+          [
+            40.5,
+            71.0,
+            51.5,
+            -90.0,
+            0.0
+          ],
+          [
+            92.5,
+            71.0,
+            66.5,
+            -90.0,
+            0.0
+          ],
+          [
+            86.5,
+            71.0,
+            68.5,
+            -90.0,
+            0.0
+          ],
+          [
+            40.5,
+            73.0,
+            37.5,
+            -90.0,
+            0.0
+          ],
+          [
+            17.5,
+            73.0,
+            34.5,
+            -90.0,
+            0.0
+          ],
+          [
+            33.5,
+            62.0,
+            10.5,
+            -90.0,
+            0.0
+          ],
+          [
+            104.5,
+            71.0,
+            40.5,
+            -90.0,
+            0.0
+          ],
+          [
+            97.5,
+            78.0,
+            39.5,
+            -90.0,
+            0.0
+          ],
+          [
+            134.5,
+            71.0,
+            40.5,
+            -90.0,
+            0.0
+          ],
+          [
+            96.5,
+            71.0,
+            89.5,
+            -90.0,
+            0.0
+          ],
+          [
+            97.5,
+            71.0,
+            32.5,
+            -90.0,
+            0.0
+          ],
+          [
+            98.5,
+            79.5,
+            32.5,
+            -90.0,
+            0.0
+          ],
+          [
+            91.5,
+            72.0,
+            49.5,
+            -90.0,
+            0.0
+          ],
+          [
+            97.5,
+            64.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            130.5,
+            71.0,
+            58.5,
+            -90.0,
+            0.0
+          ],
+          [
+            98.5,
+            71.0,
+            40.5,
+            -90.0,
+            0.0
+          ],
+          [
+            107.5,
+            78.0,
+            16.5,
+            -90.0,
+            0.0
+          ],
+          [
+            99.5,
+            64.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            55.5,
+            79.0,
+            3.5,
+            -90.0,
+            0.0
+          ],
+          [
+            46.5,
+            71.0,
+            15.5,
+            -90.0,
+            0.0
+          ],
+          [
+            125.5,
+            64.0,
+            8.5,
+            -90.0,
+            0.0
+          ],
+          [
+            55.5,
+            79.0,
+            3.5,
+            -90.0,
+            0.0
+          ],
+          [
+            50.5,
+            71.0,
+            -10.5,
+            -90.0,
+            0.0
+          ],
+          [
+            132.5,
+            78.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            109.5,
+            71.0,
+            -0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            106.5,
+            71.0,
+            16.5,
+            -90.0,
+            0.0
+          ],
+          [
+            123.5,
+            78.0,
+            -14.5,
+            -90.0,
+            0.0
+          ],
+          [
+            92.5,
+            71.0,
+            16.5,
+            -90.0,
+            0.0
+          ],
+          [
+            37.5,
+            73.0,
+            17.5,
+            -90.0,
+            0.0
+          ],
+          [
+            18.5,
+            71.0,
+            52.5,
+            -90.0,
+            0.0
+          ],
+          [
+            74.5,
+            62.0,
+            10.5,
+            -90.0,
+            0.0
+          ],
+          [
+            63.5,
+            71.0,
+            77.5,
+            -90.0,
+            0.0
+          ],
+          [
+            23.5,
+            71.0,
+            20.5,
+            -90.0,
+            0.0
+          ],
+          [
+            82.5,
+            71.0,
+            81.5,
+            -90.0,
+            0.0
+          ],
+          [
+            115.5,
+            78.0,
+            25.5,
+            -90.0,
+            0.0
+          ],
+          [
+            109.5,
+            78.0,
+            10.5,
+            -90.0,
+            0.0
+          ],
+          [
+            90.5,
+            71.0,
+            -5.5,
+            -90.0,
+            0.0
+          ],
+          [
+            112.5,
+            71.0,
+            34.5,
+            -90.0,
+            0.0
+          ],
+          [
+            131.5,
+            71.0,
+            34.5,
+            -90.0,
+            0.0
+          ],
+          [
+            115.5,
+            71.0,
+            76.5,
+            -90.0,
+            0.0
+          ],
+          [
+            61.5,
+            71.0,
+            56.5,
+            -90.0,
+            0.0
+          ],
+          [
+            131.5,
+            71.0,
+            -17.5,
+            -90.0,
+            0.0
+          ],
+          [
+            37.5,
+            71.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            64.5,
+            78.0,
+            93.5,
+            -90.0,
+            0.0
+          ],
+          [
+            64.5,
+            78.0,
+            93.5,
+            175.41786193847656,
+            80.25504302978516
+          ],
+          [
+            75.5,
+            88.0,
+            -4.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            88.0,
+            -4.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "interactions": 0,
+        "skill_inputs": [],
+        "teleporter_inputs": [],
+        "progression_inputs": [
+          {
+            "step": 1,
+            "kind": "entity",
+            "tag": "part/green_key_pass",
+            "packets": 2
+          },
+          {
+            "step": 2,
+            "kind": "block",
+            "tag": "door/door_cell_block_corridors",
+            "packets": 1
+          },
+          {
+            "step": 3,
+            "kind": "entity",
+            "tag": "part/faded_yellow_key_pass",
+            "packets": 2
+          },
+          {
+            "step": 4,
+            "kind": "block",
+            "tag": "door/door_corridors_visitors_room",
+            "packets": 1
+          },
+          {
+            "step": 5,
+            "kind": "entity",
+            "tag": "part/yellow_ink",
+            "packets": 2
+          },
+          {
+            "step": 6,
+            "kind": "block",
+            "tag": "door/door_corridors_cafeteria",
+            "packets": 1
+          },
+          {
+            "step": 7,
+            "kind": "entity",
+            "tag": "part/sharpened_tool",
+            "packets": 2
+          },
+          {
+            "step": 8,
+            "kind": "block",
+            "tag": "door/door_cafeteria_kitchen",
+            "packets": 1
+          },
+          {
+            "step": 9,
+            "kind": "block",
+            "tag": "craft/yellow_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 10,
+            "kind": "menu",
+            "tag": "craft/yellow_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 11,
+            "kind": "close",
+            "tag": "close/yellow_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 12,
+            "kind": "block",
+            "tag": "door/door_shower_room_cell_block",
+            "packets": 1
+          },
+          {
+            "step": 13,
+            "kind": "block",
+            "tag": "door/door_corridors_library",
+            "packets": 1
+          },
+          {
+            "step": 14,
+            "kind": "entity",
+            "tag": "part/key_pass_blueprint",
+            "packets": 2
+          },
+          {
+            "step": 15,
+            "kind": "block",
+            "tag": "door/door_monitor_room_corridors",
+            "packets": 1
+          },
+          {
+            "step": 16,
+            "kind": "entity",
+            "tag": "part/old_key_pass_printer",
+            "packets": 2
+          },
+          {
+            "step": 17,
+            "kind": "block",
+            "tag": "door/door_medical_bay_corridors",
+            "packets": 1
+          },
+          {
+            "step": 18,
+            "kind": "entity",
+            "tag": "part/red_ink",
+            "packets": 2
+          },
+          {
+            "step": 19,
+            "kind": "block",
+            "tag": "door/door_medical_yard_north",
+            "packets": 1
+          },
+          {
+            "step": 20,
+            "kind": "block",
+            "tag": "door/door_medical_courts",
+            "packets": 1
+          },
+          {
+            "step": 21,
+            "kind": "entity",
+            "tag": "part/broken_key_pass",
+            "packets": 2
+          },
+          {
+            "step": 22,
+            "kind": "block",
+            "tag": "craft/red_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 23,
+            "kind": "menu",
+            "tag": "craft/red_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 24,
+            "kind": "close",
+            "tag": "close/red_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 25,
+            "kind": "block",
+            "tag": "door/door_guards_quarters_yard",
+            "packets": 1
+          },
+          {
+            "step": 26,
+            "kind": "block",
+            "tag": "door/door_guards_gunroom_guards_quarters",
+            "packets": 1
+          },
+          {
+            "step": 27,
+            "kind": "block",
+            "tag": "door/door_guards_gunroom_boiler_room",
+            "packets": 1
+          },
+          {
+            "step": 28,
+            "kind": "entity",
+            "tag": "part/turret_zombie_sensor",
+            "packets": 2
+          },
+          {
+            "step": 29,
+            "kind": "block",
+            "tag": "boiler/boiler",
+            "packets": 1
+          },
+          {
+            "step": 30,
+            "kind": "block",
+            "tag": "door/door_boiler_room_the_deep",
+            "packets": 1
+          },
+          {
+            "step": 31,
+            "kind": "block",
+            "tag": "shop/power_switch",
+            "packets": 1
+          },
+          {
+            "step": 32,
+            "kind": "block",
+            "tag": "door/door_offices_the_courts",
+            "packets": 1
+          },
+          {
+            "step": 33,
+            "kind": "entity",
+            "tag": "part/black_key_pass_fragment",
+            "packets": 2
+          },
+          {
+            "step": 34,
+            "kind": "entity",
+            "tag": "part/prison_grade_key_pass_glue",
+            "packets": 2
+          },
+          {
+            "step": 35,
+            "kind": "entity",
+            "tag": "part/nfc_chip",
+            "packets": 2
+          },
+          {
+            "step": 36,
+            "kind": "block",
+            "tag": "craft/black_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 37,
+            "kind": "menu",
+            "tag": "craft/black_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 38,
+            "kind": "close",
+            "tag": "close/black_key_pass",
+            "packets": 1
+          },
+          {
+            "step": 39,
+            "kind": "block",
+            "tag": "door/door_offices_head_managers_office",
+            "packets": 1
+          },
+          {
+            "step": 40,
+            "kind": "block",
+            "tag": "door/door_basement_corridor_corridors",
+            "packets": 1
+          },
+          {
+            "step": 41,
+            "kind": "block",
+            "tag": "door/door_stockage_basement_corridor",
+            "packets": 1
+          },
+          {
+            "step": 42,
+            "kind": "block",
+            "tag": "door/door_yard_isolation",
+            "packets": 1
+          },
+          {
+            "step": 43,
+            "kind": "entity",
+            "tag": "part/turret_head",
+            "packets": 2
+          },
+          {
+            "step": 44,
+            "kind": "block",
+            "tag": "door/door_alley_courts",
+            "packets": 1
+          },
+          {
+            "step": 45,
+            "kind": "entity",
+            "tag": "part/turret_base",
+            "packets": 2
+          },
+          {
+            "step": 46,
+            "kind": "entity",
+            "tag": "part/turret_muzzle",
+            "packets": 2
+          },
+          {
+            "step": 47,
+            "kind": "block",
+            "tag": "craft/deployable_turret",
+            "packets": 1
+          },
+          {
+            "step": 48,
+            "kind": "menu",
+            "tag": "craft/deployable_turret",
+            "packets": 1
+          },
+          {
+            "step": 49,
+            "kind": "close",
+            "tag": "close/deployable_turret",
+            "packets": 1
+          },
+          {
+            "step": 50,
+            "kind": "block",
+            "tag": "shop/skill_deployable_turret",
+            "packets": 1
+          },
+          {
+            "step": 51,
+            "kind": "entity",
+            "tag": "part/orange_basketball",
+            "packets": 2
+          },
+          {
+            "step": 52,
+            "kind": "entity",
+            "tag": "part/striped_basketball",
+            "packets": 2
+          },
+          {
+            "step": 53,
+            "kind": "entity",
+            "tag": "part/basketball_flavored_basketball",
+            "packets": 2
+          },
+          {
+            "step": 54,
+            "kind": "entity",
+            "tag": "part/basketball",
+            "packets": 2
+          },
+          {
+            "step": 55,
+            "kind": "block",
+            "tag": "door/door_yard_cafeteria",
+            "packets": 1
+          },
+          {
+            "step": 56,
+            "kind": "block",
+            "tag": "door/door_medical_yard_south",
+            "packets": 1
+          },
+          {
+            "step": 57,
+            "kind": "block",
+            "tag": "door/door_yard_courts",
+            "packets": 1
+          },
+          {
+            "step": 58,
+            "kind": "block",
+            "tag": "door/door_the_deep_basement_corridor",
+            "packets": 1
+          },
+          {
+            "step": 59,
+            "kind": "block",
+            "tag": "shop/weapon_the_baller",
+            "packets": 1
+          },
+          {
+            "step": 60,
+            "kind": "block",
+            "tag": "shop/weapon_double_barrel_shotgun",
+            "packets": 1
+          },
+          {
+            "step": 61,
+            "kind": "block",
+            "tag": "shop/weapon_nail_gun",
+            "packets": 1
+          },
+          {
+            "step": 62,
+            "kind": "block",
+            "tag": "shop/weapon_rail_gun",
+            "packets": 1
+          },
+          {
+            "step": 63,
+            "kind": "block",
+            "tag": "shop/weapon_rifle",
+            "packets": 1
+          },
+          {
+            "step": 64,
+            "kind": "block",
+            "tag": "shop/weapon_rocket_launcher",
+            "packets": 1
+          },
+          {
+            "step": 65,
+            "kind": "block",
+            "tag": "shop/weapon_shotgun_corridors",
+            "packets": 1
+          },
+          {
+            "step": 66,
+            "kind": "block",
+            "tag": "shop/weapon_rifle",
+            "packets": 1
+          },
+          {
+            "step": 67,
+            "kind": "block",
+            "tag": "shop/weapon_shotgun_shower_room",
+            "packets": 1
+          },
+          {
+            "step": 68,
+            "kind": "block",
+            "tag": "shop/weapon_sniper",
+            "packets": 1
+          },
+          {
+            "step": 69,
+            "kind": "block",
+            "tag": "shop/armor_leather_chest_and_boots",
+            "packets": 1
+          },
+          {
+            "step": 70,
+            "kind": "block",
+            "tag": "shop/armor_leather_helmet_and_leggings",
+            "packets": 1
+          },
+          {
+            "step": 71,
+            "kind": "block",
+            "tag": "shop/armor_chainmail_chest_and_boots",
+            "packets": 1
+          },
+          {
+            "step": 72,
+            "kind": "block",
+            "tag": "shop/armor_chainmail_helmet_and_leggings",
+            "packets": 1
+          },
+          {
+            "step": 73,
+            "kind": "block",
+            "tag": "shop/armor_iron_chest_and_boots",
+            "packets": 1
+          },
+          {
+            "step": 74,
+            "kind": "block",
+            "tag": "shop/armor_iron_helmet_and_leggings",
+            "packets": 1
+          },
+          {
+            "step": 75,
+            "kind": "block",
+            "tag": "shop/armor_diamond_boots",
+            "packets": 1
+          },
+          {
+            "step": 76,
+            "kind": "block",
+            "tag": "shop/armor_diamond_chestplate",
+            "packets": 1
+          },
+          {
+            "step": 77,
+            "kind": "block",
+            "tag": "shop/armor_diamond_helmet",
+            "packets": 1
+          },
+          {
+            "step": 78,
+            "kind": "block",
+            "tag": "shop/armor_diamond_leggings",
+            "packets": 1
+          },
+          {
+            "step": 79,
+            "kind": "block",
+            "tag": "shop/perk_extra_health",
+            "packets": 1
+          },
+          {
+            "step": 80,
+            "kind": "block",
+            "tag": "shop/perk_extra_weapon",
+            "packets": 1
+          },
+          {
+            "step": 81,
+            "kind": "block",
+            "tag": "shop/perk_fast_revive",
+            "packets": 1
+          },
+          {
+            "step": 82,
+            "kind": "block",
+            "tag": "shop/perk_flame_bullets",
+            "packets": 1
+          },
+          {
+            "step": 83,
+            "kind": "block",
+            "tag": "shop/perk_frozen_bullets",
+            "packets": 1
+          },
+          {
+            "step": 84,
+            "kind": "block",
+            "tag": "shop/perk_golden_bullets",
+            "packets": 1
+          },
+          {
+            "step": 85,
+            "kind": "block",
+            "tag": "shop/perk_mega_critical_bullets",
+            "packets": 1
+          },
+          {
+            "step": 86,
+            "kind": "block",
+            "tag": "shop/perk_quick_fire",
+            "packets": 1
+          },
+          {
+            "step": 87,
+            "kind": "block",
+            "tag": "shop/ultimate_machine",
+            "packets": 1
+          },
+          {
+            "step": 4000,
+            "kind": "block",
+            "tag": "escape/terminal",
+            "packets": 1
+          }
+        ],
+        "combat_inputs": 655,
+        "combat_target_samples": [
+          {
+            "target": [
+              71.30801657858672,
+              79.99485928120379,
+              85.87251635116843
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.24905033472896,
+              -2.099814449555463
+            ]
+          },
+          {
+            "target": [
+              71.30801657858672,
+              79.99485928120379,
+              85.87251635116843
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.24905033472896,
+              -2.099814449555463
+            ]
+          },
+          {
+            "target": [
+              56.697151420592085,
+              78.82875002026557,
+              84.645796832735
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              138.61158619756924,
+              3.8356624812694116
+            ]
+          },
+          {
+            "target": [
+              56.697151420592085,
+              78.82875002026557,
+              84.645796832735
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              138.61158619756924,
+              3.8356624812694116
+            ]
+          },
+          {
+            "target": [
+              55.627681857076894,
+              78.82875002026557,
+              84.4265045236982
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              135.64227399031813,
+              3.5677882147320523
+            ]
+          },
+          {
+            "target": [
+              55.627681857076894,
+              78.82875002026557,
+              84.4265045236982
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              135.64227399031813,
+              3.5677882147320523
+            ]
+          },
+          {
+            "target": [
+              71.35700127712556,
+              79.24875000715255,
+              85.84999999403954
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.12885521353854,
+              2.0696152238940164
+            ]
+          },
+          {
+            "target": [
+              71.35700127712556,
+              79.24875000715255,
+              85.84999999403954
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.12885521353854,
+              2.0696152238940164
+            ]
+          }
+        ],
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"Preparing the map...\"}],\"text\":\"\"}",
+          "\"\"",
+          "{\"extra\":[{\"color\":\"green\",\"text\":\"Joined prison_1.\"}],\"text\":\"\"}",
+          "\"§eThe game starts in 20 §eseconds!\"",
+          "\"§7§7PrisonProbeA§7 collected a §aGreen Key Pass§7§7 for the team!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lCorridors §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Faded Yellow Key Pass! §8(1/3)\"",
+          "\"§7PrisonProbeA§f §7opened §a§lVisitor\\u0027s Room §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Yellow Ink! §8(2/3)\"",
+          "\"§7PrisonProbeA§f §7opened §a§lCafeteria §7!\"",
+          "\"§7§7PrisonProbeA§7 has collected all the pieces for the §eYellow Key Pass§7§7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lKitchen §7!\"",
+          "\"§7§7PrisonProbeA§7 built a §eYellow Key Pass§7§7 for the team!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lShower Room §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lLibrary §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Key Pass Blueprint! §8(1/4)\"",
+          "\"§7PrisonProbeA§f §7opened §a§lMonitor Room §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Old Key Pass Printer! §8(2/4)\"",
+          "\"§7PrisonProbeA§f §7opened §a§lMedical Bay §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Red Ink! §8(3/4)\"",
+          "\"§7PrisonProbeA§f §7opened §a§lYard §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lThe Courts §7!\"",
+          "\"§7§7PrisonProbeA§7 has collected all the pieces for the §cRed Key Pass§7§7!\"",
+          "\"§7§7PrisonProbeA§7 built a §cRed Key Pass§7§7 for the team!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lGuard\\u0027s Quarters §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lGuard\\u0027s Gunroom §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lBoiler Room §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Turret Zombie Sensor! §8(1/4)\"",
+          "\"§cIt\\u0027s beginning to get hot in here...\"",
+          "\"§aThe Boiler has been activated and drained all the water in The Deep!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lThe Deep §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lOffices §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Black Key Pass Fragment! §8(1/3)\"",
+          "\"§7§7PrisonProbeA§7 collected Prison Grade Key Pass Glue! §8(2/3)\"",
+          "\"§7§7PrisonProbeA§7 has collected all the pieces for the §8Black Key Pass§7§7!\"",
+          "\"§7§7PrisonProbeA§7 built a §8Black Key Pass§7§7 for the team!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lHead Manager\\u0027s Office §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lBasement Corridor §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lStockage §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lIsolation §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Turret Head! §8(2/4)\"",
+          "\"§7PrisonProbeA§f §7opened §a§lAlleyway §7!\"",
+          "\"§7§7PrisonProbeA§7 collected Turret Base! §8(3/4)\"",
+          "\"§7§7PrisonProbeA§7 has collected all the pieces for the §bDeployable Turret§7§7!\"",
+          "\"§7§7PrisonProbeA§7 built a §bDeployable Turret§7§7 for the team!\"",
+          "\"§aYou purchased §9§bDeployable Turret Skill§9§a §a!\"",
+          "\"§7§7PrisonProbeA§7 collected Orange Basketball! §8(1/4)\"",
+          "\"§7§7PrisonProbeA§7 collected Striped Basketball! §8(2/4)\"",
+          "\"§7§7PrisonProbeA§7 collected Basketball Flavored Basketball! §8(3/4)\"",
+          "\"§7§7PrisonProbeA§7 collected a §6Baller§7§7 for the team!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lYard §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lYard §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lThe Courts §7!\"",
+          "\"§7PrisonProbeA§f §7opened §a§lThe Deep §7!\"",
+          "\"§aYou purchased §9§6The Baller§9§a §a!\"",
+          "\"§aYou purchased §9§6Double Barrel Shotgun§9§a §a!\"",
+          "\"§aYou purchased §9§6Nail Gun§9§a §a!\"",
+          "\"§aYou purchased §9§6Rail Gun§9§a §a!\"",
+          "\"§aYou purchased §9§6Rifle§9§a §a!\"",
+          "\"§aYou purchased §9§6Rocket Launcher§9§a §a!\"",
+          "\"§aYou purchased §9§6Shotgun§9§a §a!\"",
+          "\"§aYou purchased §9§6Rifle§9§a §a!\"",
+          "\"§aYou purchased §9§6Shotgun§9§a §a!\"",
+          "\"§aYou purchased §9§6Sniper§9§a §a!\"",
+          "\"§aYou purchased §9§aLeather Chest And Boots§9§a §a!\"",
+          "\"§aYou purchased §9§aLeather Helmet And Leggings§9§a §a!\"",
+          "\"§aYou purchased §9§aChainmail Chest And Boots§9§a §a!\"",
+          "\"§aYou purchased §9§aChainmail Helmet And Leggings§9§a §a!\"",
+          "\"§aYou purchased §9§aIron Chest And Boots§9§a §a!\"",
+          "\"§aYou purchased §9§aIron Helmet And Leggings§9§a §a!\"",
+          "\"§aYou purchased §9§aDiamond Boots§9§a §a!\"",
+          "\"§aYou purchased §9§aDiamond Chestplate§9§a §a!\"",
+          "\"§aYou purchased §9§aDiamond Helmet§9§a §a!\"",
+          "\"§aYou purchased §9§aDiamond Leggings§9§a §a!\"",
+          "\"§eYou activated the §9§9§lExtra Health I§9 Perk§e §e!\"",
+          "\"§eYou activated the §9§9§lExtra Weapon§9 Perk§e §e!\"",
+          "\"§eYou activated the §9§9§lFast Revive§9 Perk§e §e!\"",
+          "\"§eYou activated the §9§9§lFlame Bullets§9 Perk§e §e!\"",
+          "\"§eYou activated the §9§9§lFrozen Bullets§9 Perk§e §e!\"",
+          "\"§eYou activated the §9Golden Bullets§9 Perk§e §e!\"",
+          "\"§eYou activated the §9Mega Critical Bullets§9 Perk§e §e!\"",
+          "\"§eYou activated the §9§9§lQuick Fire§9 Perk§e §e!\"",
+          "\"§eYou have upgraded your §9§6Sniper Ultimate§9 §eto §9Ultimate§e §e!\"",
+          "\"§aThe Helicopter is on its way! Hold out for 120 more seconds!\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"Warden§f §7has spawned!\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§c§lRELOADING\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"§c§lRELOADING\"",
+          "\"\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 15 Gold\"",
+          "\"§6+ 20 Gold (Critical Hit)\"",
+          "\"§6+ 15 Gold\""
+        ],
+        "disconnect": "\u0012\"Survey completed\""
+      }
+    },
+    {
+      "path": "build/prison/native-escape-game-rip-v1/PrisonProbeB-client.json",
+      "sha256": "eae2806002edb19934e9a7f36422a709c3956b15d868cb49363ddbe9e1c247be",
+      "result": {
+        "name": "PrisonProbeB",
+        "connection_attempt": 0,
+        "login": true,
+        "pose_receipts": [
+          [
+            72.5,
+            88.0,
+            3.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            76.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            64.5,
+            78.0,
+            93.5,
+            -90.0,
+            0.0
+          ],
+          [
+            64.5,
+            78.0,
+            93.5,
+            160.80006408691406,
+            70.01869201660156
+          ],
+          [
+            64.5,
+            78.0,
+            93.5,
+            160.80006408691406,
+            70.01869201660156
+          ],
+          [
+            72.5,
+            88.0,
+            3.5,
+            0.0,
+            0.0
+          ],
+          [
+            72.5,
+            88.0,
+            3.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "interactions": 0,
+        "skill_inputs": [],
+        "teleporter_inputs": [],
+        "progression_inputs": [],
+        "combat_inputs": 616,
+        "combat_target_samples": [
+          {
+            "target": [
+              71.30801657858672,
+              79.99485928120379,
+              85.87251635116843
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.24905033472896,
+              -2.099814449555463
+            ]
+          },
+          {
+            "target": [
+              71.30801657858672,
+              79.99485928120379,
+              85.87251635116843
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.24905033472896,
+              -2.099814449555463
+            ]
+          },
+          {
+            "target": [
+              56.697151420592085,
+              78.82875002026557,
+              84.645796832735
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              138.61158619756924,
+              3.8356624812694116
+            ]
+          },
+          {
+            "target": [
+              56.697151420592085,
+              78.82875002026557,
+              84.645796832735
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              138.61158619756924,
+              3.8356624812694116
+            ]
+          },
+          {
+            "target": [
+              55.627681857076894,
+              78.82875002026557,
+              84.4265045236982
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              135.64227399031813,
+              3.5677882147320523
+            ]
+          },
+          {
+            "target": [
+              55.627681857076894,
+              78.82875002026557,
+              84.4265045236982
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              135.64227399031813,
+              3.5677882147320523
+            ]
+          },
+          {
+            "target": [
+              71.35700127712556,
+              79.24875000715255,
+              85.84999999403954
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.12885521353854,
+              2.0696152238940164
+            ]
+          },
+          {
+            "target": [
+              71.35700127712556,
+              79.24875000715255,
+              85.84999999403954
+            ],
+            "pose": [
+              64.5,
+              78.0,
+              93.5,
+              -138.12885521353854,
+              2.0696152238940164
+            ]
+          }
+        ],
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeB joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"正在准备地图……\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"green\",\"text\":\"已加入prison_1。\"}],\"text\":\"\"}",
+          "\"\"",
+          "\"§e游戏将在 20 §e秒后开始！\"",
+          "\"§7§7PrisonProbeA§7 为团队收集了§a绿色通行卡§7§7！\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l走廊 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了褪色的黄色通行卡！§8（1/3）\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l会客室 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了黄色墨水！§8（2/3）\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l食堂 §7!\"",
+          "\"§7§7PrisonProbeA§7 已集齐§e黄色通行卡§7§7的全部部件！\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l厨房 §7!\"",
+          "\"§7§7PrisonProbeA§7 为团队制作了§e黄色通行卡§7§7！\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l淋浴室 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l图书馆 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了通行卡蓝图！§8（1/4）\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l监控室 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了旧通行卡打印机！§8（2/4）\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l医疗区 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了红色墨水！§8（3/4）\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l中庭 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l球场 §7!\"",
+          "\"§7§7PrisonProbeA§7 已集齐§c红色通行卡§7§7的全部部件！\"",
+          "\"§7§7PrisonProbeA§7 为团队制作了§c红色通行卡§7§7！\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l狱警宿舍 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l狱警枪械室 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l锅炉房 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了炮塔僵尸传感器！§8（1/4）\"",
+          "\"§cIt\\u0027s beginning to get hot in here...\"",
+          "\"§aThe Boiler has been activated and drained all the water in The Deep!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l深渊 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l办公室 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了黑色通行卡碎片！§8（1/3）\"",
+          "\"§7§7PrisonProbeA§7 收集了监狱级通行卡胶水！§8（2/3）\"",
+          "\"§7§7PrisonProbeA§7 已集齐§8黑色通行卡§7§7的全部部件！\"",
+          "\"§7§7PrisonProbeA§7 为团队制作了§8黑色通行卡§7§7！\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l总管办公室 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l地下走廊 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l储藏室 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l隔离区 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了炮塔头部！§8（2/4）\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l巷道 §7!\"",
+          "\"§7§7PrisonProbeA§7 收集了炮塔底座！§8（3/4）\"",
+          "\"§7§7PrisonProbeA§7 已集齐§b可部署炮塔§7§7的全部部件！\"",
+          "\"§7§7PrisonProbeA§7 为团队制作了§b可部署炮塔§7§7！\"",
+          "\"§7§7PrisonProbeA§7 收集了橙色篮球！§8（1/4）\"",
+          "\"§7§7PrisonProbeA§7 收集了条纹篮球！§8（2/4）\"",
+          "\"§7§7PrisonProbeA§7 收集了篮球味的篮球！§8（3/4）\"",
+          "\"§7§7PrisonProbeA§7 为团队收集了§6篮球手§7§7！\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l中庭 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l中庭 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l球场 §7!\"",
+          "\"§7PrisonProbeA§f §7开启了 §a§l深渊 §7!\"",
+          "\"§aThe Helicopter is on its way! Hold out for 120 more seconds!\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"Warden§f §7出现了！\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§c§l装填中\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"§c§l装填中\"",
+          "\"\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 15 金币\"",
+          "\"§6+ 20 金币（暴击）\"",
+          "\"§6+ 15 金币\""
+        ],
+        "disconnect": null,
+        "error": "ConnectionResetError(54, 'Connection reset by peer')"
+      }
+    }
+  ],
+  "scope": "Actual ZombiesPlugin+ProtocolLib, production factory and managed-world ownership;96 original model UUIDs,12 chest scene blocks,35 native ENCOUNTER bodies/equipment/armor/movement/custom HP/disabled native attack stable20ticks, encounter cleanup and graph retirement. If native_player_transport_validated=true, two real headless47connections joined through the admin room entrance and started round1; source wire right-click,250debit/duplicate-gesture defense,60tick same-destination group movement and second-passenger cancellation rollback passed. Region unlock/power/wallet/source-pose are explicit test setup. Nonterminal probes intentionally stopRoom and record TECHNICAL_ERROR/ABORTED; a native_escape_game_validated run instead commits its recordedWON/PRISON_ESCAPE outcome before retirement. No renderer or general full combat/route/wave/whole-game acceptance.",
+  "electrical_scope": "If native_electrocution_stopped_after_drain=true: both admitted players remain inside declared native water and lose4HP after adopted entry grace; one remains immersed untilDOWNED, dry teammate staysALIVE, native chat receives source warning and localized environmental revive cause, direct native drain stops damage. Owned-water traversal and dry-safe destinations are separate. Original damage/cadence, exact flood geometry and actual boiler-button progression remain unverified.",
+  "skill_scope": "If native_three_skill_inputs_validated=true: actual duplicate BLOCK_PLACE air-use packets with server-published skill NBT cast Heal16/8 with existing independent regeneration accounted for, Lightning ordinary-armor80base with50Gold once, and a native textured turret killing that armored foe and expiring at400ticks. Six additional duplicate USE_ENTITY charges with own active turrets debit1500, unlock per-owner Quantum and a final deployment opens12secret-wall blocks plus shared region/navigation. Skill grants, HP setup, frozen foe movement, owner cooldown resets between quest deployments and native source relocations are explicit fixtures. Original ranges/falloff/owner progression/Quantum model and full acquisition/gameplay/renderer remain unverified.",
+  "acquisition_scope": "If native_acquisition_progression_validated=true: two real47clients start with only Cell Block open and no keys/parts/recipes/power/skills granted. Actual duplicate native-part clicks collect19types and credit1900Gold to each teammate; actual crafting-table GUI clicks craft4recipes, with Green Key and Baller unlocked automatically. Actual source gate clicks buy24regular doors; actual boiler button spawns9Blaze and drains176candidate flood cells after300ticks, then power is purchased. Thirty unique nonsecret products commit with exact prices, correct weapon/melee/skill slots, armor pairs, perk replacement and Ultimate level. Funds100000each, admin regeneration, frozen foes and native-safe owned relocations in already-open rooms are fixtures. Secret quest/BHG, chests, team machine, full combat/route/game and renderer are separate acceptance.",
+  "commerce_scope": "If native_team_menu_commerce_validated=true: continues the actual acquisition run, paid random chest draws use80tick animation and200tick claim window; actual duplicate virtual-entity prize clicks equip at least one base-level gun and both Heal/Lightning in the proper slots. No result is forced. Actual team-menu clicks debit1000/2000/3000/4000 for two-player ammo refill, downed teammate revival at buyer and two40tick Wrath casts removing actual native Tanks. Ammo depletion, teammate injury and Tank target spawns are explicit fixtures, alongside safe source relocation/frozen foe movement/admin regeneration. No full combat/game/renderer claim.",
+  "acquired_secret_scope": "If native_acquired_secret_progression_validated=true: the actually crafted/purchased turret completes six actual paid pad charges and a final Quantum deployment at the secret wall, preserving ordinary1200tick owner cooldowns between all seven deployments. No skill grants, cooldown resets or direct quest/door unlock. Twelve wall blocks and shared region open, then actual2150Gold BHG wall purchase equips1loaded/7reserve(total8), real air-use fires a native black hole configured140ticks, and wall refill rejects without debit or ammunition gain. The raw lifetime field is the Bukkit observer delay from authoritative bornTick;139..141is allowed for observer scheduling, not an altered production lifetime. Funding/regeneration/frozen foes and safe relocations within open regions remain fixtures. Chest/team commerce follows this run when enabled; full walking combat/game/renderer remain separate.",
+  "lifecycle_scope": "If native_skill_lifecycle_validated=true: two real47clients start round1; actual duplicate air-use packets deploy an owned native turret, then a newly granted replacement instance cannot bypass its owner cooldown. The owner socket closes and makes a fresh offline login; actual production durable recovery rebinds a higher connection generation, clears the skill and keeps the player DEAD. The deployed native turret survives disconnect/rebind and expires at its original400tick deadline; owner cooldown remains. Skill grants/replacement, admin regeneration and frozen foes are explicit fixtures. Native next-round skill cleanup, admin-round boundaries, full games and renderer are not certified by this probe.",
+  "escape_game_scope": "If native_escape_game_validated=true: continues real79step acquisition and actual boiler/power; two real47clients enter Head Manager Office and click the original candidate terminal. Exact difficulty price and12native iron-bar seal commit. Both clients use server-published gun NBT with actual look/air-use packets; native foe movement/combat runs without freeze or direct kills/ammo changes. Eight300tick waves register five foes at each of four windows plus one Warden(161distinct registered encounter keys), ordinary planned-wave dispatch stays unchanged, the unaccelerated2400tick timer commitsWON/PRISON_ESCAPE, and the durable unranked result includes both participants and actual kills. A last preterminalALIVE/DOWNED roster is observed; ordinary terminal cleanup then projects bothDEAD. Initial Ultimate Zombie Zapper/diamond armor/Extra Health7/Quick Fire/Fast Revive and admin regeneration are explicit loadout/health fixtures; the teammate is directly injured at2300ticks to exercise downed victory. No original-server balance,30round survival or renderer acceptance.",
+  "full_gameplay_validated": false,
+  "client_validated": false,
+  "released": false,
+  "native_dual_language_escape_validated": true
+}

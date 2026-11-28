@@ -1,0 +1,2688 @@
+{
+  "status": "source_candidates_not_runtime_profile",
+  "source_url": "https://www.namu.moe/w/Prison(%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies)",
+  "sha256": "839d48eb056cb199fe3f8653705c659820ebaebd0c2e31d6ca91800ee6c864fd",
+  "rounds": [
+    {
+      "round": 1,
+      "raw_rows": [
+        [
+          "라운드 1",
+          "라운드 1",
+          "라운드 1",
+          "라운드 1",
+          "라운드 1"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Prisoner Pigman / 8",
+          "Prisoner Zombie, Prisoner Pigman / 8",
+          "Prisoner Zombie, Prisoner Pigman / 8"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Prisoner Pigman / 8",
+          "Prisoner Zombie, Prisoner Pigman / 8",
+          "Prisoner Zombie, Prisoner Pigman / 8"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Prisoner Pigman / 9",
+          "Prisoner Zombie, Prisoner Pigman / 9",
+          "Prisoner Zombie, Prisoner Pigman / 9"
+        ],
+        [
+          "웨이브 수",
+          "2",
+          "2",
+          "웨이브 딜레이",
+          "10s - 10s(20s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 8,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman"
+        },
+        "hard": {
+          "total_as_stated": 8,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman"
+        },
+        "rip": {
+          "total_as_stated": 9,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman"
+        }
+      }
+    },
+    {
+      "round": 2,
+      "raw_rows": [
+        [
+          "라운드 2",
+          "라운드 2",
+          "라운드 2",
+          "라운드 2",
+          "라운드 2"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman / 10"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 10s(20s) - 10s(30s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 10,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman"
+        },
+        "hard": {
+          "total_as_stated": 10,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman"
+        },
+        "rip": {
+          "total_as_stated": 10,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman"
+        }
+      }
+    },
+    {
+      "round": 3,
+      "raw_rows": [
+        [
+          "라운드 3",
+          "라운드 3",
+          "라운드 3",
+          "라운드 3",
+          "라운드 3"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14",
+          "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie / 14"
+        ],
+        [
+          "웨이브 수",
+          "4",
+          "4",
+          "웨이브 딜레이",
+          "10s - 7s(17s) - 7s(24s) - 7s(31s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 14,
+          "mob_list_as_stated": "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 14,
+          "mob_list_as_stated": "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 14,
+          "mob_list_as_stated": "Celled Prisoner Zombie, Celled Prisoner Pigman, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 4,
+      "raw_rows": [
+        [
+          "라운드 4",
+          "라운드 4",
+          "라운드 4",
+          "라운드 4",
+          "라운드 4"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 15",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 15",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 15"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 15",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 15",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 15"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 16",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 16",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 16"
+        ],
+        [
+          "웨이브 수",
+          "4",
+          "4",
+          "웨이브 딜레이",
+          "10s - 7s(17s) - 7s(24s) - 7s(31s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 15,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 15,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 16,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 5,
+      "raw_rows": [
+        [
+          "라운드 5",
+          "라운드 5",
+          "라운드 5",
+          "라운드 5",
+          "라운드 5"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Zombie Wolf,[63] Guard Zombie / 16",
+          "Zombie Wolf,[63] Guard Zombie / 16",
+          "Zombie Wolf,[63] Guard Zombie / 16"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Zombie Wolf, Guard Zombie / 16",
+          "Zombie Wolf, Guard Zombie / 16",
+          "Zombie Wolf, Guard Zombie / 16"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Zombie Wolf, Guard Zombie / 19",
+          "Zombie Wolf, Guard Zombie / 19",
+          "Zombie Wolf, Guard Zombie / 19"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 10s(20s) - 10s(30s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 16,
+          "mob_list_as_stated": "Zombie Wolf, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 16,
+          "mob_list_as_stated": "Zombie Wolf, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 19,
+          "mob_list_as_stated": "Zombie Wolf, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 6,
+      "raw_rows": [
+        [
+          "라운드 6",
+          "라운드 6",
+          "라운드 6",
+          "라운드 6",
+          "라운드 6"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 16",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 16",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 16"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 16",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 16",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 16"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 19",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 19",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 19"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 10s(20s) - 10s(30s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 16,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 16,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 19,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 7,
+      "raw_rows": [
+        [
+          "라운드 7",
+          "라운드 7",
+          "라운드 7",
+          "라운드 7",
+          "라운드 7"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 20",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 20",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 20"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 21",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 21",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 21"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 26",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 26",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf / 26"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 10s(20s) - 10s(30s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 20,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf"
+        },
+        "hard": {
+          "total_as_stated": 21,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf"
+        },
+        "rip": {
+          "total_as_stated": 26,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, Zombie Wolf"
+        }
+      }
+    },
+    {
+      "round": 8,
+      "raw_rows": [
+        [
+          "라운드 8",
+          "라운드 8",
+          "라운드 8",
+          "라운드 8",
+          "라운드 8"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 23",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 23",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 23"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 23",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 23",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 23"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 27",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 27",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie / 27"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 15s(40s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]",
+          "즉시 처치[패턴1], 탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 23,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 23,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 27,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Baby Prisoner Pigman, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 9,
+      "raw_rows": [
+        [
+          "라운드 9",
+          "라운드 9",
+          "라운드 9",
+          "라운드 9",
+          "라운드 9"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 24",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 24",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 24"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 24",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 24",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 24"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 29",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 29",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie / 29"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 10s(35s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]",
+          "즉시 처치[패턴2], 탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 24,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 24,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 29,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 10,
+      "raw_rows": [
+        [
+          "라운드 10보스 라운드",
+          "라운드 10보스 라운드",
+          "라운드 10보스 라운드",
+          "라운드 10보스 라운드",
+          "라운드 10보스 라운드"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 17",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 17",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 17"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 17",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 17",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 17"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 19",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 19",
+          "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}} / 19"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 25s(50s)"
+        ],
+        [
+          "파워업 정보",
+          "디스폰",
+          "디스폰",
+          "디스폰",
+          "디스폰"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 17,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}}"
+        },
+        "hard": {
+          "total_as_stated": 17,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}}"
+        },
+        "rip": {
+          "total_as_stated": 19,
+          "mob_list_as_stated": "Prisoner Zombie, Celled Prisoner Zombie, Prisoner Pigman, Celled Prisoner Pigman, Guard Zombie, {{{#orangered Angry Prisoner Zombie}}}"
+        }
+      }
+    },
+    {
+      "round": 11,
+      "raw_rows": [
+        [
+          "라운드 11",
+          "라운드 11",
+          "라운드 11",
+          "라운드 11",
+          "라운드 11"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 29",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 29",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 29"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 30",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 30",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 30"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 35",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 35",
+          "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie / 35"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 15s(40s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 29,
+          "mob_list_as_stated": "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 30,
+          "mob_list_as_stated": "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 35,
+          "mob_list_as_stated": "Prisoner Zombie, Baby Prisoner Pigman, Tank Zombie, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 12,
+      "raw_rows": [
+        [
+          "라운드 12",
+          "라운드 12",
+          "라운드 12",
+          "라운드 12",
+          "라운드 12"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 33",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 33",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 33"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 35",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 35",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 35"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 41",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 41",
+          "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie / 41"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 12s(37s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 33,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie"
+        },
+        "hard": {
+          "total_as_stated": 35,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie"
+        },
+        "rip": {
+          "total_as_stated": 41,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Skeleton, Tank Zombie, Guard Zombie"
+        }
+      }
+    },
+    {
+      "round": 13,
+      "raw_rows": [
+        [
+          "라운드 13",
+          "라운드 13",
+          "라운드 13",
+          "라운드 13",
+          "라운드 13"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 31",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 31",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 31"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 31",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 31",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 31"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 38",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 38",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 38"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 12s(22s) - 12s(34s)"
+        ],
+        [
+          "파워업 정보",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 31,
+          "mob_list_as_stated": "Human Zombie, Shady Skeleton, Tank Zombie, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 31,
+          "mob_list_as_stated": "Human Zombie, Shady Skeleton, Tank Zombie, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 38,
+          "mob_list_as_stated": "Human Zombie, Shady Skeleton, Tank Zombie, Bomb"
+        }
+      }
+    },
+    {
+      "round": 14,
+      "raw_rows": [
+        [
+          "라운드 14",
+          "라운드 14",
+          "라운드 14",
+          "라운드 14",
+          "라운드 14"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 34",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 34",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 34"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 34",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 34",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 34"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 42",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 42",
+          "Human Zombie, Shady Skeleton, Tank Zombie, Bomb / 42"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 12s(37s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 34,
+          "mob_list_as_stated": "Human Zombie, Shady Skeleton, Tank Zombie, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 34,
+          "mob_list_as_stated": "Human Zombie, Shady Skeleton, Tank Zombie, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 42,
+          "mob_list_as_stated": "Human Zombie, Shady Skeleton, Tank Zombie, Bomb"
+        }
+      }
+    },
+    {
+      "round": 15,
+      "raw_rows": [
+        [
+          "라운드 15",
+          "라운드 15",
+          "라운드 15",
+          "라운드 15",
+          "라운드 15"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Murder Zombie, Murder Pigman, Bomb / 39",
+          "Murder Zombie, Murder Pigman, Bomb / 39",
+          "Murder Zombie, Murder Pigman, Bomb / 39"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Murder Zombie, Murder Pigman, Bomb / 45",
+          "Murder Zombie, Murder Pigman, Bomb / 45",
+          "Murder Zombie, Murder Pigman, Bomb / 45"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Murder Zombie, Murder Pigman, Bomb / 54",
+          "Murder Zombie, Murder Pigman, Bomb / 54",
+          "Murder Zombie, Murder Pigman, Bomb / 54"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 15s(40s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 39,
+          "mob_list_as_stated": "Murder Zombie, Murder Pigman, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 45,
+          "mob_list_as_stated": "Murder Zombie, Murder Pigman, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 54,
+          "mob_list_as_stated": "Murder Zombie, Murder Pigman, Bomb"
+        }
+      }
+    },
+    {
+      "round": 16,
+      "raw_rows": [
+        [
+          "라운드 16",
+          "라운드 16",
+          "라운드 16",
+          "라운드 16",
+          "라운드 16"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 40",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 40",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 40"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 45",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 45",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 45"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 53",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 53",
+          "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton / 53"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 12s(22s) - 15s(37s)"
+        ],
+        [
+          "파워업 정보",
+          "탄약 충전[패턴1]",
+          "탄약 충전[패턴1]",
+          "탄약 충전[패턴1]",
+          "탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 40,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton"
+        },
+        "hard": {
+          "total_as_stated": 45,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton"
+        },
+        "rip": {
+          "total_as_stated": 53,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Baby Prisoner Pigman, Tank Zombie, Prisoner Skeleton"
+        }
+      }
+    },
+    {
+      "round": 17,
+      "raw_rows": [
+        [
+          "라운드 17",
+          "라운드 17",
+          "라운드 17",
+          "라운드 17",
+          "라운드 17"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 44",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 44",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 44"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 48",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 48",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 48"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 56",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 56",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 56"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 12s(22s) - 20s(42s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1], 탄약 충전[패턴2]",
+          "즉시 처치[패턴1], 탄약 충전[패턴2]",
+          "즉시 처치[패턴1], 탄약 충전[패턴2]",
+          "즉시 처치[패턴1], 탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 44,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 48,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 56,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb"
+        }
+      }
+    },
+    {
+      "round": 18,
+      "raw_rows": [
+        [
+          "라운드 18",
+          "라운드 18",
+          "라운드 18",
+          "라운드 18",
+          "라운드 18"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 42",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 42",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 42"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 46",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 46",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 46"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 55",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 55",
+          "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb / 55"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 20s(45s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 42,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 46,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 55,
+          "mob_list_as_stated": "Prisoner Zombie, Prisoner Pigman, Murder Pigman, Inferno Pigman, Prisoner Skeleton, Shady Skeleton, Tank Zombie, Human Zombie, Bomb"
+        }
+      }
+    },
+    {
+      "round": 19,
+      "raw_rows": [
+        [
+          "라운드 19",
+          "라운드 19",
+          "라운드 19",
+          "라운드 19",
+          "라운드 19"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 53",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 53",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 53"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 61",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 61",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 61"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 71",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 71",
+          "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb / 71"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 20s(45s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 53,
+          "mob_list_as_stated": "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 61,
+          "mob_list_as_stated": "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 71,
+          "mob_list_as_stated": "Prisoner Zombie, Tank Zombie, Tank Drowned, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Human Zombie, Basketball Zombie, Bomb"
+        }
+      }
+    },
+    {
+      "round": 20,
+      "raw_rows": [
+        [
+          "라운드 20보스 라운드",
+          "라운드 20보스 라운드",
+          "라운드 20보스 라운드",
+          "라운드 20보스 라운드",
+          "라운드 20보스 라운드"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 38",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 38",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 38"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 43",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 43",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 43"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 50",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 50",
+          "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}} / 50"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 15s(40s)"
+        ],
+        [
+          "파워업 정보",
+          "디스폰",
+          "디스폰",
+          "디스폰",
+          "디스폰"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 38,
+          "mob_list_as_stated": "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}}"
+        },
+        "hard": {
+          "total_as_stated": 43,
+          "mob_list_as_stated": "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}}"
+        },
+        "rip": {
+          "total_as_stated": 50,
+          "mob_list_as_stated": "Prisoner Zombie, Tank Zombie, King Drowned, Murder Pigman, Inferno Pigman, Shady Skeleton, Bomb, {{{#orangered Corrupted Pigman}}}"
+        }
+      }
+    },
+    {
+      "round": 21,
+      "raw_rows": [
+        [
+          "라운드 21",
+          "라운드 21",
+          "라운드 21",
+          "라운드 21",
+          "라운드 21"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Frost Zombie, Bomb / 61",
+          "Frost Zombie, Bomb / 61",
+          "Frost Zombie, Bomb / 61"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Frost Zombie, Bomb / 70",
+          "Frost Zombie, Bomb / 70",
+          "Frost Zombie, Bomb / 70"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Frost Zombie, Bomb / 84",
+          "Frost Zombie, Bomb / 84",
+          "Frost Zombie, Bomb / 84"
+        ],
+        [
+          "웨이브 수",
+          "5",
+          "5",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 15s(35s) - 20s(55s) - 20s(75s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]",
+          "즉시 처치[패턴2], 탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 61,
+          "mob_list_as_stated": "Frost Zombie, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 70,
+          "mob_list_as_stated": "Frost Zombie, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 84,
+          "mob_list_as_stated": "Frost Zombie, Bomb"
+        }
+      }
+    },
+    {
+      "round": 22,
+      "raw_rows": [
+        [
+          "라운드 22",
+          "라운드 22",
+          "라운드 22",
+          "라운드 22",
+          "라운드 22"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 69",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 69",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 69"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 78",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 78",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 78"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 92",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 92",
+          "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned / 92"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 15s(40s)"
+        ],
+        [
+          "파워업 정보",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 69,
+          "mob_list_as_stated": "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned"
+        },
+        "hard": {
+          "total_as_stated": 78,
+          "mob_list_as_stated": "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned"
+        },
+        "rip": {
+          "total_as_stated": 92,
+          "mob_list_as_stated": "Prisoner Zombie, Scuba Zombie, Drowned, King Drowned"
+        }
+      }
+    },
+    {
+      "round": 23,
+      "raw_rows": [
+        [
+          "라운드 23",
+          "라운드 23",
+          "라운드 23",
+          "라운드 23",
+          "라운드 23"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 64",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 64",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 64"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 72",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 72",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 72"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 85",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 85",
+          "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned / 85"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 20s(30s) - 20s(50s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]",
+          "즉시 처치[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 64,
+          "mob_list_as_stated": "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned"
+        },
+        "hard": {
+          "total_as_stated": 72,
+          "mob_list_as_stated": "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned"
+        },
+        "rip": {
+          "total_as_stated": 85,
+          "mob_list_as_stated": "Prisoner Zombie, Scuba Zombie, Drowned Wolf, Tank Drowned"
+        }
+      }
+    },
+    {
+      "round": 24,
+      "raw_rows": [
+        [
+          "라운드 24",
+          "라운드 24",
+          "라운드 24",
+          "라운드 24",
+          "라운드 24"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 70",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 70",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 70"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 78",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 78",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 78"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 93",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 93",
+          "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf / 93"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 20s(30s) - 20s(50s)"
+        ],
+        [
+          "파워업 정보",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]",
+          "즉시 처치[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 70,
+          "mob_list_as_stated": "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf"
+        },
+        "hard": {
+          "total_as_stated": 78,
+          "mob_list_as_stated": "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf"
+        },
+        "rip": {
+          "total_as_stated": 93,
+          "mob_list_as_stated": "Frost Zombie, Scuba Zombie, Tank Drowned, Knight Drowned, Drowned Wolf"
+        }
+      }
+    },
+    {
+      "round": 25,
+      "raw_rows": [
+        [
+          "라운드 25",
+          "라운드 25",
+          "라운드 25",
+          "라운드 25",
+          "라운드 25"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 74",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 74",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 74"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 83",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 83",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 83"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 98",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 98",
+          "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie / 98"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 20s(45s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 74,
+          "mob_list_as_stated": "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie"
+        },
+        "hard": {
+          "total_as_stated": 83,
+          "mob_list_as_stated": "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie"
+        },
+        "rip": {
+          "total_as_stated": 98,
+          "mob_list_as_stated": "Fry Zombie, Fry Pigman, Knight Drowned, Tank Drowned, Drowned Wolf, Scuba Zombie, Bomb, Nurse Zombie, Tank Zombie"
+        }
+      }
+    },
+    {
+      "round": 26,
+      "raw_rows": [
+        [
+          "라운드 26",
+          "라운드 26",
+          "라운드 26",
+          "라운드 26",
+          "라운드 26"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 77",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 77",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 77"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 84",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 84",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 84"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 101",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 101",
+          "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie / 101"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 20s(30s) - 20s(50s)"
+        ],
+        [
+          "파워업 정보",
+          "탄약 충전[패턴1]",
+          "탄약 충전[패턴1]",
+          "탄약 충전[패턴1]",
+          "탄약 충전[패턴1]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 77,
+          "mob_list_as_stated": "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie"
+        },
+        "hard": {
+          "total_as_stated": 84,
+          "mob_list_as_stated": "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie"
+        },
+        "rip": {
+          "total_as_stated": 101,
+          "mob_list_as_stated": "Prisoner Zombie, Fry Zombie, Fry Pigman, Basketball Zombie, Knight Drowned, Human Zombie, Drowned Wolf, Tank Drowned, Bomb, Nurse Zombie"
+        }
+      }
+    },
+    {
+      "round": 27,
+      "raw_rows": [
+        [
+          "라운드 27",
+          "라운드 27",
+          "라운드 27",
+          "라운드 27",
+          "라운드 27"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 80",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 80",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 80"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 92",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 92",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 92"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 106",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 106",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 106"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 15s(25s) - 20s(45s)"
+        ],
+        [
+          "파워업 정보",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]",
+          "탄약 충전[패턴2]"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 80,
+          "mob_list_as_stated": "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 92,
+          "mob_list_as_stated": "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 106,
+          "mob_list_as_stated": "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        }
+      }
+    },
+    {
+      "round": 28,
+      "raw_rows": [
+        [
+          "라운드 28",
+          "라운드 28",
+          "라운드 28",
+          "라운드 28",
+          "라운드 28"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 83",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 83",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 83"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 95",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 95",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 95"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 111",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 111",
+          "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 111"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 20s(30s) - 20s(50s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 83,
+          "mob_list_as_stated": "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 95,
+          "mob_list_as_stated": "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 111,
+          "mob_list_as_stated": "Prisoner Zombie, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        }
+      }
+    },
+    {
+      "round": 29,
+      "raw_rows": [
+        [
+          "라운드 29",
+          "라운드 29",
+          "라운드 29",
+          "라운드 29",
+          "라운드 29"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 95",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 95",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 95"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 108",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 108",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 108"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 128",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 128",
+          "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb / 128"
+        ],
+        [
+          "웨이브 수",
+          "3",
+          "3",
+          "웨이브 딜레이",
+          "10s - 20s(30s) - 25s(55s)"
+        ],
+        [
+          "파워업 정보",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 95,
+          "mob_list_as_stated": "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        },
+        "hard": {
+          "total_as_stated": 108,
+          "mob_list_as_stated": "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        },
+        "rip": {
+          "total_as_stated": 128,
+          "mob_list_as_stated": "Shady Skeleton, Frost Zombie, Fry Zombie, Drowned Wolf, Scuba Zombie, Tank Zombie, Knight Drowned, Bomb"
+        }
+      }
+    },
+    {
+      "round": 30,
+      "raw_rows": [
+        [
+          "라운드 30보스 라운드",
+          "라운드 30보스 라운드",
+          "라운드 30보스 라운드",
+          "라운드 30보스 라운드",
+          "라운드 30보스 라운드"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "일반",
+          "Warden / 1",
+          "Warden / 1",
+          "Warden / 1"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "어려움",
+          "Warden / 1",
+          "Warden / 1",
+          "Warden / 1"
+        ],
+        [
+          "등장 좀비 / 총 좀비 수",
+          "RIP",
+          "2x Warden / 2",
+          "2x Warden / 2",
+          "2x Warden / 2"
+        ],
+        [
+          "웨이브 수",
+          "1",
+          "1",
+          "웨이브 딜레이",
+          "10s"
+        ],
+        [
+          "파워업 정보",
+          "디스폰",
+          "디스폰",
+          "디스폰",
+          "디스폰"
+        ]
+      ],
+      "difficulties": {
+        "normal": {
+          "total_as_stated": 1,
+          "mob_list_as_stated": "Warden"
+        },
+        "hard": {
+          "total_as_stated": 1,
+          "mob_list_as_stated": "Warden"
+        },
+        "rip": {
+          "total_as_stated": 2,
+          "mob_list_as_stated": "2x Warden"
+        }
+      }
+    }
+  ],
+  "health_tables": [
+    {
+      "source_table": 8,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "좀비 / Zombie (1, 1, 1)"
+        ],
+        [
+          "20, 25, 30 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          25,
+          30
+        ]
+      ]
+    },
+    {
+      "source_table": 9,
+      "raw_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Prisoner Zombie, Celled Prisoner Zombie (1 / 4, 1 / 4, 1 / 4)[24]",
+          "Prisoner Zombie, Celled Prisoner Zombie (1 / 4, 1 / 4, 1 / 4)[24]"
+        ],
+        [
+          "20, 25[25], 30[26] HP",
+          "20, 25[25], 30[26] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          25,
+          30
+        ]
+      ]
+    },
+    {
+      "source_table": 10,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Prisoner Pigman, Celled Prisoner Pigman (1, 1, 1)"
+        ],
+        [
+          "20, 25[27], 30[28] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          25,
+          30
+        ]
+      ]
+    },
+    {
+      "source_table": 11,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Guard Zombie (3, 3, 3)"
+        ],
+        [
+          "27, 32[29][!], 37[31][!] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          27,
+          32,
+          37
+        ]
+      ]
+    },
+    {
+      "source_table": 12,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Baby Prisoner Pigman (4, 4, 4)"
+        ],
+        [
+          "20, 25[33], 30[34] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          25,
+          30
+        ]
+      ]
+    },
+    {
+      "source_table": 13,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Zombie Wolf (5, 5, 5)"
+        ],
+        [
+          "16, 21, 26 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          16,
+          21,
+          26
+        ]
+      ]
+    },
+    {
+      "source_table": 14,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Celled Prisoner Pigman Follower (6, 6, 6)"
+        ],
+        [
+          "20, 25, 30 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          25,
+          30
+        ]
+      ]
+    },
+    {
+      "source_table": 15,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Tank Zombie(11, 11, 11)"
+        ],
+        [
+          "50, 58[35], 65[36] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          50,
+          58,
+          65
+        ]
+      ]
+    },
+    {
+      "source_table": 16,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Prisoner Skeleton (12, 12, 12)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 17,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Shady Skeleton (13, 13, 13)"
+        ],
+        [
+          "20, 28[37], 35[38] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 18,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "폭탄 / Bomb (13, 13, 13)"
+        ],
+        [
+          "20, 28[39], 35[40] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 19,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Human Zombie (13, 13, 13)"
+        ],
+        [
+          "20, 28[41], 35[42] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 20,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Murder Zombie (15, 15, 15)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 21,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Murder Pigman (15, 15, 15)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 22,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Inferno Pigman (17, 17, 17)"
+        ],
+        [
+          "20, 28, 35 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 23,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "King Drowned (19, 19, 19)"
+        ],
+        [
+          "20, 28[44], 35[45] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 24,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Tank Drowned (19, 19, 19)"
+        ],
+        [
+          "20, 28[46], 35[47] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 25,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Basketball Zombie (19, 19, 19)"
+        ],
+        [
+          "20, 28[48], 35[49] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "source_table": 26,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Frost Zombie (21, 21, 21)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 27,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Drowned (22, 22, 22)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 28,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Scuba Zombie (22, 22, 22)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 29,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Drowned Wolf (23, 23, 23)"
+        ],
+        [
+          "30, 40[!], 50[!] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          30,
+          40,
+          50
+        ]
+      ]
+    },
+    {
+      "source_table": 30,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Knight Drowned (24, 24, 24)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 31,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Fry Zombie (25, 25, 25)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 32,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Fry Pigman (25, 25, 25)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 33,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Nurse Zombie (25, 25, 25)"
+        ],
+        [
+          "20, 30, 40 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          20,
+          30,
+          40
+        ]
+      ]
+    },
+    {
+      "source_table": 34,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "Blaze"
+        ],
+        [
+          "40, 45[52], 50[53] HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          40,
+          45,
+          50
+        ]
+      ]
+    },
+    {
+      "source_table": 35,
+      "raw_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie (10, 10, 10)",
+          "Angry Prisoner Zombie (10, 10, 10)"
+        ],
+        [
+          "300, 550, 750 HP",
+          "300, 550, 750 HP"
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "Angry Prisoner Zombie Minion (10, 10, 10)",
+          "Angry Prisoner Zombie Follower (10, 10, 10)"
+        ],
+        [
+          "200, 205, 210 HP",
+          "50, 55, 60 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          300,
+          550,
+          750
+        ],
+        [
+          200,
+          205,
+          210
+        ],
+        [
+          50,
+          55,
+          60
+        ]
+      ]
+    },
+    {
+      "source_table": 36,
+      "raw_rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "Corrupeted Pigman (20, 20, 20)",
+          "Headless Pigman (20, 20, 20)"
+        ],
+        [
+          "450, 550, 750 HP",
+          "150, 158, 165 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          450,
+          550,
+          750
+        ],
+        [
+          150,
+          158,
+          165
+        ]
+      ]
+    },
+    {
+      "source_table": 37,
+      "raw_rows": [
+        [
+          ""
+        ],
+        [
+          "워든 / Warden (30, 30, 30)"
+        ],
+        [
+          "2000, 550, 750 HP"
+        ]
+      ],
+      "normal_hard_rip_hp_triples": [
+        [
+          2000,
+          550,
+          750
+        ]
+      ]
+    }
+  ],
+  "normal_total_comparisons": [
+    {
+      "round": 1,
+      "jp_primary_total": 8,
+      "kr_total": 8,
+      "agrees": true
+    },
+    {
+      "round": 2,
+      "jp_primary_total": 10,
+      "kr_total": 10,
+      "agrees": true
+    },
+    {
+      "round": 3,
+      "jp_primary_total": 14,
+      "kr_total": 14,
+      "agrees": true
+    },
+    {
+      "round": 4,
+      "jp_primary_total": 15,
+      "kr_total": 15,
+      "agrees": true
+    },
+    {
+      "round": 5,
+      "jp_primary_total": 16,
+      "kr_total": 16,
+      "agrees": true
+    },
+    {
+      "round": 6,
+      "jp_primary_total": 16,
+      "kr_total": 16,
+      "agrees": true
+    },
+    {
+      "round": 7,
+      "jp_primary_total": 20,
+      "kr_total": 20,
+      "agrees": true
+    },
+    {
+      "round": 8,
+      "jp_primary_total": 23,
+      "kr_total": 23,
+      "agrees": true
+    },
+    {
+      "round": 9,
+      "jp_primary_total": 24,
+      "kr_total": 24,
+      "agrees": true
+    },
+    {
+      "round": 10,
+      "jp_primary_total": 17,
+      "kr_total": 17,
+      "agrees": true
+    },
+    {
+      "round": 11,
+      "jp_primary_total": 29,
+      "kr_total": 29,
+      "agrees": true
+    },
+    {
+      "round": 12,
+      "jp_primary_total": 33,
+      "kr_total": 33,
+      "agrees": true
+    },
+    {
+      "round": 13,
+      "jp_primary_total": 31,
+      "kr_total": 31,
+      "agrees": true
+    },
+    {
+      "round": 14,
+      "jp_primary_total": 34,
+      "kr_total": 34,
+      "agrees": true
+    },
+    {
+      "round": 15,
+      "jp_primary_total": 39,
+      "kr_total": 39,
+      "agrees": true
+    },
+    {
+      "round": 16,
+      "jp_primary_total": 40,
+      "kr_total": 40,
+      "agrees": true
+    },
+    {
+      "round": 17,
+      "jp_primary_total": 44,
+      "kr_total": 44,
+      "agrees": true
+    },
+    {
+      "round": 18,
+      "jp_primary_total": 42,
+      "kr_total": 42,
+      "agrees": true
+    },
+    {
+      "round": 19,
+      "jp_primary_total": 53,
+      "kr_total": 53,
+      "agrees": true
+    },
+    {
+      "round": 20,
+      "jp_primary_total": 38,
+      "kr_total": 38,
+      "agrees": true
+    },
+    {
+      "round": 21,
+      "jp_primary_total": 61,
+      "kr_total": 61,
+      "agrees": true
+    },
+    {
+      "round": 22,
+      "jp_primary_total": 69,
+      "kr_total": 69,
+      "agrees": true
+    },
+    {
+      "round": 23,
+      "jp_primary_total": 64,
+      "kr_total": 64,
+      "agrees": true
+    },
+    {
+      "round": 24,
+      "jp_primary_total": 70,
+      "kr_total": 70,
+      "agrees": true
+    },
+    {
+      "round": 25,
+      "jp_primary_total": 74,
+      "kr_total": 74,
+      "agrees": true
+    },
+    {
+      "round": 26,
+      "jp_primary_total": 77,
+      "kr_total": 77,
+      "agrees": true
+    },
+    {
+      "round": 27,
+      "jp_primary_total": 80,
+      "kr_total": 80,
+      "agrees": true
+    },
+    {
+      "round": 28,
+      "jp_primary_total": 83,
+      "kr_total": 83,
+      "agrees": true
+    },
+    {
+      "round": 29,
+      "jp_primary_total": 95,
+      "kr_total": 95,
+      "agrees": true
+    },
+    {
+      "round": 30,
+      "jp_primary_total": 1,
+      "kr_total": 1,
+      "agrees": true
+    }
+  ],
+  "scope": "Round totals do not supply individual Hard/RIP wave quotas; footnotes and stage variants remain in raw rows."
+}

@@ -1,0 +1,4123 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "difficulty": "normal",
+  "status": "source_quotas_and_candidate_equipment_bound_native_enemy_profile_incomplete",
+  "runtime_integrated": false,
+  "rounds": [
+    {
+      "round": 1,
+      "scheduled_count_sum": 8,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/0/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/0/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "8"
+    },
+    {
+      "round": 2,
+      "scheduled_count_sum": 10,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/1/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 2,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/1/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/1/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "10"
+    },
+    {
+      "round": 3,
+      "scheduled_count_sum": 14,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 3,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 340,
+          "scheduled_count": 3,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 480,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 4,
+          "tick": 620,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1,
+            "Guard Zombie": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/3",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "14"
+    },
+    {
+      "round": 4,
+      "scheduled_count_sum": 15,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Guard Zombie": 1,
+            "Baby Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/0",
+          "source_notes": "PZ:木剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 340,
+          "scheduled_count": 2,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 1,
+            "Celled Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 480,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Baby Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/2",
+          "source_notes": "PZ:素手",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 4,
+          "tick": 620,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1,
+            "Guard Zombie": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/3",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "15"
+    },
+    {
+      "round": 5,
+      "scheduled_count_sum": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Guard Zombie": 2,
+            "Zombie Wolf": 2
+          },
+          "equipment_variants": {
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/4/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Guard Zombie": 2,
+            "Zombie Wolf": 3
+          },
+          "equipment_variants": {
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/4/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Guard Zombie": 3,
+            "Zombie Wolf": 4
+          },
+          "equipment_variants": {
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/4/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "16"
+    },
+    {
+      "round": 6,
+      "scheduled_count_sum": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Celled Prisoner Zombie": 1,
+            "Guard Zombie": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_wood",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/5/waves/0",
+          "source_notes": "PZ,CZ:木剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Prisoner Zombie": 5
+          },
+          "equipment_variants": {},
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_base": 3,
+              "prison_prisoner_zombie_wood": 2
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/5/waves/1",
+          "source_notes": "(PZ:素手)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 3
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman Follower": 3
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_wood",
+            "Celled Prisoner Pigman Follower": "prison_celled_prisoner_pigman_follower_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/5/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman Follower",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "16"
+    },
+    {
+      "round": 7,
+      "scheduled_count_sum": 20,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Prisoner Pigman": 3,
+            "Guard Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/6/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/6/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman": 2,
+            "Zombie Wolf": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/6/waves/2",
+          "source_notes": "CZ:素手",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "20"
+    },
+    {
+      "round": 8,
+      "scheduled_count_sum": 23,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 2,
+            "Guard Zombie": 3
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/7/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 3,
+            "Baby Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/7/waves/1",
+          "source_notes": "(PZ:石剣,鎖靴)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Prisoner Zombie": 4,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 1,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/7/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": 1
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "23"
+    },
+    {
+      "round": 9,
+      "scheduled_count_sum": 24,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 2,
+            "Guard Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/8/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman": 3
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/8/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/8/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "24"
+    },
+    {
+      "round": 10,
+      "scheduled_count_sum": 17,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 2,
+            "Guard Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/9/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Celled Prisoner Zombie": {
+              "prison_celled_prisoner_zombie_wood": 2,
+              "prison_celled_prisoner_zombie_base": 1
+            }
+          },
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/9/waves/1",
+          "source_notes": "(CZ:木剣)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 1,
+          "mob_quotas": {
+            "Angry Prisoner Zombie": 1
+          },
+          "equipment_variants": {
+            "Angry Prisoner Zombie": "prison_angry_prisoner_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "BOSS"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/9/waves/2",
+          "source_notes": "(分裂、召喚)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Angry Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": "25"
+        }
+      ],
+      "source_total_as_stated": "17(41)"
+    },
+    {
+      "round": 11,
+      "scheduled_count_sum": 29,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 5,
+            "Baby Prisoner Pigman": 2,
+            "Tank Zombie": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/10/waves/0",
+          "source_notes": "PZ:石剣,鎖靴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 1,
+            "Baby Prisoner Pigman": 2,
+            "Tank Zombie": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/10/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 1,
+            "Baby Prisoner Pigman": 2,
+            "Tank Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/10/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "29"
+    },
+    {
+      "round": 12,
+      "scheduled_count_sum": 33,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Guard Zombie": 5,
+            "Tank Zombie": 5,
+            "Prisoner Skeleton": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/11/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 2,
+            "Tank Zombie": 3,
+            "Prisoner Skeleton": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/11/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 1,
+            "Tank Zombie": 2,
+            "Prisoner Skeleton": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/11/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "33"
+    },
+    {
+      "round": 13,
+      "scheduled_count_sum": 31,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 4,
+            "Human Zombie": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/12/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 4,
+            "Human Zombie": 3,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/12/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 3,
+            "Human Zombie": 3
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/12/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "31"
+    },
+    {
+      "round": 14,
+      "scheduled_count_sum": 34,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 3,
+            "Human Zombie": 3,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/13/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Shady Skeleton": 3,
+            "Human Zombie": 4,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/13/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 3,
+            "Human Zombie": 2,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_stone_chain_chest",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/13/waves/2",
+          "source_notes": "HZ:石鍬,鎖胴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "34"
+    },
+    {
+      "round": 15,
+      "scheduled_count_sum": 39,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Bomb": 3,
+            "Murder Zombie": 5,
+            "Murder Pigman": 5
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Murder Zombie": "prison_murder_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/14/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Bomb": 3,
+            "Murder Zombie": 5,
+            "Murder Pigman": 5
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Murder Zombie": "prison_murder_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/14/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Bomb": 3,
+            "Murder Zombie": 5,
+            "Murder Pigman": 5
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Murder Zombie": "prison_murder_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/14/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "39"
+    },
+    {
+      "round": 16,
+      "scheduled_count_sum": 40,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Baby Prisoner Pigman": 4,
+            "Tank Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/15/waves/0",
+          "source_notes": "PZ:木剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Prisoner Pigman": 6,
+            "Baby Prisoner Pigman": 5,
+            "Prisoner Skeleton": 5
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_stone",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/15/waves/1",
+          "source_notes": "BP:石剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Prisoner Zombie": 6,
+            "Tank Zombie": 2,
+            "Prisoner Skeleton": 4
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/15/waves/2",
+          "source_notes": "PZ:鉄剣,鎖靴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "40"
+    },
+    {
+      "round": 17,
+      "scheduled_count_sum": 44,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Prisoner Zombie": 8,
+            "Prisoner Pigman": 2,
+            "Tank Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_iron_chain_boots": 6
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/16/waves/0",
+          "source_notes": "(PZ:石剣,鎖靴)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 8,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Prisoner Skeleton": 8,
+            "Murder Pigman": 4,
+            "Inferno Pigman": 3
+          },
+          "equipment_variants": {
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/16/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 5,
+            "Human Zombie": 7,
+            "Bomb": 2
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_stone_chain_chest",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/16/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "44"
+    },
+    {
+      "round": 18,
+      "scheduled_count_sum": 42,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Prisoner Zombie": 7,
+            "Prisoner Pigman": 3,
+            "Tank Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/17/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Prisoner Skeleton": 6,
+            "Murder Pigman": 4,
+            "Inferno Pigman": 4
+          },
+          "equipment_variants": {
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/17/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Shady Skeleton": 6,
+            "Human Zombie": 5,
+            "Bomb": 3
+          },
+          "equipment_variants": {
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/17/waves/2",
+          "source_notes": "HZ:木鍬",
+          "source_mobs": [
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "42"
+    },
+    {
+      "round": 19,
+      "scheduled_count_sum": 53,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Tank Zombie": 5,
+            "Murder Pigman": 6,
+            "King Drowned": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "King Drowned": "prison_king_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/18/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 21,
+          "mob_quotas": {
+            "Prisoner Zombie": 6,
+            "Shady Skeleton": 6,
+            "Bomb": 4,
+            "Inferno Pigman": 5
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Bomb": "prison_bomb_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/18/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 17,
+          "mob_quotas": {
+            "Human Zombie": 5,
+            "Basketball Zombie": 6,
+            "Tank Drowned": 6
+          },
+          "equipment_variants": {
+            "Human Zombie": "prison_human_zombie_base",
+            "Basketball Zombie": "prison_basketball_zombie_base",
+            "Tank Drowned": "prison_tank_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/18/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Basketball Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "53"
+    },
+    {
+      "round": 20,
+      "scheduled_count_sum": 38,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Tank Zombie": 6,
+            "Murder Pigman": 6,
+            "King Drowned": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "King Drowned": "prison_king_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/19/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 21,
+          "mob_quotas": {
+            "Prisoner Zombie": 6,
+            "Shady Skeleton": 6,
+            "Bomb": 4,
+            "Inferno Pigman": 5
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Bomb": "prison_bomb_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/19/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 1,
+          "mob_quotas": {
+            "Corrupeted Pigman": 1
+          },
+          "equipment_variants": {
+            "Corrupeted Pigman": "prison_corrupeted_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "BOSS",
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/19/waves/2",
+          "source_notes": "(召喚)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Corrupeted Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": "+3x"
+        }
+      ],
+      "source_total_as_stated": "38(+3x)"
+    },
+    {
+      "round": 21,
+      "scheduled_count_sum": 61,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Frost Zombie": 8
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Frost Zombie": 10
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Frost Zombie": 13
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 4,
+          "tick": 1100,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Frost Zombie": 13
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/3",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 5,
+          "tick": 1500,
+          "scheduled_count": 17,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Frost Zombie": 13
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/4",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "61"
+    },
+    {
+      "round": 22,
+      "scheduled_count_sum": 69,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "King Drowned": 1,
+            "Drowned": 6,
+            "Scuba Zombie": 6
+          },
+          "equipment_variants": {
+            "King Drowned": "prison_king_drowned_base",
+            "Drowned": "prison_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/21/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "King Drowned",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Prisoner Zombie": 8,
+            "King Drowned": 2,
+            "Drowned": 8,
+            "Scuba Zombie": 8
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "King Drowned": "prison_king_drowned_base",
+            "Drowned": "prison_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/21/waves/1",
+          "source_notes": "PZ:鉄剣,鉄靴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 30,
+          "mob_quotas": {
+            "Prisoner Zombie": 12,
+            "King Drowned": 2,
+            "Drowned": 8,
+            "Scuba Zombie": 8
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "King Drowned": "prison_king_drowned_base",
+            "Drowned": "prison_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/21/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "69"
+    },
+    {
+      "round": 23,
+      "scheduled_count_sum": 64,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Tank Drowned": 1,
+            "Scuba Zombie": 6,
+            "Drowned Wolf": 6
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/22/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Prisoner Zombie": 6,
+            "Tank Drowned": 2,
+            "Scuba Zombie": 8,
+            "Drowned Wolf": 8
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/22/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Prisoner Zombie": 9,
+            "Tank Drowned": 2,
+            "Scuba Zombie": 8,
+            "Drowned Wolf": 8
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/22/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 9,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "64"
+    },
+    {
+      "round": 24,
+      "scheduled_count_sum": 70,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 20,
+          "mob_quotas": {
+            "Tank Drowned": 6,
+            "Frost Zombie": 4,
+            "Scuba Zombie": 8,
+            "Knight Drowned": 2
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/23/waves/0",
+          "source_notes": "FRZ:石剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Tank Drowned": 8,
+            "Scuba Zombie": 8,
+            "Drowned Wolf": 8,
+            "Knight Drowned": 2
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/23/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Tank Drowned": 2,
+            "Scuba Zombie": 8,
+            "Drowned Wolf": 8,
+            "Knight Drowned": 6
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/23/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "70"
+    },
+    {
+      "round": 25,
+      "scheduled_count_sum": 74,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Tank Drowned": 7,
+            "Knight Drowned": 5,
+            "Fly Zombie": 8
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/24/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Bomb": 8,
+            "Scuba Zombie": 6,
+            "Drowned Wolf": 8
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Bomb": "prison_bomb_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/24/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Tank Drowned": 8,
+            "Knight Drowned": 7,
+            "Fly Pigman": 7,
+            "Nurse Zombie": 4
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Pigman": "prison_fly_pigman_base",
+            "Nurse Zombie": "prison_nurse_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/24/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Pigman",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Nurse Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "74"
+    },
+    {
+      "round": 26,
+      "scheduled_count_sum": 77,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 29,
+          "mob_quotas": {
+            "Prisoner Zombie": 4,
+            "Human Zombie": 3,
+            "Basketball Zombie": 9,
+            "Knight Drowned": 5,
+            "Fly Zombie": 8
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+            "Human Zombie": "prison_human_zombie_stone_chain_chest",
+            "Basketball Zombie": "prison_basketball_zombie_base",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/25/waves/0",
+          "source_notes": "PZ:鉄剣,D靴HZ:石鍬,鎖胴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Basketball Zombie",
+              "count": 9,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Tank Drowned": 14,
+            "Drowned Wolf": 2,
+            "Knight Drowned": 4
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/25/waves/1",
+          "source_notes": "PZ:鉄剣,D靴HZ:石鍬,鎖胴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 14,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Tank Drowned": 4,
+            "Drowned Wolf": 4,
+            "Fly Pigman": 14,
+            "Nurse Zombie": 2
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Fly Pigman": "prison_fly_pigman_base",
+            "Nurse Zombie": "prison_nurse_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/25/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Pigman",
+              "count": 14,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Nurse Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "77"
+    },
+    {
+      "round": 27,
+      "scheduled_count_sum": 80,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Prisoner Zombie": 6,
+            "Frost Zombie": 7,
+            "Fly Zombie": 6
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/26/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 23,
+          "mob_quotas": {
+            "Bomb": 6,
+            "Frost Zombie": 7,
+            "Knight Drowned": 2,
+            "Fly Zombie": 8
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/26/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 38,
+          "mob_quotas": {
+            "Tank Zombie": 6,
+            "Scuba Zombie": 12,
+            "Drowned Wolf": 12,
+            "Knight Drowned": 8
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/26/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "80"
+    },
+    {
+      "round": 28,
+      "scheduled_count_sum": 83,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Frost Zombie": 7,
+            "Fly Zombie": 8
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/27/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Frost Zombie": 7,
+            "Knight Drowned": 2,
+            "Fly Zombie": 7
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/27/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 48,
+          "mob_quotas": {
+            "Prisoner Zombie": 12,
+            "Tank Zombie": 10,
+            "Scuba Zombie": 10,
+            "Drowned Wolf": 8,
+            "Knight Drowned": 8
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/27/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "83"
+    },
+    {
+      "round": 29,
+      "scheduled_count_sum": 95,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 21,
+          "mob_quotas": {
+            "Bomb": 8,
+            "Frost Zombie": 13
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_diamond"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/28/waves/0",
+          "source_notes": "FRZ:D剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 28,
+          "mob_quotas": {
+            "Bomb": 8,
+            "Frost Zombie": 10,
+            "Knight Drowned": 2,
+            "Fly Zombie": 8
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_diamond",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/28/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        },
+        {
+          "wave": 3,
+          "tick": 1100,
+          "scheduled_count": 46,
+          "mob_quotas": {
+            "Tank Zombie": 8,
+            "Shady Skeleton": 2,
+            "Bomb": 4,
+            "Scuba Zombie": 12,
+            "Drowned Wolf": 12,
+            "Knight Drowned": 8
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Bomb": "prison_bomb_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/28/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null
+        }
+      ],
+      "source_total_as_stated": "95"
+    },
+    {
+      "round": 30,
+      "scheduled_count_sum": 1,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 1,
+          "mob_quotas": {
+            "Warden": 1
+          },
+          "equipment_variants": {
+            "Warden": "prison_warden_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "BOSS"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/29/waves/0",
+          "source_notes": "(召喚)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Warden",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": "+12x"
+        }
+      ],
+      "source_total_as_stated": "1(+12x)"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "docs/research/prison/extracted/normal-wave-candidates.json",
+      "sha256": "9bd7dd544e695c557c27c71f3ac049e3323658829e5a144071feb499f392fd8c"
+    },
+    {
+      "path": "docs/research/prison/extracted/kr-round-and-health-candidates.json",
+      "sha256": "b9c0542e5151bf6026e832dee0dc49e2da909f51c8fcdf421ccf66cc51a3fe74"
+    },
+    {
+      "path": "docs/implementation-kit/prison/data/normal-wave-appearance-bindings.json",
+      "sha256": "a053189422679e3564234ec5a17a49851a3e4c8553acf8fa4077834487ecfd1d"
+    }
+  ],
+  "source_equipment_subsets_bound": [
+    {
+      "round": 6,
+      "wave": 2,
+      "mob": "Prisoner Zombie",
+      "subset": 3,
+      "note": "(PZ:素手)",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 8,
+      "wave": 2,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "note": "(PZ:石剣,鎖靴)",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 8,
+      "wave": 3,
+      "mob": "Prisoner Zombie",
+      "subset": 1,
+      "note": "",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 9,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "note": "",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 9,
+      "wave": 3,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "note": "",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 10,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "note": "",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 10,
+      "wave": 2,
+      "mob": "Celled Prisoner Zombie",
+      "subset": 2,
+      "note": "(CZ:木剣)",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    },
+    {
+      "round": 17,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "note": "(PZ:石剣,鎖靴)",
+      "scope": "Subset count binds fixed appearance tokens within the existing family quota; no extra spawns. Four omitted repeated wardrobe notes retain explicit inference records."
+    }
+  ],
+  "source_equipment_subsets_unresolved": [
+    {
+      "round": 8,
+      "wave": 3,
+      "mob": "Prisoner Zombie",
+      "subset": 1,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    },
+    {
+      "round": 9,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    },
+    {
+      "round": 9,
+      "wave": 3,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    },
+    {
+      "round": 10,
+      "wave": 1,
+      "mob": "Prisoner Zombie",
+      "subset": 2,
+      "adopted_visual_id": "prison_prisoner_zombie_stone_chain_boots",
+      "choice": "Carry the most recent parenthetical equipment state for this family. Count is source-backed; omitted repeated wardrobe text is an implementation inference."
+    }
+  ],
+  "other_events_as_stated": [
+    {
+      "label_as_stated": "The Boiler",
+      "raw": [
+        "The Boiler",
+        "The Boiler",
+        "即時",
+        "Blaze×9",
+        "(+9)",
+        "(+9)",
+        ""
+      ]
+    },
+    {
+      "label_as_stated": "Escape",
+      "raw": [
+        "Escape",
+        "1~8",
+        "0:00~15秒間隔",
+        "Prisoner Zombie、Baby Prisoner Pigman、Bomb、(Human Zombie、Inferno Pigman) or (Scuba Zombie、Knight Drowned)上記の組み合わせのうちどちらかランダムな5体×4つの窓×8wave",
+        "160",
+        "161(+12x)",
+        "PZ:D剣,D靴,鉄脚"
+      ]
+    },
+    {
+      "label_as_stated": "Escape",
+      "raw": [
+        "Escape",
+        "5",
+        "1:00",
+        "Warden(Guard Zombie×6x、Drowned Wolf×6x)",
+        "1(+12x)",
+        "161(+12x)",
+        "(召喚)"
+      ]
+    }
+  ],
+  "kr_total_comparisons": [
+    {
+      "round": 1,
+      "jp_primary_total": 8,
+      "kr_total": 8,
+      "agrees": true
+    },
+    {
+      "round": 2,
+      "jp_primary_total": 10,
+      "kr_total": 10,
+      "agrees": true
+    },
+    {
+      "round": 3,
+      "jp_primary_total": 14,
+      "kr_total": 14,
+      "agrees": true
+    },
+    {
+      "round": 4,
+      "jp_primary_total": 15,
+      "kr_total": 15,
+      "agrees": true
+    },
+    {
+      "round": 5,
+      "jp_primary_total": 16,
+      "kr_total": 16,
+      "agrees": true
+    },
+    {
+      "round": 6,
+      "jp_primary_total": 16,
+      "kr_total": 16,
+      "agrees": true
+    },
+    {
+      "round": 7,
+      "jp_primary_total": 20,
+      "kr_total": 20,
+      "agrees": true
+    },
+    {
+      "round": 8,
+      "jp_primary_total": 23,
+      "kr_total": 23,
+      "agrees": true
+    },
+    {
+      "round": 9,
+      "jp_primary_total": 24,
+      "kr_total": 24,
+      "agrees": true
+    },
+    {
+      "round": 10,
+      "jp_primary_total": 17,
+      "kr_total": 17,
+      "agrees": true
+    },
+    {
+      "round": 11,
+      "jp_primary_total": 29,
+      "kr_total": 29,
+      "agrees": true
+    },
+    {
+      "round": 12,
+      "jp_primary_total": 33,
+      "kr_total": 33,
+      "agrees": true
+    },
+    {
+      "round": 13,
+      "jp_primary_total": 31,
+      "kr_total": 31,
+      "agrees": true
+    },
+    {
+      "round": 14,
+      "jp_primary_total": 34,
+      "kr_total": 34,
+      "agrees": true
+    },
+    {
+      "round": 15,
+      "jp_primary_total": 39,
+      "kr_total": 39,
+      "agrees": true
+    },
+    {
+      "round": 16,
+      "jp_primary_total": 40,
+      "kr_total": 40,
+      "agrees": true
+    },
+    {
+      "round": 17,
+      "jp_primary_total": 44,
+      "kr_total": 44,
+      "agrees": true
+    },
+    {
+      "round": 18,
+      "jp_primary_total": 42,
+      "kr_total": 42,
+      "agrees": true
+    },
+    {
+      "round": 19,
+      "jp_primary_total": 53,
+      "kr_total": 53,
+      "agrees": true
+    },
+    {
+      "round": 20,
+      "jp_primary_total": 38,
+      "kr_total": 38,
+      "agrees": true
+    },
+    {
+      "round": 21,
+      "jp_primary_total": 61,
+      "kr_total": 61,
+      "agrees": true
+    },
+    {
+      "round": 22,
+      "jp_primary_total": 69,
+      "kr_total": 69,
+      "agrees": true
+    },
+    {
+      "round": 23,
+      "jp_primary_total": 64,
+      "kr_total": 64,
+      "agrees": true
+    },
+    {
+      "round": 24,
+      "jp_primary_total": 70,
+      "kr_total": 70,
+      "agrees": true
+    },
+    {
+      "round": 25,
+      "jp_primary_total": 74,
+      "kr_total": 74,
+      "agrees": true
+    },
+    {
+      "round": 26,
+      "jp_primary_total": 77,
+      "kr_total": 77,
+      "agrees": true
+    },
+    {
+      "round": 27,
+      "jp_primary_total": 80,
+      "kr_total": 80,
+      "agrees": true
+    },
+    {
+      "round": 28,
+      "jp_primary_total": 83,
+      "kr_total": 83,
+      "agrees": true
+    },
+    {
+      "round": 29,
+      "jp_primary_total": 95,
+      "kr_total": 95,
+      "agrees": true
+    },
+    {
+      "round": 30,
+      "jp_primary_total": 1,
+      "kr_total": 1,
+      "agrees": true
+    }
+  ],
+  "fidelity_gaps": [
+    "Source head textures, exact garment coverage/dyes and four carried-forward parenthetical equipment states remain unverified.",
+    "Enemy names are retained verbatim, including source spelling; enemy definitions/native behavior remain to implement.",
+    "Primary scheduled quotas exclude boss offspring/summons and Boiler/Escape event spawns; these require separate services.",
+    "Hard and RIP per-wave compositions are not established by this Normal table; do not duplicate Normal."
+  ],
+  "full_profile_compiled": false,
+  "released": false
+}

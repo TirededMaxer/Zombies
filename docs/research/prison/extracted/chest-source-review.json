@@ -1,0 +1,43 @@
+{
+  "status": "two_source_landmark_sites_native_verified_five_engineering_sites_pending",
+  "source_url": "https://www.namu.moe/w/Prison(%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies)",
+  "source_last_edit": "2026-08-19",
+  "reviewed_on": "2026-11-05",
+  "leads": [
+    "Wiki describes a chest near the Cell Block/Corridors door that reports the active chest location.",
+    "Wiki describes a Lucky Chest in Stockage."
+  ],
+  "current_implementation": "Seven chest sites. Cell Block moved from the opposite end of the hall to the camera/pane beside Corridors. Stockage added beside the cracked wall. Two source-landmark pairs have native views and real clicks on both halves. Five other sites retain engineering positions. Exact original block coordinates and original total count remain unproven.",
+  "video_review": {
+    "url": "https://www.bilibili.com/video/BV1U4421S71a/",
+    "frames": [
+      {
+        "path": "build/prison/chest-source-review/normal-98s.png",
+        "sha256": "136ab339e8a1598f83a4c7137e1fcf2fd0006bd75138bef83810d5d8fc973a92"
+      },
+      {
+        "path": "build/prison/chest-source-review/normal-110s.png",
+        "sha256": "844edf03d3c242b38563f4ca48745a33eaf8679680a740262c228e81e29a2d81"
+      }
+    ],
+    "scope": "These two Cell Block combat views do not establish chest coordinates."
+  },
+  "remaining": [
+    "Continue source alignment of the other five engineering chest sites.",
+    "Confirm exact original block positions and full chest-site count.",
+    "Five-use source migration and project round-clear policy retain separate scopes."
+  ],
+  "original_chest_locations_certified": false,
+  "rule_source": {
+    "url": "https://m.namu.moe/w/%ED%95%98%EC%9D%B4%ED%94%BD%EC%85%80/Zombies/%EB%AC%B4%EA%B8%B0",
+    "last_edit": "2026-08-26",
+    "section": "Lucky Chest, activation/inactivation",
+    "reviewed_on": "2026-11-04",
+    "paraphrase": "Initial activation is random outside the starting area. Clicking an inactive chest names the active area. The same source describes five-use migration, which differs from the retained project round-clear policy."
+  },
+  "native_verification": "build/prison/native-chest-locator-verification.json",
+  "landmark_sources": "docs/research/prison/extracted/chest-reference-anchors.json",
+  "native_source_positions": "build/prison/native-source-chest-positions-verification.json",
+  "native_stockage_active_states": "build/prison/native-stockage-active-chest-verification.json",
+  "additional_video_and_first_hand_leads": "docs/research/prison/extracted/chest-source-followup.json"
+}

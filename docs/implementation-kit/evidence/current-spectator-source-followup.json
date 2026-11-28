@@ -1,0 +1,188 @@
+{
+  "official_network_update": {
+    "url": "https://hypixel.net/threads/spectating-update.1341124/",
+    "date": "2017-09-15",
+    "last_staff_edit": "2017-09-21",
+    "author": "DeprecatedNether",
+    "evidence_scope": "Official network-wide announcement; illustrated in SkyWars, not Zombies.",
+    "controls_paraphrased": [
+      "Right-click a player to enter first-person spectating.",
+      "Left-click during spectating to open the player/menu selection.",
+      "Sneak exits first-person spectating.",
+      "Comparator opens spectator settings; clock enables first-person behavior for compass selection.",
+      "Right-click a living player in compass menu opens report flow."
+    ],
+    "zombies_application_verified": false
+  },
+  "official_image": {
+    "url": "https://staticassets.hypixel.net/news/59bbf7f5ae3f8.2017-09-15_17.46.45.png",
+    "capture": "sources/official-2017-spectator-menu.png",
+    "remote_dimensions": [
+      513,
+      433
+    ],
+    "source_game_visible": "SkyWars",
+    "title": "Spectator Settings",
+    "inventory_label": "Inventory",
+    "container_rows": 4,
+    "columns": 9,
+    "indexing": "zero-based inferred from visible grid",
+    "visible_item_appearances": [
+      {
+        "slot": 11,
+        "appearance": "leather boots"
+      },
+      {
+        "slot": 12,
+        "appearance": "chainmail-like boots"
+      },
+      {
+        "slot": 13,
+        "appearance": "iron boots"
+      },
+      {
+        "slot": 14,
+        "appearance": "gold boots"
+      },
+      {
+        "slot": 15,
+        "appearance": "diamond boots"
+      },
+      {
+        "slot": 20,
+        "appearance": "compass"
+      },
+      {
+        "slot": 21,
+        "appearance": "ender pearl"
+      },
+      {
+        "slot": 22,
+        "appearance": "clock (hovered)"
+      }
+    ],
+    "clock_tooltip_lines": [
+      "Enable First Person (#0347)",
+      "Click to enable first person",
+      "spectating when using the",
+      "compass!",
+      "You can also right-click a",
+      "player to spectate them in",
+      "first person.",
+      "minecraft:clock",
+      "NBT: 2 tag(s)"
+    ],
+    "colors": {
+      "name": "green",
+      "description": "gray",
+      "debug_footer": "dark gray"
+    },
+    "hotbar_visible": {
+      "0": "compass",
+      "4": "comparator",
+      "7": "paper",
+      "8": "red bed"
+    },
+    "limits": [
+      "Right side of container/inventory obscured by tooltip.",
+      "Numeric ID, minecraft:clock and NBT count are advanced tooltip diagnostics, not custom server lore.",
+      "Client version and original format codes unknown.",
+      "No evidence this exact inventory applies to Dead End."
+    ]
+  },
+  "failure_video": {
+    "url": "https://www.youtube.com/watch?v=For6P_eZ-Ac",
+    "author_channel_visible": "AndryGaming",
+    "forum_author": "xMikyGamingYT",
+    "forum_date": "2019-04-07",
+    "forum": "https://hypixel.net/threads/video-hypixel-zombies-stupid-fails-by-pro-zombies-players.2007117/",
+    "duration_seconds": 303.081,
+    "first_clip_map": "Dead End",
+    "first_clip_difficulty": "Story (RIP) visible in scoreboard; DE/RIP in editor heading",
+    "first_clip_scoreboard_date": "01/18/18",
+    "client_version": null,
+    "resource_pack_and_mods": "Modified textures and potion/armor HUD visible; do not use as vanilla pixel or potion implementation acceptance.",
+    "observations": [
+      {
+        "file": "images/For6P_eZ-Ac-0018.447.png",
+        "time_seconds": 18.447058,
+        "state": "teammate_downed",
+        "text_normalized": [
+          "mees20 was knocked down by Guardian Zombie in Alley! You have 25s to revive them!",
+          "Hold SNEAK to revive mees20."
+        ],
+        "colors": {
+          "chat_body": "yellow",
+          "player": "gray",
+          "mob": "aqua",
+          "room": "green and bold",
+          "25s": "red",
+          "nearby_prompt": "yellow/gold with gray target name"
+        },
+        "scoreboard": {
+          "round": 25,
+          "zombies_left": 25,
+          "FightCore": "DEAD red",
+          "mees20": "REVIVE yellow",
+          "JorDanJor4": "DEAD red"
+        },
+        "limits": [
+          "Exact whitespace/format codes not captured.",
+          "This POV remains alive; it is not a self-downed inventory sample."
+        ]
+      },
+      {
+        "file": "images/For6P_eZ-Ac-0021.741.png",
+        "time_seconds": 21.741176,
+        "state": "team_failure",
+        "visible_text": [
+          "Game Over!",
+          "Times Knocked Down - 15",
+          "Deaths - 2",
+          "Zombie Kills - 355",
+          "Players Revived - 10",
+          "Gun Accuracy - 72%",
+          "Headshot Accuracy - 32%"
+        ],
+        "colors": {
+          "title": "red/orange while fading",
+          "statistics_labels": "white bold",
+          "statistics_values": "green"
+        },
+        "hotbar_partial": {
+          "4": "comparator-shaped icon",
+          "7": "paper",
+          "8": "red bed"
+        },
+        "limits": [
+          "Top part of video outside captured viewport; title partially cropped.",
+          "Player controls obscure part of hotbar; full inventory/slot contents not accepted.",
+          "Doors Opened label visible but value partly overlapped, not transcribed.",
+          "Failure summary does not establish mid-round death/spectating state.",
+          "Potion HUD is a mod overlay; do not assert server potion effects/amplifiers."
+        ]
+      }
+    ],
+    "sample_timing": "Paused browser media times; seek precision is not server tick precision.",
+    "editing_limits": "First clip ends and changes to reaction footage by sampled 23.059s. No claim of a continuous death-to-respawn recording."
+  },
+  "other_routes": [
+    {
+      "url": "https://www.bilibili.com/video/BV19a5QzpEvE/",
+      "samples_seconds": [
+        1505.981907,
+        1757.610324
+      ],
+      "result": "Alive gameplay at rounds 24 and 28; no death menu in these samples. Not a full-video negative finding."
+    },
+    {
+      "url": "https://www.namu.moe/w/하이픽셀/Zombies/머신",
+      "result": "Existing three team tooltip image URLs re-found; natural image dimensions zero. No new tooltip pixels. Same failed image route already recorded; do not retry unchanged."
+    }
+  ],
+  "remaining": [
+    "Full Revive / Dragon's Wrath / Close original tooltips and purchase-failure states.",
+    "Dead End mid-round death, complete spectator inventory/menu/lore, respawn transition and restored health/perks/weapons.",
+    "Same-version English and official Simplified Chinese pairing."
+  ]
+}

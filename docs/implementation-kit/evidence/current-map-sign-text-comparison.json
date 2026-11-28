@@ -1,0 +1,5161 @@
+{
+  "scope": "Archive sign text comparison, not server gameplay or block identity acceptance.",
+  "inputs": [
+    {
+      "file": "/Users/mac/Desktop/Java_Project/Zombies/docs/research/evidence-2026-10-04/data/historical-map-tile-entities.json",
+      "sha256": "6cb1aeb87caeec1724090b0c4f376a0e3de8bf375713c401dd7431de54f67229"
+    },
+    {
+      "file": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/data/map-object-details.json",
+      "sha256": "e2ee8c3489108b800ac3c72e763d07b501e2a23b13e0e71eeb6754592b6fc7d6"
+    }
+  ],
+  "historical_count": 54,
+  "modern_count": 69,
+  "counts": {
+    "same_plain_text": 51,
+    "changed_plain_text": 3,
+    "modern_only": 15,
+    "historical_only": 0
+  },
+  "same_plain_text_does_not_imply_same_component_formatting": true,
+  "decode_findings": [
+    "JSON escapes for quotes and \\u003d decode normally to quote and equals characters. No extra unescaping is applied.",
+    "Literal null text occurs on three historical signs at (25,68,35), (25,68,36), (25,70,35). It is not a missing JSON value.",
+    "The newer candidate removes null lines and the quotes around Armoured/Transport at those same positions. This is an archive difference, not evidence of a Hypixel update."
+  ],
+  "price_counterexamples": [
+    {
+      "name": "Quick Fire",
+      "modern_sign_position": [
+        -4,
+        78,
+        35
+      ],
+      "modern_sign_price": 500,
+      "historical_game_image_price": 1000,
+      "historical_game_image_currency": "Coins",
+      "image": "sources/forum-machine-631567.png",
+      "source_record": "data/historical-machine-holograms.json",
+      "conclusion": "Newer candidate sign cannot establish original price; no causal version-change claim."
+    },
+    {
+      "name": "Sniper",
+      "modern_sign_position": [
+        1,
+        76,
+        24
+      ],
+      "modern_sign_price": 750,
+      "historical_game_image_price": 900,
+      "historical_game_image_currency": "Gold",
+      "source_record": "data/historical-weapon-shop-holograms.json",
+      "conclusion": "Newer candidate price differs from early gameplay image; later 2022 purchase evidence is also version-scoped."
+    }
+  ],
+  "limitations": [
+    "15 modern-only signs are all shop/armor/perk labels. Their presence does not establish historical server floating text coordinates.",
+    "Machine template cluster is identified by coordinate clustering and PERK/MACHINE labels, not by observing server interaction.",
+    "No original map was repaired, launched or rewritten. No local Minecraft files were used.",
+    "Colors/components are retained as archived; sign UI is distinct from server hologram rendering.",
+    "Shared signs between two uploads are not independent evidence; source lineage may be shared."
+  ],
+  "entries": [
+    {
+      "position": [
+        -45,
+        83,
+        44
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Iron\"}",
+          "\"Upper Body\"",
+          "{\"color\":\"gold\",\"text\":\"800 Gold\"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              " Armor"
+            ],
+            "text": "Iron"
+          },
+          "Upper Body",
+          {
+            "color": "gold",
+            "text": "800 Gold"
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Iron Armor",
+          "Upper Body",
+          "800 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        -16,
+        84,
+        45
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"red\",\"text\":\"Extra Health\"}",
+          "{\"color\":\"gold\",\"text\":\"750 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "red",
+            "text": "Extra Health"
+          },
+          {
+            "color": "gold",
+            "text": "750 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Extra Health",
+          "750 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        -11,
+        68,
+        30
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "\"Rifle\"",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "{\"extra\":[{\"color\":\"gold\",\"text\":\"250 Gold\"}],\"text\":\"Refill: \"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          "Rifle",
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          {
+            "extra": [
+              {
+                "color": "gold",
+                "text": "250 Gold"
+              }
+            ],
+            "text": "Refill: "
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Rifle",
+          "500 Gold",
+          "Refill: 250 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        -5,
+        76,
+        58
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Iron\"}",
+          "\"Lower Body\"",
+          "{\"color\":\"gold\",\"text\":\"700 Gold\"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              " Armor"
+            ],
+            "text": "Iron"
+          },
+          "Lower Body",
+          {
+            "color": "gold",
+            "text": "700 Gold"
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Iron Armor",
+          "Lower Body",
+          "700 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        -4,
+        78,
+        35
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"light_purple\",\"text\":\"Quick Fire\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "light_purple",
+            "text": "Quick Fire"
+          },
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Quick Fire",
+          "500 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        -3,
+        76,
+        -2
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Leather\"}",
+          "\"Upper Body\"",
+          "{\"color\":\"gold\",\"text\":\"50 Gold\"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              " Armor"
+            ],
+            "text": "Leather"
+          },
+          "Upper Body",
+          {
+            "color": "gold",
+            "text": "50 Gold"
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Leather Armor",
+          "Upper Body",
+          "50 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        -3,
+        77,
+        53
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\\"Dawn\\\"\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"provided by the\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"National Art\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Gallery\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "\"Dawn\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "provided by the"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "National Art"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Gallery"
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "\"Dawn\"",
+          "provided by the",
+          "National Art",
+          "Gallery"
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"\\\"Dawn\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"provided by the\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"National Art\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Gallery\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "\"Dawn\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "provided by the"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "National Art"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Gallery"
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "\"Dawn\"",
+          "provided by the",
+          "National Art",
+          "Gallery"
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        1,
+        76,
+        24
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "\"Sniper\"",
+          "{\"color\":\"gold\",\"text\":\"750 Gold\"}",
+          "{\"extra\":[{\"color\":\"gold\",\"text\":\"200 Gold\"}],\"text\":\"Refill: \"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          "Sniper",
+          {
+            "color": "gold",
+            "text": "750 Gold"
+          },
+          {
+            "extra": [
+              {
+                "color": "gold",
+                "text": "200 Gold"
+              }
+            ],
+            "text": "Refill: "
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Sniper",
+          "750 Gold",
+          "Refill: 200 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        1,
+        77,
+        48
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\\"Frostbite\\\"\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"provided by the\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"National Art\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Gallery\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "\"Frostbite\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "provided by the"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "National Art"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Gallery"
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "\"Frostbite\"",
+          "provided by the",
+          "National Art",
+          "Gallery"
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"\\\"Frostbite\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"provided by the\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"National Art\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Gallery\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "\"Frostbite\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "provided by the"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "National Art"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Gallery"
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "\"Frostbite\"",
+          "provided by the",
+          "National Art",
+          "Gallery"
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        9,
+        70,
+        5
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"yellow\",\"text\":\"Flame Bullets\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "yellow",
+            "text": "Flame Bullets"
+          },
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Flame Bullets",
+          "500 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        11,
+        69,
+        33
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"blue\",\"text\":\"Fast Revive\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "blue",
+            "text": "Fast Revive"
+          },
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Fast Revive",
+          "500 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        15,
+        76,
+        58
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Divide\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Divide\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Divide\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Divide\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Divide\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Divide\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        15,
+        77,
+        48
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"yellow\",\"text\":\"Speed\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "yellow",
+            "text": "Speed"
+          },
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Speed",
+          "500 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        16,
+        77,
+        -12
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"blue\",\"text\":\"Frozen Bullets\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "blue",
+            "text": "Frozen Bullets"
+          },
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Frozen Bullets",
+          "500 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        21,
+        68,
+        29
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        22,
+        68,
+        28
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        22,
+        75,
+        54
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        22,
+        75,
+        55
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        22,
+        75,
+        56
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        23,
+        68,
+        28
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        24,
+        68,
+        28
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        24,
+        76,
+        49
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Stripe\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Stripe\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Stripe\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Stripe\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Stripe\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Stripe\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        25,
+        68,
+        35
+      ],
+      "comparison": "changed_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "null",
+          "null",
+          "null",
+          "null"
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        25,
+        68,
+        36
+      ],
+      "comparison": "changed_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "null",
+          "null",
+          "null",
+          "null"
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        25,
+        70,
+        35
+      ],
+      "comparison": "changed_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Armoured\\\"\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Transport\\\"\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Armoured\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Transport\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "null"
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "null",
+          "\"Armoured\"",
+          "\"Transport\"",
+          "null"
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Armoured\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Transport\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Armoured"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Transport"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "Armoured",
+          "Transport",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        25,
+        76,
+        56
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Anger\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Anger\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Anger\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Anger\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Anger\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Anger\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        25,
+        76,
+        64
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Distance\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Distance\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Distance\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Distance\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Distance\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Distance\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        27,
+        68,
+        -23
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        27,
+        68,
+        -22
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        27,
+        68,
+        -21
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        28,
+        68,
+        -24
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        28,
+        68,
+        -20
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        29,
+        76,
+        73
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Brown\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Brown\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Brown\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Brown\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Brown\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Brown\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        31,
+        75,
+        66
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Soulmates\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Soulmates\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Soulmates\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Soulmates\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Soulmates\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Soulmates\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        31,
+        76,
+        59
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Dark\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"surroundings\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Dark"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "surroundings\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Dark",
+          "surroundings\"",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Dark\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"surroundings\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Dark"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "surroundings\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Dark",
+          "surroundings\"",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        32,
+        69,
+        28
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        33,
+        69,
+        28
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        34,
+        69,
+        28
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        75,
+        62
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        75,
+        63
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        75,
+        64
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        75,
+        67
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        75,
+        68
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        75,
+        69
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        36,
+        76,
+        73
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"gold\",\"extra\":[\" Armor\"],\"text\":\"Gold\"}",
+          "\"Upper Body\"",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "gold",
+            "extra": [
+              " Armor"
+            ],
+            "text": "Gold"
+          },
+          "Upper Body",
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Gold Armor",
+          "Upper Body",
+          "500 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        39,
+        76,
+        70
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Rocky\\\"\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Rocky\""
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Rocky\"",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Rocky\\\"\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Rocky\""
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "\"Rocky\"",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        41,
+        77,
+        45
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"color\":\"green\",\"text\":\"Extra Weapon\"}",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "\"\"",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "color": "green",
+            "text": "Extra Weapon"
+          },
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          "",
+          ""
+        ],
+        "plain_text_lines": [
+          "Extra Weapon",
+          "500 Gold",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        43,
+        82,
+        -8
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Fast-Revive\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Fast-Revive"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Fast-Revive",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Fast-Revive\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Fast-Revive"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Fast-Revive",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        43,
+        83,
+        -23
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Quick-Fire\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Quick-Fire"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Quick-Fire",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Quick-Fire\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Quick-Fire"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Quick-Fire",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        43,
+        83,
+        -18
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Frozen-Bullets\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Frozen-Bullets"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Frozen-Bullets",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Frozen-Bullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Frozen-Bullets"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Frozen-Bullets",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        43,
+        83,
+        -13
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Flame-Bullets\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Flame-Bullets"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Flame-Bullets",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Flame-Bullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Flame-Bullets"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Flame-Bullets",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        43,
+        83,
+        -3
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Extra-Weapon\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Extra-Weapon"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Extra-Weapon",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Extra-Weapon\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Extra-Weapon"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Extra-Weapon",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        43,
+        83,
+        2
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Extra-Health\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Extra-Health"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Extra-Health",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Extra-Health\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Extra-Health"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Extra-Health",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        76,
+        46
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "\"Shotgun\"",
+          "{\"color\":\"gold\",\"text\":\"500 Gold\"}",
+          "{\"extra\":[{\"color\":\"gold\",\"text\":\"250 Gold\"}],\"text\":\"Refill: \"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          "Shotgun",
+          {
+            "color": "gold",
+            "text": "500 Gold"
+          },
+          {
+            "extra": [
+              {
+                "color": "gold",
+                "text": "250 Gold"
+              }
+            ],
+            "text": "Refill: "
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Shotgun",
+          "500 Gold",
+          "Refill: 250 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        81,
+        -23
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"QuickFire\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "QuickFire"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "QuickFire",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"QuickFire\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "QuickFire"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "QuickFire",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        81,
+        -18
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"FrozenBullets\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "FrozenBullets"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "FrozenBullets",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"FrozenBullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "FrozenBullets"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "FrozenBullets",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        81,
+        -13
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"FlameBullets\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "FlameBullets"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "FlameBullets",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"FlameBullets\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "FlameBullets"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "FlameBullets",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        81,
+        -8
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"FastRevive\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "FastRevive"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "FastRevive",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"FastRevive\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "FastRevive"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "FastRevive",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        81,
+        -3
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"ExtraWeapon\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "ExtraWeapon"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "ExtraWeapon",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"ExtraWeapon\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "ExtraWeapon"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "ExtraWeapon",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        45,
+        81,
+        2
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"ExtraHealth\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "ExtraHealth"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "ExtraHealth",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"ExtraHealth\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "ExtraHealth"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "ExtraHealth",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        48,
+        83,
+        -8
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Power\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Switch\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Power"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Switch"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Power",
+          "Switch",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Power\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Switch\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Power"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Switch"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Power",
+          "Switch",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        48,
+        83,
+        -3
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"ULTIMATE WEAPON\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"MACHINE\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "ULTIMATE WEAPON"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "MACHINE"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "ULTIMATE WEAPON",
+          "MACHINE",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"ULTIMATE WEAPON\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"MACHINE\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "ULTIMATE WEAPON"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "MACHINE"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "ULTIMATE WEAPON",
+          "MACHINE",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        48,
+        83,
+        2
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Speed\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Speed"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "===="
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Speed",
+          "PERK",
+          "===="
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Speed\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"====\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Speed"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "===="
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "====",
+          "Speed",
+          "PERK",
+          "===="
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        50,
+        78,
+        38
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "other",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        50,
+        81,
+        -13
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Random\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Box\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Random"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Box"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "Random",
+          "Box",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Random\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Box\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Random"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Box"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "",
+          "Random",
+          "Box",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        50,
+        81,
+        -8
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"Power\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Switch\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "Power"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Switch"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "Power",
+          "Switch",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"Power\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Switch\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "Power"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Switch"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "Power",
+          "Switch",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        50,
+        81,
+        -3
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"Pack-a-Punch\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"machine\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"\\\"Ultimate\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"Weapon\\\"\"}],\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "Pack-a-Punch"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "machine"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "\"Ultimate"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "Weapon\""
+              }
+            ],
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "Pack-a-Punch",
+          "machine",
+          "\"Ultimate",
+          "Weapon\""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"Pack-a-Punch\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"machine\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"\\\"Ultimate\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"Weapon\\\"\"],\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "Pack-a-Punch"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "machine"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "\"Ultimate"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "Weapon\""
+            ],
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "Pack-a-Punch",
+          "machine",
+          "\"Ultimate",
+          "Weapon\""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        50,
+        81,
+        2
+      ],
+      "comparison": "same_plain_text",
+      "spatial_group": "machine_template_cluster_candidate",
+      "historical": {
+        "raw_json_strings": [
+          "{\"extra\":[{\"text\":\"Speed\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+          "{\"text\":\"\"}",
+          "{\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              {
+                "text": "Speed"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "extra": [
+              {
+                "text": "PERK"
+              }
+            ],
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "Speed",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\"Speed\"],\"italic\":false,\"text\":\"\"}",
+          "{\"extra\":[\"PERK\"],\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}",
+          "{\"italic\":false,\"text\":\"\"}"
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              "Speed"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "extra": [
+              "PERK"
+            ],
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          },
+          {
+            "italic": false,
+            "text": ""
+          }
+        ],
+        "plain_text_lines": [
+          "Speed",
+          "PERK",
+          "",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    },
+    {
+      "position": [
+        56,
+        76,
+        41
+      ],
+      "comparison": "modern_only",
+      "spatial_group": "other",
+      "historical": null,
+      "modern": {
+        "raw_json_strings": [
+          "{\"extra\":[\" Armor\"],\"text\":\"Leather\"}",
+          "\"Lower Body\"",
+          "{\"color\":\"gold\",\"text\":\"75 Gold\"}",
+          "\"\""
+        ],
+        "parsed_components": [
+          {
+            "extra": [
+              " Armor"
+            ],
+            "text": "Leather"
+          },
+          "Lower Body",
+          {
+            "color": "gold",
+            "text": "75 Gold"
+          },
+          ""
+        ],
+        "plain_text_lines": [
+          "Leather Armor",
+          "Lower Body",
+          "75 Gold",
+          ""
+        ]
+      },
+      "server_hologram_position": null,
+      "original_server_verified": false
+    }
+  ]
+}

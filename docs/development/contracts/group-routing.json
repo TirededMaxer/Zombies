@@ -1,0 +1,263 @@
+{
+  "VER": {
+    "chapter": "00-scope.md",
+    "acceptance_cases": [
+      "A-VER-01",
+      "A-VER-02",
+      "A-VER-03"
+    ]
+  },
+  "MAP": {
+    "chapter": "03-world.md",
+    "acceptance_cases": [
+      "A-MAP-01",
+      "A-MAP-02",
+      "A-MAP-03"
+    ]
+  },
+  "AREA": {
+    "chapter": "03-world.md",
+    "acceptance_cases": [
+      "A-AREA-01",
+      "A-AREA-02",
+      "A-AREA-03",
+      "A-AREA-04"
+    ]
+  },
+  "WIN": {
+    "chapter": "03-world.md",
+    "acceptance_cases": [
+      "A-WIN-01",
+      "A-WIN-02",
+      "A-WIN-03",
+      "A-WIN-04",
+      "A-WIN-05"
+    ]
+  },
+  "DISPLAY": {
+    "chapter": "09-ui.md",
+    "acceptance_cases": [
+      "A-DISPLAY-01",
+      "A-DISPLAY-02",
+      "A-DISPLAY-03",
+      "A-DISPLAY-04"
+    ]
+  },
+  "MENU": {
+    "chapter": "09-ui.md",
+    "acceptance_cases": [
+      "A-MENU-01",
+      "A-MENU-02",
+      "A-MENU-03",
+      "A-MENU-04"
+    ]
+  },
+  "INV": {
+    "chapter": "09-ui.md",
+    "acceptance_cases": [
+      "A-INV-01",
+      "A-INV-02",
+      "A-INV-03",
+      "A-INV-04",
+      "A-INV-05"
+    ]
+  },
+  "ECON": {
+    "chapter": "07-economy.md",
+    "acceptance_cases": [
+      "A-ECON-01",
+      "A-ECON-02",
+      "A-ECON-03",
+      "A-ECON-04",
+      "A-ECON-05"
+    ]
+  },
+  "PERK": {
+    "chapter": "07-economy.md",
+    "acceptance_cases": [
+      "A-PERK-01",
+      "A-PERK-02",
+      "A-PERK-03",
+      "A-PERK-04",
+      "A-PERK-05"
+    ]
+  },
+  "CHEST": {
+    "chapter": "07-economy.md",
+    "acceptance_cases": [
+      "A-CHEST-01",
+      "A-CHEST-02",
+      "A-CHEST-03",
+      "A-CHEST-04",
+      "A-CHEST-05",
+      "A-CHEST-06",
+      "A-CHEST-07"
+    ]
+  },
+  "GUN": {
+    "chapter": "06-weapons.md",
+    "acceptance_cases": [
+      "A-GUN-01",
+      "A-GUN-02",
+      "A-GUN-03",
+      "A-GUN-04",
+      "A-GUN-05",
+      "A-GUN-06",
+      "A-GUN-07"
+    ]
+  },
+  "SPECW": {
+    "chapter": "06-weapons.md",
+    "acceptance_cases": [
+      "A-SPECW-01",
+      "A-SPECW-02",
+      "A-SPECW-03",
+      "A-SPECW-04",
+      "A-SPECW-05",
+      "A-SPECW-06",
+      "A-SPECW-07"
+    ]
+  },
+  "WAVE": {
+    "chapter": "04-match.md",
+    "acceptance_cases": [
+      "A-WAVE-01",
+      "A-WAVE-02",
+      "A-WAVE-03",
+      "A-WAVE-04",
+      "A-WAVE-05"
+    ]
+  },
+  "MOB": {
+    "chapter": "05-mobs.md",
+    "acceptance_cases": [
+      "A-MOB-01",
+      "A-MOB-02",
+      "A-MOB-03"
+    ]
+  },
+  "AI": {
+    "chapter": "05-mobs.md",
+    "acceptance_cases": [
+      "A-AI-01",
+      "A-AI-02",
+      "A-AI-03",
+      "A-AI-04"
+    ]
+  },
+  "BOSS": {
+    "chapter": "05-mobs.md",
+    "acceptance_cases": [
+      "A-BOSS-01",
+      "A-BOSS-02",
+      "A-BOSS-03",
+      "A-BOSS-04"
+    ]
+  },
+  "CHILD": {
+    "chapter": "05-mobs.md",
+    "acceptance_cases": [
+      "A-CHILD-01",
+      "A-CHILD-02",
+      "A-CHILD-03",
+      "A-CHILD-04"
+    ]
+  },
+  "PLAYER": {
+    "chapter": "08-players.md",
+    "acceptance_cases": [
+      "A-PLAYER-01",
+      "A-PLAYER-02",
+      "A-PLAYER-03",
+      "A-PLAYER-04"
+    ]
+  },
+  "DOWN": {
+    "chapter": "08-players.md",
+    "acceptance_cases": [
+      "A-DOWN-01",
+      "A-DOWN-02",
+      "A-DOWN-03",
+      "A-DOWN-04"
+    ]
+  },
+  "REV": {
+    "chapter": "08-players.md",
+    "acceptance_cases": [
+      "A-REV-01",
+      "A-REV-02",
+      "A-REV-03",
+      "A-REV-04",
+      "A-REV-05",
+      "A-REV-06",
+      "A-REV-07"
+    ]
+  },
+  "DEATH": {
+    "chapter": "08-players.md",
+    "acceptance_cases": [
+      "A-DEATH-01",
+      "A-DEATH-02",
+      "A-DEATH-03",
+      "A-DEATH-04",
+      "A-DEATH-05",
+      "A-DEATH-06"
+    ]
+  },
+  "POWER": {
+    "chapter": "07-economy.md",
+    "acceptance_cases": [
+      "A-POWER-01",
+      "A-POWER-02",
+      "A-POWER-03",
+      "A-POWER-04",
+      "A-POWER-05",
+      "A-POWER-06",
+      "A-POWER-07"
+    ]
+  },
+  "TEXT": {
+    "chapter": "09-ui.md",
+    "acceptance_cases": [
+      "A-TEXT-01",
+      "A-TEXT-02",
+      "A-TEXT-03"
+    ]
+  },
+  "SOUND": {
+    "chapter": "10-effects.md",
+    "acceptance_cases": [
+      "A-SOUND-01",
+      "A-SOUND-02",
+      "A-SOUND-03",
+      "A-SOUND-04"
+    ]
+  },
+  "PART": {
+    "chapter": "10-effects.md",
+    "acceptance_cases": [
+      "A-PART-01",
+      "A-PART-02",
+      "A-PART-03"
+    ]
+  },
+  "LANG": {
+    "chapter": "09-ui.md",
+    "acceptance_cases": [
+      "A-LANG-01",
+      "A-LANG-02",
+      "A-LANG-03"
+    ]
+  },
+  "FLOW": {
+    "chapter": "04-match.md",
+    "acceptance_cases": [
+      "A-FLOW-01",
+      "A-FLOW-02",
+      "A-FLOW-03",
+      "A-FLOW-04",
+      "A-FLOW-05",
+      "A-FLOW-06"
+    ]
+  }
+}

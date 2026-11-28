@@ -1,0 +1,259 @@
+{
+  "source_ids": [
+    "aFTTTe-unmc",
+    "EIV4wqaNmes"
+  ],
+  "failure_frames": [
+    {
+      "file": "images/sumo-downed-transition-769.679.jpg",
+      "video_time_seconds": 769.67875,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "R12 local knocked-down transition; nine empty hotbar slots, selected2; dismount prompt; sidebar still shows local gold."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/sumo-downed-empty-hotbar-771.835.jpg",
+      "video_time_seconds": 771.834713,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "R12 local REVIVE; nine empty hotbar slots, selected2; gray Press LSHIFT to dismount;25s revive chat; Tab overlay open."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/sumo-failure-start-773.991.jpg",
+      "video_time_seconds": 773.990676,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "Red Game Over title and seven result stats; new hotbar0/4/7/8; sidebar still R12 with three REVIVE statuses and one balance."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/sumo-gameover-780.459.jpg",
+      "video_time_seconds": 780.458565,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "Red Game Over! sidebar; all four DEAD;21 enemies left;66kills;12:08; result hotbar0/4/7/8."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/sumo-gameover-hotbar-787.465.jpg",
+      "video_time_seconds": 787.465444,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "Same result hotbar and all-DEAD sidebar, no item hover or container open."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    }
+  ],
+  "win_frames": [
+    {
+      "file": "images/sumo-r30-revived-1903.147.jpg",
+      "video_time_seconds": 1903.147476,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "R30 one enemy remains; chat local knocked down by The Broodmother,25s warning, then revived by DoubleGsOnMyBelt; local alive with combat hotbar."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/sumo-win-stats-1917.529.jpg",
+      "video_time_seconds": 1917.528852,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "Green You Win title; red Game Over! sidebar; zero enemies;407kills;35:13; lower four stats and completion/personal-best chat; combat items retained."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    {
+      "file": "images/sumo-win-1921.456.jpg",
+      "video_time_seconds": 1921.455532,
+      "time_precision": "read-only currentTime; paused and readyState4 checked",
+      "observations": [
+        "Same win result with empty slot4 selected; combat items remain in0/1/2/6/7/8; screenshot-save client message is not Zombies server chat."
+      ],
+      "format_codes": null,
+      "world_coordinates": null
+    }
+  ],
+  "version_boundary": "Separate recordings dated07/05/17 and07/06/17; adjacent dates do not establish identical server builds. Neither proves Minecraft1.8.9.",
+  "downed_ui": {
+    "hotbar": {
+      "occupied_slots": [],
+      "selected_zero_based": 2
+    },
+    "sidebar_status": {
+      "text": "REVIVE",
+      "color_family": "yellow"
+    },
+    "dismount_prompt": {
+      "visible_text": "Press LSHIFT to dismount",
+      "color_family": "gray",
+      "exact_punctuation": null
+    },
+    "chat_visible_text": "FirstClassStatus was knocked down by Zombie! You have 25s to revive them!",
+    "chat_color_families": {
+      "player": "cyan",
+      "body": "yellow",
+      "25s": "red",
+      "Zombie": "light neutral; exact color unresolved"
+    },
+    "limits": [
+      "Empty hotbar is visible UI, not proof server deleted inventory.",
+      "Dismount text supports mounted-looking presentation, not a particular hidden entity type or leave behavior.",
+      "Tab list showing two names does not establish disconnect/death rules."
+    ]
+  },
+  "failure_result": {
+    "sidebar": {
+      "status": "Game Over!",
+      "status_color": "red",
+      "all_four_player_statuses": "DEAD",
+      "player_status_color": "red",
+      "zombies_left": 21,
+      "zombie_kills": 66,
+      "time": "12:08"
+    },
+    "title": {
+      "visible_prefix": "Game Over",
+      "color_family": "red",
+      "right_edge_obscured": true
+    },
+    "subtitle": {
+      "visible_prefix": "You made it to Roun",
+      "color_family": "gray",
+      "full_text": null
+    },
+    "stats": {
+      "Times Knocked Down": 2,
+      "Deaths": 1,
+      "Zombie Kills": 66,
+      "Players Revived": 2,
+      "Doors Opened": 0,
+      "Gun Accuracy": "78%",
+      "Headshot Accuracy": "12%"
+    },
+    "stats_colors": {
+      "labels": "white",
+      "values": "green"
+    },
+    "hotbar_zero_based": {
+      "0": "compass-like",
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": "unresolved small icon",
+      "5": null,
+      "6": null,
+      "7": "paper-like",
+      "8": "bed-like"
+    },
+    "selected_slot": 2,
+    "item_names_lore_ids_actions": null,
+    "timing_boundary": {
+      "first_local_down_frame": 769.67875,
+      "first_failure_frame": 773.990676,
+      "video_time_gap_seconds": 4.311926,
+      "interpretation": "Failure observed before25s after first down sample, conditional on local segment continuity. Last living teammate death not captured; no exact team-wipe trigger or timer established."
+    },
+    "update_order": "First failure-title frame still shows R12 and mixed balances/REVIVE in sidebar; later frames show allDEAD. Not proof another player remains alive after defeat."
+  },
+  "win_result": {
+    "sidebar": {
+      "status": "Game Over!",
+      "status_color": "red",
+      "zombies_left": 0,
+      "zombie_kills": 407,
+      "time": "35:13",
+      "player_balances": {
+        "FirstClassStatus": 9083,
+        "AsapTrap": 3136,
+        "DoubleGsOnMyBelt": 10169,
+        "LilSumoVert": 2278
+      }
+    },
+    "title": {
+      "visible_prefix": "You Win",
+      "color_family": "green",
+      "right_edge_obscured": true
+    },
+    "subtitle": {
+      "visible_prefix": "You made it to Roun",
+      "color_family": "gray",
+      "full_text": null
+    },
+    "stats_visible": {
+      "Times Knocked Down": null,
+      "Deaths": null,
+      "Zombie Kills": null,
+      "Players Revived": 7,
+      "Doors Opened": 1,
+      "Gun Accuracy": "70%",
+      "Headshot Accuracy": "19%"
+    },
+    "chat": [
+      {
+        "text": "You completed Round 30 in 35:13!",
+        "color_families": {
+          "body": "yellow",
+          "Round 30": "red",
+          "35:13": "green"
+        }
+      },
+      {
+        "visible_core": "NEW PERSONAL BEST!",
+        "color_family": "gold/yellow",
+        "exact_decoration": null
+      }
+    ],
+    "hotbar_zero_based": {
+      "0": "sword-like",
+      "1": "gold-colored hoe-like,49",
+      "2": "gray hoe-like,4",
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": "cookie-like",
+      "7": "golden rod-like",
+      "8": "small yellow icon"
+    },
+    "selected_slot_at_1917_529": 2,
+    "selected_slot_at_1921_456": 4,
+    "item_names_lore_ids_actions": null,
+    "preceding_revive_chat": [
+      "FirstClassStatus was knocked down by The Broodmother!",
+      "You have 25s to revive them!",
+      "DoubleGsOnMyBelt revived FirstClassStatus!"
+    ],
+    "revive_chat_color_families": {
+      "players": "cyan",
+      "body": "yellow",
+      "The Broodmother": "purple",
+      "25s": "red"
+    }
+  },
+  "cross_source_conclusion": "Game Over! sidebar appears in both victory and failure. Recorded failure swaps to result icons; recorded victory retains combat icons. No item4 identity or spectator menu inferred from other games.",
+  "remaining": [
+    "spectator menu opening, all slots/names/lore/actions",
+    "mid-round full death, respawn and inventory restoration",
+    "exact down/death and team-wipe triggers/timers",
+    "full unobscured result subtitle and title punctuation",
+    "sound IDs,volume,pitch and exact timing",
+    "raw formatting codes",
+    "official Simplified Chinese",
+    "one coherent build"
+  ],
+  "minecraft_used": false,
+  "crowdin_application_sent": false
+}

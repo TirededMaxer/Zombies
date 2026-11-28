@@ -1,0 +1,1745 @@
+{
+  "items": [
+    {
+      "pointer": "/armor_stands/18/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9First-Aid Kit",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/20/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Nether Portal",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/22/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Engine Part",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/23/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Diamond Steve",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/24/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Clock 7",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/25/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Clock 7",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/26/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Cauldron",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/35/nbt/Equipment/4/tag/display/Name",
+      "raw": "§fSkull of zombie",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/37/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Handbag (black)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/38/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Desk Fan",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/39/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Wool 3",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/40/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Display SPACE",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/46/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Glass of Beer",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/47/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Can (Coca Cola)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/48/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Can (Coke Zero)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/49/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Can (Coca Cola)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/50/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Can (Blue)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/51/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Glass of Beer",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/52/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Desk Fan",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/54/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Cauldron",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/55/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Bucket of Milk",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/56/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Bookshelf",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/57/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Bookshelf",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/61/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Chimney 3",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/62/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Desk Fan",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/64/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Display SPACE",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/66/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Mob Spawner",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/67/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Old Sea Lantern",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/69/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Console Wii",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/70/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Lucky Block 2",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/71/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Enchanting Table",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/72/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Chimney 3",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/73/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Clock 7",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/74/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Microwave",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/75/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Display SPACE",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/76/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Chalice 3",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/79/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Bucket of Milk",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/80/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Can (Coca Cola)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/81/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Can (Coke Zero)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/87/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/88/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/89/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/90/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Toaster 2",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/91/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/92/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/93/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/97/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Blueprint",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/101/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Ammunition Bag",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/104/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Trash Bin",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/105/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Handbag (black)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/106/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Handbag (black)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/107/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Handbag (black)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/108/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Handbag (black)",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/109/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Cauldron",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/110/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Cauldron",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/112/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Ammunition Bag",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/126/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Cauldron",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/127/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Cauldron",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/128/nbt/Equipment/4/tag/display/Name",
+      "raw": "§fSkull of zombie",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/129/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9First-Aid Kit",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/130/nbt/Equipment/4/tag/display/Name",
+      "raw": "§fSkull of winterslocke",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/132/nbt/Equipment/4/tag/display/Name",
+      "raw": "§fSkull of jayavarmen",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/133/nbt/Equipment/4/tag/display/Name",
+      "raw": "§fSkull of apunch",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/134/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Desk Fan",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/135/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Chimney 3",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/136/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/137/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/139/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/140/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Old Sea Lantern",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/141/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Microwave",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/142/nbt/Equipment/4/tag/display/Name",
+      "raw": "§6Plummel's Head",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/144/nbt/Equipment/4/tag/display/Name",
+      "raw": "§fSkull of thegreatergod",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/146/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Action Plus",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/armor_stands/147/nbt/Equipment/4/tag/display/Name",
+      "raw": "§9Stone RIGHT",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/8/Text4",
+      "raw": "{\"extra\":[{\"text\":\"Gallery\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/8/Text3",
+      "raw": "{\"extra\":[{\"text\":\"National Art\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/8/Text2",
+      "raw": "{\"extra\":[{\"text\":\"provided by the\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/8/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Dawn\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/12/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/12/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/12/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/12/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/13/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/13/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/13/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/13/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/14/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/14/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/14/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/14/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/15/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/15/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/15/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/15/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/16/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/16/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/16/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/16/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/17/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/17/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/17/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/17/Text1",
+      "raw": "{\"extra\":[{\"text\":\"FrozenBullets\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/18/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/18/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/18/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Frozen-Bullets\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/18/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/20/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/20/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/20/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/20/Text1",
+      "raw": "{\"extra\":[{\"text\":\"QuickFire\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/21/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/21/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/21/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Quick-Fire\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/21/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/27/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/27/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/27/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/27/Text1",
+      "raw": "{\"extra\":[{\"text\":\"FlameBullets\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/28/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/28/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/28/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Flame-Bullets\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/28/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/29/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/29/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/29/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/29/Text1",
+      "raw": "{\"extra\":[{\"text\":\"ExtraWeapon\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/30/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/30/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/30/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Extra-Weapon\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/30/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/31/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/31/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/31/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/31/Text1",
+      "raw": "{\"extra\":[{\"text\":\"FastRevive\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/34/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/34/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/34/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Fast-Revive\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/34/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/38/Text4",
+      "raw": "{\"extra\":[{\"text\":\"Weapon\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/38/Text3",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Ultimate\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/38/Text2",
+      "raw": "{\"extra\":[{\"text\":\"machine\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/38/Text1",
+      "raw": "{\"extra\":[{\"text\":\"Pack-a-Punch\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/40/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/40/Text3",
+      "raw": "{\"extra\":[{\"text\":\"MACHINE\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/40/Text2",
+      "raw": "{\"extra\":[{\"text\":\"ULTIMATE WEAPON\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/40/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/41/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/41/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/41/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Switch\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/41/Text1",
+      "raw": "{\"extra\":[{\"text\":\"Power\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/42/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/42/Text3",
+      "raw": "{\"extra\":[{\"text\":\"Switch\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/42/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Power\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/42/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/43/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/43/Text3",
+      "raw": "{\"extra\":[{\"text\":\"Box\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/43/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Random\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/43/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/50/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/50/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/50/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Extra-Health\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/50/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/51/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/51/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/51/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/51/Text1",
+      "raw": "{\"extra\":[{\"text\":\"ExtraHealth\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/52/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/52/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/52/Text2",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/52/Text1",
+      "raw": "{\"extra\":[{\"text\":\"Speed\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/53/Text4",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/53/Text3",
+      "raw": "{\"extra\":[{\"text\":\"PERK\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/53/Text2",
+      "raw": "{\"extra\":[{\"text\":\"Speed\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/53/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\u003d\\u003d\\u003d\\u003d\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/56/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/56/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/56/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/56/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/59/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/59/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/59/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/59/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/60/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/60/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/60/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/60/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/63/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/63/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/63/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/63/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/65/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/65/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/65/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/65/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/66/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/66/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/66/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/66/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/67/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/67/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/67/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/67/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/71/Text4",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/71/Text3",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Transport\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/71/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Armoured\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/71/Text1",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/72/Text4",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/72/Text3",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/72/Text2",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/72/Text1",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/73/Text4",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/73/Text3",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/73/Text2",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/73/Text1",
+      "raw": "{\"extra\":[{\"text\":\"null\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/87/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/87/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/87/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/87/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/89/Text4",
+      "raw": "{\"extra\":[{\"text\":\"Gallery\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/89/Text3",
+      "raw": "{\"extra\":[{\"text\":\"National Art\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/89/Text2",
+      "raw": "{\"extra\":[{\"text\":\"provided by the\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/89/Text1",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Frostbite\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/92/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/92/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/92/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Divide\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/92/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/93/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/93/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/93/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/93/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/94/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/94/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/94/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/94/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/95/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/95/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/95/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/95/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/96/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/96/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/96/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Anger\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/96/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/98/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/98/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/98/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Stripe\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/98/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/99/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/99/Text3",
+      "raw": "{\"extra\":[{\"text\":\"surroundings\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/99/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Dark\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/99/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/100/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/100/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/100/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/100/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/102/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/102/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/102/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/102/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/105/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/105/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/105/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Soulmates\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/105/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/106/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/106/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/106/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Brown\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/106/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/107/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/107/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/107/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Distance\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/107/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/108/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/108/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/108/Text2",
+      "raw": "{\"extra\":[{\"text\":\"\\\"Rocky\\\"\"}],\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/108/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/109/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/109/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/109/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/109/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/110/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/110/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/110/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/110/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/111/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/111/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/111/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/111/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/113/Text4",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/113/Text3",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/113/Text2",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    },
+    {
+      "pointer": "/tile_entities/113/Text1",
+      "raw": "{\"text\":\"\"}",
+      "status": "preserved_map_nbt",
+      "not_active_catalog": true
+    }
+  ],
+  "policy": "preserve literal NBT/JSON colors; hide old gameplay holograms when spawning active replacements; no recolor of world snapshot"
+}

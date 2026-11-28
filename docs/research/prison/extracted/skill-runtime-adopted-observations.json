@@ -1,0 +1,41 @@
+{
+  "status": "source_skill_rules_and_explicit_native_adapter_choices",
+  "verified_source_facts": [
+    "Original Lightning tooltip: up to80HP to the enemy being looked at and enemies near that target.",
+    "JP Heal16HP self/8HP nearby living teammates,30second cooldown.",
+    "JP Lightning20second cooldown and50Gold regardless of enemy count.",
+    "Official June26,2024 patch: normal turret5HP/5shots per second and Quantum6shots per second. JP lists5block range,20second duration,60second cooldown.",
+    "JP secret: turret atop each of six activated teleporters, then deploy before cracked Stockage wall;1450skill,1500teleports,750Stockage and2150gun."
+  ],
+  "source_difference": "JP Lightning description mentions player surroundings; retained original English tooltip and KR instead center splash on the looked-at target. The latter is the adopted targeting interpretation.",
+  "adopted": "See docs/implementation-kit/prison/data/prison-skill-runtime.json. Heal radius8/noLOS, Lightning48aim/8splash/linear80to20/ordinaryarmor/splashLOS/DoubleGold multiplier are choices. Turret ordinaryarmor/nohitGold and owner-persistent cooldown/lifetime are choices. Six-pad progress is per owner, secret unlock shared; exact original tier scope is unverified.",
+  "permanent_regen": "Existing project player rule remains RegenerationIII:1HP/12ticks with zero post-damage delay and an independent cadence. Native Heal proof must account for that cadence instead of changing the old rule.",
+  "inputs": [
+    {
+      "path": "docs/research/prison/sources/heal-skill-original-tooltip.png",
+      "sha256": "7dfacc404e366ad129fe6385e3c5e07eb18f70c41360dbed23cf8af82809919f"
+    },
+    {
+      "path": "docs/research/prison/sources/lightning-skill-original-tooltip.png",
+      "sha256": "64bdcd2fd7fecfa20d810d2e6410758b1babe9d2267b36b297e3f38bebd09101"
+    },
+    {
+      "path": "docs/research/prison/sources/official-turret.png",
+      "sha256": "26dbdfa275d4f7c7ec61478d123947b7fd3449ec7e0fa1275f8f49bd97f51ea7"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-skills-tables.json",
+      "sha256": "6e84267646d9135207aae499687feec78b219a7268683b25d99437b148425a31"
+    },
+    {
+      "path": "docs/research/prison/extracted/turret-archive-texture-candidate.json",
+      "sha256": "81502b72e0f7aa8965f1748291b866f464f61779214269de3ac4d01dd48c6ddc"
+    }
+  ],
+  "native_three_skills_validated": true,
+  "original_visuals_certified": false,
+  "full_gameplay_validated": false,
+  "released": false,
+  "native_verification": "docs/research/prison/extracted/native-skill-runtime-result.json",
+  "native_scope": "Private44-document plugin; actual duplicate item-use/teleporter packets, skill HP/cooldowns, armored target lifecycle,400tick turret, six paid60tick charges and12wall blocks. Acquisition/HP/source-position/foe freeze/quest-cooldown resets are fixtures. No full-game/client-render claim."
+}

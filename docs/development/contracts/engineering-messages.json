@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "origin": "project_authored_under_user_design_authorization",
+  "prefix": "",
+  "entries": [
+    {
+      "key": "operation.no_permission",
+      "en_us": "&cYou do not have permission.",
+      "zh_cn": "&c你没有执行此操作的权限。"
+    },
+    {
+      "key": "operation.usage",
+      "en_us": "&eUsage: %usage%",
+      "zh_cn": "&e用法：%usage%"
+    },
+    {
+      "key": "operation.players_only",
+      "en_us": "&cOnly players can use this command.",
+      "zh_cn": "&c此命令仅供玩家使用。"
+    },
+    {
+      "key": "operation.not_leader",
+      "en_us": "&cOnly the party leader can do this.",
+      "zh_cn": "&c只有房主可以执行此操作。"
+    },
+    {
+      "key": "operation.invalid_state",
+      "en_us": "&cThis action is unavailable right now.",
+      "zh_cn": "&c当前状态无法执行此操作。"
+    },
+    {
+      "key": "operation.no_arena",
+      "en_us": "&cNo waiting game is available.",
+      "zh_cn": "&c暂时没有可加入的候场房间。"
+    },
+    {
+      "key": "operation.preparing",
+      "en_us": "&ePreparing the map...",
+      "zh_cn": "&e正在准备地图……"
+    },
+    {
+      "key": "operation.already_joined",
+      "en_us": "&cYou are already in a game.",
+      "zh_cn": "&c你已在一场游戏中。"
+    },
+    {
+      "key": "operation.joined",
+      "en_us": "&aJoined %arena%.",
+      "zh_cn": "&a已加入%arena%。"
+    },
+    {
+      "key": "operation.left",
+      "en_us": "&aYou left the game.",
+      "zh_cn": "&a你已离开游戏。"
+    },
+    {
+      "key": "operation.locale",
+      "en_us": "&aLanguage: %language%",
+      "zh_cn": "&a语言：%language%"
+    },
+    {
+      "key": "operation.admin_busy",
+      "en_us": "&eAn administrative operation is in progress. Please try again shortly.",
+      "zh_cn": "&e正在处理上一次管理操作，请稍后重试。"
+    },
+    {
+      "key": "operation.reload_busy",
+      "en_us": "&cWait until all games are empty before reloading.",
+      "zh_cn": "&c请等待全部游戏清空后再重新加载。"
+    },
+    {
+      "key": "operation.reload_ok",
+      "en_us": "&aConfiguration loaded: %revision%",
+      "zh_cn": "&a配置已加载：%revision%"
+    },
+    {
+      "key": "operation.validation_failed",
+      "en_us": "&cConfiguration check failed. See the server log.",
+      "zh_cn": "&c配置检查失败，请查看服务器日志。"
+    },
+    {
+      "key": "operation.validation_ok",
+      "en_us": "&aConfiguration and map checks passed.",
+      "zh_cn": "&a配置和地图检查通过。"
+    },
+    {
+      "key": "operation.setlobby_ok",
+      "en_us": "&aLobby location saved.",
+      "zh_cn": "&a大厅位置已保存。"
+    },
+    {
+      "key": "operation.recovery",
+      "en_us": "&eRestoring your saved state...",
+      "zh_cn": "&e正在恢复你的原有状态……"
+    },
+    {
+      "key": "operation.recovery_failed",
+      "en_us": "&cRestoration is pending. Please contact an administrator.",
+      "zh_cn": "&c状态恢复尚未完成，请联系管理员。"
+    },
+    {
+      "key": "operation.pause",
+      "en_us": "&eThe game is paused while the map recovers.",
+      "zh_cn": "&e地图恢复期间，游戏已暂停。"
+    },
+    {
+      "key": "operation.resume",
+      "en_us": "&aThe game has resumed.",
+      "zh_cn": "&a游戏已恢复。"
+    },
+    {
+      "key": "operation.aborted",
+      "en_us": "&cThe game ended because of a technical problem. This game will not count toward rankings.",
+      "zh_cn": "&c游戏因技术问题中止，本场不计入排行榜。"
+    },
+    {
+      "key": "operation.diagnostic",
+      "en_us": "&aDiagnostic report saved: %reportId%",
+      "zh_cn": "&a诊断报告已保存：%reportId%"
+    },
+    {
+      "key": "operation.stats",
+      "en_us": "&f%player% &7- &a%stat%: %value%",
+      "zh_cn": "&f%player% &7- &a%stat%：%value%"
+    },
+    {
+      "key": "operation.top",
+      "en_us": "&e%rank%. &f%player% &7- &a%value%",
+      "zh_cn": "&e%rank%. &f%player% &7- &a%value%"
+    },
+    {
+      "key": "operation.top_empty",
+      "en_us": "&7No results yet.",
+      "zh_cn": "&7暂无成绩。"
+    },
+    {
+      "key": "operation.status",
+      "en_us": "&f%arena% &7%state% &e%players% &7tick=%tick% pending=%pending% hostiles=%hostiles% profile=%revision%",
+      "zh_cn": "&f%arena% &7%state% &e%players% &7时刻=%tick% 待处理=%pending% 怪物=%hostiles% 配置=%revision%"
+    },
+    {
+      "key": "detail.stale_view",
+      "en_us": "&eThe price changed. Please check and click again.",
+      "zh_cn": "&e价格已变化，请查看后再次点击。"
+    },
+    {
+      "key": "detail.not_owner",
+      "en_us": "&cThis prize belongs to another player.",
+      "zh_cn": "&c这份奖品属于另一位玩家。"
+    },
+    {
+      "key": "detail.connector",
+      "en_us": "&aRIGHT-CLICK to open.",
+      "zh_cn": "&a右键点击开启。"
+    },
+    {
+      "key": "detail.selected",
+      "en_us": "&aSelected",
+      "zh_cn": "&a已选中"
+    },
+    {
+      "key": "detail.revived",
+      "en_us": "&aRevived!",
+      "zh_cn": "&a你已被救起！"
+    },
+    {
+      "key": "detail.select_gun_slot",
+      "en_us": "&eSelect an unlocked gun slot to replace its weapon.",
+      "zh_cn": "&e请选中一个已解锁的枪械槽位，以替换其中的武器。"
+    },
+    {
+      "key": "weapon.stat.targets",
+      "en_us": "&7• Enemies Affected: &a%value%",
+      "zh_cn": "&7• 影响敌人数：&a%value%"
+    },
+    {
+      "key": "weapon.stat.knockback",
+      "en_us": "&7• Knockback Cooldown: &a%value%",
+      "zh_cn": "&7• 击退冷却：&a%value%"
+    },
+    {
+      "key": "weapon.label.damage",
+      "en_us": "Damage",
+      "zh_cn": "伤害"
+    },
+    {
+      "key": "weapon.label.ammo",
+      "en_us": "Ammo",
+      "zh_cn": "弹药"
+    },
+    {
+      "key": "weapon.label.clip",
+      "en_us": "Clip Ammo",
+      "zh_cn": "弹匣"
+    },
+    {
+      "key": "weapon.label.fire_interval",
+      "en_us": "Fire Rate",
+      "zh_cn": "射击间隔"
+    },
+    {
+      "key": "weapon.label.reload",
+      "en_us": "Reload",
+      "zh_cn": "装填"
+    },
+    {
+      "key": "weapon.label.targets",
+      "en_us": "Enemies Affected",
+      "zh_cn": "影响敌人数"
+    },
+    {
+      "key": "weapon.label.knockback",
+      "en_us": "Knockback Cooldown",
+      "zh_cn": "击退冷却"
+    },
+    {
+      "key": "practice.gun.name",
+      "en_us": "&6PracticeGun",
+      "zh_cn": "&6练习枪"
+    },
+    {
+      "key": "practice.gun.lore",
+      "en_us": "&7Practice with this gun!",
+      "zh_cn": "&7使用这把枪进行练习！"
+    },
+    {
+      "key": "mob.name.zombie",
+      "en_us": "Zombie",
+      "zh_cn": "僵尸"
+    },
+    {
+      "key": "mob.name.pig_zombie",
+      "en_us": "Pig Zombie",
+      "zh_cn": "猪人僵尸"
+    },
+    {
+      "key": "mob.name.zombie_wolf",
+      "en_us": "Zombie Wolf",
+      "zh_cn": "僵尸狼"
+    },
+    {
+      "key": "mob.name.lil_bombie",
+      "en_us": "Lil Bombie",
+      "zh_cn": "小邦比"
+    },
+    {
+      "key": "mob.name.empowered_zombie",
+      "en_us": "Empowered Zombie",
+      "zh_cn": "强化僵尸"
+    },
+    {
+      "key": "mob.name.fire_zombie",
+      "en_us": "Fire Zombie",
+      "zh_cn": "火焰僵尸"
+    },
+    {
+      "key": "mob.name.magma_zombie",
+      "en_us": "Magma Zombie",
+      "zh_cn": "熔岩僵尸"
+    },
+    {
+      "key": "mob.name.magma_cube",
+      "en_us": "Magma Cube",
+      "zh_cn": "熔岩怪"
+    },
+    {
+      "key": "mob.name.blaze",
+      "en_us": "Blaze",
+      "zh_cn": "烈焰人"
+    },
+    {
+      "key": "mob.name.skelefish",
+      "en_us": "Skelefish",
+      "zh_cn": "骷髅蠹虫"
+    },
+    {
+      "key": "mob.name.silverfish",
+      "en_us": "Silverfish",
+      "zh_cn": "蠹虫"
+    },
+    {
+      "key": "mob.name.guardian_zombie",
+      "en_us": "Guardian Zombie",
+      "zh_cn": "守卫者僵尸"
+    },
+    {
+      "key": "mob.name.enderman_zombie",
+      "en_us": "Enderman Zombie",
+      "zh_cn": "末影人僵尸"
+    },
+    {
+      "key": "mob.name.endermite",
+      "en_us": "Endermite",
+      "zh_cn": "末影螨"
+    },
+    {
+      "key": "operation.connection_failed",
+      "en_us": "&cConnection update failed. Please reconnect.",
+      "zh_cn": "&c连接更新失败，请重新连接服务器。"
+    },
+    {
+      "key": "practice.hit",
+      "en_us": "&cHit!",
+      "zh_cn": "&c命中！"
+    },
+    {
+      "key": "operation.round_jump",
+      "en_us": "&aWaiting for Round %round% to start.",
+      "zh_cn": "&a已进入第%round%回合开始前的间歇。"
+    },
+    {
+      "key": "operation.gold_granted",
+      "en_us": "&aGranted %displayName% %gold% gold.",
+      "zh_cn": "&a已给予%displayName% %gold%金币。"
+    },
+    {
+      "key": "result.border",
+      "en_us": "&a&m-----------------------------------------------------",
+      "zh_cn": "&a&m-----------------------------------------------------",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.won",
+      "en_us": "           &f&lZOMBIES &8- &6&lVICTORY!",
+      "zh_cn": "            &f&l僵尸末日 &8- &6&l胜利！",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.lost",
+      "en_us": "          &f&lZOMBIES &8- &c&lGAME OVER",
+      "zh_cn": "           &f&l僵尸末日 &8- &c&l游戏结束",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.aborted",
+      "en_us": "         &f&lZOMBIES &8- &c&lSTOPPED",
+      "zh_cn": "          &f&l僵尸末日 &8- &c&l比赛已停止",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.overview",
+      "en_us": "  &7%mapName% &8| &e%difficulty% &8| &7Time: &a%time%",
+      "zh_cn": "  &7%mapName% &8| &e%difficulty% &8| &7用时：&a%time%",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.space",
+      "en_us": " ",
+      "zh_cn": " ",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.team_entry",
+      "en_us": "  &eTop Slayer: &f%displayName% &7- &a%value% kills",
+      "zh_cn": "  &e击杀之星：&f%displayName% &7- &a%value% 击杀",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.unranked",
+      "en_us": "  &8This match does not count towards leaderboards.",
+      "zh_cn": "  &8本局不计入排行榜。",
+      "origin": "2026-10-14 requested Hypixel-style match summary"
+    },
+    {
+      "key": "result.personal_combat",
+      "origin": "2026-10-14 nine-line Hypixel-style summary",
+      "en_us": "  &fKills: &a%value% &8| &fRounds: &a%round%",
+      "zh_cn": "  &f击杀：&a%value% &8| &f存活回合：&a%round%"
+    },
+    {
+      "key": "result.personal_building",
+      "origin": "2026-10-14 nine-line Hypixel-style summary",
+      "en_us": "  &fDoors: &a%value% &8| &fBoards: &a%count%",
+      "zh_cn": "  &f开门：&a%value% &8| &f修窗：&a%count%"
+    },
+    {
+      "key": "result.personal_life",
+      "origin": "2026-10-14 nine-line Hypixel-style summary",
+      "en_us": "  &fRevives: &a%value% &8| &fDeaths: &a%count% &8| &fSurvived: &a%time%",
+      "zh_cn": "  &f救援：&a%value% &8| &f死亡：&a%count% &8| &f存活：&a%time%"
+    },
+    {
+      "key": "operation.paused",
+      "zh_cn": "&e对局已暂停。购买、强化和抽奖仍可使用。",
+      "en_us": "&eMatch paused. Shops, upgrades and the Lucky Chest remain available."
+    },
+    {
+      "key": "operation.resumed",
+      "zh_cn": "&a对局已继续。",
+      "en_us": "&aMatch resumed."
+    },
+    {
+      "key": "map.selector.title",
+      "zh_cn": "选择地图",
+      "en_us": "Select a Map"
+    },
+    {
+      "key": "map.dead_end",
+      "zh_cn": "&a穷途末路",
+      "en_us": "&aDead End"
+    },
+    {
+      "key": "map.bad_blood",
+      "zh_cn": "&c坏血之宫",
+      "en_us": "&cBad Blood"
+    },
+    {
+      "key": "map.prison",
+      "zh_cn": "&7监狱风云",
+      "en_us": "&7Prison"
+    },
+    {
+      "key": "map.selector.match",
+      "zh_cn": "&e点击匹配！",
+      "en_us": "&eClick to match!"
+    },
+    {
+      "key": "map.selector.developing",
+      "zh_cn": "&e正在开发中",
+      "en_us": "&eIn development"
+    },
+    {
+      "key": "operation.regeneration_enabled",
+      "en_us": "&aGranted %displayName% Regeneration 255.",
+      "zh_cn": "&a已给予%displayName%生命恢复255。"
+    },
+    {
+      "key": "operation.regeneration_disabled",
+      "en_us": "&aRestored %displayName% to Regeneration 3.",
+      "zh_cn": "&a已撤销%displayName%的强化生命恢复，恢复生命恢复3。"
+    }
+  ]
+}

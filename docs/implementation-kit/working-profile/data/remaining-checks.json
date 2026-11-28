@@ -1,0 +1,153 @@
+{
+  "no_pending_user_questions": true,
+  "items": [
+    {
+      "id": "CHECK-01",
+      "gap_id": "MAP-03",
+      "title": "光照与天空实际渲染",
+      "detail": "需在获准的1.8.9验证环境检查天空光、块光、日照和视距；离线NBT无法证明最终画面。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-02",
+      "gap_id": "MAP-07",
+      "title": "Y=8原始扩展ID",
+      "detail": "21001个异常ID已按坐标记录并清为空气；其原始含义仍无证据。游戏层Y>=16未改。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-03",
+      "gap_id": "MAP-08",
+      "title": "历史/现代告示牌差异",
+      "detail": "不合并现代新增牌；工作图保留历史存档。54/69牌的来源差异保留为历史说明；按用户同年代地图一致的前提使用现有地图，不阻塞制作。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-04",
+      "gap_id": "AREA-01",
+      "title": "楼梯、半砖与跨层边界",
+      "detail": "4147格连通地面是离线区域代理；需运行时AABB验证边缘、楼梯、栏杆、跃过门槛时区域归属。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-05",
+      "gap_id": "AREA-07",
+      "title": "所有出生及机器落点",
+      "detail": "已给出落点和安全选择规则；需逐点验证玩家体积、叠人、墙角、楼板以及临时阻挡。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-06",
+      "gap_id": "WIN-01",
+      "title": "30窗及5处旧坐标异常",
+      "detail": "已用模板绑定地图并选择内侧落点；需确认实际可刷、路径可达，不能把离线匹配称为原服坐标认证。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-07",
+      "gap_id": "WIN-05",
+      "title": "30条翻窗轨迹",
+      "detail": "已给起终点/12tick/.35弧高；还需检查实际实体体积与窗板碰撞，必要时逐窗调整。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-08",
+      "gap_id": "DISPLAY-01",
+      "title": "148盔甲架与机器归属",
+      "detail": "NBT完整保留，3格内最近机器只是自动绑定；需确认有歧义的装饰组、朝向以及新旧浮空字重复显示。",
+      "type": "visual_acceptance"
+    },
+    {
+      "id": "CHECK-09",
+      "gap_id": "DISPLAY-06",
+      "title": "每个状态的原服精确颜色",
+      "detail": "全部350条模板、24粒子和52事件已列采用色；原服颜色仍有未展示错误态、观战/候场悬停等。逐键证据状态见color-audit-summary.json、color-contract.json及全部文字与特效颜色.md；不得把项目定稿当原服认证。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-10",
+      "gap_id": "DISPLAY-07",
+      "title": "31处浮空字实际视觉位置",
+      "detail": "数值锚点已齐，行距.25；需实际视角检查遮挡、与机器模型重叠和滚动奖励高度。",
+      "type": "visual_acceptance"
+    },
+    {
+      "id": "CHECK-11",
+      "gap_id": "MENU-01",
+      "title": "队伍选项及观战设置的原服布局",
+      "detail": "当前有可实现布局；未拍到的格位/选中态采用项目设计，仍缺原服对应画面。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-12",
+      "gap_id": "INV-07",
+      "title": "原版教学书两页与HIDE/CONTROLS",
+      "detail": "现有玩法文本是项目自编，尚未获得目标版完整书页、按钮组件和所有点击分支；工作规则另定，不能标成原文。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-13",
+      "gap_id": "MOB-06",
+      "title": "原服特殊怪头颅贴图",
+      "detail": "已固定3份公开MHF皮肤与哈希；无法证明与原服Magma/Ender/Inferno纹理完全相同。Guardian头为待适配叠加方案。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-14",
+      "gap_id": "MOB-05",
+      "title": "24个装备变体实际外观",
+      "detail": "已给实体类型、持物、护甲和染色；RGB是参考图色系的项目选择，需实际比对色值、Guardian相对位置和幼年体型。",
+      "type": "visual_acceptance"
+    },
+    {
+      "id": "CHECK-15",
+      "gap_id": "DEATH-11",
+      "title": "携带装备的平躺玩家模型",
+      "detail": "有生命周期、皮肤与装备快照合同；1.8假玩家睡姿/虚拟床包适配尚未实现验证，尤其Tab清理与装备渲染。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-16",
+      "gap_id": "DOWN-06",
+      "title": "倒地红屏效果",
+      "detail": "按个人WorldBorder警告设计，实际强度取决于1.8客户端；需验证出现和清除，不得影响真实世界边界。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-17",
+      "gap_id": "LANG-05",
+      "title": "双语换行与1.8计分板限长",
+      "detail": "文本格式校验通过仍不能替代中文字宽、Lore换行、书页行数和16字符队伍前后缀的实际渲染检查。",
+      "type": "visual_acceptance"
+    },
+    {
+      "id": "CHECK-18",
+      "gap_id": "GUN-01",
+      "title": "采用武器参数与原服实测",
+      "detail": "13族30等级状态有明确采用值和冲突出处；未证明显示值就是原服实际伤害、备弹语义或每发tick。",
+      "type": "source_fidelity"
+    },
+    {
+      "id": "CHECK-19",
+      "gap_id": "WAVE-01",
+      "title": "三难度配额与实战平衡",
+      "detail": "90回合/266波配额和装备引用完整；属于用户批准分配，需1/2/3/4人完成实战，不按人数缩放数据。",
+      "type": "gameplay_acceptance"
+    },
+    {
+      "id": "CHECK-20",
+      "gap_id": "SOUND-08",
+      "title": "完整事件听感",
+      "detail": "52事件的声音、静音、音量/音高/听众已定义；需核验1.8实际枚举/重叠/衰减、龙死亡音的完整播放。",
+      "type": "client_acceptance"
+    },
+    {
+      "id": "CHECK-21",
+      "gap_id": "PART-02",
+      "title": "24种预设的实际视觉品质",
+      "detail": "数量和轨迹已给；粒子寿命为客户端原生，仍需检视密度、链路、蓄力与分裂效果及多人性能。",
+      "type": "visual_acceptance"
+    }
+  ],
+  "boundary": "来源一致性缺口、客户端验收与工程实现分开；不是21个必须继续询问用户的规则问题。"
+}

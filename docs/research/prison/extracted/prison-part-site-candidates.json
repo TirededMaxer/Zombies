@@ -1,0 +1,1582 @@
+{
+  "status": "source_indicated_surface_candidates",
+  "profileId": "prison_v1",
+  "source_video": "docs/research/prison/video/key-part-guide-original.mp4",
+  "source_video_sha256": "80df78dacbafff8ef45c1ad6551cf4fdf4c9570185fb01009cae8364548f83c3",
+  "source_url": "https://www.youtube.com/watch?v=oR9m-SOEez4",
+  "sites": [
+    {
+      "id": "yard_piston_video_164",
+      "part_id": "broken_key_pass",
+      "region_id": "yard",
+      "origin": [
+        52.5,
+        72.15,
+        49.5
+      ],
+      "stand": [
+        53.5,
+        71,
+        49.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          52,
+          71,
+          49
+        ],
+        "id": 33,
+        "data": 1
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            52,
+            72,
+            48
+          ],
+          "id": 58,
+          "data": 0
+        },
+        {
+          "position": [
+            53,
+            72,
+            48
+          ],
+          "id": 58,
+          "data": 0
+        },
+        {
+          "position": [
+            51,
+            72,
+            49
+          ],
+          "id": 1,
+          "data": 2
+        }
+      ],
+      "source_frame": {
+        "ordinal": 20,
+        "source_frame": 8200,
+        "seconds": 164.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0020.png",
+        "sha256": "32910e62f69cec86e0ca056ddbd3b4b634668fc9f14f71cb0bc63b318c4375ef"
+      },
+      "source_kind": "guide_points_to_piston_support_not_visible_part_center",
+      "cross_check": "JP: beside stacked crafting tables at rear of Yard; KR: 2x2 table structure by Isolation wall. Video identifies the adjacent piston.",
+      "render_origin_status": "candidate_above_measured_support_not_original_entity_coordinate",
+      "material": "RECORD_11",
+      "data": 0,
+      "display_name": "§cBroken Key Pass"
+    },
+    {
+      "id": "corridors_table_video_45",
+      "part_id": "faded_yellow_key_pass",
+      "region_id": "corridors",
+      "material": "WHITE_RECORD",
+      "data": 0,
+      "display_name": "§eFaded Yellow Key Pass",
+      "origin": [
+        107.5,
+        72.05,
+        6.5
+      ],
+      "stand": [
+        106.5,
+        71,
+        6.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          107,
+          71,
+          6
+        ],
+        "id": 44,
+        "data": 13
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            108,
+            71,
+            6
+          ],
+          "id": 44,
+          "data": 13
+        },
+        {
+          "position": [
+            110,
+            72,
+            6
+          ],
+          "id": 58,
+          "data": 0
+        },
+        {
+          "position": [
+            109,
+            71,
+            11
+          ],
+          "id": 26,
+          "data": 8
+        }
+      ],
+      "source_frame": {
+        "ordinal": 4,
+        "source_frame": 2250,
+        "seconds": 45.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0004.png",
+        "sha256": "c252a6ea66760d2addc58398c1da28489a60e03889b29c8fb21069eb2f8bc10b"
+      },
+      "source_kind": "annotated_visible_disc_above_table",
+      "cross_check": "Video annotation identifies the table in the guard booth; JP identifies a white record inside that booth.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "corridors_bed_video_42",
+      "part_id": "faded_yellow_key_pass",
+      "region_id": "corridors",
+      "material": "WHITE_RECORD",
+      "data": 0,
+      "display_name": "§eFaded Yellow Key Pass",
+      "origin": [
+        109.5,
+        71.6,
+        11.5
+      ],
+      "stand": [
+        108.5,
+        71,
+        11.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          109,
+          71,
+          11
+        ],
+        "id": 26,
+        "data": 8
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            109,
+            71,
+            10
+          ],
+          "id": 26,
+          "data": 0
+        },
+        {
+          "position": [
+            111,
+            72,
+            11
+          ],
+          "id": 35,
+          "data": 7
+        },
+        {
+          "position": [
+            110,
+            71,
+            8
+          ],
+          "id": 162,
+          "data": 1
+        }
+      ],
+      "source_frame": {
+        "ordinal": 3,
+        "source_frame": 2100,
+        "seconds": 42.0,
+        "file": "build/prison/key-guide-yellow-detail/frame-0003.png",
+        "sha256": "f769d0b30e6e14620eb7ba024ef8ede54f55fb42b9e71a674b91910008555ad3"
+      },
+      "source_kind": "guide_indicates_bed_corner_no_visible_part_center",
+      "cross_check": "Guide points down at the rear bed corner before showing the alternative table. The center above the bed is a placement candidate.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "visitors_table_video_64",
+      "part_id": "yellow_ink",
+      "region_id": "visitors_room",
+      "material": "INK_SACK",
+      "data": 11,
+      "display_name": "§eYellow Ink",
+      "origin": [
+        130.5,
+        72.05,
+        1.5
+      ],
+      "stand": [
+        128.5,
+        71,
+        -0.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          130,
+          71,
+          1
+        ],
+        "id": 35,
+        "data": 0
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            129,
+            71,
+            1
+          ],
+          "id": 155,
+          "data": 0
+        },
+        {
+          "position": [
+            131,
+            71,
+            1
+          ],
+          "id": 155,
+          "data": 0
+        },
+        {
+          "position": [
+            129,
+            72,
+            0
+          ],
+          "id": 55,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 7,
+        "source_frame": 3200,
+        "seconds": 64.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0007.png",
+        "sha256": "d35a59b12a2f43f69110c3267f978ee9a4c09e04f21ea45501c38707c7cc286f"
+      },
+      "source_kind": "guide_points_to_quartz_table",
+      "cross_check": "Guide corrects the room to Visitors Room and points to this table; JP describes yellow dye on a random table. Other table spawns remain to be mapped.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "library_recess_video_95",
+      "part_id": "key_pass_blueprint",
+      "region_id": "library",
+      "material": "BOOK",
+      "data": 0,
+      "display_name": "§cKey Pass Blueprint",
+      "origin": [
+        124.5,
+        80.55,
+        1.25
+      ],
+      "stand": [
+        125.5,
+        79,
+        -1.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          124,
+          80,
+          1
+        ],
+        "id": 53,
+        "data": 2
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            123,
+            80,
+            1
+          ],
+          "id": 47,
+          "data": 0
+        },
+        {
+          "position": [
+            124,
+            81,
+            1
+          ],
+          "id": 166,
+          "data": 0
+        },
+        {
+          "position": [
+            124,
+            82,
+            1
+          ],
+          "id": 166,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 10,
+        "source_frame": 4750,
+        "seconds": 95.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0010.png",
+        "sha256": "cf60f1dd91d7e0d1efff69481d086cf775205e18a8e4f388585aa4496fa1fdd7"
+      },
+      "source_kind": "guide_points_to_bookshelf_stair_recess",
+      "cross_check": "Guide identifies the recessed stair; JP describes a book on bookshelves. Native barrier above the recess overlaps the invisible stand body, so selection uses its exposed lower point.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate",
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ]
+    },
+    {
+      "id": "library_step_video_105",
+      "part_id": "key_pass_blueprint",
+      "region_id": "library",
+      "material": "BOOK",
+      "data": 0,
+      "display_name": "§cKey Pass Blueprint",
+      "origin": [
+        131.5,
+        81.05,
+        -16.5
+      ],
+      "stand": [
+        130.5,
+        80,
+        -16.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          131,
+          80,
+          -17
+        ],
+        "id": 47,
+        "data": 0
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            130,
+            79,
+            -17
+          ],
+          "id": 47,
+          "data": 0
+        },
+        {
+          "position": [
+            132,
+            81,
+            -17
+          ],
+          "id": 47,
+          "data": 0
+        },
+        {
+          "position": [
+            133,
+            81,
+            -17
+          ],
+          "id": 47,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 22,
+        "source_frame": 5250,
+        "seconds": 105.0,
+        "file": "build/prison/key-guide-yellow-detail/frame-0022.png",
+        "sha256": "1e7fd74b86a36c4faae8c403aacc511c17d014c32bb9c791a5f91ce65af2b560"
+      },
+      "source_kind": "annotated_visible_book_above_stepped_bookshelf",
+      "cross_check": "Inserted frame shows a book above the intermediate step next to the tall shelf; the downloaded north shelf has the same staircase profile.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "cafeteria_entrance_shelf_video_72",
+      "part_id": "sharpened_tool",
+      "region_id": "cafeteria",
+      "material": "GHAST_TEAR",
+      "data": 0,
+      "display_name": "§eSharpened \"Tool\"",
+      "origin": [
+        112.5,
+        72.05,
+        14.5
+      ],
+      "stand": [
+        112.5,
+        71,
+        15.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          112,
+          71,
+          14
+        ],
+        "id": 126,
+        "data": 9
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            112,
+            73,
+            14
+          ],
+          "id": 126,
+          "data": 9
+        },
+        {
+          "position": [
+            111,
+            72,
+            13
+          ],
+          "id": 17,
+          "data": 12
+        },
+        {
+          "position": [
+            114,
+            72,
+            14
+          ],
+          "id": 159,
+          "data": 13
+        }
+      ],
+      "source_frame": {
+        "ordinal": 8,
+        "source_frame": 3600,
+        "seconds": 72.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0008.png",
+        "sha256": "a716e2d6124de2c83edb7ce887504fd65a1db2445f3574d4a85f601c7e317f10"
+      },
+      "source_kind": "guide_indicated_shelf_or_annotated_visible_tear",
+      "cross_check": "Guide points to the wooden shelf by the entrance. JP lists the shelves beside the entrance; the downloaded two-tier shelf is beside the same door.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "cafeteria_window_counter_video_77",
+      "part_id": "sharpened_tool",
+      "region_id": "cafeteria",
+      "material": "GHAST_TEAR",
+      "data": 0,
+      "display_name": "§eSharpened \"Tool\"",
+      "origin": [
+        98.5,
+        72.05,
+        18.5
+      ],
+      "stand": [
+        99.5,
+        71,
+        18.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          98,
+          71,
+          18
+        ],
+        "id": 126,
+        "data": 13
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            97,
+            72,
+            18
+          ],
+          "id": 101,
+          "data": 0
+        },
+        {
+          "position": [
+            98,
+            71,
+            21
+          ],
+          "id": 154,
+          "data": 4
+        },
+        {
+          "position": [
+            98,
+            71,
+            22
+          ],
+          "id": 118,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 17,
+        "source_frame": 3850,
+        "seconds": 77.0,
+        "file": "build/prison/key-guide-yellow-detail/frame-0017.png",
+        "sha256": "e6d882f3c7f8e61efb50c7a7862204955789a8f88aad7178a9448e81748866e0"
+      },
+      "source_kind": "guide_indicated_shelf_or_annotated_visible_tear",
+      "cross_check": "Annotated still shows the tear above the counter by the right-hand window, beside the hopper/cauldron sink pair; this pattern identifies the downloaded west counter.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "monitor_shelf_video_115",
+      "part_id": "old_key_pass_printer",
+      "region_id": "monitor_room",
+      "material": "IRON_BARDING",
+      "data": 0,
+      "display_name": "§cOld Key Pass Printer",
+      "origin": [
+        103.5,
+        80.05,
+        2.5
+      ],
+      "stand": [
+        103.5,
+        78,
+        4.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          103,
+          79,
+          2
+        ],
+        "id": 125,
+        "data": 5
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            102,
+            80,
+            2
+          ],
+          "id": 126,
+          "data": 5
+        },
+        {
+          "position": [
+            104,
+            80,
+            2
+          ],
+          "id": 126,
+          "data": 5
+        },
+        {
+          "position": [
+            103,
+            81,
+            2
+          ],
+          "id": 166,
+          "data": 0
+        },
+        {
+          "position": [
+            101,
+            78,
+            0
+          ],
+          "id": 26,
+          "data": 9
+        }
+      ],
+      "source_frame": {
+        "ordinal": 1,
+        "source_frame": 5750,
+        "seconds": 115.0,
+        "file": "build/prison/key-guide-red-detail/frame-0001.png",
+        "sha256": "10df28e22a8ad4f78b9e7b96fa76514e7c24b71b27d95e6e5380e8a617854603"
+      },
+      "source_kind": "guide_points_to_monitor_room_shelf_recess",
+      "cross_check": "JP describes iron horse armor on or below the Monitor Room shelves. Video 113-115 seconds points into the central recess between the two slab steps; the adjacent bed and barrier-backed shelf match the downloaded map.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate",
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ]
+    },
+    {
+      "id": "medical_partition_video_125",
+      "part_id": "red_ink",
+      "region_id": "medical_bay",
+      "material": "REDSTONE",
+      "data": 0,
+      "display_name": "§cRed Ink",
+      "origin": [
+        123.5,
+        81.24,
+        25.5
+      ],
+      "stand": [
+        123.5,
+        78.5625,
+        24.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          123,
+          81,
+          25
+        ],
+        "id": 167,
+        "data": 1
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            123,
+            80,
+            25
+          ],
+          "id": 160,
+          "data": 0
+        },
+        {
+          "position": [
+            124,
+            81,
+            25
+          ],
+          "id": 167,
+          "data": 1
+        },
+        {
+          "position": [
+            125,
+            81,
+            25
+          ],
+          "id": 35,
+          "data": 14
+        }
+      ],
+      "source_frame": {
+        "ordinal": 3,
+        "source_frame": 6250,
+        "seconds": 125.0,
+        "file": "build/prison/key-guide-red-detail/frame-0003.png",
+        "sha256": "cbed0daa416a9f4216f7a6a4a21403e9f11b49da0da7c3b3b82e6f018d822191"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "JP lists the partition top among Red Ink sites. Video 125-130 points to this three-trapdoor glass divider beside the bed and wooden shelf. Selection stays below the archive barrier above the divider.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate",
+      "selection_offset": [
+        0,
+        0.65,
+        -0.2
+      ]
+    },
+    {
+      "id": "offices_corridor_shelf_video_194",
+      "part_id": "nfc_chip",
+      "region_id": "offices",
+      "material": "GOLD_NUGGET",
+      "data": 0,
+      "display_name": "§7NFC Chip",
+      "origin": [
+        73.5,
+        72.05,
+        84.5
+      ],
+      "stand": [
+        71.5,
+        71,
+        84.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          73,
+          71,
+          84
+        ],
+        "id": 126,
+        "data": 8
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            73,
+            73,
+            84
+          ],
+          "id": 126,
+          "data": 8
+        },
+        {
+          "position": [
+            73,
+            72,
+            86
+          ],
+          "id": 5,
+          "data": 0
+        },
+        {
+          "position": [
+            74,
+            72,
+            84
+          ],
+          "id": 159,
+          "data": 8
+        }
+      ],
+      "source_frame": {
+        "ordinal": 3,
+        "source_frame": 9700,
+        "seconds": 194.0,
+        "file": "build/prison/key-guide-offices-detail/frame-0003.png",
+        "sha256": "057960ebafa9a7ae20d4e3896532c420d25f0b323091e27c45a1cd6bab4b2160"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "JP locates the gold nugget on a corridor shelf or debris. Video identifies the lower recess of this oak frame on the corridor east wall.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate",
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ]
+    },
+    {
+      "id": "offices_desk_video_218",
+      "part_id": "black_key_pass_fragment",
+      "region_id": "offices",
+      "material": "RECORD_8",
+      "data": 0,
+      "display_name": "§7Black Key Pass Fragment",
+      "origin": [
+        67.5,
+        72.05,
+        95.5
+      ],
+      "stand": [
+        68.5,
+        71,
+        95.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          67,
+          71,
+          95
+        ],
+        "id": 5,
+        "data": 5
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            67,
+            71,
+            96
+          ],
+          "id": 5,
+          "data": 5
+        },
+        {
+          "position": [
+            65,
+            72,
+            96
+          ],
+          "id": 77,
+          "data": 5
+        },
+        {
+          "position": [
+            65,
+            72,
+            93
+          ],
+          "id": 47,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 7,
+        "source_frame": 10900,
+        "seconds": 218.0,
+        "file": "build/prison/key-guide-offices-detail/frame-0007.png",
+        "sha256": "fdf1736ded35fb8ca8d9a9db9198522c988fa5a804e5cad78d1df4a32db4ece6"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "JP places the black disc inside the room left of the straight corridor. Video 218 points to the end of the dark desk next to the birch chair and bookshelf; the button/computer is on the adjacent desk segment.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "alley_table_video_337",
+      "part_id": "turret_base",
+      "region_id": "alleyway",
+      "material": "STICK",
+      "data": 0,
+      "display_name": "§7Turret Base",
+      "origin": [
+        86.5,
+        72.05,
+        69.5
+      ],
+      "stand": [
+        86.5,
+        71,
+        68.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          86,
+          71,
+          69
+        ],
+        "id": 126,
+        "data": 9
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            87,
+            72,
+            70
+          ],
+          "id": 33,
+          "data": 1
+        },
+        {
+          "position": [
+            88,
+            72,
+            69
+          ],
+          "id": 25,
+          "data": 0
+        },
+        {
+          "position": [
+            89,
+            71,
+            69
+          ],
+          "id": 134,
+          "data": 5
+        }
+      ],
+      "source_frame": {
+        "ordinal": 2,
+        "source_frame": 16850,
+        "seconds": 337.0,
+        "file": "build/prison/key-guide-turret-detail/frame-0002.png",
+        "sha256": "c6983c6f2e66324a953b912f18b38f42721b2e3f7cf445495adeaa9602eb1a45"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "Video shows a stick on the spruce slab table beside the piston and note-block stack; JP places the stick among the left-side cargo. Exact table sub-position and native item rotation remain candidates.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "quarters_shelf_video_410",
+      "part_id": "turret_muzzle",
+      "region_id": "guards_quarters",
+      "material": "IRON_FENCE",
+      "data": 0,
+      "display_name": "§7Turret Muzzle",
+      "origin": [
+        40.5,
+        73.55,
+        38.5
+      ],
+      "stand": [
+        40.5,
+        73,
+        37.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          40,
+          73,
+          38
+        ],
+        "id": 126,
+        "data": 13
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            39,
+            74,
+            38
+          ],
+          "id": 164,
+          "data": 5
+        },
+        {
+          "position": [
+            41,
+            74,
+            38
+          ],
+          "id": 164,
+          "data": 4
+        },
+        {
+          "position": [
+            42,
+            74,
+            36
+          ],
+          "id": 101,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 11,
+        "source_frame": 20500,
+        "seconds": 410.0,
+        "file": "build/prison/key-guide-turret-detail/frame-0011.png",
+        "sha256": "f63fb839daf544079becde7ec20eda322a3da47f28d2397300223a5b94c44fd7"
+      },
+      "source_kind": "wiki_indicated_shelf_with_video_room_context",
+      "cross_check": "JP identifies the shelf beside the Gunroom entrance. The archive shelf is an adopted measured candidate. Reinspection of the cited410s frame shows a room approach, without a visible iron-bar item or a close shelf view. This frame does not certify the exact spawn surface.",
+      "render_origin_status": "native_display_candidate_lowered_half_block_to_keep_held_item_below_upper_shelf; world_selection_point_preserved; original_entity_coordinate_unverified",
+      "selection_offset": [
+        0,
+        0.65,
+        0
+      ]
+    },
+    {
+      "id": "boiler_shelf_video_441",
+      "part_id": "turret_zombie_sensor",
+      "region_id": "boiler_room",
+      "material": "REDSTONE_TORCH_ON",
+      "data": 0,
+      "display_name": "§7Turret Zombie Sensor",
+      "origin": [
+        65.5,
+        64.55,
+        -0.5
+      ],
+      "stand": [
+        64.5,
+        62,
+        1.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          65,
+          64,
+          -1
+        ],
+        "id": 126,
+        "data": 0
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            65,
+            63,
+            -1
+          ],
+          "id": 25,
+          "data": 0
+        },
+        {
+          "position": [
+            66,
+            64,
+            -1
+          ],
+          "id": 126,
+          "data": 0
+        },
+        {
+          "position": [
+            67,
+            64,
+            -2
+          ],
+          "id": 98,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 43,
+        "source_frame": 22050,
+        "seconds": 441.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0043.png",
+        "sha256": "8a1385260c18bbfebecccbb027623d33575e6890f313727d6df3b6ce95056d47"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "Guide points to the oak slab on the note-block pile to the right of the window. JP describes the redstone torch on the right shelf; the barrier above limits the selection point.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate",
+      "selection_offset": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    {
+      "id": "cell_table_video_20",
+      "part_id": "green_key_pass",
+      "region_id": "cell_block",
+      "material": "GREEN_RECORD",
+      "data": 0,
+      "display_name": "§aGreen Key Pass",
+      "origin": [
+        90.5,
+        72.05,
+        9.5
+      ],
+      "stand": [
+        89.5,
+        71,
+        9.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          90,
+          71,
+          9
+        ],
+        "id": 134,
+        "data": 5
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            91,
+            71,
+            9
+          ],
+          "id": 134,
+          "data": 4
+        },
+        {
+          "position": [
+            91,
+            71,
+            11
+          ],
+          "id": 43,
+          "data": 8
+        },
+        {
+          "position": [
+            91,
+            72,
+            11
+          ],
+          "id": 44,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 2,
+        "source_frame": 1000,
+        "seconds": 20.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0002.png",
+        "sha256": "b22a69bce74971a8d4cf590b85570340e379534119f6a4793afb2b357a72f1cc"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "Guide identifies this spruce table beside the quartz washstand in a lower east cell. JP describes a green record in random cells. This is one demonstrated table, not the full random cell distribution.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "offices_plant_video_233",
+      "part_id": "prison_grade_key_pass_glue",
+      "region_id": "offices",
+      "material": "SUGAR",
+      "data": 0,
+      "display_name": "§7Prison-Grade Key Pass Glue",
+      "origin": [
+        49.5,
+        75.05,
+        87.5
+      ],
+      "stand": [
+        49.5,
+        72.5,
+        84.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          49,
+          74,
+          87
+        ],
+        "id": 18,
+        "data": 15
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            49,
+            73,
+            87
+          ],
+          "id": 18,
+          "data": 15
+        },
+        {
+          "position": [
+            49,
+            72,
+            87
+          ],
+          "id": 18,
+          "data": 15
+        },
+        {
+          "position": [
+            49,
+            71,
+            87
+          ],
+          "id": 118,
+          "data": 0
+        },
+        {
+          "position": [
+            49,
+            72,
+            84
+          ],
+          "id": 126,
+          "data": 5
+        }
+      ],
+      "source_frame": {
+        "ordinal": 26,
+        "source_frame": 11650,
+        "seconds": 233.0,
+        "file": "build/prison/key-guide-exact-overview/frame-0026.png",
+        "sha256": "bc9b09f179984005e1f4441b9aaf2d6dc361930150991363140d91a6893b5b93"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "Guide 233-235 identifies glue above the tall plant or down by the desk. JP explicitly lists above a decorative plant. The three leaf blocks and cauldron at the office corner match the video; only the plant-top site is mapped.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate",
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ]
+    },
+    {
+      "id": "isolation_shelf_video_363",
+      "part_id": "turret_head",
+      "region_id": "isolation",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzVmZDc1MTZkZGJjODFhOWM4MWMxZDllMWMyYzk4ODBkMjNhZTE2M2IzZmIyMTZlZTBjYzQzOTE3YTg4MjgifX19",
+      "display_name": "§7Turret Head",
+      "origin": [
+        40.5,
+        71.55,
+        50.5
+      ],
+      "stand": [
+        40.5,
+        71,
+        51.5
+      ],
+      "yaw": 0,
+      "selection_offset": [
+        0,
+        0.65,
+        0
+      ],
+      "support_block": {
+        "position": [
+          40,
+          71,
+          50
+        ],
+        "id": 126,
+        "data": 9
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            39,
+            72,
+            50
+          ],
+          "id": 134,
+          "data": 5
+        },
+        {
+          "position": [
+            41,
+            72,
+            50
+          ],
+          "id": 134,
+          "data": 4
+        },
+        {
+          "position": [
+            40,
+            73,
+            50
+          ],
+          "id": 126,
+          "data": 9
+        },
+        {
+          "position": [
+            42,
+            72,
+            50
+          ],
+          "id": 101,
+          "data": 0
+        }
+      ],
+      "source_frame": {
+        "ordinal": 10,
+        "source_frame": 18150,
+        "seconds": 363.0,
+        "file": "build/prison/key-guide-remaining-detail/frame-0010.png",
+        "sha256": "c450e4f753ff10623fa3fc8dced1fd2a210c52cefd9ea2da0a06bed5efdb1de0"
+      },
+      "source_kind": "guide_indicated_surface",
+      "cross_check": "Video points into the spruce shelf between two iron-bar windows in Isolation; JP lists this shelf for the white cube. Head skin is the archive Turret sample, byte-identical to retained candidate 14396 and visually consistent with official deployed-turret front/right faces. Part-specific orientation and pose remain candidates.",
+      "render_origin_status": "native_display_candidate_lowered_half_block_to_keep_held_item_below_upper_shelf; world_selection_point_preserved; original_entity_coordinate_unverified"
+    },
+    {
+      "id": "courts_under_stairs_video_285",
+      "part_id": "orange_basketball",
+      "region_id": "the_courts",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Orange Basketball",
+      "origin": [
+        105.5,
+        71.05,
+        40.5
+      ],
+      "stand": [
+        104.5,
+        71,
+        40.5
+      ],
+      "yaw": 0,
+      "support_block": {
+        "position": [
+          105,
+          70,
+          40
+        ],
+        "id": 1,
+        "data": 0
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            106,
+            71,
+            41
+          ],
+          "id": 134,
+          "data": 3
+        },
+        {
+          "position": [
+            107,
+            71,
+            40
+          ],
+          "id": 17,
+          "data": 12
+        },
+        {
+          "position": [
+            106,
+            71,
+            39
+          ],
+          "id": 5,
+          "data": 1
+        },
+        {
+          "position": [
+            106,
+            72,
+            40
+          ],
+          "id": 134,
+          "data": 3
+        }
+      ],
+      "source_frame": {
+        "ordinal": 7,
+        "source_frame": 14250,
+        "seconds": 285.0,
+        "file": "build/prison/key-guide-basketball-points/frame-0007.png",
+        "sha256": "e8514d3fe1063b430b1f8571254ce77d95c57e1bcc2cadd513515794f6488bc8"
+      },
+      "source_kind": "visible_head_below_spruce_staircase",
+      "cross_check": "JP lists Orange Basketball below the left side of the stairs. Source frame 285 visibly shows an orange head against the horizontal log and beneath the spruce stairs. Head 282 is adopted as a visual candidate from its broad dark seams; exact original texture identity and model pose remain unverified.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "courts_high_ledge_video_275",
+      "part_id": "striped_basketball",
+      "region_id": "the_courts",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Striped Basketball",
+      "origin": [
+        96.5,
+        78.05,
+        39.5
+      ],
+      "stand": [
+        97.5,
+        78,
+        39.5
+      ],
+      "yaw": 0,
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ],
+      "support_block": {
+        "position": [
+          96,
+          77,
+          39
+        ],
+        "id": 109,
+        "data": 7
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            96,
+            78,
+            40
+          ],
+          "id": 96,
+          "data": 7
+        },
+        {
+          "position": [
+            96,
+            78,
+            38
+          ],
+          "id": 82,
+          "data": 0
+        },
+        {
+          "position": [
+            96,
+            79,
+            39
+          ],
+          "id": 17,
+          "data": 12
+        }
+      ],
+      "source_frame": {
+        "ordinal": 2,
+        "source_frame": 13750,
+        "seconds": 275.0,
+        "file": "build/prison/key-guide-basketball-points/frame-0002.png",
+        "sha256": "38e6f4381e96bafa1adc39c8e3fbb67c96e1b09d35dd7233d9bd3c7fe4e81322"
+      },
+      "source_kind": "guide_indicated_fixed_basketball_site",
+      "cross_check": "Visible head is beside the wooden trapdoor under the beam. JP identifies the high ledge connected to the left stair side. Shared head 282 is a provisional visual reuse; per-part original texture and pose are unverified.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "courts_window_recess_video_279",
+      "part_id": "basketball_flavored_basketball",
+      "region_id": "the_courts",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Basketball-Flavored Basketball",
+      "origin": [
+        134.5,
+        73.05,
+        38.5
+      ],
+      "stand": [
+        134.5,
+        71,
+        40.5
+      ],
+      "yaw": 0,
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ],
+      "support_block": {
+        "position": [
+          134,
+          72,
+          38
+        ],
+        "id": 1,
+        "data": 6
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            133,
+            73,
+            38
+          ],
+          "id": 67,
+          "data": 3
+        },
+        {
+          "position": [
+            135,
+            73,
+            38
+          ],
+          "id": 67,
+          "data": 7
+        },
+        {
+          "position": [
+            134,
+            74,
+            38
+          ],
+          "id": 67,
+          "data": 7
+        }
+      ],
+      "source_frame": {
+        "ordinal": 4,
+        "source_frame": 13950,
+        "seconds": 279.0,
+        "file": "build/prison/key-guide-basketball-points/frame-0004.png",
+        "sha256": "65c93da2a19a874e477d5338e0195fbd3d2ae12326cc609cdbb374053bdf2ddc"
+      },
+      "source_kind": "guide_indicated_fixed_basketball_site",
+      "cross_check": "Guide points into the stone stair recess beside the right window; JP locates this part by the right-hand stair/window. Shared head 282 is a provisional visual reuse; per-part original texture and pose are unverified.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    },
+    {
+      "id": "courts_anvil_corner_video_271",
+      "part_id": "basketball",
+      "region_id": "the_courts",
+      "material": "SKULL_ITEM",
+      "data": 3,
+      "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRmODQ3MTVhNjRkYzQ1NTg2ZjdhNjA3OWY4ZTQ5YTk0NzdjMGZlOTY1ODliNGNmZDcxY2JhMzIyNTRhYzgifX19",
+      "display_name": "§6Basketball",
+      "origin": [
+        95.5,
+        71.05,
+        89.5
+      ],
+      "stand": [
+        96.5,
+        71,
+        89.5
+      ],
+      "yaw": 0,
+      "selection_offset": [
+        0,
+        0.15,
+        0
+      ],
+      "support_block": {
+        "position": [
+          95,
+          70,
+          89
+        ],
+        "id": 1,
+        "data": 0
+      },
+      "neighbor_landmarks": [
+        {
+          "position": [
+            94,
+            72,
+            89
+          ],
+          "id": 145,
+          "data": 3
+        },
+        {
+          "position": [
+            95,
+            72,
+            88
+          ],
+          "id": 145,
+          "data": 2
+        },
+        {
+          "position": [
+            95,
+            71,
+            90
+          ],
+          "id": 43,
+          "data": 8
+        }
+      ],
+      "source_frame": {
+        "ordinal": 1,
+        "source_frame": 13550,
+        "seconds": 271.0,
+        "file": "build/prison/key-guide-basketball-transitions/frame-0001.png",
+        "sha256": "eb0ee3106e94592e34157b32ef20cec6854d3392d6bfa277b7d0a40a972e6cd9"
+      },
+      "source_kind": "guide_indicated_fixed_basketball_site",
+      "cross_check": "Guide points below the anvils at the office entrance step. JP locates Basketball below the raised office-door area. Exact center under the cargo is a placement candidate. Shared head 282 is a provisional visual reuse; per-part original texture and pose are unverified.",
+      "render_origin_status": "candidate_on_measured_surface_not_original_entity_coordinate"
+    }
+  ],
+  "all_19_parts_complete": false,
+  "original_render_pose_or_pickup_input_verified": false,
+  "all_19_part_types_covered": true
+}

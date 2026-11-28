@@ -1,0 +1,33 @@
+{
+  "status": "DE source kinds with explicit authored drop schedule",
+  "types": {
+    "max_ammo": {
+      "material": "ARROW",
+      "duration_ticks": 0,
+      "effect": "all connected roster weapons, including DOWNED/DEAD inventory snapshots: fill clip/reserve; cancel reload; offline not affected"
+    },
+    "insta_kill": {
+      "material": "SKULL_ITEM",
+      "data": 0,
+      "duration_ticks": 200,
+      "effect": "valid positive hit kills nonboss hostile including children; boss uses normal damage; gold rewards one normal hit only"
+    },
+    "double_gold": {
+      "material": "DOUBLE_PLANT",
+      "data": 0,
+      "duration_ticks": 600,
+      "effect": "multiply eligible hit/repair gold by2; no purchases/refunds/stat rewards"
+    }
+  },
+  "schedule": "every third nonboss round beginningR3: first eligible primary kill after50% of scheduled primaries spawned drops one item; rotate max_ammo,insta_kill,double_gold by match seeded offset; no child/boss drops",
+  "drop_policy": "project fallback, not original probability claim",
+  "position": "death position +Y0.7; floor-safe clamp",
+  "pickup_radius": 1.5,
+  "pickup_state": "ALIVE only; any teammate; first accepted touch",
+  "lifetime_ticks": 1200,
+  "blink_start_ticks": 1000,
+  "blink_interval_ticks": 5,
+  "stacking": "same effect refresh duration, no multiplication; different effects coexist",
+  "boss_round_cleanup": "remove unclaimed drops at round-start with any BOSS-tagged wave",
+  "recipients": "same arena only; spectators receive UI but cannot pick up"
+}

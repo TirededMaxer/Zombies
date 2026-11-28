@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "status": "native_assembly_implemented_candidate_switch_access_passed_original_bindings_incomplete",
+  "drain_ticks_candidate": 300,
+  "drain_source": "docs/research/prison/extracted/boiler-drain-observations.json",
+  "price_gold": 0,
+  "blaze_count": 9,
+  "blaze_spawn_sites": null,
+  "boiler_click_blocks": null,
+  "boiler_stand": null,
+  "flood_candidate": "docs/implementation-kit/prison/data/prison-flood-candidate.json",
+  "original_flood_shape_certified": false,
+  "water_damage_hp": null,
+  "water_damage_interval_ticks": null,
+  "water_warning_interval_ticks": null,
+  "source_texts": {
+    "cold_label": "Needs to be activated",
+    "draining_label": "Warming up...",
+    "drained_label": null,
+    "start": "It's beginning to get hot in here...",
+    "drained": "The Boiler has been activated and drained all the water in The Deep!",
+    "power_blocked": "This water is electrified! You can't activate the power! How did you even get over here?!?",
+    "water_warning": "You are being electrocuted! Get out of the water!"
+  },
+  "implemented": [
+    "Free once-only activation and stable nine-encounter reservation keys",
+    "Current difficulty/round HP at actual Blaze encounter spawn",
+    "Pending encounter count blocks premature round completion",
+    "300tick source candidate tested on real arena simulation clock",
+    "Atomic configured flood installation/drain, and power purchase gating through bound boiler state",
+    "Source power rejection text, scoped to Prison",
+    "Optional strict PrisonBoilerContent in ProfileSnapshot, requiring explicit native switch/nine spawns/flood cells",
+    "BukkitArenaGraph first-round flood installation, P5 block-click routing, P8 encounter reservations, shared power gate and cleanup",
+    "Committed source activation/drain chat via P10 publication, with approximate formatting retained as a candidate",
+    "Native candidate button eye reach, pressed-state/replacement/closed-room/occlusion guards and nine dry safe sites"
+  ],
+  "remaining": [
+    "Identify original source boiler switch and nine Blaze points; working candidate coordinates are not source-certified",
+    "Complete flood edges/water level; current176-cell list is a measured basin candidate",
+    "Electrical damage/warning timing and native player acceptance",
+    "Full UI state/nameplate/sound and complete native arena/client match verification"
+  ],
+  "full_profile_compiled": false,
+  "native_boiler_activation_validated": false,
+  "native_player_damage_validated": false,
+  "released": false,
+  "working_candidate_binding": "docs/implementation-kit/prison/data/prison-boiler-candidate.json"
+}

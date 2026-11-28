@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "bindings": [
+    {
+      "event": "countdown.started",
+      "text_key": "GameStartCountdown",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "prefix",
+        "time"
+      ],
+      "guard": "WAITING->COUNTDOWN",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "countdown.cancelled",
+      "text_key": "match.countdown_cancelled",
+      "channel": "arena_chat",
+      "required_placeholders": [],
+      "guard": "COUNTDOWN->WAITING",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "round.started",
+      "text_key": "Round",
+      "channel": "title_and_sidebar",
+      "required_placeholders": [
+        "round"
+      ],
+      "guard": "roundStart committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "round.cleared",
+      "text_key": "round.cleared",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "round"
+      ],
+      "guard": "nonterminal clear committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "round.intermission",
+      "text_key": "round.next",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "time"
+      ],
+      "guard": "intermission begins",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "match.won",
+      "text_key": "TitleWin",
+      "channel": "title",
+      "required_placeholders": [],
+      "guard": "terminal WON",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "match.won.subtitle",
+      "text_key": "SubTitleWin",
+      "channel": "subtitle",
+      "required_placeholders": [
+        "round"
+      ],
+      "guard": "terminal WON",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "match.lost",
+      "text_key": "TitleLoose",
+      "channel": "title",
+      "required_placeholders": [],
+      "guard": "terminal LOST",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "match.lost.subtitle",
+      "text_key": "SubTitleLoose",
+      "channel": "subtitle",
+      "required_placeholders": [
+        "round"
+      ],
+      "guard": "terminal LOST",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "match.aborted",
+      "text_key": "match.technical_abort",
+      "channel": "arena_chat",
+      "required_placeholders": [],
+      "guard": "terminal ABORTED",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "match.timeout",
+      "text_key": "match.time_limit",
+      "channel": "arena_chat",
+      "required_placeholders": [],
+      "guard": "timeout LOST reason",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "purchase.insufficient",
+      "text_key": "NotEnoughGold",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "purchase.targets_empty",
+      "text_key": "transaction.no_targets",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "purchase.internal_failure",
+      "text_key": "transaction.failed",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "rollback if precommit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "purchase.not_alive",
+      "text_key": "transaction.alive_only",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "purchase.too_far",
+      "text_key": "transaction.too_far",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "gold.earned",
+      "text_key": "EarnGold",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "gold",
+        "prefix"
+      ],
+      "guard": "positive eligible reward; coalesce per tick",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "window.repairing",
+      "text_key": "WindowRepairInformation",
+      "channel": "actor_actionbar",
+      "required_placeholders": [],
+      "guard": "window lock valid",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "window.repair_complete",
+      "text_key": "WindowRepaired",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "last missing board committed; window now fully repaired",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "window.repair_cancelled",
+      "text_key": "WindowRepairStopped",
+      "channel": "actor_actionbar",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "current board reset",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "door.opened",
+      "text_key": "OpenDoor",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "doorName",
+        "prefix"
+      ],
+      "guard": "one paid unlock",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "weapon.bought",
+      "text_key": "Shop/Weapon/Purchase",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix",
+        "weaponName"
+      ],
+      "guard": "loadout committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "weapon.full",
+      "text_key": "Shop/Weapon/AlreadyMaxAmmo",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "weapon.need_slot",
+      "text_key": "detail.select_gun_slot",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "no valid current or empty gun slot",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "armor.bought",
+      "text_key": "Shop/Armor/Purchase",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "armorName",
+        "prefix"
+      ],
+      "guard": "pair committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "armor.same",
+      "text_key": "Shop/Armor/AlreadyWearing",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "armor.downgrade",
+      "text_key": "Shop/Armor/Downgrade",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "perk.bought",
+      "text_key": "Shop/Perks/Purchase",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "perkName",
+        "prefix"
+      ],
+      "guard": "derived state committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "perk.same",
+      "text_key": "Shop/Perks/AlreadyPurchased",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "perkName",
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "perk.power",
+      "text_key": "Shop/Perks/RequiresPower",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "perk.full",
+      "text_key": "Shop/Perks/MaxPerks",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "requires selected replacement slot",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "power.activated",
+      "text_key": "PowerSwitch/Title",
+      "channel": "arena_title",
+      "required_placeholders": [
+        "displayName"
+      ],
+      "guard": "power false->true",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "power.activated.subtitle",
+      "text_key": "PowerSwitch/SubTitle",
+      "channel": "arena_subtitle",
+      "required_placeholders": [],
+      "guard": "same activation",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "power.already",
+      "text_key": "PowerSwitch/AlreadyActivated",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "no debit",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "ultimate.success",
+      "text_key": "UltimateMachine/Upgraded",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix",
+        "weaponName"
+      ],
+      "guard": "upgrade committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "ultimate.max",
+      "text_key": "UltimateMachine/AlreadyUpgraded",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "max level",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "ultimate.invalid",
+      "text_key": "UltimateMachine/HoldingInvalidWeapon",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "invalid held item",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "ultimate.power",
+      "text_key": "UltimateMachine/RequiresPower",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "power off",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "team.success",
+      "text_key": "TeamMachine/Activate",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "prefix",
+        "purchasedType"
+      ],
+      "guard": "one committed team action",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "team.wrath.resolved",
+      "text_key": "TeamMachine/DragonsWrath/KillMessage",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "killedEnemies",
+        "prefix"
+      ],
+      "guard": "detonation committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.inactive",
+      "text_key": "WeaponsChest/NotActive",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "inactive site",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.busy",
+      "text_key": "WeaponsChest/InUse",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "single transaction occupied",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.award.public",
+      "text_key": "WeaponsChest/FoundWeapon",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "prefix",
+        "weaponName"
+      ],
+      "guard": "award tick",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.award.private",
+      "text_key": "WeaponsChest/PersonalFoundWeapon",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "claimDuration",
+        "prefix",
+        "weaponName"
+      ],
+      "guard": "award owner",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.claimed",
+      "text_key": "WeaponsChest/Claimed",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "prefix",
+        "weaponName"
+      ],
+      "guard": "prize applied",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.expired",
+      "text_key": "chest.expired",
+      "channel": "actor_chat_or_same_match_queue",
+      "required_placeholders": [
+        "weaponName"
+      ],
+      "guard": "expire once",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.duplicate",
+      "text_key": "chest.duplicate",
+      "channel": "actor_chat",
+      "required_placeholders": [
+        "weaponName"
+      ],
+      "guard": "keep level and refill",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "chest.moved",
+      "text_key": "WeaponsChest/Moved",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "prefix"
+      ],
+      "guard": "migration completed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.downed",
+      "text_key": "KnockedDownTitle",
+      "channel": "actor_title",
+      "required_placeholders": [
+        "displayName"
+      ],
+      "guard": "ALIVE->DOWNED",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.bleeding",
+      "text_key": "ReviveActionBar",
+      "channel": "actor_actionbar",
+      "required_placeholders": [
+        "time"
+      ],
+      "guard": "DOWNED",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "rescue.progress",
+      "text_key": "revive.progress",
+      "channel": "rescuer_actionbar",
+      "required_placeholders": [
+        "displayName",
+        "time"
+      ],
+      "guard": "valid owner; higher than reload/ammo",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "rescue.occupied",
+      "text_key": "revive.occupied",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "new attempt rejected",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "rescue.cancelled",
+      "text_key": "revive.cancelled",
+      "channel": "rescuer_actionbar",
+      "required_placeholders": [],
+      "guard": "reset progress",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "rescue.complete",
+      "text_key": "detail.revived",
+      "channel": "target_title",
+      "required_placeholders": [],
+      "guard": "successful teammate rescue",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "rescue.broadcast",
+      "text_key": "Revived",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "prefix",
+        "revivedDisplayName"
+      ],
+      "guard": "once on success",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.dead",
+      "text_key": "DeathTitle",
+      "channel": "actor_title",
+      "required_placeholders": [],
+      "guard": "transition fully DEAD",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.dead.subtitle",
+      "text_key": "DeathSubTitle",
+      "channel": "actor_subtitle",
+      "required_placeholders": [],
+      "guard": "same transition",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.dead.reminder",
+      "text_key": "death.actionbar",
+      "channel": "actor_actionbar",
+      "required_placeholders": [],
+      "guard": "connected DEAD",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.rejoined",
+      "text_key": "match.rejoined_dead",
+      "channel": "actor_chat",
+      "required_placeholders": [],
+      "guard": "rejoin as DEAD",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "weapon.cooldown",
+      "text_key": "WeaponCooldownInformation",
+      "channel": "actor_actionbar",
+      "required_placeholders": [],
+      "guard": "denied cooldown",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "weapon.reloading",
+      "text_key": "WeaponReloadInformation",
+      "channel": "actor_actionbar",
+      "required_placeholders": [],
+      "guard": "reload pending",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "boss.spawn",
+      "text_key": "BossSpawn",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "name",
+        "prefix"
+      ],
+      "guard": "spawn committed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "boss.kill",
+      "text_key": "BossKill",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "name",
+        "prefix"
+      ],
+      "guard": "normal combat death",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "boss.health",
+      "text_key": "boss.health",
+      "channel": "boss_hologram",
+      "required_placeholders": [
+        "health_bar"
+      ],
+      "guard": "HP changed",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "buff.timer",
+      "text_key": "powerup.bossbar",
+      "channel": "viewer_bossbar",
+      "required_placeholders": [
+        "effectName",
+        "time"
+      ],
+      "guard": "timed active team buff",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.double_gold.title",
+      "text_key": "Powerups/DOUBLE_GOLD/Title",
+      "channel": "arena_title",
+      "required_placeholders": [],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.double_gold.message",
+      "text_key": "Powerups/DOUBLE_GOLD/Message",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "duration",
+        "prefix"
+      ],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.double_gold.hologram",
+      "text_key": "Powerups/DOUBLE_GOLD/Hologram",
+      "channel": "drop_hologram",
+      "required_placeholders": [],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.max_ammo.title",
+      "text_key": "Powerups/MAX_AMMO/Title",
+      "channel": "arena_title",
+      "required_placeholders": [],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.max_ammo.message",
+      "text_key": "Powerups/MAX_AMMO/Message",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "prefix"
+      ],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.max_ammo.hologram",
+      "text_key": "Powerups/MAX_AMMO/Hologram",
+      "channel": "drop_hologram",
+      "required_placeholders": [],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.insta_kill.title",
+      "text_key": "Powerups/INSTA_KILL/Title",
+      "channel": "arena_title",
+      "required_placeholders": [],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.insta_kill.message",
+      "text_key": "Powerups/INSTA_KILL/Message",
+      "channel": "arena_chat",
+      "required_placeholders": [
+        "displayName",
+        "duration",
+        "prefix"
+      ],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "powerup.insta_kill.hologram",
+      "text_key": "Powerups/INSTA_KILL/Hologram",
+      "channel": "drop_hologram",
+      "required_placeholders": [],
+      "guard": "pickup committed or live drop",
+      "repeat_policy": "once per committed transition; ongoing HUD uses module refresh interval"
+    },
+    {
+      "event": "player.downed.broadcast",
+      "text_key": "Revive",
+      "channel": "arena_chat",
+      "guard": "ALIVE->DOWNED; down cause captured",
+      "required_placeholders": [
+        "displayName",
+        "name",
+        "prefix",
+        "time",
+        "area"
+      ],
+      "repeat_policy": "once per committed transition"
+    },
+    {
+      "event": "rescue.started.title",
+      "text_key": "ReviveTitle",
+      "channel": "target_title",
+      "guard": "new rescue ownership successfully acquired",
+      "required_placeholders": [],
+      "repeat_policy": "once per committed transition"
+    },
+    {
+      "event": "player.downed.subtitle",
+      "text_key": "downed.subtitle",
+      "channel": "arena_subtitle",
+      "guard": "once per committed ALIVE->DOWNED; victim and region captured at down",
+      "required_placeholders": [
+        "displayName",
+        "area"
+      ],
+      "repeat_policy": "once per committed transition"
+    }
+  ],
+  "note": "Required placeholders extracted from existing catalog; service must supply each actual token, not assumed names. Existing state-specific menu/hologram binding arrays remain authoritative."
+}

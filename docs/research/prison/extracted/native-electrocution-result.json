@@ -1,0 +1,375 @@
+{
+  "status": "production_managed_graph_and35_native_candidate_bodies_passed",
+  "probe": "build/prison/native-electrocution-two-clients-v2",
+  "result": {
+    "graph_ready": true,
+    "profile_revision": "4762c90d6ed76884ad0ef01e5603848ee7f11b2f45c37ddc4fc5c35f569e3428",
+    "managed_world": "zombies_0754e292-79ac-4f17-bb04-71a4bdb9dfc2",
+    "source_model_uuids_retained": 96,
+    "actual_graph_chest_blocks": 12,
+    "native_teleporter_centers": 6,
+    "native_teleporter_input_models": 72,
+    "native_teleporter_input_blocks": 54,
+    "native_body_stable_ticks": 20,
+    "native_family_bodies": 35,
+    "native_encounter_cleanup": true,
+    "transport_charge_observed_at": 8,
+    "native_player_admission_count": 2,
+    "native_group_transported": 2,
+    "native_use_entity_input": true,
+    "teleporter_total_debit": 250,
+    "adopted_charge_ticks_observed": 60,
+    "native_second_passenger_rejection_rollback": true,
+    "native_player_transport_validated": true,
+    "setup_fixture": "Server-dispatched join/start; region unlock, power and wallets injected; source relocation through owned native transport. Right-click arrives from two real offline47 protocol connections; no renderer or whole match.",
+    "native_continuous_electrocution_down": true,
+    "native_owned_flood_body_contact": 2,
+    "native_electrical_damage_per_player": 4,
+    "native_electrocution_stopped_after_drain": true,
+    "electrocution_setup_fixture": "Two admitted live players moved into configured native source water; adopted4HP after20tick grace, direct native drain then25ticks without further damage. No original damage/cadence or switch activation certified.",
+    "graph_retired": true,
+    "status": "passed",
+    "native_player_game_validated": false,
+    "client_render_validated": false
+  },
+  "source_snapshot": [
+    {
+      "path": "tools/prison/native-arena/prepare.py",
+      "sha256": "905d6cbd3e685f575058f509911a4a28d01b750f89965e6d8656c8737582dc8e"
+    },
+    {
+      "path": "tools/prison/native-arena/PrisonArenaProbe.java",
+      "sha256": "ac7af9db0b721638a1f56a65855cc80372591d8729dae353fe220ddfd9c4f440"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/bootstrap/RuntimeConfiguration.java",
+      "sha256": "e5b67bee55241c8b444b378dffb2ca756f4216ed219a5c0b1589d44fd2e9bdd9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+      "sha256": "4113052c0b65dd2d26ac84a6d1d530a0dac90ef2c03de0261a4bbadfa5b6bfd8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+      "sha256": "a1a623cfafceb233b859b209d32a36c29887e60fc0cc475aeb027f60f3043133"
+    },
+    {
+      "path": "src/main/resources/profiles/prison_v1/profile-manifest.json",
+      "sha256": "c779001c1e15cf2492a06a060e2dc0b054525cf812d1e8e383efa3449b8dfd41"
+    },
+    {
+      "path": "docs/implementation-kit/prison/template-manifest.json",
+      "sha256": "07b1fc699fcfbb6b4f3d2acbf1cb98b2134b530b70177e48f8776407cf95dd51"
+    },
+    {
+      "path": "tools/prison/native-arena/clients.py",
+      "sha256": "1b64eaaf1e29764ba2aa0d93ce543bb81252642db77b8453b123aedec41bc8a9"
+    },
+    {
+      "path": "tools/prison/build-teleporters.py",
+      "sha256": "8edfd801af01db46f81f296f12a978efc5161d9eb7fa4d5b57de43de78a2d360"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonTeleporterContent.java",
+      "sha256": "61ce7710c3e8323de9affb19890651d5dd7c59e0aa6fa1b899a717af9a9fdaf9"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonTeleporterAccess.java",
+      "sha256": "0cfd5ab003959593ae5e40a081c731d2e6f261e3331147b68549f44dd4dd1f13"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonTeleporters.java",
+      "sha256": "6aeec1abdf0fe101d023c3087b3f2b12e5a70fe26b9b6d83728bbc9f27961770"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonTeleporters.java",
+      "sha256": "d6b5955719104605dea09b395bd8b958a3a49175dd9944f4d746a153c41371f8"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaPlayers.java",
+      "sha256": "68250220426c04c8ee17298582dff7261fa1eabf7c14ea4ce529aad1b0254794"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaInput.java",
+      "sha256": "e7669adc9942b66d852ab8c7babb54e63f2314cdab152a4a4fdae2c45a100837"
+    },
+    {
+      "path": "tools/prison/build-boiler.py",
+      "sha256": "a37ba6a680dfba98c1153555333ca226fcda6646edee0249f6baa949270b724f"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonElectrocution.java",
+      "sha256": "eaad275e0649191858bedd1f9875dcdf412aefdf14f51e8c9eca159843f2104a"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/world/StandingSpace.java",
+      "sha256": "833bfc1eac0157efea47045de27dc14cf48b4ee1c4e3f930c6944928425cc7f6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/player/ArenaPlayerBridge.java",
+      "sha256": "08256d28b761c1b5c3b4f18a8918544aa8e063f18c01877fcbf715e28d32e7b6"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonBoiler.java",
+      "sha256": "aef8bf38216353dc8e6350a10d4277e4a1c6f8ec27e974afa3f4baaee513ef35"
+    },
+    {
+      "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaMessages.java",
+      "sha256": "0b3c455dffc1b0dc6b6c0a6c690ad69fb6116309b37705d66517c61d8d968b9c"
+    }
+  ],
+  "current_sources_match": false,
+  "artifacts": [
+    {
+      "path": "plugins/ZombiesCandidate.jar",
+      "sha256": "d63c8625613ada26bbd173c6c6f029fb1fe0af5f8509bf319de361d348df73f3"
+    },
+    {
+      "path": "plugins/ProtocolLib.jar",
+      "sha256": "95d73b881b5184bbc9629b8b1a6828f0996b754bcaa37197f2d478031cce1683"
+    },
+    {
+      "path": "plugins/PrisonArenaProbe.jar",
+      "sha256": "eed10bd7ede5dd9de3c9de099d0fad543a154e14929df262f0a8a4bcdcbb3180"
+    }
+  ],
+  "result_sha256": "ebc7c5844a4acb638da59d0a22b072ec37a806b737b94383b2ff324b3dbafe02",
+  "closed": true,
+  "owned_world_removed": true,
+  "clients": [
+    {
+      "path": "build/prison/native-electrocution-two-clients-v2/PrisonProbeA-client.json",
+      "sha256": "b70310122ef72609b1c1c0df322942f66ba92f0de8de848c5b654a24f339f3d6",
+      "result": {
+        "name": "PrisonProbeA",
+        "login": true,
+        "pose_receipts": [
+          [
+            79.5,
+            88.0,
+            2.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            51.5,
+            72.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            55.5,
+            72.0,
+            22.5,
+            -90.0,
+            0.0
+          ],
+          [
+            51.5,
+            72.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            55.5,
+            72.0,
+            22.5,
+            -90.0,
+            0.0
+          ],
+          [
+            80.5,
+            60.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            80.5,
+            60.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            80.5,
+            60.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            79.5,
+            88.0,
+            2.5,
+            0.0,
+            0.0
+          ],
+          [
+            79.5,
+            88.0,
+            2.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "interactions": 2,
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeB joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"Preparing the map...\"}],\"text\":\"\"}",
+          "\"\"",
+          "{\"extra\":[{\"color\":\"green\",\"text\":\"Joined prison_1.\"}],\"text\":\"\"}",
+          "\"§eThe game starts in 20 §eseconds!\"",
+          "\"§cYou are being electrocuted! Get out of the water!\"",
+          "\"§cYou are being electrocuted! Get out of the water!\"",
+          "\"§cYou are being electrocuted! Get out of the water!\"",
+          "\"§cYou are being electrocuted! Get out of the water!\"",
+          "\"§c§lYOU WILL DIE IN §e§l25.0s§c§l!\"",
+          "\"§7PrisonProbeA§f §ewas knocked down by §7Electrocution§7 §ein §aThe Deep§e! You have §c25s §eto revive them!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.9s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.7s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.6s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.4s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.3s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.1s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l24.0s§c§l!\"",
+          "\"§c§lYOU WILL DIE IN §e§l23.8s§c§l!\"",
+          "\"\"",
+          "\"§cThe match could not continue.\""
+        ],
+        "disconnect": "\u0012\"Survey completed\""
+      }
+    },
+    {
+      "path": "build/prison/native-electrocution-two-clients-v2/PrisonProbeB-client.json",
+      "sha256": "dc0b0e4ef16afd19334789ff6679992ffc3b9279a3e101e67306f3c8fa7e7fba",
+      "result": {
+        "name": "PrisonProbeB",
+        "login": true,
+        "pose_receipts": [
+          [
+            79.5,
+            88.0,
+            -3.5,
+            0.0,
+            0.0
+          ],
+          [
+            75.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            76.5,
+            71.0,
+            0.5,
+            -90.0,
+            0.0
+          ],
+          [
+            51.5,
+            72.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            55.5,
+            72.0,
+            22.5,
+            -90.0,
+            0.0
+          ],
+          [
+            55.5,
+            72.0,
+            22.5,
+            -90.0,
+            0.0
+          ],
+          [
+            80.5,
+            60.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            51.5,
+            72.0,
+            9.5,
+            -90.0,
+            0.0
+          ],
+          [
+            80.5,
+            60.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            80.5,
+            60.0,
+            -11.5,
+            -90.0,
+            0.0
+          ],
+          [
+            79.5,
+            88.0,
+            -3.5,
+            0.0,
+            0.0
+          ],
+          [
+            79.5,
+            88.0,
+            -3.5,
+            0.0,
+            0.0
+          ]
+        ],
+        "interactions": 0,
+        "chat": [
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeB joined the game\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"Preparing the map...\"}],\"text\":\"\"}",
+          "{\"extra\":[{\"color\":\"green\",\"text\":\"Joined prison_1.\"}],\"text\":\"\"}",
+          "\"\"",
+          "\"§eThe game starts in 20 §eseconds!\"",
+          "\"§cYou are being electrocuted! Get out of the water!\"",
+          "\"§7PrisonProbeA§f §ewas knocked down by §7Electrocution§7 §ein §aThe Deep§e! You have §c25s §eto revive them!\"",
+          "\"§cThe match could not continue.\"",
+          "{\"extra\":[{\"color\":\"yellow\",\"text\":\"PrisonProbeA left the game.\"}],\"text\":\"\"}"
+        ],
+        "disconnect": null,
+        "error": "ConnectionResetError(54, 'Connection reset by peer')"
+      }
+    }
+  ],
+  "scope": "Actual ZombiesPlugin+ProtocolLib, production factory and managed-world ownership;96 original model UUIDs,12 chest scene blocks,35 native ENCOUNTER bodies/equipment/armor/movement/custom HP/disabled native attack stable20ticks, encounter cleanup and graph retirement. If native_player_transport_validated=true, two real headless47connections joined through the admin room entrance and started round1; source wire right-click,250debit/duplicate-gesture defense,60tick same-destination group movement and second-passenger cancellation rollback passed. Region unlock/power/wallet/source-pose are explicit test setup. stopRoom intentionally records TECHNICAL_ERROR/ABORTED. No renderer, full combat/route/wave or whole-game acceptance.",
+  "electrical_scope": "If native_electrocution_stopped_after_drain=true: both admitted players remain inside declared native water and lose4HP after adopted entry grace; one remains immersed untilDOWNED, dry teammate staysALIVE, native chat receives source warning and localized environmental revive cause, direct native drain stops damage. Owned-water traversal and dry-safe destinations are separate. Original damage/cadence, exact flood geometry and actual boiler-button progression remain unverified.",
+  "skill_scope": "If native_three_skill_inputs_validated=true: actual duplicate BLOCK_PLACE air-use packets with server-published skill NBT cast Heal16/8 with existing independent regeneration accounted for, Lightning ordinary-armor80base with50Gold once, and a native textured turret killing that armored foe and expiring at400ticks. Six additional duplicate USE_ENTITY charges with own active turrets debit1500, unlock per-owner Quantum and a final deployment opens12secret-wall blocks plus shared region/navigation. Skill grants, HP setup, frozen foe movement, owner cooldown resets between quest deployments and native source relocations are explicit fixtures. Original ranges/falloff/owner progression/Quantum model and full acquisition/gameplay/renderer remain unverified.",
+  "full_gameplay_validated": false,
+  "client_validated": false,
+  "released": false
+}

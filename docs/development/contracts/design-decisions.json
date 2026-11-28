@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "authority": "Latest user authorizes design discretion and dependencies; explicit earlier gameplay decisions remain binding",
+  "decisions": [
+    {
+      "id": "D01",
+      "chapter": "01-architecture.md",
+      "topic": "依赖与适配",
+      "decision": "ProtocolLib4.8.0 mandatory for gameplay; plugin.yml softdepend preserves independent original-asset recovery (D49). Gson2.10.1 shaded; native v1_8_R3 adapter.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D02",
+      "chapter": "03-world.md",
+      "topic": "世界隔离",
+      "decision": "The operator manually installs the companion Dead End template. The Jar carries data and fingerprints, never world files. One fresh UUID-owned copy per match; default one concurrent arena. Commands and optional NPC plugin player/console dispatch control entry without NPC-specific APIs (user confirmed 2026-10-11).",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D03",
+      "chapter": "04-match.md",
+      "topic": "箱子与间歇",
+      "decision": "Minimum200tick intermission; wait paid chest claim/expiry and migration20tick before next round.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D04",
+      "chapter": "04-match.md",
+      "topic": "双时钟",
+      "decision": "Pause simulation timers together; recovery retries use service ticks.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D05",
+      "chapter": "04-match.md",
+      "topic": "输入和竞态",
+      "decision": "Ordered phases; damage/disconnect before resurrection requests; boundary before machine; wipe before clear.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D06",
+      "chapter": "08-players.md",
+      "topic": "弹药快照",
+      "decision": "Mutable authoritative loadout; immutable corpse appearance; no stale ammo restore.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D07",
+      "chapter": "05-mobs.md",
+      "topic": "确定性",
+      "decision": "Stable logical entity order/UUID ties; split RNG streams.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D08",
+      "chapter": "12-persistence.md",
+      "topic": "崩溃",
+      "decision": "Abort partial matches; idempotent original-player restoration and terminal statistics.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D09",
+      "chapter": "04-match.md",
+      "topic": "房主与队列",
+      "decision": "Earliest online joiner leads; manual countdown400ticks at1..4; automatic cancels below4.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D10",
+      "chapter": "11-operations.md",
+      "topic": "再次游玩",
+      "decision": "Restore and leave old match before joining a waiting new match.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D11",
+      "chapter": "05-mobs.md",
+      "topic": "子怪阻塞",
+      "decision": "Reserve capacity before removal;20tick bounded blocked spawn queue; no reward on suppression.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D12",
+      "chapter": "05-mobs.md",
+      "topic": "状态效果",
+      "decision": "One custom DoT authority; fire1HP/20tick, refresh40tick, suppress duplicate vanilla event; strongest slow.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D13",
+      "chapter": "02-data.md",
+      "topic": "配置失败",
+      "decision": "Fail closed for invalid runtime definitions; source fidelity annotations remain nonblocking.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D14",
+      "chapter": "09-ui.md",
+      "topic": "新增文案",
+      "decision": "Engineering messages separately named and colored; existing350keys unchanged.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D15",
+      "chapter": "12-persistence.md",
+      "topic": "还原提交",
+      "decision": "Whole-snapshot overwrite; keep interaction lock until restored marker durable.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D16",
+      "chapter": "03-world.md",
+      "topic": "门环路",
+      "decision": "Physical gate state separate from region state; if both adjacent regions open, open remaining connector for free.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D17",
+      "chapter": "05-mobs.md",
+      "topic": "技能调度",
+      "decision": "Windup/emission mutually exclusive with melee; cooldown begins after last emission or cancellation; direct monster blasts full base within LOS.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D18",
+      "chapter": "06-weapons.md",
+      "topic": "延迟子发",
+      "decision": "Switch/replace/down cancels unlaunched pistol burst; launched projectiles persist with shot snapshot; live team buffs sampled on impact.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D19",
+      "chapter": "09-ui.md",
+      "topic": "经验HUD",
+      "decision": "Weapon stack count=clip (empty gun red0); XP level=clip+reserve for the selected live gun; exp fraction=reload progress, otherwise0. Noncombat/melee XP0; restore original XP on exit.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D20",
+      "chapter": "08-players.md",
+      "topic": "假玩家显示",
+      "decision": "Fake tab entry nominal20ticks; per-viewer virtual-bed reference count; real player entry protected.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D21",
+      "chapter": "12-persistence.md",
+      "topic": "统计细则",
+      "decision": "Personal time connected active/intermission including spectating; machine revive not manual teammate statistic; leaderboard difficulty partition.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D22",
+      "chapter": "07-economy.md",
+      "topic": "直接命中增益",
+      "decision": "InstaKill applies direct weapon hits only; no DoT conversion; Wrath normal death lifecycle and child split, no hit gold.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D23",
+      "chapter": "11-operations.md",
+      "topic": "管理接口",
+      "decision": "Declared commands/permissions only; validated lobby mandatory; no production give/skip/revive cheat commands.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D24",
+      "chapter": "12-persistence.md",
+      "topic": "工程预算",
+      "decision": "Input20/player/tick, queue100/player; IO backpressure; performance goals are targets awaiting measurement.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D25",
+      "chapter": "05-mobs.md",
+      "topic": "玩家受击冷却",
+      "decision": "Shared10tick rejects new damage within window, not vanilla excess-damage behavior;60tick revival immunity higher priority.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D26",
+      "chapter": "08-players.md",
+      "topic": "回血起点",
+      "decision": "Permanent Regeneration III heals 1HP every12 independent simulation ticks; damage never resets healing and there is no post-damage delay. Native natural/potion regain events remain cancelled to avoid duplicate healing.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D27",
+      "chapter": "09-ui.md",
+      "topic": "增益条与显示仲裁",
+      "decision": "Timed powerups use one per-viewer legacy fake Wither purple bar; earliest expiry priority; repair actionbar below rescue; countdown chat20/10/5..1 seconds.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D28",
+      "chapter": "09-ui.md",
+      "topic": "练习枪",
+      "decision": "Legacy visual and sounds; unlimited practice ammo,10tick request interval,48block dummy-only ray,0 combat damage; ORB_PICKUP hit private0.5/1.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D29",
+      "chapter": "details/01-kernel.md",
+      "topic": "精确时钟",
+      "decision": "Four clocks; results400serviceTicks; newly downed tick does not decrement; rescue first accepted tick counts; DoT final pulse before expiry; safety control input never rate dropped.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D30",
+      "chapter": "details/03-operation-branches.md",
+      "topic": "动作互斥与报价",
+      "decision": "Successful attack/reload/purchase cancels own rescue; failed purchase does not; stale higher Wrath quote requires refresh first.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D31",
+      "chapter": "details/04-combat-algorithms.md",
+      "topic": "碰撞和状态边界",
+      "decision": "Elder radius0.12 overrides generic; actual headbox clamp; fire refresh preserves pulse; ranged blast distance feet; player melee LOS; progress threshold0.25.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D32",
+      "chapter": "details/05-spatial-algorithms.md",
+      "topic": "安全位置与窗锚点",
+      "decision": "Safe search max3 horizontally plus2 vertically; repair anchor insideLanding; enemy blocking closest point of hostile AABB to board center; break uses window center.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D33",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "旧版玩家与协议",
+      "decision": "ADVENTURE spectator with flight and guarded tools; symbolic packet factories; generation-scoped virtual entities and two bed blocks.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D34",
+      "chapter": "details/08-storage-recovery.md",
+      "topic": "还原提交与重连",
+      "decision": "Save actual playerdata before durable RESTORED; same-match reconnect protected rebinding; permanent leave revokes rejoin; results aggregate atomic dedupe.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D35",
+      "chapter": "details/09-build-config.md",
+      "topic": "首次设置与配置",
+      "decision": "Missing lobby SETUP_ONLY permits setlobby; schemaVersion and explicit arenas; no runtime entry until valid.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D36",
+      "chapter": "details/07-ui-renderer.md",
+      "topic": "界面补全",
+      "decision": "Free connector and selection text keys; stable teleporter seat positions; UI priority and viewer caches; same text role colors unchanged.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D37",
+      "chapter": "details/02-models-interfaces.md",
+      "topic": "字段与接口冻结",
+      "decision": "Typed field dictionary and enums;56 operation contracts; errors, receipt and generation payloads; no natural-language runtime parsing.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D38",
+      "chapter": "details/08-storage-recovery.md",
+      "topic": "存档格式",
+      "decision": "Canonical JSON journal hash chain; critical snapshot ack;2second bounded shutdown flush; schema version guards.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D39",
+      "chapter": "details/01-kernel.md",
+      "topic": "间歇与输入资格",
+      "decision": "Intermission permits reload repair purchases rescue pickups, no formal firing; countdown participants ready once ingress durable.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D40",
+      "chapter": "details/04-combat-algorithms.md",
+      "topic": "随机算法",
+      "decision": "SplitMix64 streams derived by SHA256 master-seed plus stream label, rejection-sampled bounded indices and fixed Fisher-Yates.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D41",
+      "chapter": "details/13-service-assembly.md",
+      "topic": "交互优先级",
+      "decision": "A recognized block/icon interaction consumes its input even when rejected; it cannot also fire a gun. Capture-to-durable ingress holds an asset lock.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D42",
+      "chapter": "details/15-weapon-execution.md",
+      "topic": "延迟枪弹上下文",
+      "decision": "Pistol subshot uses current eye/aim at emission with committed trigger definition/skill snapshot; switch/upgrade cancels it. Zapper secondary center is primary impact-time feet.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D43",
+      "chapter": "details/19-restoration-execution.md",
+      "topic": "完整原状",
+      "decision": "Require safe cursor state before ingress; capture opaque native attributes plus hash; freeze original external potion durations; verify actual saved playerdata semantically before RESTORED.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D44",
+      "chapter": "details/18-presentation-execution.md",
+      "topic": "逐观察者状态",
+      "decision": "Track chunks actually sent to each viewer; failed spawn stays pending and is rebuilt; destroy only owned sent IDs.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D45",
+      "chapter": "details/20-integration-verification.md",
+      "topic": "完整文档交付",
+      "decision": "Provide deterministic per-action routing, planned integration cases and a single generated handbook; keep documentation, domain, adapter and client verification separate.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D46",
+      "chapter": "details/16-economy-execution.md",
+      "topic": "开奖与间歇边界",
+      "decision": "Due award is settled inline before claim eligibility; P8 reuses same idempotent award. Intermission permits existing player combat DoT; pending Wrath with no live targets closes harmlessly, no refund. Terminal disconnect never alters frozen statistics; stop supports preparing/waiting.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D47",
+      "chapter": "details/19-restoration-execution.md",
+      "topic": "原状释放与固定版本显示状态",
+      "decision": "RESTORED_DURABLE is the completed durable asset commit: recovery only persists RELEASED without applying/saving originals again. Preserve all 19 native scoreboard slots, render/trigger flags and team death visibility/color. Snapshot external exhaustion, health display scale, air and native damage-window fields independently of arena state.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D48",
+      "chapter": "details/19-restoration-execution.md",
+      "topic": "原状平台应用与外部安全点",
+      "decision": "PlayerSnapshot v2 includes complete external exhaustion/scaling/air/damage-window state, signed native invulnerableTicks and original velocity. Preserve exact legacy v1 JSON/hash but reject guessed application. Decode items/attributes first, teleport protected before setters, then apply and compare live state against intended originals in one save batch. External return search uses real support shapes, circular horizontal radius3/vertical2, async disk checks and at most two existing chunk loads per service tick.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D49",
+      "chapter": "details/19-restoration-execution.md",
+      "topic": "恢复启动、连接代际和关闭",
+      "decision": "Register native asset recovery before gameplay/content/ProtocolLib checks. Declare ProtocolLib softdepend for recovery-only startup, but require exact enabled 4.8.0 before gameplay installation. Join locks before IO; obsolete connections cannot unlock the new generation. Cancel pending same-match recovery on permanent return. Drain critical IO/main callbacks for at most two seconds, retain pending originals and disconnect unresolved protected players. Filesystem writer leases protect CAS/write across late old-plugin workers.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D50",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "固定协议字段与精确碰撞细化",
+      "decision": "Freeze19 native output layouts,26 metadata declarations and30 source fingerprints from the exact1.8.8 build; preserve storage-versus-wire order, encoding quantization and packet conditional modes. Allocate virtual IDs from the same native Entity.entityCount sequence without world/entity construction or ID reuse. Flying sphere collisions use exact piecewise-quadratic distance-to-AABB, while instantaneous weapon rays retain their defined expanded target boxes. Source inspection and planned encoding vectors are not live packet or client acceptance.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D51",
+      "chapter": "details/14-mob-execution.md",
+      "topic": "武器、场次与怪物生命周期接通",
+      "decision": "Compile independent visual/lifecycle definitions and assemble WeaponCombatService with the exact ArenaEventLoop and MobLifecycleService. Child reservations count capacity, sort parent/index/ID, expire at queued+20 exclusively, and freeze attributes/born tick at actual spawn. Periodic local caps count alive and queued; Broodmother combat-death five bypasses its periodic nine but still respects global96. Invalid/stunned periodic opportunities are skipped, never accrued. Native rollback failure is an immediate fatal SpawnFault with orphan ownership retained for terminal retries. Committed lifecycle/hit events have stable sequence/tick and retry presentation without replaying damage. Reload/fire receipts bind connection and action kind; cancelled bursts cease blocking clear immediately while launched rockets remain independent.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D52",
+      "chapter": "details/21-enemy-combat.md",
+      "topic": "敌方管线、导航与精确取消",
+      "decision": "One owner-thread enemy damage pipeline with actual roster/world/geometry guards. Enemy skills start no earlier than born+1; normal melee born+10. Skills lock their target, revalidate every windup/emission frame, and cool down from final emission or cancellation. Independent enemy_spread; radius0.15 projectiles move before gravity, lifetime100 exclusive, persist after emitter death. Full skill blast damage has no player-rocket falloff; direct victim is excluded from splash. Combat fire pulses1HP every20 including tail, bypasses armor but respects immunity/damage cooldown, refreshes without postponing pulses, and binds death/revive epoch. AI movement is absolute base*strongest slow; native landing/recovery must actually relocate. Stuck600 triggers repath,20 grace, safe relocation preserving HP/status/identity after every stall; accumulated attempts are diagnostic only. Deferred effects copy immutable frames.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D53",
+      "chapter": "details/22-completion-contracts.md",
+      "topic": "完整责任合同与证据门槛",
+      "decision": "Declare complete module responsibilities and one specification owner for every Action. Validate dependency closure, acyclicity, generated appendices and acceptance case evidence without treating class presence or successful documentation as gameplay completion. RECOVERY_ONLY is an explicit bootstrap state. Add planned enemy/navigation boundary cases; preserve executed evidence during regeneration. Require adapter/client/performance/recovery proof separately from domain and source inspection.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D54",
+      "chapter": "details/14-mob-execution.md",
+      "topic": "原生模型、属性投影与实体类型",
+      "decision": "Compile all28 appearances into typed entity/equipment/guardian definitions, including difficulty-specific diamond swords and armor, leather colors and signed skulls. Native equipment keeps exact color and signed texture NBT, empty AttributeModifiers and no loot. Native factory reserves handles before setters/insertion, clears goals after skeleton equipment, uses actual AABB/eyes/support/navigation, base movement once with navigation scale1 and normalized positive20HP projection while domain HP remains authoritative. Controlled subclasses freeze whole native ticks for pause/vault; size2 Magma removal suppresses natural split. Register only class-to-ID/name aliases for8 controlled native classes using shared leases; never change native ID/name-to-class factories. Off-path distance squared2.25; explicit same-region landing/recovery and owned damage-event cancellation. Domain, NBT/registry data and source inspection do not prove real navigation/client acceptance.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D55",
+      "chapter": "details/23-rejection-placement.md",
+      "topic": "安全出生、稳定重试与完整失败分支",
+      "decision": "Use actual unregistered native body dimensions for placement; retain pending primary logical ID and first sorted-window preference across failures, no draw with zero eligible windows. Retry first current eligible ID at or after preferred, wrapping once; one registration attempt per call. Boss searches opened alley at adopted point and avoids ALIVE feet within3. Children bind captured parentAnchor region, never offset neighbor. Clean preflight, insertion and internal postspawn failures; rollback failure retains orphan and immediately aborts. Recheck actual postinsert geometry, source rotation and real chunks. Failure fixtures cover each declared action reason while distinguishing ordinary rejection, recoverable undo, fatal undo, asset IO protection and committed presentation retry.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D56",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "固定显示包工厂与独立编码证据",
+      "decision": "Centralize fixed v1_8_R3 native packet constructors and typed private-field bindings; reject field/type drift. Validate full serialized component UTF8, role-specific metadata and finite numbers. Entity fixed-point floors; sounds truncate; unsigned pitch byte must not wrap. Use typed watcher roles, immutable presentation payloads, native clone for equipment and copies of array inputs. Reserve Entity.entityCount by its exact postincrement convention on one owner thread; reject negative or next >= Integer.MAX_VALUE-1024 without changing the counter, no production reuse or undo. ProtocolLib transport maps all19 symbolic old PacketTypes and requires exact viewer/world/connection/match/generation guard. Native ByteBuf writer/reader tests do not establish live ProtocolLib accessor, network/client, block/item registries or complete factory/render integration. PlayerInfo supports all5 actions with copied existing signed/unsigned properties and nullable display, distinct UUIDs and action-specific profile/mode checks; native final data list is filled without replacement. WorldBorder supports all6 actions using captured immutable values and exact warningDistance-before-warningTime initialize order. Four scoreboard factories validate legacy string/mode/slot/member/color limits and serialize only action-specific fields. No factory creates a native World or Entity instance.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D57",
+      "chapter": "details/18-presentation-execution.md",
+      "topic": "侧栏精确颜色拆分与逐包确认重试",
+      "decision": "Per-viewer private sidebar namespace is reserved externally before construction. Preserve all text, legacy style tokens and UTF16 pairs; split prefix/suffix at complete tokens within16 characters each, restore color/decorations after the unique invisible reset entry, reject unfit text before changing desired state. Use14 rows with namespace-derived invisible36-character entries and unique teams; no numeric truncation. Immutable desired revisions; equal revision must be equal content. Acknowledged per-resource state drives objective/team/score/display diffs; failed/throwing send leaves that change pending, newer views supersede pending desired data, removal affects only acknowledged resources. Cleanup retries keep ownership until successful; dead connection/world abandon clears bookkeeping without sending old-world packets. Enforce owner thread and reject reentrant mutation. Sink must validate exact current frame and actual permitted transport; native-codec/acknowledging-fixture tests do not establish network/client or complete presentation integration.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D58",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "旧版区块写入观察与世界切换屏障",
+      "decision": "Snapshot exact v1_8_R3 MAP_CHUNK/MAP_CHUNK_BULK fields without native Chunk/World creation. Single full mask0 is unload, partial never initializes visibility; bulk zero-section column with biome data remains full. Validate signed/unsigned masks, complete native payload lengths and all bulk columns before applying. Known means server post-write observation, not client rendering acknowledgement. Each viewer open receives an identity ticket with monotonically unique epoch, even identical Frame values on A-B-A; stale/old-connection callbacks cannot reattach. Main owner applies immutable worker batches in order, full resends still notify virtual block owners. ProtocolLib MONITOR installs a post listener, snapshots final native payload there and dispatches main-thread work; mutable Bukkit state is inspected only on owner. Prepare transfer before teleport; ignore old chunks until written Respawn, allow paired same-dimension Respawn before chunks, invalidate channel on unprepared later Respawn/layout/guard errors. Bridge and real transport remain compile/source evidence only until live validation.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D59",
+      "chapter": "details/18-presentation-execution.md",
+      "topic": "观众显示所有权、确认式实体计划与跨世界侧栏租约",
+      "decision": "One resource owner per viewer ticket, sidebar namespace leases per viewer connection survive world epochs. Immutable living views freeze role/pose/metadata and five cloned equipment slots; reserve shared native entity IDs only after current frame and known target chunk. Keep identical offered packets pending until acknowledged; later revisions finish that offered plan before diffing the newest desired view, never duplicate acknowledged spawn. Metadata/pose/head/equipment diffs emit only changed fields. Retire cancels owner tasks, finishes only the offered in-flight receipt, discards unoffered stages, then destroys only acknowledged owned IDs; failures retain ownership. Clicking requires complete acknowledged current view and known chunk; unknown IDs never map to real entities. Owner-role generation and per-key revision tombstones prevent stale resurrection after physical removal; role type changes require a new generation. Metadata packets each get a fresh native watcher/value-vector copy, so external packet mutation cannot corrupt later views. Disconnect discards client bookkeeping, but WorldChange retains old acknowledged sidebar cleanup and its namespace lease because Respawn preserves scoreboard. Explicit new-frame cleanup requires same viewer/connection, deletes only old names and does not blindly clear display slot1; fullyReleased remains false until cleanup or real disconnect. Source/data/ack-fixture evidence does not establish full range selection, skin/corpse/virtual-bed/effects, asynchronous transport acknowledgement or complete gameplay integration.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D60",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "虚拟床整对引用、真实块恢复与倒地外观快照",
+      "decision": "Place preferred virtual bed two blocks below floored captured feet, nearest native yaw quadrant; foot data0..3 and occupied head12..15, validate packed coordinates/height and adjacent matching parts. Both cells must be known and non-tile before any lease mutation; reject conflicting orientation so renderer selects another pair. Share identical cells without duplicate sends. False output retains offered state, pending release remains pending on repeat calls, finish offered restore before reading/sending newer actual state. Full/partial terrain and physical block changes invalidate sent state with per-cell epoch; unknown cells never read world or send restore. Last reference restores latest real block, never initial cache; no setter exists in the port. Read-only Bukkit adapter checks current owned world/known loaded column, fixed native tile flag and canonical registry state; unsafe tile conversion requires technical failure, not lossy tile restoration. Viewer resources attach only matching overlay ticket and await overlay cleanup; world/disconnect abandon forgets old bed refs without writes. CorpseView freezes existing textures/signatures only, five cloned equipment slots, skin parts and captured feet/yaw/pitch; body feet+Y0.05. Fake profile UUID includes match/viewer/world epoch/player/down generation to isolate late Tab removals; internal ASCII name16, no account query and fresh profile/metadata copies. Independent tests use explicit block/confirmed-output ports and unregistered native ItemStack wildcard data32767 for deep NBT only; normal item/block registry wire, complete skin/bed/sleep/Tab/nametag/hide pipeline, distance/placement selection and client appearance remain required.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D61",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "冻结尸体的确认式包序列与跨世界回收",
+      "decision": "One immutable capture per player/downGeneration survives culling; compare pose, skin signatures/mask and full native ItemStack equality, reject altered same generation and older generations. Current membership/world/radius capability and known body chunk are mandatory before allocating; choose preferred non-tile compatible pair, then deterministic Chebyshev perimeter radius1..2, zero candidate means zero ID/Tab. Create private NEVER nametag team, ADD fake profile, acquire both bed cells, native player spawn, metadata, five explicit equipment slots, BED and captured body teleport. Every refused/throwing packet retains identical offered object and its phase; acknowledged stages are not duplicated. Fake Tab expiry is20 service ticks from acknowledged ADD and runs after body creation, cleanup cancels early; no simulation-pause dependency. Terrain revisions replay BED then teleport with explicit continuation, settle pending Tab before selecting replay. Tick rechecks eligibility/chunk and retries retirements, does not starve other known actors behind an unloaded corpse. Bed acquire certifies its own pair rather than all unrelated overlays; unknown restores retain ownership until known or world abandon. Revival settles only offered receipt, discards unoffered stages, destroys only acknowledged body, removes only fake Tab, restores last bed references, removes only private team and releases its visibility lease. WorldChange retains acknowledged Tab/team plus undecided old receipt; explicit DELIVERED/DISCARDED/PENDING resolution precedes new-frame fake Tab/team cleanup, never old body/bed. Deferred cleanup also retains identical pending packets. Visibility release receives both original lease owner and current target frame so old cleanup cannot release new ownership. Disconnect discards without network writes. Releasing an auxiliary team must retain viewer resource-owner exclusivity while other names remain. Native writers and confirmed fixture ports prove data/retry ownership only; actual visibility ledger/Bukkit hide/show, ProtocolLib receipt backend, live skins/beds/client appearance and full gameplay remain required.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D62",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "实际写入回执、独立事件身份与多世界待确认清理",
+      "decision": "Queue admission and ProtocolLib post listener alone are not delivery evidence. PacketWriteReceipt requires immutable full native PLAY clientbound header/payload, final output handler match, immediate encoder ByteBuf match, same-player/type noncancelled post marker and successful actual Netty promise; order of post/promise completion may vary. Worker callbacks inspect only published scope flags and receipt data, no Bukkit reads. Bind exact player handle/connection/current ticket; install a connection-owned observer immediately before fixed ProtocolLib encoder on the event loop, send only via ProtocolLib. Expire published scope before transfer so late unencoded own payloads are discarded; already encoded writes remain undecided until evidence resolves. Discarded empty output is consumed before compression/framing rather than emitting a frame; missing observer closes a broken channel because suppression is unprovable. Earlier output transforms must preserve intended bytes, remaining output transforms/observer reordering or nested own writes fail. Fixed Netty4.0 has no unvoid, so create an observable promise and cascade its result to original including void. Stateful equal payload offers coalesce until receipt, never retransmit unknown pending data; transient Chat/Title/Sound/Particles require explicit event ID, separate IDs remain separate despite equal bytes, completed IDs remain idempotent until scope release. Detect mutation of the same queued native packet rather than opening another payload offer. Definitive cancellation/refusal may retry, but total offer deadline is600 service ticks from first submission and cannot reset on repeated cancellation; uncertain failure notifies arena once and remains a fault, never presumed discarded. Preserve identity receipt for exact old offer; expired scope release requires every outcome known unless actual disconnect. Sidebar now freezes its offered packet/ack closure, settles only that before newest desired diff or cleanup; world handoff resolves old receipt before resource deletion, including a later world replacement during cleanup. Corpse deferred Tab/team cleanup likewise tracks exact submission target and resolves that target before next-frame cleanup. Earlier supersession wording applies only to unoffered desired work. Concrete ProtocolPacketOutput viewer/virtual-block ports are compiled; tests exercise native protocol registry, Netty EmbeddedChannel/promise/compressor and explicit submit/marker fixtures without socket/MC/Bukkit. Actual ProtocolLib marker/accessor/event-loop binding, socket writes/client output, vanilla chunk/Respawn observation upgrade to shared write evidence, real visibility leases, full arena/UI/effects/service graph and runtime acceptance remain required.",
+      "kind": "project_engineering_completion"
+    },
+    {
+      "id": "D63",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "真人可见引用、冻结尸体场景与倒地前捕获",
+      "kind": "project_engineering_completion",
+      "decision": "PlayerVisibilityLeases owns independent life and body references per viewer connection and actor, shares across world tickets, records the captured actor connection identity and original visibility before hiding, and releases only its exact owner including failed cleanup retries. Prehidden or externally protected other players are not revealed; stale actor connection tokens never show a replacement connection. Offline retained corpses do not hide actors in another match. BukkitVisibilityPort is a compiled native adapter: hide real entity with acknowledged destroy, preserve originally visible real Tab separately from fake corpse Tab, and retain full native rich display styles via ChatSerializer cloning. Bukkit showPlayer/canSee is relation evidence, not client spawn ACK. BukkitSelfConcealment overlays only own flags bit0x20, copies native metadata rows, and restores current server flags without erasing potion/vanish flags. Arbitrary third-party client-only self overlays or overlapping unnamed legacy hides are not certified. BukkitCorpseCapture freezes existing profile textures, skin parts, pose and five full native equipment NBT slots before ghost inventory mutation or quit handle loss. Alive disconnect receives a fresh deathGeneration and authoritative quit anchor/rotation, no synthetic downed event; downed/dead quit retains original frozen capture. LegacyCorpseScene retains same-generation bodies through bleed/death/offline, clears on revival/round boundary/termination, rejects missing uncaptured dead appearance and uses retired generation tombstones. Actual scene.publish requires same ArenaEventLoop life and P10, applies life concealment before body resources; BukkitCorpseAccess guards roster or explicitly bound spectator, exact connection/match/world/capture and48-block sphere at frozen feet. Standalone tests cover metadata writer/read, rich text and explicit visibility ports; actual P10 integration uses an empty viewer map and proves scene/life ordering only. Real Bukkit/ProtocolLib behavior, complete ghost inventory/projection assembly and client skins/sleep remain unverified."
+    },
+    {
+      "id": "D64",
+      "chapter": "details/06-platform-packets.md",
+      "topic": "共享写入证据的区块与换世界屏障",
+      "kind": "project_engineering_completion",
+      "decision": "ProtocolChunkTracker now requires the shared ProtocolPacketOutput; passive observe attaches output/post witnesses to existing vanilla MapChunk/Bulk/Respawn, never submits a second packet, cancels it or changes its payload. Freeze full native wire and immutable column batch at MONITOR; final payload must match exactly. The shared immediate encoder observer uses the actual downstream Netty promise; passive mismatch or unavailable evidence forwards original bytes/promise unchanged and faults observation, unlike owned presentation suppression. ConfirmedChunkWrites orders commits by actual encoder output, not MONITOR admission or promise completion order; an unresolved earlier Respawn/full blocks later already-successful chunks/unloads. Commit only on owner service tick, recheck actual destination-world guard for chunk columns; post alone never makes known. Prepared epoch ignores pre-Respawn queued columns, accepts two Respawns before any nonempty column, and invalidates on later unprepared Respawn. Empty bulk does not lock the barrier; full resend notifies overlays, partial never initializes known, unload removes. Register the output destination scope before controlled transfer using prepareTransfer; completeTransfer retains the same ticket and in-flight evidence rather than reopening the epoch. Each new binding starts from the protocol service clock, uses600 service ticks for unknown evidence and a4096 pending-witness cap; failures invalidate once, never retry vanilla traffic or presume unknown writes discarded. Replacement/disconnect/close retires observation without letting late receipts initialize another ticket. Tick the bridge before viewer resource publication even during pause/transfer. Fourteen production-ledger tests and two passive-observer tests use native readers/writers and actual EmbeddedChannel promises, with explicit owner world guards and no Bukkit/server/world/player/socket. D64 replaces D62 pending chunk-bridge implementation status, not its live transport/client verification requirement."
+    },
+    {
+      "id": "D65",
+      "chapter": "details/07-ui-renderer.md",
+      "topic": "完整物品投影、菜单身份与真实团队购买交接",
+      "kind": "project_engineering_completion",
+      "decision": "UiContent now compiles all30 active weapon item states, four36-slot inventory layouts, four menu layouts, seven perk icons and two written-book page definitions from frozen inputs. Check weapon-level coverage/identity, text references, native material/enchantment data and declared menu actions; historical52 weapon fixtures never override active stats. UiRenderer produces immutable full36+4 inventory and menu views with scoped cosmetic identity. Names, descriptions, blank lines, material/data, hidden enchants, Unbreakable/HideFlags63 use adopted definitions; numerical lore uses current WeaponDefinition capacities/damage/ticks, current remaining ammo stays domain/HUD authority. Melee omits gun ammo/reload, Puncher displays adopted target counts and separate knockback cooldown, next-level hints only show changed values. All items amount1 unless fixture explicitly supplies another; no clip-as-stack-amount. Alive keeps adopted weapon/perk slots and unlocked third-slot placeholder; DOWNED projects empty native inventory/equipment without clearing domain loadout; DEAD projects exactly spectator tools, waiting projects book/practice/leave. Corpse capture must precede ghost projection. NativeUiItems serializes full display/lore, empty AttributeModifiers, hidden enchants, scoped match/generation/owner/kind/instance and weapon/level, existing signed skull properties and JSON book pages. Actual ItemStack registry construction is main-thread compiled only; NBT fixtures do not certify registry/client appearance. BukkitUiProjection preconstructs all planned items, applies inventory diff and armor/held-slot changes with temporary visual before-state rollback, maintains exact frame/slot/native-item registry, and routes only registered top-holder normal clicks after cancelling vanilla inventory moves/drop/drag/creative/number/shift/double-click paths. Bindings must prove exact actual connection/world/arena and menu life/radius/region/power; callback submits domain intent and queues unsafe close/open outside click event. Holder nonce and rendered revision cannot be inferred from item names/NBT. UiMenuSessions prevents nonce reuse within a connection, rejects old frame/revision/bottom slot/old close, uses the shared server-issued input sequence, and preserves captured request identity. TeamMachineService.quote shares real purchase eligibility/effect validation without debit/commit/receipt; TeamMenuActions converts exact rendered Wrath quote to real ArenaEventLoop P5 request, checks same actual machine, invalidates closed/replaced nonce, keeps menu on success and does not pay twice. Eleven supplemental text keys add native-stat labels/Puncher fields and adopt the existing practice name/lore palette; base350 source texts and53 source fingerprints unchanged, current catalog393. Difficulty/teleport/fly-speed/tool execution routing, interactive book HIDE/hover/change-page controls, final runtime Bindings, other ReadViews/HUD/holograms/effects, full game assembly and real client validation remain required. Sixteen tests execute all active item states in both locales, independent native NBT/chat data, fixed Bukkit Material enum data and real menu-to-P5 machine domain graph with explicit native/collision ports; no Bukkit server/UI/player/socket/client."
+    },
+    {
+      "id": "D66",
+      "chapter": "details/07-ui-renderer.md",
+      "topic": "菜单执行与交互书的精确输出和退休",
+      "kind": "project_engineering_completion",
+      "decision": "PlayerMenuActions executes leader-only difficulty in WAITING and DEAD spectator teleport/speed in actual P5 with current frame/nonce/connection/life/target guards. Capture target position at execution, use real body safe-position query; confirmed spectator relocation preserves downAnchor and cannot revive. Fly preference binds connection/death epoch. Native Bukkit teleport/flight and menu close adapters are compiled only. BookView preserves explicit16 native colors/styles, two pages, SHOW_TEXT, local CHANGE_PAGE and scoped HIDE command nonce. BookController queues HIDE on shared safety input, toggles before display callbacks, invalidates after waiting/connection. Native book overlay occupies inventory slot0/native slot36; confirm SetSlot before 1.8 MC|BOpen empty payload with no modern hand byte. Retire unencoded receipts by cancel-before-encoding and query-only delivery; never resubmit retired state/event. UI preserves waiting/spectator selected tools and releases exact frame/nonce. Native command/ItemStack registry/window/client and full startup/tool bindings remain untested. Fifteen menu/book tests and two receipt tests execute actual loop and standalone native data without Minecraft."
+    },
+    {
+      "id": "D67",
+      "chapter": "details/18-presentation-execution.md",
+      "topic": "真实P10 HUD快照与单入口仲裁",
+      "kind": "project_engineering_completion",
+      "decision": "HudRenderer captures immutable current P10 same-profile/match/connection authority, retaining adopted14 rows,10tick sidebar and title5/40/10 or terminal5/100/10. Zombies Left includes un-dispatched plus pending (remainingPlanned already includes pending), live primaries, live children and queued children; no projectile count. Stable four roster seats use player gold while ALIVE, adopted ReviveState/DeadState/QuitState otherwise. Trusted rank/display style is preserved, plain fallback gray7; shorten only player display at complete legacy tokens and Unicode code points with ellipsis until exact16+16 team budget fits, never truncate numeric/state fields. Update stale resolver references to actual color-contract dynamic_tokens, not nonexistent status_colors. Actionbar order downed/dead/rescue/repair/reload/cooldown/ammo; no fake melee/empty ammo, countdown ceil(ticks/2)/10 one decimal, FastRevive duration belongs to rescuer perk. Pause uses service refresh and frozen simulation data. ArenaHudScene is the only P10 publisher:10tick sidebar,5tick ordinary/2tick downed bars, immediate life/channel/locale changes, exact pending emission and confirmed text/channel/locale tracking, one empty clear after late old bar. Committed chat identities are scoped immutable; pending FIFO drains at most32 per kind/viewer/tick,4096 queued and65536 retained event identities per frame with explicit failure on limit. Title priority terminal/dead/downed/revive/round/powerup/power, same priority later inputSequence wins; discard losing batch titles and retire old pending title before newer selection, terminal once per frame. Scene failure is viewer-local and never mutates gameplay. LegacyHudPort uses existing viewer resource/sidebar and shared receipt output; exact native packet sequence timing/subtitle/title or chat0/actionbar2. Retired packets cancel only before encoding and settle by read-only query, unknown ownership blocks later emissions on same connection. Disconnect cleans before shared receipt release. Fifteen tests use actual loop, explicit UI transport/repair/count/name ports and native packet writers; native Bukkit/ProtocolLib/client and complete gameplay factory remain unexecuted. No adopted research texts or53source fingerprints changed."
+    },
+    {
+      "id": "D68",
+      "chapter": "details/18-presentation-execution.md",
+      "topic": "当前团队增益血条与Boss头顶生命投影",
+      "kind": "project_engineering_completion",
+      "decision": "PowerupController.activeBuffs provides an owner-thread immutable actual active snapshot of kind/end/generation/adopted duration, sorted end then kind.id, excludes instant MaxAmmo, expired or closed effects, and never exposes mutable authority. ArenaStatusScene requires the actual bound arena/combat/powerup graph and publishes only P10 into exact current Ticket/LegacyViewerResources scopes. StatusRenderer chooses earliest absolute end with lexical kind.id ties; active fraction remaining/adopted duration, ceil(ticks/2)/10 one-decimal timer and adopted effect title/color, refreshed same-kind fraction returns full. Native fake Wither64 invis0x20/silent, name2/visible3, normalizedHP300*fraction and head targets17/18/19/invulnerability20 zero at actual viewer feet minus16Y; five equipment clears and no interaction. This position is the existing unverified client scheme, not a proven visible native bossbar. Live Bosses only within32 sphere of actual feet; adopted Bombie/Inferno/Broodmother name colors and actual current HP rounded one decimal HALF_UP with trailing zero stripped, no gameplay HP change. Invisible marker ArmorStand30 name at actual bounds.max.y+0.35, no interaction/equipment. All semantic/native views freeze before output; actual shared resource diff confirms metadata/movement and retains pending offers. Range/death/terminal removes only owned status keys; retirement is sticky until confirmed, reentry uses increasing display generation and fresh native ID, unknown client columns allocate no ID. Original viewer resource ownership, native output/transfer/close and disconnect release remain coordinated by full factory; failure is viewer-local. Eleven status tests use actual economy/combat/loop with explicit native/navigation/name/world transport ports and standalone native writers; coexistence/tie/refresh additionally uses explicitly injected controller authority, not a simulated original-server claim. Client Wither visibility/camera behavior, actual Bukkit/ProtocolLib sockets and full game integration remain unexecuted. Adopted research inputs and53source fingerprints unchanged."
+    },
+    {
+      "id": "D69",
+      "chapter": "details/18-presentation-execution.md",
+      "topic": "31地图浮空字与独立图标、箱子安全显示快照",
+      "kind": "project_engineering_completion",
+      "decision": "HologramContent compiles all31 adopted map entries (18 interactions,8doors,5chests), immutable text/state/parameter/anchor/material data; validate exact identity coverage, regions, keys and shop/base/refill/door/chest prices. ProfileSnapshot owns this typed content. HologramRenderer freezes per-viewer text and separate stand-icon semantic models, localizes current active weapon level/perk/target region and reads real loadout/power/regions/door state. Bought weapon shows refill price; same or higher armor quality unlocked; off power precedes owned perk. Door label chooses opposite endpoint from actual querying region, fallback retained adopted target; both endpoints already open means0 as actual DoorService transaction, physically open door hidden. Closed region shop hidden; only current chest site, migrating hidden. ChestController.RenderView adds immutable stage/site/actor/generation/deadline/cosmetic displayWeapon; rolling stores only last independent visual draw, before animation can be null, claimed award visible only CLAIMABLE, never reveal hidden roll outcome through this surface. Existing diagnostic Transaction remains separate. Glyph anchor first row, next rows minus0.25. Independent icon anchor is currently stand foot anchor with head-slot item; five equipment clears, invis/silent/NoGravity/NoBasePlate/Marker0x1A, no glyph name on icon. Rotation3degrees/tick and bob0.08/60tick deterministic from simulation clock, sampled at adopted5tick interval, no gameplay RNG. Text/icon range independently32sphere, icons do not inherit last text-row position. Glyph and icon map exact interactionId only after confirmed resource birth; actual input must still validate current business scope/life/3block eligibility. ArenaHologramScene actual P10 requires bound economy arena and same region/door graph; WAITING/COUNTDOWN/active/pause display adopted spatial state, purchases still separately guarded, terminal clears. Unique owner/role keys and sticky retirement; reentry raises display generation, current/expired frames never share authority. LegacyHologramPort main-thread constructs actual NativeUiItems/CraftNMS full icon NBT and projects via exact shared ViewerResources scope. Native registry/icon equipment/head geometry/client appearance and live ProtocolLib are compiled only; no client-center offset claim. Thirteen tests use actual match/economy and adopted floor/block ports, native glyph writer validation/full icon compound and explicit confirmed model port; not real native icons/network/server/client. Source-template label removal, complete factory/input and client geometry remain pending. No53research inputs or393text changes."
+    },
+    {
+      "id": "D70",
+      "chapter": "details/13-service-assembly.md",
+      "topic": "原地图装饰身份校验、精确标签分类与READY前置",
+      "kind": "project_engineering_completion",
+      "decision": "Compile ArchiveModelContent from actual converted model catalog:148unique ArmorStands and1Painting, preserve original UUID/NBT/pose references.32nearest interaction annotations are archive decorations, not removal authority; all148stands have no CustomName, current label candidate count0. Label requires explicit known interaction, nonempty visible name, NoGravity/invisible/Marker, no arms and wholly empty equipment; named equipped statues remain decorations. ArchiveModelPreparation is owned-world/owner-thread scoped to required chunks, admits saved identity/type/name/flags/exact initial feet only during preparation. READY audit checks all required model UUIDs, no duplicate/unknown/foreign snapshots, fixed NoGravity/label positions and current flags; native-mobile gravity stand and painting are not forced to frozen postload positions. Check entire batch before first label removal; removal verifies exact identity including empty equipment, retains unconfirmed responsibility, audits retained decorations afterward, and fails on missing/changed/lost/reappeared models or expired world. Current real archive removes0. BukkitWorldLifecycle binds audit during WorldInit before scheduled preload, checks it after all81chunks preload before READY, fails rather than silently treating missing models as prepared. Reject blanket LOADING ArmorStand spawn allowance: only exact required archive identities, while explicit native gameplay spawn lease remains separate. Deny spawn during reentrant audit. BukkitArchiveModels captures actual UUID/type/name/flags/feet/current equipment, only scans valid world entities, removes exact current label and verifies no valid entity remains. Protection cancels damage/equipment manipulation/hanging break for exact catalog decorations in owned worlds; no source template/block/paintings/inventory/NBT modification. Fixed CraftArmorStand gravity API is inverse of native NoGravity, source-inspected. Thirteen tests use actual catalog and explicit loaded model/removal ports; one read-only test decodes256real region chunks via native NBT codecs, matches149 identities/positions/flags and verifies byte-identical region files. This is independent file/data evidence, not live native world loading/equipment/physics/Bukkit events or client appearance. Preserve53research sources and user local-Minecraft prohibition; full gameplay assembly and permitted runtime verification remain required."
+    },
+    {
+      "id": "D71",
+      "chapter": "details/11-effects-runtime.md",
+      "topic": "类型化效果定义、实际路径采样与P10预算调度",
+      "kind": "project_engineering_completion",
+      "decision": "EffectContent freezes all52 adopted events,24 native palette presets,13 same-at-every-level weapon mappings,17 family-specific mob binding maps and interaction bindings. Sound silence blacklist overrides accidental generic bindings without dropping allowed rescue particles. Mob color binding arrays are candidates: skill/split resolve only the selected family, never all generic candidate presets. Keep fixed terminal ENDERDRAGON_DEATH at each current same-world arena listener feet; buyer errors private, nearby sounds16/24 and particles32 sphere. EffectRequest freezes match/world/emitter/actor/generation, committed identity, both clocks, independent visual seed, actual collision segments and actual hit surfaces; explicit ALL/SOUND_ONLY/PARTICLES_ONLY handles old-site chest sound versus destination-only particles and real projectile refresh. Offer before the current P10 publish, validate all bounded geometry before plan ownership; idempotent equal immutable request, reject identity mutation, limit65536 event identities and4096 pending plans. Path limit256 and4096blocks prevents unbounded visual input. Exact step ray plus collision endpoint, one-per-ray plus length-weighted largest remainder with saturation; cap sampling preserves endpoints at quota>=2. Stable vertical orthogonal basis and pure seed hash for chain jitter; no gameplay random draws or target searches. Finite presets distribute total max_points across actual interval frames and never burst overdue decoration. Conditional projectile/rescue samples require fresh real state snapshots per registry interval; ambient overrides ray preset with at-most2 points at feet+0.6 every10ticks. New state snapshots do not retain an independently animated projectile after impact. P10 publishes once per service tick, sounds stable-sort by registry group and particles by telegraph/shot/impact/split/interaction/ambient plus committed tick/emitter/preset/cause; each viewer hard cap6 sounds/160 true particles/96 particle packets, per-event emitter sound gap at least2ticks. Repeat spacing adopts explicit minimum gap; ordinary delay/repeats use simulation clock, terminal repeats use service clock, recheck actual current membership/world and owner generation each time. Technical pause rejects fresh effects and holds pending simulation sounds/particles without advancing frame indices until actual resume. State and corpse cleanup packets are outside decorative budget. Counts are requested/accepted-or-pending/dropped per event across eligible listeners, not client acknowledgment; native adapter records confirmed/discarded separately. LegacyEffectPort uses fixed CraftSound registry and EnumParticle packet data, shared ProtocolPacketOutput exact ticket; one submission per immutable cosmetic emission, never replay pending/discarded/overdue output. Retain unknown writes, cancel stale unencoded packets on next service tick or scope/state change, query encoded receipts without resend, block new scope behind unresolved old connection effects, report failure and retain responsibility until settlement or real disconnect. Full factory must call native validate/settle and release checks around shared output disconnect/disposal.20 tests execute actual ArenaEventLoop P10 with explicit membership/state/transport ports, real combat random-stream observation, all native sound/particle writers, scoped budgets and terminal service repeats without any server/world/entity/client/socket. Full committed event/actual combat trace capture bridge and factory installation, vanilla mob sound isolation and client audio/visual acceptance remain required. Preserve53 research inputs and393 text keys."
+    },
+    {
+      "id": "D72",
+      "chapter": "details/11-effects-runtime.md",
+      "topic": "武器实际结算记录与P10效果桥",
+      "kind": "project_engineering_completion",
+      "decision": "WeaponCombatService captures immutable EffectEvent with match/shot UUID/sequence/owner/connection/life generation, actual eye and feet, all resolved primary pellet rays followed by actual selected chain paths, only positive hit surfaces, actual rocket positions and collision impact. No second gameplay random draw or target search; knife miss has no effect; rocket range/lifetime expiry never fabricates explosion. Capture queue4096 with dropped counter never blocks committed damage/ammo/gold; exact reference prefix acknowledgment, termination retains outstanding records. ArenaWeaponEffects attaches once in SERVICE to the same actual combat/arena/scene; publishes only the exact committed prefix in P10, skips overdue cosmetic captures without gameplay replay. Gun attack lifetime checks current owner connection/life generation; same-tick committed attacks remain valid after later owner down, launched rocket trail/impact uses distinct shot emitter and survives owner down/disconnect until its captured duration expires. Rocket launch sound and actual-position particles are separate projections. Independent visual seed and each actual projectile identity preserve conditional budgets. Full native scene emitter guard must combine bridge ownership with current world scope. P10 consumer failure retains only its prefix and cannot starve journal or remaining scene; economy journal failure similarly cannot starve committed display. Sixteen tests cover all30 levels,8 actual pellets,5 selected zapper branches, actual rocket wall collision and noncollision expiry, immutable acknowledgments/4096 overflow, second shot/owner down/concurrent rockets, actual phase delivery and failed consumer/paid journal retry. No native server/world/player/client/socket execution. Full Factory, platform ports, input and remaining business effect binding still required; preserve research inputs and text keys."
+    },
+    {
+      "id": "D73",
+      "chapter": "details/11-effects-runtime.md",
+      "topic": "怪物真实技能阶段、命中、死亡、成功分裂与环境效果",
+      "kind": "project_engineering_completion",
+      "decision": "Freeze parentMob in child reservation and immutable Plan; never infer a removed parent family from registry or child type. MobAiService captures immutable SkillEvent with exact Plan/sequence/tick/cast generation/phase/actual feet/emitted count before legacy skill callback, bounded4096 with overflow counter and exact prefix acknowledgment; terminate retains records for acknowledgment. HitEvent freezes target family at positive committed damage. ArenaCombatServices owns separate bounded4096 lifecycle/hit visual prefixes alongside independent journal records; effects success acknowledges only visuals/skills, journal success cannot discard failed visual consumer records. Exact reference-prefix validation of all three streams precedes any request, P10/same arena/scene and phase guards. ArenaMobEffects emits weapon impacts only for positive nonperiodic WEAPON hits at recorded surfaces, death only for KILLED at actual feet, split only for successful child SPAWNED at registered child feet using frozen parent family. Suppressed/rolled-back/expired children have no split effect. Successful siblings share parent sound emitter/generation and same-event sound gap, but retain per-child cosmetic identity and source validity; periodic Skelefish summons use the same actual spawn contract while parent lives. WINDUP uses actual cast generation, current AI phase and live born identity; cancel/emission/removal stops later windup frames, no independent skill clock or extra emission/cooldown sound. Ambient samples actual live mob feet at adopted interval and scene emits at most2 feet+0.6 points, never a fire ray. All captures use current simulation tick; stale consumer retry drains decoration without replaying damage/gold. Nine tests use actual ArenaEventLoop/combat/economy/AI with explicit physical and output ports for surface/family, death and periodic children, failed registration, cancellation, independent failed consumer, ambient retirement, immutable generation/prefix and foreign batches. Actual native entity sound isolation, full Factory installation and client effect acceptance remain incomplete; no Minecraft execution or full-game completion claim."
+    },
+    {
+      "id": "D74",
+      "chapter": "details/13-service-assembly.md",
+      "topic": "房间目录、预留席位和持久化入场/返还交接",
+      "kind": "project_engineering_completion",
+      "decision": "ArenaManager owns enabled room ids, maxConcurrentArenas, distinct world/match/monotonic room generation, owner-thread sorted room loop iteration and one UUID-to-exact Ticket binding. Factory must prove actual prepared world/full services before installation; fresh loop must WAITING/SERVICE with empty roster/life. Join chooses requested room or least occupied stable arena id, validates current connection and recovery-ready, and reserves capacity/arrival in actual MatchStateMachine before asynchronous snapshot persistence. Reserved roster false cannot start or auto-countdown; no Life player/input connection before readiness. ArenaEventLoop.reserveIngress holds initial connection, registerReady accepts only matching reserved connection after durable original and waiting projection; LifeStateMachine.addOrdered maintains formal spawn order even reversed durable callbacks. Cancellation removes reserved false roster without reading nonexistent life. Manager stageIngress checks exact match/room/ticket/connection, actual ready resources and WAITING; stageWaiting returns same UUID session, staged projection alone never ready. Only captured exact-ticket ENTERED completion of ARENA_BOUND commits ready, repeated proof cannot expel offline member. Leaving/partial projection failure retains RETURNING seat/UUID binding until RESTORED or valid NO_RECORD; close reservation in roster immediately, prevent new admission while original unresolved. Return dispatch records in-flight intent before invoking synchronous callbacks, BUSY/failed dispatch retries next service tick without recursion. Active quit marks actual life DEAD/OFFLINE and preserves same restore; old quit ignored, waiting quit returns permanently. Same-match rebind requires active/nonpermanent old member, stages dead projection under original recovery lock, only REBOUND_DEAD commits connection and clears owned skills through actual LifeStateMachine. Disconnect during dead staging remains eligible for another DEAD rebind; original not recaptured. Won/lost returns only after adopted result delay; manager returnPlayers returns true only when all directory members released. Room retire additionally needs DISPOSED and actual native resource release proof before replacement. Shutdown refuses ingress, aborts loops and runs terminal cleanup once before requesting all originals, preserving failed cleanup ownership. BukkitArenaDirectory is an actual recovery/room adapter compiled against v1_8_R3; exact live handle/generation getters and asset gate accessor added to recovery manager. Recovery reporter forwards all outcomes so durable asset release can remove directory binding; initial ENTERED readiness uses the callback holding exact Ticket. Twelve tests use actual manager/arena/life/coordinator/repository with temporary files and explicit connections/projection/services, covering4 pending seats, durable boundary, reversed callbacks, ingress leave, partial projection failure, stale ticket/new connection, dead rejoin/mid-projection loss, retry, stable rooms/concurrency and result/resource barriers. Full native Factory/world allocation/player projection/input/commands and process installation still absent; Bukkit adapter compiled only, no Minecraft/client/network or complete game claim. Preserve53 research fingerprints and393 text keys."
+    },
+    {
+      "id": "D75",
+      "chapter": "details/17-player-execution.md",
+      "topic": "真实玩家P1采集、确认式传送与P3/P10生命投影",
+      "kind": "project_engineering_completion",
+      "decision": "ArenaEventLoop.Services now requires capturePlayers; real P1 runs it after safety inputs and before resources/terminal/round boundaries, combat/economy wrappers delegate to the same remaining service. ArenaPlayerBridge binds one loop/world/region/collision graph and mandatory native port. Staged waiting requires exact real reservation Ticket/SERVICE/connection, resolves adopted first spawn with actual body and opened-region standing query, applies initial native projection and WAITING inventory without registering life ready. Native projection is independent from combat authority; P1 samples only pose/orientation/sneak, never HP/inventory content or grants. P3 formal spawn query uses actual native body and reserved roster order; disconnected/permanent slots remain consumed so other seats do not shift; first formal projection uses adopted yaw/pitch and formal reset done by the existing loop. Immutable projection carries exact match/world/connection/life/death generation, target feet, yaw/pitch, current max/HP/walk speed and fire duration, initial/waiting/teleport/freeze/flight. A changed life/connection/death generation or unresolved physical/inventory debt blocks old native pose resampling until actual apply and inventory return successfully. P10 attempts all players independently and retains failed debt; Factory readiness must include synchronizedPlayers so unsafe physical state pauses actual simulation. Already down pins fixed downAnchor with camera head rotation, native HP1 and empty projected inventory while authoritative loadout/perks/ammo remain; alive revival uses committed new feet/full HP/current perks without old native overwriting. Pause freezes alive foot authority without clearing still-held sneak or changing rescue/bleed clocks; dead spectator camera can move within game bounds and never alters frozen corpse. Outside-map/closed-region alive positions recover from last actual safe owned-region point. Same-original dead staging may resolve a safe camera point without changing offline authority; only existing durable REBOUND_DEAD/loop.reconnect commits connection, next P1 observes confirmed actual camera. Native BukkitArenaPlayers uses exact recovery handle/generation and READY world, actual EntityPlayer width/height, guarded loaded-chunk teleport with exact destination confirmation, same-UUID internal mutation scopes, ADVENTURE, effective20/30HP, no scaling/absorption, unique speed through abilities/movement base without duplicate potion, no external potion modifiers, food/saturation20, XP0, air300, actual combat-only fire duration, enforced flight for DEAD. Default spectator speed is adopted settings speed1; later selected speed persists across ordinary projections, revival resets. Cancel managed vanilla outgoing/incoming damage, regain health, food, unauthorized mode/flight/teleport; pin down/pause Move destination while allowing view angles. Actual spectator menu teleport/speed and undo go through NativeOperations provided by this owner, avoiding self-blocking teleport guard. Native ownership includes exact frame from current bindings; source ownedConnection allows old physical binding cleanup after a later connection restores original without same-match rebind. close refuses unresolved physical bindings. Twelve tests use actual arena/life/combat and explicit native body/pose/output ports, including safe waiting and pre-ready inventory, offline seat order, P1 before P6, down snapshot vs camera/inventory, failed revive resampling/pause, independent player failure, perks/fire, dead camera/tools, pause rescue, missing sample blocking shot, escape recovery and dead rebind. Native player fields/events/teleport/UI/live handles, body collision isolation and client behavior are compiled only; Factory, full input/commands/world allocation and process installation remain pending. No Minecraft execution or complete game claim; preserve research sources/text keys."
+    },
+    {
+      "id": "D76",
+      "chapter": "details/14-mob-execution.md",
+      "topic": "固定原生战斗端口与窗口内侧射线例外",
+      "kind": "project_engineering_completion",
+      "decision": "BukkitCombatPort implements actual ArenaCombatServices.Port using fixed NativeMobPlatform, MobSpawnPlacement and current BukkitArenaPlayers/UiProjection/recovery handles. Construct native port after READY world without player/loop dependency, then create combat/economy/loop and player bridge, attach once in SERVICE to exact profile/life/world and actual combat.remaining economy plus bound player port; avoids an unconstructible loop-player-combat cycle. Native spawn selection preflights actual body, retains stable window preference across SPAWN_ROLLBACK, normal cancel/remove release it; actual registered native entity/geometry, eye/navigation/movement/stop/vault/landing/recovery/pin/impulse are delegated with authoritative lifecycle and positive live hostile guard. Player target requires actual current CraftPlayer/recovery generation, same READY world, protected ADVENTURE alive/no flight, no recovery asset block and exact current player frame; reads native bbox and actual eye/direction. Actor weapon guard also rejects open noncrafting inventory and crosschecks current server slot/full native expected NBT plus weapon identity against same selected Loadout instance, not name/lore. Current ammo/level continue domain authority, not last displayed level. Armor is exact loadout armorPoints once; adopted player knockback adds horizontal normalized away direction and vertical delta to existing velocity, coincident source adds no guessed horizontal/random direction. Team buffs read exact bound economy PowerupController at current tick. Cancel repair only records prompt diagnostics because authoritative window owner already cancelled. Resolved weapon/enemy-projectile/skill traces are immutable match/sequence/tick/source/actor/family/from/to rows with4096 bounded cosmetic queue; overflow only drops diagnostics, never calls IO/UI back into committed damage. P10 mandatory Output receives committed lifecycle/hit/player-damage streams and exact captured traces; failure retains prefix, success clears only captured prefix. Existing weapon/mob effect bridges own actual effects, trace consumer must not duplicate their fire/ray/windup outputs. Enemy projectile presentation and player hurt feedback must be explicitly wired by complete Factory; no vanilla damaging projectile created here. Native close requires no authoritative mobs or unconsumed traces, terminates placement, closes actual native handles/aliases; failed native close retains port responsibility. WindowBulletPolicy uses actual ray-origin owning opened region, horizontal plane from adopted spawn/inside landing about board center, exact whitelist and current original board block state; no zero-horizontal normal fallback, outside/closed/other-room/changed material and ordinary door/wall remain opaque. Per-call whitelist immutable for same synchronous ray. Audited all30 adopted planes: inside positive/outside negative;6 tests use actual RegionGraph/RayQuery/adopted board positions with explicit test floor/board boxes for inside/outside, opened owner, changed material, room isolation and next wall after allowed board. Native combat/players/UI/world/navigation/movement/output integration is compiled only, not runtime-tested; complete Factory, durable journal/output, full input/commands/economy native and process installation remain pending. No Minecraft execution or complete game claim; preserve53 research sources and393 text keys."
+    }
+  ]
+}

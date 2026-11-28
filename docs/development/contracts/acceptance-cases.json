@@ -1,0 +1,1266 @@
+{
+  "schema_version": 1,
+  "meaning": "Acceptance requirements, not completed tests",
+  "cases": [
+    {
+      "id": "A-VER-01",
+      "group": "VER",
+      "chapter": "00-scope.md",
+      "given": "旧资料包含四难度或EGG",
+      "when": "编译当前profile",
+      "then": "仅normal/hard/rip和Dead End，未注册EGG行为",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-VER-02",
+      "group": "VER",
+      "chapter": "00-scope.md",
+      "given": "不支持的服务端或缺ProtocolLib",
+      "when": "启动",
+      "then": "禁止入口，说明具体版本，不降级玩法",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-VER-03",
+      "group": "VER",
+      "chapter": "00-scope.md",
+      "given": "原文件数值或颜色更改",
+      "when": "运行文档校验",
+      "then": "指纹漂移失败，需要显式更新规格",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MAP-01",
+      "group": "MAP",
+      "chapter": "03-world.md",
+      "given": "现有转换模板和报告",
+      "when": "校验全部地图文件SHA",
+      "then": "与报告一致，Y>=16保留审计可追溯",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MAP-02",
+      "group": "MAP",
+      "chapter": "03-world.md",
+      "given": "预加载缺一个chunk",
+      "when": "建立房间",
+      "then": "不生成地形，配置失败，安全返还",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MAP-03",
+      "group": "MAP",
+      "chapter": "03-world.md",
+      "given": "一局结束再开局",
+      "when": "克隆新模板",
+      "then": "世界UUID不同，板门模型恢复，旧场资源归零",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AREA-01",
+      "group": "AREA",
+      "chapter": "03-world.md",
+      "given": "同XZ不同楼层的两个玩家",
+      "when": "区域查询",
+      "then": "按floor/vertical span和实际碰撞分别归属",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AREA-02",
+      "group": "AREA",
+      "chapter": "03-world.md",
+      "given": "两人同tick买同门",
+      "when": "交易提交",
+      "then": "只有首个扣款/统计，门块完整打开",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AREA-03",
+      "group": "AREA",
+      "chapter": "03-world.md",
+      "given": "玩家试图穿未开区或越界",
+      "when": "移动",
+      "then": "返回已开区最后安全点，不形成捷径",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AREA-04",
+      "group": "AREA",
+      "chapter": "03-world.md",
+      "given": "八区域全部18个交互点",
+      "when": "逐点购买/距离越界",
+      "then": "位置、所属区、电力与价格对应采用表",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WIN-01",
+      "group": "WIN",
+      "chapter": "03-world.md",
+      "given": "30窗不同板数",
+      "when": "逐窗破完修完",
+      "then": "板数/ID/data精确恢复，不硬编码六板",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WIN-02",
+      "group": "WIN",
+      "chapter": "03-world.md",
+      "given": "两怪同窗破板",
+      "when": "20tick推进",
+      "then": "仅一块破，不因怪数加速",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WIN-03",
+      "group": "WIN",
+      "chapter": "03-world.md",
+      "given": "两人修同窗且敌人距板2格",
+      "when": "潜行修复",
+      "then": "敌人阻止修复，移走后首尝试独占30tick",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WIN-04",
+      "group": "WIN",
+      "chapter": "03-world.md",
+      "given": "修窗29tick后松潜行",
+      "when": "再潜行",
+      "then": "本板进度0，未重复发奖",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WIN-05",
+      "group": "WIN",
+      "chapter": "03-world.md",
+      "given": "三十条翻窗轨迹含半砖",
+      "when": "按12tick弧移动",
+      "then": "无墙内落点，完成才标记INSIDE",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DISPLAY-01",
+      "group": "DISPLAY",
+      "chapter": "09-ui.md",
+      "given": "31锚点与148原盔甲架",
+      "when": "进入可视范围",
+      "then": "无重复旧标签，图标可见不可捡",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DISPLAY-02",
+      "group": "DISPLAY",
+      "chapter": "09-ui.md",
+      "given": "同一购买点两名不同库存玩家",
+      "when": "刷新浮空字",
+      "then": "分别显示购买或补弹价，不串玩家",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DISPLAY-03",
+      "group": "DISPLAY",
+      "chapter": "09-ui.md",
+      "given": "尸体/图标进出视距并切语言",
+      "when": "重复20次",
+      "then": "只存在一套本语言实体与文字，离开无残留",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MENU-01",
+      "group": "MENU",
+      "chapter": "09-ui.md",
+      "given": "四菜单各状态",
+      "when": "打开/点击所有声明槽",
+      "then": "位置材质名称lore颜色与采用表一致",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MENU-02",
+      "group": "MENU",
+      "chapter": "09-ui.md",
+      "given": "余额变化或出3格后点旧菜单",
+      "when": "付款",
+      "then": "重校验，非法不扣款/关界面",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MENU-03",
+      "group": "MENU",
+      "chapter": "09-ui.md",
+      "given": "shift/拖拽/数字键/双击移动UI物品",
+      "when": "多种输入",
+      "then": "不提取任何菜单物品",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MENU-04",
+      "group": "MENU",
+      "chapter": "09-ui.md",
+      "given": "非房主或COUNTDOWN中",
+      "when": "选难度",
+      "then": "拒绝，已锁难度不变",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-INV-01",
+      "group": "INV",
+      "chapter": "09-ui.md",
+      "given": "WAITING/ALIVE/DOWNED/DEAD",
+      "when": "切换生命或场次状态",
+      "then": "9热键槽和9..35、护甲对应布局",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-INV-02",
+      "group": "INV",
+      "chapter": "09-ui.md",
+      "given": "已持第三枪且失去Extra Weapon",
+      "when": "回合清技能或替换技能",
+      "then": "仅删除槽3，不给备用枪",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-INV-03",
+      "group": "INV",
+      "chapter": "09-ui.md",
+      "given": "全部30有效武器状态",
+      "when": "渲染物品悬停",
+      "then": "材料/数据/name/lore/隐藏flag与active_items一致",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-INV-04",
+      "group": "INV",
+      "chapter": "09-ui.md",
+      "given": "双页规则书",
+      "when": "HIDE/CONTROLS/BACK/Done",
+      "then": "只改变当前玩家合法候场显示，不执行任意命令",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-ECON-01",
+      "group": "ECON",
+      "chapter": "07-economy.md",
+      "given": "Rifle基础7和Double Gold",
+      "when": "爆头一次",
+      "then": "奖励21，非双倍爆头10，只floor最终值",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-ECON-02",
+      "group": "ECON",
+      "chapter": "07-economy.md",
+      "given": "钱包恰够/差1及并发重复包",
+      "when": "同一交易",
+      "then": "只扣一次，失败无效果，余额不负",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-ECON-03",
+      "group": "ECON",
+      "chapter": "07-economy.md",
+      "given": "修11板且双倍",
+      "when": "连续修复",
+      "then": "基础金币封顶100实际200，统计11",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-ECON-04",
+      "group": "ECON",
+      "chapter": "07-economy.md",
+      "given": "DoT/清理/过期/过关/助攻",
+      "when": "产生对应事件",
+      "then": "无额外金币，Magma Cube无命中金币",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-ECON-05",
+      "group": "ECON",
+      "chapter": "07-economy.md",
+      "given": "交易提交后展示发送失败",
+      "when": "重试输出",
+      "then": "物品和金币不回滚/重复，UI可重建",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PERK-01",
+      "group": "PERK",
+      "chapter": "07-economy.md",
+      "given": "无电或已同技能",
+      "when": "购买",
+      "then": "无扣款，正确失败键",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PERK-02",
+      "group": "PERK",
+      "chapter": "07-economy.md",
+      "given": "已有3技能且持替换槽",
+      "when": "买不同技能",
+      "then": "收新全价，旧无退款，派生属性只更新一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PERK-03",
+      "group": "PERK",
+      "chapter": "07-economy.md",
+      "given": "Extra Health获得/失去",
+      "when": "派生maxHP",
+      "then": "20->30，当前+10/clamp，失去后不重复触发死亡",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PERK-04",
+      "group": "PERK",
+      "chapter": "07-economy.md",
+      "given": "Quick Fire + 切枪",
+      "when": "尝试提前开火",
+      "then": "ceil(.75*base)最少1，切换不清冷却",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PERK-05",
+      "group": "PERK",
+      "chapter": "07-economy.md",
+      "given": "Flame/Frozen命中免疫和重复目标",
+      "when": "多发命中",
+      "then": "免疫过滤，持续刷新不叠加双重伤害",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-01",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "奖池与所有武器定义",
+      "when": "枚举候选",
+      "then": "恰8项，排除pistol/knife/practice/三直购",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-02",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "同seed重复同输入",
+      "when": "抽箱到出奖",
+      "then": "结果在动画前固定，tick80出奖",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-03",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "award+199和award+200",
+      "when": "分别领取",
+      "then": "199成功，200拒绝且奖品清除私聊一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-04",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "主人DOWNED/DEAD/OFFLINE",
+      "when": "等待到deadline",
+      "then": "照常过期，不退款，离线提示同场重连仅一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-05",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "有强化枪抽到同枪/Puncher",
+      "when": "领取",
+      "then": "同枪保级补满；Puncher只换槽0",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-06",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "回合清场时正在roll/claim",
+      "when": "推进间歇",
+      "then": "既有交易完成后迁移，下一回合等待，未吞奖",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHEST-07",
+      "group": "CHEST",
+      "chapter": "07-economy.md",
+      "given": "有/无其他已开箱区",
+      "when": "触发每个非终局清场",
+      "then": "排除当前区均匀选；无候选原位；R30不迁移",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-01",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "所有13武器30等级",
+      "when": "逐项计算/渲染",
+      "then": "采用值一致，三难度武器参数相同",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-02",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "半弹匣装填即将完成",
+      "when": "切枪/倒地/升级取消",
+      "then": "不凭空移弹；普通取消保原clip/reserve",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-03",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "装填完成和开火同tick",
+      "when": "处理输入",
+      "then": "先完成再开火，金币与弹药只一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-04",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "墙/门/窗/穿透目标",
+      "when": "射线碰撞",
+      "then": "墙门挡，窗口仅内侧白名单例外，最近交点正确",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-05",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "头盒上下边界与小子怪",
+      "when": "射击",
+      "then": "仅真实上30%爆头，小子怪不爆头",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-06",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "同tick多弹片先杀目标",
+      "when": "后续弹片",
+      "then": "死目标不再伤害或发钱",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-GUN-07",
+      "group": "GUN",
+      "chapter": "06-weapons.md",
+      "given": "max级或非法手持强化",
+      "when": "购买",
+      "then": "不扣款；合法升级1500、补满、取消装填",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-01",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Pistol强化仅1弹或发首弹后倒地",
+      "when": "双发trigger",
+      "then": "只发合法剩余子发，不负弹药",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-02",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Shotgun固定seed",
+      "when": "一次射击",
+      "then": "8路径共耗1弹，视觉与碰撞共用路径",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-03",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Rocket直击与墙后目标",
+      "when": "爆炸",
+      "then": "直击不叠溅射，墙后不伤，范围3线性衰减",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-04",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Zapper周围超5目标且有墙",
+      "when": "链式射击",
+      "then": "最多5额外，排序稳定，不递归，不穿墙",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-05",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Elder/毒/冰对Boss和Blaze",
+      "when": "命中",
+      "then": "免疫按表，直接伤害仍合法",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-06",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Puncher独立技能冷却内连续攻击",
+      "when": "近战",
+      "then": "普通伤害继续，3/5目标击退不额外金币",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SPECW-07",
+      "group": "SPECW",
+      "chapter": "06-weapons.md",
+      "given": "Soaker命中5火系和普通族",
+      "when": "计算伤害",
+      "then": "火系3倍，普通1倍且元素处理一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WAVE-01",
+      "group": "WAVE",
+      "chapter": "04-match.md",
+      "given": "三难度全部表",
+      "when": "模拟90回合266波",
+      "then": "总计划数1288/1469/1696，所有配额精确生成",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WAVE-02",
+      "group": "WAVE",
+      "chapter": "04-match.md",
+      "given": "主怪已128、随后有波次",
+      "when": "推进时钟",
+      "then": "FIFO保留pending，释放名额后重试不丢",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WAVE-03",
+      "group": "WAVE",
+      "chapter": "04-match.md",
+      "given": "1/2/3/4人相同seed同难度",
+      "when": "比较静态调度参数",
+      "then": "配额/倍率/cap均不随人数变",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WAVE-04",
+      "group": "WAVE",
+      "chapter": "04-match.md",
+      "given": "还有将来波次、pending或伤害弹体",
+      "when": "杀完当前怪",
+      "then": "不得清场",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-WAVE-05",
+      "group": "WAVE",
+      "chapter": "04-match.md",
+      "given": "生成异常连续10次",
+      "when": "重试",
+      "then": "条目保留，最终技术中止无败绩",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MOB-01",
+      "group": "MOB",
+      "chapter": "05-mobs.md",
+      "given": "17族跨属性变化round/wave",
+      "when": "合并增量",
+      "then": "未改变字段继承，FireZombieR19movement=.34",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MOB-02",
+      "group": "MOB",
+      "chapter": "05-mobs.md",
+      "given": "28外观变体",
+      "when": "实体渲染",
+      "then": "年龄/装备/染色/手持/head与表一致，无随机掉落",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-MOB-03",
+      "group": "MOB",
+      "chapter": "05-mobs.md",
+      "given": "NMS带装备及Strength描述",
+      "when": "受击和攻击",
+      "then": "不二次应用属性伤害或护甲",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AI-01",
+      "group": "AI",
+      "chapter": "05-mobs.md",
+      "given": "活人/倒地/观战/尸体等距",
+      "when": "目标选择",
+      "then": "只在线ALIVE，稳定tie，每20tick复选",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AI-02",
+      "group": "AI",
+      "chapter": "05-mobs.md",
+      "given": "怪物贴窗、路径失效",
+      "when": "寻路/拆窗",
+      "then": "按10/15/20tick契约，无瞬移穿板",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AI-03",
+      "group": "AI",
+      "chapter": "05-mobs.md",
+      "given": "600tick卡怪，已有多次安全恢复",
+      "when": "监视器",
+      "then": "先重寻路，20tick后保HP/身份/配额安全重定位；无合法落点才技术中止",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-AI-04",
+      "group": "AI",
+      "chapter": "05-mobs.md",
+      "given": "10tick近战冷却/首次生成",
+      "when": "攻击玩家",
+      "then": "不提前打，实际伤害经过唯一管线",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-BOSS-01",
+      "group": "BOSS",
+      "chapter": "05-mobs.md",
+      "given": "各BOSS标记波含RIP R5",
+      "when": "生成",
+      "then": "一Boss计入计划，早期基线明确",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-BOSS-02",
+      "group": "BOSS",
+      "chapter": "05-mobs.md",
+      "given": "蓄力时目标倒地/失LOS",
+      "when": "到发射tick",
+      "then": "取消未发，已飞弹体继续，到期清理",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-BOSS-03",
+      "group": "BOSS",
+      "chapter": "05-mobs.md",
+      "given": "Inferno/Broodmother周期召唤",
+      "when": "父死亡和子cap满",
+      "then": "父亡停新周期，现存子怪保留，上限不超",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-BOSS-04",
+      "group": "BOSS",
+      "chapter": "05-mobs.md",
+      "given": "Boss受到控制/击退/InstaKill",
+      "when": "命中",
+      "then": "按免疫保持，InstaKill仍正常伤害",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHILD-01",
+      "group": "CHILD",
+      "chapter": "05-mobs.md",
+      "given": "Magma/Enderman越窗前后死亡",
+      "when": "处理死亡",
+      "then": "前无分裂，后3Cube/2Endermite",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHILD-02",
+      "group": "CHILD",
+      "chapter": "05-mobs.md",
+      "given": "最后主怪分裂死亡",
+      "when": "同tick清场判断",
+      "then": "先入子队列，不能短暂零怪过关",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHILD-03",
+      "group": "CHILD",
+      "chapter": "05-mobs.md",
+      "given": "95子怪时多个父死亡",
+      "when": "预留/生成",
+      "then": "全场不超96，其余抑制无金币",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-CHILD-04",
+      "group": "CHILD",
+      "chapter": "05-mobs.md",
+      "given": "子怪600tick寿命/20tick生成阻塞",
+      "when": "过期",
+      "then": "无击杀奖励，不永久卡清场",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PLAYER-01",
+      "group": "PLAYER",
+      "chapter": "08-players.md",
+      "given": "20HP基础玩家受伤后",
+      "when": "推进12/24tick，其间继续受伤",
+      "then": "按独立12tick节拍+1HP；连续受伤不推迟回复，满血封顶，倒地/完全死亡不回复",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PLAYER-02",
+      "group": "PLAYER",
+      "chapter": "08-players.md",
+      "given": "跌落/溺水/友伤/虚空",
+      "when": "触发环境",
+      "then": "指定免疫，虚空安全返回",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PLAYER-03",
+      "group": "PLAYER",
+      "chapter": "08-players.md",
+      "given": "救起无敌59/60tick",
+      "when": "敌伤和玩家开火",
+      "then": "59拒伤，60可伤，全期间可开火",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PLAYER-04",
+      "group": "PLAYER",
+      "chapter": "08-players.md",
+      "given": "玩家吸收值",
+      "when": "入场/复活",
+      "then": "恒0，ExtraHealth增加红心而非黄心",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DOWN-01",
+      "group": "DOWN",
+      "chapter": "08-players.md",
+      "given": "合法致死伤害重复包",
+      "when": "倒地",
+      "then": "一次ALIVE->DOWNED，HP1，500tick不刷新",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DOWN-02",
+      "group": "DOWN",
+      "chapter": "08-players.md",
+      "given": "倒地后移动跳跃/伤害",
+      "when": "尝试操作",
+      "then": "脚固定可转头，后续伤害全取消",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DOWN-03",
+      "group": "DOWN",
+      "chapter": "08-players.md",
+      "given": "倒地期间团队补弹",
+      "when": "被救起",
+      "then": "使用当前补满的弹药，不回滚倒地旧弹量",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DOWN-04",
+      "group": "DOWN",
+      "chapter": "08-players.md",
+      "given": "个人红屏开启后退出/重连/复活",
+      "when": "逐观察者检查",
+      "then": "红屏消失，真实worldborder未变",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-01",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "半径2、2+epsilon、垂直2及墙后",
+      "when": "潜行救援",
+      "then": "球内含边界有效，球外无效，与LOS无关",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-02",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "两个同tick进入救援者",
+      "when": "开始救援",
+      "then": "序号后UUID取首个，多人不加速",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-03",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "owner松潜行等候者仍站着",
+      "when": "取消",
+      "then": "进度0，等候者不自动接管",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-04",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "每种取消事件含实际正伤害",
+      "when": "中断第29tick",
+      "then": "归零且bleed同tick继续；无敌伤害不中断",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-05",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "FastRevive多次连续救人",
+      "when": "完成",
+      "then": "始终6tick，无额外限制",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-06",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "bleed剩1且有效救援即将完成",
+      "when": "推进tick",
+      "then": "先完成，暂停期间无消耗",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-REV-07",
+      "group": "REV",
+      "chapter": "08-players.md",
+      "given": "机器与下回合边界同tick",
+      "when": "复活",
+      "then": "边界先清DEAD技能，机器不能恢复旧技能",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DEATH-01",
+      "group": "DEATH",
+      "chapter": "08-players.md",
+      "given": "完全死亡同回合后机器复活",
+      "when": "恢复",
+      "then": "保全部技能与第三枪，满HP、60tick",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DEATH-02",
+      "group": "DEATH",
+      "chapter": "08-players.md",
+      "given": "DEAD跨回合/重连",
+      "when": "恢复",
+      "then": "全部技能清，第三枪丢，其余武器等级/护甲/金币/弹药保留",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DEATH-03",
+      "group": "DEATH",
+      "chapter": "08-players.md",
+      "given": "离线原UUID重连",
+      "when": "入场",
+      "then": "DEAD观战，不能自动活，机器/边界才复活",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DEATH-04",
+      "group": "DEATH",
+      "chapter": "08-players.md",
+      "given": "尸体带皮肤武器四甲",
+      "when": "近远和重连观看",
+      "then": "水平躺姿、freeze外观、无假tab残留",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DEATH-05",
+      "group": "DEATH",
+      "chapter": "08-players.md",
+      "given": "多具尸体虚拟床重叠",
+      "when": "逐一移除",
+      "then": "最后引用归零恢复实时原块",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DEATH-06",
+      "group": "DEATH",
+      "chapter": "08-players.md",
+      "given": "最后活人倒地且最后怪同tick死",
+      "when": "裁决",
+      "then": "一次失败，清理无分裂/金币，不发胜利",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-01",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "未开电/买电并发",
+      "when": "操作",
+      "then": "首个付1000，全场开启，其余免费拒绝",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-02",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "团队全满弹/无复活目标",
+      "when": "点机器",
+      "then": "不扣款、不推进20tick冷却",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-03",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "在线ALIVE/DOWNED/DEAD与offline混合",
+      "when": "FullRevive/Ammo",
+      "then": "按在线合法集合生效，离线不受益",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-04",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "Wrath40tick期间买家离线",
+      "when": "触发",
+      "then": "原坐标15格球仍执行，终局则取消，无金币",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-05",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "第3非Boss回合spawn过半",
+      "when": "首合格击杀",
+      "then": "仅掉1，种类轮转，子怪Boss不能触发",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-06",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "道具1000/1200tick与Boss回合边界",
+      "when": "更新",
+      "then": "闪烁后过期，Boss开局清未取掉落",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-POWER-07",
+      "group": "POWER",
+      "chapter": "07-economy.md",
+      "given": "同时拾取/重复buff",
+      "when": "处理",
+      "then": "首个有效，刷新不叠加",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-TEXT-01",
+      "group": "TEXT",
+      "chapter": "09-ui.md",
+      "given": "全部350基础键和新增键",
+      "when": "两语言渲染",
+      "then": "占位符一致、颜色合法、没有多余统一前缀",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-TEXT-02",
+      "group": "TEXT",
+      "chapter": "09-ui.md",
+      "given": "rank色名和后续literal",
+      "when": "替换玩家名",
+      "then": "保可信rank、默认灰，后文恢复模板色",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-TEXT-03",
+      "group": "TEXT",
+      "chapter": "09-ui.md",
+      "given": "结算场景",
+      "when": "输出7项与标题",
+      "then": "正确key、内容、颜色和唯一一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SOUND-01",
+      "group": "SOUND",
+      "chapter": "10-effects.md",
+      "given": "所有52事件",
+      "when": "录音/packet观测",
+      "then": "声音枚举、音量、音高、听众、节奏按表",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SOUND-02",
+      "group": "SOUND",
+      "chapter": "10-effects.md",
+      "given": "装填/空弹/爆头/全部救援路径",
+      "when": "触发",
+      "then": "无音，包括generic dispatcher绕路",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SOUND-03",
+      "group": "SOUND",
+      "chapter": "10-effects.md",
+      "given": "胜利/失败同场4听众",
+      "when": "结算",
+      "then": "各一次完整ENDERDRAGON_DEATH，无龙实体",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-SOUND-04",
+      "group": "SOUND",
+      "chapter": "10-effects.md",
+      "given": "同tick多弹片/重叠事件",
+      "when": "音效去重",
+      "then": "每听众<=6，同事件至少2tick，正确优先级",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PART-01",
+      "group": "PART",
+      "chapter": "10-effects.md",
+      "given": "24预设含链/环/双螺旋",
+      "when": "固定事件坐标",
+      "then": "实际路径和颜色族匹配，粒子不决定伤害",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PART-02",
+      "group": "PART",
+      "chapter": "10-effects.md",
+      "given": "武器base/全部强化",
+      "when": "比较渲染定义",
+      "then": "同profile同数量色音，不按强化倍率放大",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-PART-03",
+      "group": "PART",
+      "chapter": "10-effects.md",
+      "given": "预算溢出与多场",
+      "when": "发大量效果",
+      "then": "每听众160粒子96包上限，低优先抽稀，不丢战斗",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-LANG-01",
+      "group": "LANG",
+      "chapter": "09-ui.md",
+      "given": "玩家中文另一人英文",
+      "when": "同步操作及切语言",
+      "then": "菜单/浮空字/聊天各自本地化，下tick刷新",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-LANG-02",
+      "group": "LANG",
+      "chapter": "09-ui.md",
+      "given": "超长中文/彩色玩家名",
+      "when": "sidebar/lore/书渲染",
+      "then": "不切坏颜色/代理对，不超1.8限制",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-LANG-03",
+      "group": "LANG",
+      "chapter": "09-ui.md",
+      "given": "缺locale/缺key",
+      "when": "编译与运行降级",
+      "then": "语言回退英文，缺键构建失败而非静默空白",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-FLOW-01",
+      "group": "FLOW",
+      "chapter": "04-match.md",
+      "given": "4人自动倒数变3人及手动1人",
+      "when": "推进",
+      "then": "自动取消，手动至少1人可继续，不缩配额",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-FLOW-02",
+      "group": "FLOW",
+      "chapter": "04-match.md",
+      "given": "同tick技术故障/团灭/时限/胜利",
+      "when": "裁决",
+      "then": "按优先级只一次terminal",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-FLOW-03",
+      "group": "FLOW",
+      "chapter": "04-match.md",
+      "given": "区块故障暂停200tick",
+      "when": "修复与不修复分别执行",
+      "then": "冻结gameplay时间，修复恢复，失败无胜败统计",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-FLOW-04",
+      "group": "FLOW",
+      "chapter": "04-match.md",
+      "given": "崩溃含未完成恢复/已durable结果",
+      "when": "重新启动",
+      "then": "比赛中止，玩家完整状态幂等还原，统计一次",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-FLOW-05",
+      "group": "FLOW",
+      "chapter": "04-match.md",
+      "given": "实际开局回收与2场并行",
+      "when": "完成比赛、退出和关闭",
+      "then": "无世界/任务/假实体泄漏和串场",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-FLOW-06",
+      "group": "FLOW",
+      "chapter": "04-match.md",
+      "given": "原始物品丰富且还原时断电",
+      "when": "重复恢复",
+      "then": "整体覆盖不复制、不丢，完成标记durable才解锁",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-DISPLAY-04",
+      "group": "DISPLAY",
+      "chapter": "09-ui.md",
+      "given": "两个限时增益及Max Ammo瞬时效果",
+      "when": "显示/切世界/过期",
+      "then": "紫色原生条选最早到期效果，MaxAmmo无0秒条，假Wither无实体声音残留",
+      "status": "planned",
+      "evidence": []
+    },
+    {
+      "id": "A-INV-05",
+      "group": "INV",
+      "chapter": "09-ui.md",
+      "given": "候场练习枪和四packet靶",
+      "when": "连续输入/退出候场",
+      "then": "10tick间隔、48格、无限弹仅靶命中提示，无伤害金币统计；正式开局删除",
+      "status": "planned",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "status": "ZAP algorithm contracts + source attributes + authorized project skill defaults",
+  "mobs": [
+    {
+      "name": "Zombie",
+      "melee_base_hp": 3,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Pig Zombie",
+      "melee_base_hp": 5,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Zombie Wolf",
+      "melee_base_hp": 4,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Lil Bombie",
+      "melee_base_hp": 3,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "self_explosion",
+        "trigger_radius": 2,
+        "windup_ticks": 20,
+        "cooldown_ticks": 0,
+        "radius": 2.5,
+        "damage_hp": 6,
+        "kill_self": true,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Empowered Zombie",
+      "melee_base_hp": 6,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Fire Zombie",
+      "melee_base_hp": 4,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "melee_ignite",
+        "fire_ticks": 40,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Magma Zombie",
+      "melee_base_hp": 4,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Magma Cube",
+      "melee_base_hp": 2,
+      "damage_origin": "User2026-10-14: two medium cubes with real melee damage2base; no secondary split.",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": 2,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Blaze",
+      "melee_base_hp": 6,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": false,
+        "frozen": true,
+        "stun": false,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "fireball_burst",
+        "range": 16,
+        "windup_ticks": 20,
+        "cooldown_ticks": 80,
+        "count": 3,
+        "interval_ticks": 6,
+        "spread_degrees": 4,
+        "speed": 0.6,
+        "gravity": 0,
+        "damage_hp": 4,
+        "blast_radius": 0,
+        "fire_ticks": 40,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "movement_policy": "stationary airborne spawn, no navigation or physics displacement; retain targeting and fireball attacks",
+      "source": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+      "boss": false,
+      "spawn_profile": "blaze"
+    },
+    {
+      "name": "Skelefish",
+      "melee_base_hp": 2,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "arrow",
+        "range": 18,
+        "windup_ticks": 10,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "speed": 1.2,
+        "gravity": 0.05,
+        "spread_degrees": 2,
+        "damage_hp": 4,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Silverfish",
+      "melee_base_hp": 2,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Guardian Zombie",
+      "melee_base_hp": 6,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "hitscan",
+        "range": 18,
+        "windup_ticks": 16,
+        "cooldown_ticks": 40,
+        "count": 1,
+        "damage_hp": 5,
+        "source": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+        "origin": "Eldergun-like shot from original gameplay guide; timing/range/damage project design"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Enderman Zombie",
+      "melee_base_hp": 6,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": true,
+        "stun": false,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false,
+        "dart_slow": true
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "melee_only",
+        "teleport": false,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "on_hit_speed": {
+        "multiplier": 1.35,
+        "duration_ticks": 60,
+        "origin": "source hit acceleration; values project design"
+      },
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Endermite",
+      "melee_base_hp": 2,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": false,
+        "frozen": false,
+        "stun": false,
+        "knockback": false,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": null,
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "teleport": {
+        "distance_blocks": 8,
+        "retry_ticks": 40,
+        "offset": [
+          0.8,
+          0,
+          0
+        ],
+        "safety": "safe actual body landing in same open region; retain position if none",
+        "origin": "source teleport identity; numerical project design"
+      },
+      "boss": false,
+      "spawn_profile": "window"
+    },
+    {
+      "name": "Bombie",
+      "melee_base_hp": 6,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": true,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "radial_explosion",
+        "trigger_radius": 3,
+        "windup_ticks": 30,
+        "cooldown_ticks": 100,
+        "radius": 4,
+        "damage_hp": 10,
+        "kill_self": false,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick",
+        "summon": {
+          "mob": "Lil Bombie",
+          "count": 2,
+          "interval_ticks": 200,
+          "max_alive": 4,
+          "source": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/"
+        }
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": true,
+      "spawn_profile": "dead_end_boss"
+    },
+    {
+      "name": "Inferno",
+      "melee_base_hp": 7,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": true,
+        "poison": true,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "fireball_burst",
+        "range": 20,
+        "windup_ticks": 20,
+        "cooldown_ticks": 100,
+        "count": 5,
+        "interval_ticks": 5,
+        "spread_degrees": 5,
+        "speed": 0.7,
+        "gravity": 0,
+        "damage_hp": 6,
+        "blast_radius": 2,
+        "fire_ticks": 40,
+        "origin": "source visual identity/lifecycle where available; missing timings/counts/damage authored fallback",
+        "windup_cancel": "cancel on death, downed target or invalid LOS/range before emission; recover target next AI tick"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "fire_trail": {
+        "duration_ticks": 100,
+        "ignite_ticks": 40,
+        "source": "https://hypixel.net/threads/massive-guide-zombies-what-you-need-to-know-30-postitive-ratings-2-helpers-responses.1218161/",
+        "visual": "native fire block sent only to arena viewers; restore original on expiry",
+        "origin": "fire trail source-confirmed; duration/ignite project design"
+      },
+      "boss": true,
+      "spawn_profile": "dead_end_boss"
+    },
+    {
+      "name": "The Broodmother",
+      "melee_base_hp": 8,
+      "damage_origin": "project selected effective base; source attack attribute and extreme Strength labels preserved for research only",
+      "damage_growth": "multiply by1+0.02*(round-1), then difficulty final_attack_damage once; MagmaCube remains0",
+      "vanilla_strength": false,
+      "vanilla_equipment_damage": false,
+      "attack_ticks": 10,
+      "first_attack_delay_ticks": 10,
+      "player_knockback": [
+        0.25,
+        0.2
+      ],
+      "immune": {
+        "fire": false,
+        "poison": true,
+        "frozen": true,
+        "stun": true,
+        "knockback": true,
+        "fall": true,
+        "drowning": true,
+        "explosion": false
+      },
+      "size": null,
+      "vanilla_ai_disabled": true,
+      "skill": {
+        "kind": "hitscan",
+        "range": 20,
+        "windup_ticks": 20,
+        "cooldown_ticks": 80,
+        "count": 1,
+        "damage_hp": 8,
+        "all_targets": true,
+        "origin": "Dead End source: Guardian-like all-player Eldergun attack; numerical project defaults",
+        "source": "https://w.atwiki.jp/hypixeljp/pages/225.html"
+      },
+      "name_visible": "boss only; ordinary mobs have no constant nameplate",
+      "ambient_effect": "particle-presets mob_event_bindings",
+      "boss": true,
+      "spawn_profile": "dead_end_boss"
+    }
+  ],
+  "boss_spawn": {
+    "position": [
+      36.5,
+      69.0625,
+      15.5
+    ],
+    "yaw": 0,
+    "pitch": 0,
+    "origin": "selected valid inside-Alley landing; original boss coordinate not measured",
+    "safety": "nearest same unlocked region safe point at least3blocks from alive players; retain pending if none"
+  },
+  "boss_bar": {
+    "segments": 20,
+    "format": "&8[&c%health_bar%&8]",
+    "filled_char": "|",
+    "empty_char": "|",
+    "filled_count": "ceil(20*hp/maxHP), min1 while alive",
+    "empty_color": "&8",
+    "update_ticks": 2,
+    "anchor": "actual native body top + .35",
+    "view_distance": 32
+  },
+  "ranged": {
+    "require_los": true,
+    "stop_moving_during_windup": true,
+    "projectile_lifetime_ticks": 100,
+    "can_hit_players": "connected ALIVE arena only",
+    "terrain_damage": false,
+    "projectile_collision": "swept sphere radius.15 against blocks and player AABBs; nearest collision; no through-wall blasts",
+    "damage": "specific skill damage * current difficulty factor once; no melee round growth",
+    "all_projectiles_cleanup": "emitter death cancels unlaunched burst; launched projectiles remain until hit/expiry unless match ends"
+  },
+  "children": {
+    "bindings": "wave-design child_spawn_project_defaults plus skill summon contracts",
+    "size_magma_cube": 2,
+    "positions": "golden-angle offsets radius.5 around parent; validate collision; queue before parent removal",
+    "parent_dead": "existing children persist; periodic summons stop",
+    "cap": "96 combined children; suppress new child attempts if cap reached; no reward; primary quotas untouched",
+    "scheduled_count": false,
+    "scoreboard": true,
+    "kill_stat": true,
+    "powerup_drop": false,
+    "lifetime_ticks": 600
+  },
+  "special_boundary": "Source attacks/lifecycles applied: stationary Blaze, Guardian Eldergun-like hitscan, Inferno five-shot fireballs/igniting melee/fire trail, Bombie explosions/Lil summons, Ender hit acceleration and slow/knockback immunity. Unmeasured numeric parameters remain authorized project defaults. Broodmother attacks all visible in-range ALIVE players with individual beams; unsupported Broodmother Silverfish summons removed.",
+  "blaze_spawn": [
+    {
+      "region": "alley",
+      "ground_anchor": [
+        18.5,
+        67,
+        27.5
+      ],
+      "origin": "project point; fixed Alley site not individually certified in footage"
+    },
+    {
+      "region": "alley",
+      "ground_anchor": [
+        18.5,
+        67,
+        33.5
+      ],
+      "origin": "map correlation: roadway beside white/red vehicle, BV1LR4y1P7cm 971.765; block-centered adopted feet, not source F3"
+    },
+    {
+      "region": "power_station",
+      "ground_anchor": [
+        -10.5,
+        82,
+        56.5
+      ],
+      "origin": "map correlation: southern boarded window near entry, BV1ZeYYeeEDm 524; block-centered adopted feet, not source F3"
+    },
+    {
+      "region": "power_station",
+      "ground_anchor": [
+        4.5,
+        82,
+        54.5
+      ],
+      "origin": "map correlation: yellow pad right of double chest beside Rocket Launcher, BV1ZeYYeeEDm 526–529; block-centered adopted feet, not source F3"
+    }
+  ],
+  "blaze_spawn_origin": "Stationary Alley/Power Station sites. Three locations correlated from original-server footage to converted map landmarks; exact block-centered feet are adopted project values. Central Alley point remains project-selected. Prefer free core anchors, then separated nearby supported overflow for custom wave counts.",
+  "spawn_profiles": {
+    "window": {
+      "kind": "WINDOW"
+    },
+    "dead_end_boss": {
+      "kind": "FIXED",
+      "avoid_players": 3,
+      "sites": [
+        {
+          "region": "alley",
+          "position": [
+            36.5,
+            69.0625,
+            15.5
+          ],
+          "yaw": 0,
+          "pitch": 0
+        }
+      ]
+    },
+    "blaze": {
+      "kind": "SITES",
+      "stationary": true,
+      "airborne": true,
+      "overflow_distance": 1.75,
+      "separation": 1.5,
+      "sites": [
+        {
+          "region": "alley",
+          "position": [
+            18.5,
+            67,
+            27.5
+          ]
+        },
+        {
+          "region": "alley",
+          "position": [
+            18.5,
+            67,
+            33.5
+          ]
+        },
+        {
+          "region": "power_station",
+          "position": [
+            -10.5,
+            82,
+            56.5
+          ]
+        },
+        {
+          "region": "power_station",
+          "position": [
+            4.5,
+            82,
+            54.5
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "accessed": "2026-10-04",
+  "local_minecraft_used": false,
+  "goal_complete": false,
+  "cast": {
+    "url": "https://www.youtube.com/watch?v=PKyKkfOET1w",
+    "title": "FIRST TIME TRYING HYPIXEL ZOMBIES | Minecraft Zombies",
+    "uploader": "Cast Central",
+    "publication_date": "2017-07-08",
+    "scoreboard_date": "07/06/17",
+    "map": "Dead End (city geometry; map name not shown in sampled old scoreboard)",
+    "difficulty": "not directly displayed in sampled scoreboard",
+    "duration_seconds": 835.421,
+    "client_version": null,
+    "playback_evidence": "Selected1080p60; video element reported1920x1080/readyState4/paused at saved HD samples. Full browser viewport screenshots, no upscaling or image edits.",
+    "client_modifications": "potion HUD visible; exact mod/version unknown",
+    "observations": [
+      {
+        "file": "images/cast-downed-805.893.jpg",
+        "video_time_seconds": 805.892543,
+        "state": "local_player_downed_round_10",
+        "observations": [
+          "07/06/17，Round 10，Zombie Kills 42，局内10:18；本地BrickBuilderMC为黄色REVIVE，CooCoo05为红色DEAD，另两人仍有金币余额。",
+          "九格热栏空，零基选中槽4；场景中带金色胸甲外观的人形上方有黄色HOLD SNEAK TO REVIVE!和上下装饰短条。红色倒计时被身体与文字叠加，不录精确值。",
+          "左侧客户端药水HUD写Invisibility 1、Regeneration 3、Mining Fatigue 5；不能当原版HUD、原始药水NBT或确定生命值。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/cast-local-death-817.819.jpg",
+        "video_time_seconds": 817.818601,
+        "state": "local_player_dead_team_still_playing",
+        "observations": [
+          "07/06/17，Round10，局内10:30；本地和另一名玩家DEAD，另外两人699/1066金币，故非团灭结算。",
+          "中央红色You died!；浅灰色副标题可见You will respawn next roun，末尾被计分板叠加，标点不确定。",
+          "热栏上方完整黄色大写YOU WILL RESPAWN NEXT ROUND!。",
+          "聊天BrickBuilderMC was killed by Lil Bombie!：玩家名青色、连接文字浅灰、怪物名与末尾叹号红色；没有反推原始格式码。",
+          "零基槽0指南针、4红石元件外观、7纸、8红床，其余空，选中槽2；4号ID未确定，不能凭通用旁观菜单命名。",
+          "左侧客户端HUD变为Night Vision 1、Speed 4、Invisibility 1。屏幕仍绘制满心与饥饿图标，不据此推断死者实体有20HP。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/cast-spectator-826.876.jpg",
+        "video_time_seconds": 826.876374,
+        "state": "dead_spectator_prompt_remains",
+        "observations": [
+          "Round10，局内10:39；本地仍DEAD，热栏0/4/7/8和黄色大写重生提示仍在。",
+          "画面位于室内，与此前巷道位置不同；没有点击指南针、菜单或传送动作，移动方式不确定。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      }
+    ],
+    "limitations": [
+      "No weapon/armor/perk inventory before/after respawn comparison.",
+      "Subtitle end occluded; no exact JSON/color-code/GUI title/item lore acquired.",
+      "The video includes edits; sparse samples do not certify continuous time or exact bleedout duration.",
+      "832.564290s shows creator end card; no next-round respawn obtained.",
+      "No audio extraction or sound identification."
+    ]
+  },
+  "excluded_replay": {
+    "forum_url": "https://hypixel.net/threads/stuck-in-the-wall.5987105/",
+    "forum_author": "178taka",
+    "forum_date": "2025-09-14",
+    "video_url": "https://www.youtube.com/watch?v=YaqokbNn23I",
+    "video_title": "alien arcadium bug",
+    "uploader": "784 126",
+    "publication_date": "2025-09-14",
+    "duration_seconds": 40.841,
+    "visibility": "unlisted, publicly embedded by author",
+    "observation": {
+      "file": "images/wall-report-alien-replay-0.239.jpg",
+      "video_time_seconds": 0.239328,
+      "state": "excluded_alien_arcadium_replay_view",
+      "observations": [
+        "Mode: Zombies Alien Arcadium与Map: Alien Arcadium可见；玩家标签[Viewer]和回放进度01:24:51 / 01:25:55、0.25x可见。",
+        "截图保存聊天中有2025-09-14日期；这是回放查看界面，热栏不可用于原局玩家死亡UI。"
+      ],
+      "excluded_from_dead_end_acceptance": true,
+      "format_codes": null,
+      "world_coordinates": null
+    },
+    "full_video_reviewed": false,
+    "reason": "Different map and server-replay viewer perspective; this hotbar is not player-death evidence.",
+    "replay_file_acquired": false
+  },
+  "next_work": [
+    "Find another full match containing death then next-round respawn; Cast ends too early.",
+    "Find spectator compass/settings/leave/play-again hover and menu interaction on Dead End.",
+    "Resolve slot4 item identity from direct hover, not matching SkyWars.",
+    "Verify official simplified Chinese and same-build1.8.9 visuals."
+  ]
+}

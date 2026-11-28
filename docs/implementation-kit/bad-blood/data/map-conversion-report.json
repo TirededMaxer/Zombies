@@ -1,0 +1,1054 @@
+{
+  "source": "https://www.planetminecraft.com/project/zombies-bad-blood/",
+  "source_type": "community rebuild by O f f l i n e, not authenticated original world",
+  "source_archive_sha256": "3d577a96945f4933e8927258daa2dc8b753741aadf03cd996baf798cdcdbf0e5",
+  "source_version": "1.12.2 / DataVersion 1343",
+  "target": "Java 1.8.9 / Spigot 1.8.8",
+  "minecraft_executed": false,
+  "all_retained_block_states_identical": true,
+  "counts": {
+    "nonempty_chunks": 133,
+    "required_empty_chunks_preserved": 11,
+    "container_items_removed": 19,
+    "command_blocks_disabled": 1,
+    "obsolete_bed_tile_removed": 4
+  },
+  "verified_chunks": 144,
+  "files": [
+    {
+      "path": "level.dat",
+      "bytes": 638,
+      "sha256": "721952822628fb36561d1fbcd628c479486189cf81a3b0467c9c3cac77d75df2"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "bytes": 253952,
+      "sha256": "3aca7f31dde7645adeaa7d333cddf56c5b1a46dbee9c50d230f5d6010847f58d"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "bytes": 200704,
+      "sha256": "a71c08488c8d77e5a2c6b9120b42f43f1c2973eba5c312041ff7488cbf7b16e2"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "bytes": 102400,
+      "sha256": "d4e16d60c748c1d790fab836ed01ab44dac457e4457a3206a925a691241dd4d8"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "bytes": 139264,
+      "sha256": "e6426a7ad2d50bf3e42ecc3f9bee3e2b4772676bae2e49107140a59f4bf06afd"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": [
+        -9,
+        -7
+      ],
+      "block_state_sha256": "715f3832d926895e55fef85fcdcd288020880b461981619b200b7411526dc25e"
+    },
+    {
+      "chunk": [
+        -8,
+        -7
+      ],
+      "block_state_sha256": "281510f659e2877e7caa0e8d9c5700b58c1b5a0d26fd0f17d567bc661da0ec53"
+    },
+    {
+      "chunk": [
+        -7,
+        -7
+      ],
+      "block_state_sha256": "9e338b6fe8416d56b756a1d25bf77e7aaf70c794cc0b87450c7462ce0a896084"
+    },
+    {
+      "chunk": [
+        -6,
+        -7
+      ],
+      "block_state_sha256": "c6245829ac9fd60dc22e2c5d8e3e78b33c8158addc3446b5c3bfed68cfa3ca4f"
+    },
+    {
+      "chunk": [
+        -5,
+        -7
+      ],
+      "block_state_sha256": "551252c85b144b5c70252ba36011b26d47699a63e874ec79666070e0ec7eb097"
+    },
+    {
+      "chunk": [
+        -4,
+        -7
+      ],
+      "block_state_sha256": "49345eb9f4f28152524a3b28f503ed32af57106347e1d3a4d8da989b6dfaecba"
+    },
+    {
+      "chunk": [
+        -9,
+        -6
+      ],
+      "block_state_sha256": "e155f02229c8487b9e06246b86378a2ad81e986673c418c52c7a0d6258a043eb"
+    },
+    {
+      "chunk": [
+        -8,
+        -6
+      ],
+      "block_state_sha256": "2bb34658a2215399ce8a8a0c68da6cd3a7f8a1a63d3c595bee0aab6251dcde1b"
+    },
+    {
+      "chunk": [
+        -7,
+        -6
+      ],
+      "block_state_sha256": "aa6801ed41faec54f5a8f32d0f29e2af00e8aed8f53df865ff05049cfb18f03c"
+    },
+    {
+      "chunk": [
+        -6,
+        -6
+      ],
+      "block_state_sha256": "3ec3e9b4d6261a7dc18730186b065cf54415da3c60de2e17e65c1474ab9ad6d8"
+    },
+    {
+      "chunk": [
+        -5,
+        -6
+      ],
+      "block_state_sha256": "ce3ee32e7dd873e36446b7e28435c261be1df29b24933fb8e947752a2f70378f"
+    },
+    {
+      "chunk": [
+        -4,
+        -6
+      ],
+      "block_state_sha256": "edcf7e25eead591fba73472ebb7ea49ce3251a6799e981f20b2fe71e3940ac80"
+    },
+    {
+      "chunk": [
+        -9,
+        -5
+      ],
+      "block_state_sha256": "80707b003bc4f5ba927c4a71177495932805917d342cd012e3015614ac4c4ee7"
+    },
+    {
+      "chunk": [
+        -8,
+        -5
+      ],
+      "block_state_sha256": "58f62ed18a9c0f5296d3e8e9f3824cd807a3f7458a72b0990b88441b536acca7"
+    },
+    {
+      "chunk": [
+        -7,
+        -5
+      ],
+      "block_state_sha256": "0f889fa589a362c2c015b9989aea08096148c779fcb966f7c73925fd7e4f3dcd"
+    },
+    {
+      "chunk": [
+        -6,
+        -5
+      ],
+      "block_state_sha256": "6b054760f487bd02075acdad9f317554409d1b9ab554f8a8d237f3740993983a"
+    },
+    {
+      "chunk": [
+        -5,
+        -5
+      ],
+      "block_state_sha256": "9baeac6f11e9fe521bede2d64ab26aa3656c4a8fc9ebf6ede21a60a6163b192e"
+    },
+    {
+      "chunk": [
+        -4,
+        -5
+      ],
+      "block_state_sha256": "11e366ccaa413c48f4395252a8bab20369408d8a6b40f80ccfee7f49ccbfbfb5"
+    },
+    {
+      "chunk": [
+        -3,
+        -5
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        -2,
+        -5
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        -1,
+        -5
+      ],
+      "block_state_sha256": "ad10a803471754e6049693c5ae5d5c40e5f53019234e3ec2d87a4913be960ce5"
+    },
+    {
+      "chunk": [
+        -9,
+        -4
+      ],
+      "block_state_sha256": "d18cf4ff1dc9ef83819f1f3dff3e520bb48abe79f34074ff2b655e292a5a687c"
+    },
+    {
+      "chunk": [
+        -8,
+        -4
+      ],
+      "block_state_sha256": "8a6b29a6cb41f5b07abaf2606dc942b678c0341da814018362fcf120352ad96a"
+    },
+    {
+      "chunk": [
+        -7,
+        -4
+      ],
+      "block_state_sha256": "ed2f3be8dfc79003564275ba202fde85d2b0d7b31b6280d92b02f16c22295bf8"
+    },
+    {
+      "chunk": [
+        -6,
+        -4
+      ],
+      "block_state_sha256": "ee6ae0307576fd93e9ab29e3cffbfc53088fee821a090fe5c49d52ef3071cd09"
+    },
+    {
+      "chunk": [
+        -5,
+        -4
+      ],
+      "block_state_sha256": "47a49510bc8ae3247079f8a7d3f1ad8ba74cbf508db8d726ac500165fc85d4d0"
+    },
+    {
+      "chunk": [
+        -4,
+        -4
+      ],
+      "block_state_sha256": "66385eff0d1689919934cb7bd5702ee658a21efc510096f4ec538c487f5e1729"
+    },
+    {
+      "chunk": [
+        -3,
+        -4
+      ],
+      "block_state_sha256": "a578776e3ef1a855d3a9929950615d9ce9ede1b40a0359fbf9cca616d0391679"
+    },
+    {
+      "chunk": [
+        -2,
+        -4
+      ],
+      "block_state_sha256": "2ec523cc21a62b4637b7323be2495825468b1052e65f087aec35254683922225"
+    },
+    {
+      "chunk": [
+        -1,
+        -4
+      ],
+      "block_state_sha256": "f0fea47fbab93d8fb22efff125c30dc68f6d7a7c29c8e4580051672377d1f06a"
+    },
+    {
+      "chunk": [
+        -9,
+        -3
+      ],
+      "block_state_sha256": "3efeb09b2a9ed95eda0f5f58089051fda21a63471b283af5b812d76131241cd8"
+    },
+    {
+      "chunk": [
+        -8,
+        -3
+      ],
+      "block_state_sha256": "d308c59bee48092427b4463589e0983963a90b694dbb103c6526857a4260b520"
+    },
+    {
+      "chunk": [
+        -7,
+        -3
+      ],
+      "block_state_sha256": "7f19d70ca9adf949e53f4e1fc958c6bbb852036dd26652a92714f5cbc79ccf5a"
+    },
+    {
+      "chunk": [
+        -6,
+        -3
+      ],
+      "block_state_sha256": "c447d273112f06ef6e14d25c4411fd88c0fe98101ac1ed557dc8ab01b8e3bcdb"
+    },
+    {
+      "chunk": [
+        -5,
+        -3
+      ],
+      "block_state_sha256": "6f30a5ec7178df5662a7ad0fc006c1f24a600e772174ca49f885fab1ede0056b"
+    },
+    {
+      "chunk": [
+        -4,
+        -3
+      ],
+      "block_state_sha256": "763502c6a0ccfa370cb63038df31d8e1dcb511ae577b0463a18cc895a5afd797"
+    },
+    {
+      "chunk": [
+        -3,
+        -3
+      ],
+      "block_state_sha256": "5efc176593f52ace713c22ea23ebc6560dafdb7167d24fe354e4a125963a991b"
+    },
+    {
+      "chunk": [
+        -2,
+        -3
+      ],
+      "block_state_sha256": "8e7b07ee08c1542e8feee55ef2cd0f3f97500e4fddf90a2e1571caa05e0c8d35"
+    },
+    {
+      "chunk": [
+        -1,
+        -3
+      ],
+      "block_state_sha256": "a526ed06828681a5446fd3b3b41fdf5115c5eff494b89ba5c13fadfdc9296d7f"
+    },
+    {
+      "chunk": [
+        -9,
+        -2
+      ],
+      "block_state_sha256": "e1c2acf2aae0503da22913b953f5a8233b0df6c554df4697950599e90c9248cc"
+    },
+    {
+      "chunk": [
+        -8,
+        -2
+      ],
+      "block_state_sha256": "af91f286ba289db7aa466c730b9f7a2dff7479c6d93ddc45c9d1623dcc946658"
+    },
+    {
+      "chunk": [
+        -7,
+        -2
+      ],
+      "block_state_sha256": "0d4a443ae4ff26bf6d4968bb666f91e018887b532089c117b63e8cb718923c8c"
+    },
+    {
+      "chunk": [
+        -6,
+        -2
+      ],
+      "block_state_sha256": "a7116fecc91a3145e4839f9fe2bca561cd70ab8502fd93b84ba61e9d16a45168"
+    },
+    {
+      "chunk": [
+        -5,
+        -2
+      ],
+      "block_state_sha256": "0e795e5becf5888c3297f8149bcd5988437420d7f2c6c81ec7c05c337049a2e3"
+    },
+    {
+      "chunk": [
+        -4,
+        -2
+      ],
+      "block_state_sha256": "dc175c1a0c668d7bee3095a70872e111cf7188544cca1844b6fae166d478d792"
+    },
+    {
+      "chunk": [
+        -3,
+        -2
+      ],
+      "block_state_sha256": "b374707f9eeacd52e45ffafc33ce7eec02033dec9969f4a38e66a0ba76c54592"
+    },
+    {
+      "chunk": [
+        -2,
+        -2
+      ],
+      "block_state_sha256": "cb5184582a42bd085c557f0385c9d7ff4c5834193ad7d11fa4c91d376fd7a2ad"
+    },
+    {
+      "chunk": [
+        -1,
+        -2
+      ],
+      "block_state_sha256": "46b7104b64eaa4461d9b3d5fd9f86c9c149db0c69bdfea29b8f9a58f6313b7b0"
+    },
+    {
+      "chunk": [
+        -9,
+        -1
+      ],
+      "block_state_sha256": "487939ad981f39874781d9a51f1832cb06616ff166cb9ff670334989345ffc6d"
+    },
+    {
+      "chunk": [
+        -8,
+        -1
+      ],
+      "block_state_sha256": "772cab3d11b2411e732a5133911292dee4bbf1e0280991662bc58288432b8bc3"
+    },
+    {
+      "chunk": [
+        -7,
+        -1
+      ],
+      "block_state_sha256": "0b4d87b24f013e236b6e8864a59b8be3fa29ab7e8f34f4782e34cebbc52f5d18"
+    },
+    {
+      "chunk": [
+        -6,
+        -1
+      ],
+      "block_state_sha256": "e1c5442a7e43679740620686f2c8bb15fb95b0009f95ba3723cf3f44f61985ff"
+    },
+    {
+      "chunk": [
+        -5,
+        -1
+      ],
+      "block_state_sha256": "5dce288066493fb536b74960124c26edcf52095b239f729ca5d669c91a3546a8"
+    },
+    {
+      "chunk": [
+        -4,
+        -1
+      ],
+      "block_state_sha256": "ff648079124d405d2b7613a4ea40a52617d243cbd8f39c63933c7ce34d0212f9"
+    },
+    {
+      "chunk": [
+        -3,
+        -1
+      ],
+      "block_state_sha256": "c96df0fb5365da9385eaafeec07cc72a9e5129e1df53e4ebd001bde9f462b339"
+    },
+    {
+      "chunk": [
+        -2,
+        -1
+      ],
+      "block_state_sha256": "e1edda4a8eacabf5ca015fb060612066da5be9e12e56d1b09363d588ae3622de"
+    },
+    {
+      "chunk": [
+        -1,
+        -1
+      ],
+      "block_state_sha256": "80891ed5f84ce0ab0ca90957f6a16e3e01a0ccc4947b5c75a981b0303af4591b"
+    },
+    {
+      "chunk": [
+        -9,
+        0
+      ],
+      "block_state_sha256": "81634aec3062a6471d52634ae1a31d153877dfca1d41969a156c786bf81312f9"
+    },
+    {
+      "chunk": [
+        -8,
+        0
+      ],
+      "block_state_sha256": "71fb4501df81939db74e924cc49bb2e373ecd1bca50cfc4d40b458dc48f0cd8b"
+    },
+    {
+      "chunk": [
+        -7,
+        0
+      ],
+      "block_state_sha256": "9221482e69bb27d3ad97cab1aa9c4007d594f50fc62f0f7123768cfb7326887b"
+    },
+    {
+      "chunk": [
+        -6,
+        0
+      ],
+      "block_state_sha256": "e1aaf38e483c41d307466c2405cbf8d64b11392fb734482ed8ea248a6cce3806"
+    },
+    {
+      "chunk": [
+        -5,
+        0
+      ],
+      "block_state_sha256": "29816acf484d73e64eb48d11f3291aa967994a282582c6c951ac60e0ac135610"
+    },
+    {
+      "chunk": [
+        -4,
+        0
+      ],
+      "block_state_sha256": "54c5138c3afe1ab12a51cfaa7eeb01ef13cbdb89cc148645da73fbfb84745b17"
+    },
+    {
+      "chunk": [
+        -3,
+        0
+      ],
+      "block_state_sha256": "48a543a24a190b69791c5d64e7c1078727833c65659e4a6b49ac204fc7a18ab4"
+    },
+    {
+      "chunk": [
+        -2,
+        0
+      ],
+      "block_state_sha256": "2274a4400756048fbc6f712118b311d7407a24c30659d9a8f4b6f6e088585327"
+    },
+    {
+      "chunk": [
+        -1,
+        0
+      ],
+      "block_state_sha256": "7fc87af5642c38098588fc97570a519a7b0733f8a0bf4e504a77550da7b50abb"
+    },
+    {
+      "chunk": [
+        -9,
+        1
+      ],
+      "block_state_sha256": "e40cb00a80553425df6b0cd23eadd81d76888978b528be4e8da5d2ab8d358546"
+    },
+    {
+      "chunk": [
+        -8,
+        1
+      ],
+      "block_state_sha256": "a9c12cb880590d2c22425d4d5855dcbcb5f6a2bfe25ec04f345f18f81b06dec9"
+    },
+    {
+      "chunk": [
+        -7,
+        1
+      ],
+      "block_state_sha256": "c33d5228bbe1410722f071a3a6b881e599ccd17d8868194056dfe9b80562c816"
+    },
+    {
+      "chunk": [
+        -6,
+        1
+      ],
+      "block_state_sha256": "f094ee80514d1f5cf8dbf4be03544d08ea11c17a4fe557d1901061fb371aecd2"
+    },
+    {
+      "chunk": [
+        -5,
+        1
+      ],
+      "block_state_sha256": "39d8b34af8cbce063fa4c8337e6ae1eff54074e5c17c418fddc6b24a26d73fa3"
+    },
+    {
+      "chunk": [
+        -4,
+        1
+      ],
+      "block_state_sha256": "f66dbfb9efbc137ab54f3f9183b40b8af25b6e84fa2465eed5b9c756500ae1f8"
+    },
+    {
+      "chunk": [
+        -3,
+        1
+      ],
+      "block_state_sha256": "60d03090ae5dcfe3430af02e2c513c7fc10c5867863d7fe0a67a2cf45e22d9c9"
+    },
+    {
+      "chunk": [
+        -2,
+        1
+      ],
+      "block_state_sha256": "63f7734b179128504ef289f812ac9396309d9db40d29de8c5d5ba860f17dcc66"
+    },
+    {
+      "chunk": [
+        -1,
+        1
+      ],
+      "block_state_sha256": "a3169969f933323d21432b2a1223d77065037f95860306b5f4f576693d1e5f3c"
+    },
+    {
+      "chunk": [
+        -9,
+        2
+      ],
+      "block_state_sha256": "355e003ec78caa92b2946cc8ac38836f8ea12b470160844122fd0da3516bd0a6"
+    },
+    {
+      "chunk": [
+        -8,
+        2
+      ],
+      "block_state_sha256": "adcb89baca5688f216ad6a2e5edd9f9215cbd7324e3db741572ff2cbe9c316ac"
+    },
+    {
+      "chunk": [
+        -7,
+        2
+      ],
+      "block_state_sha256": "42b80ea8ff5c184258480d2fa163aeb50cda6f02b51c8f883bce45534e72957b"
+    },
+    {
+      "chunk": [
+        -6,
+        2
+      ],
+      "block_state_sha256": "0470a6384d7f1041f381faf415cc3984f2df5a9411a4ec7809531256211ac350"
+    },
+    {
+      "chunk": [
+        -5,
+        2
+      ],
+      "block_state_sha256": "0fe35dc20b4f5c6fb4a243f905696709749e2f45ff6f2529ceb04b64200231bc"
+    },
+    {
+      "chunk": [
+        -4,
+        2
+      ],
+      "block_state_sha256": "bc9c44deef46ccaed4265dd43a080d2ddd44eff456532cec0405d8c49b606126"
+    },
+    {
+      "chunk": [
+        -3,
+        2
+      ],
+      "block_state_sha256": "f849fde3613b2f380cf0717799f0c09438414fd9f1439c85c46dd93c419ee08f"
+    },
+    {
+      "chunk": [
+        -2,
+        2
+      ],
+      "block_state_sha256": "59ebaf8c21f4c844121b0ec79a65ffadd38d092cda987c8ac919848ec2929bfc"
+    },
+    {
+      "chunk": [
+        -1,
+        2
+      ],
+      "block_state_sha256": "bcb0e4366032f77893c07d7a9c4134d77c3b75308149eb2bffd8995ea6376ca2"
+    },
+    {
+      "chunk": [
+        -9,
+        3
+      ],
+      "block_state_sha256": "b7c6f52f7b739aaa3d85d72d3cb9620a6034e1eb829b82c9bddb3329fcf8e3d5"
+    },
+    {
+      "chunk": [
+        -8,
+        3
+      ],
+      "block_state_sha256": "5e9ca16833257ffdc3d17245e10605d6e74a4044503234549103944718fc6baa"
+    },
+    {
+      "chunk": [
+        -7,
+        3
+      ],
+      "block_state_sha256": "e1a16ed80f989c3a4544f8637e3cbb80f6c27dda3fdb64165a9310f5e20585b5"
+    },
+    {
+      "chunk": [
+        -6,
+        3
+      ],
+      "block_state_sha256": "b64681580a9d6ca150b7a7a57d6c57aaf88b6353a3c9b391399830c601849b7c"
+    },
+    {
+      "chunk": [
+        -5,
+        3
+      ],
+      "block_state_sha256": "0e87430bea30e8fb804f7f7f109c901138cf2836c63ec387596bb4936e032092"
+    },
+    {
+      "chunk": [
+        -4,
+        3
+      ],
+      "block_state_sha256": "e3bd974001dd1e696c979986dfa9b8de7343430691e151e20d7eb52a787b35b8"
+    },
+    {
+      "chunk": [
+        -3,
+        3
+      ],
+      "block_state_sha256": "6109d984bb704180e92bd18d0d9f0dd38113a42e2044add7a9212d30c59f7b60"
+    },
+    {
+      "chunk": [
+        -2,
+        3
+      ],
+      "block_state_sha256": "11ecfcec9cd152196848a06740fe630b8995eebf7769ef8ec493717482a600ec"
+    },
+    {
+      "chunk": [
+        -1,
+        3
+      ],
+      "block_state_sha256": "55f8cada7ffbdb7917baf6b8d92cb9fd92c0a0e22e16b280dbffad2e44ab2a96"
+    },
+    {
+      "chunk": [
+        -7,
+        4
+      ],
+      "block_state_sha256": "984fe63982b33c14b6b088da0219dff4972f86b1020bd912e07411216903c8e1"
+    },
+    {
+      "chunk": [
+        -6,
+        4
+      ],
+      "block_state_sha256": "9a6d6311d1cbd8fcead41aea334863cca1c32b818e6b02e6931514893640825a"
+    },
+    {
+      "chunk": [
+        -5,
+        4
+      ],
+      "block_state_sha256": "c56f46e6de0932269029d50744da42422e20fcc1ceb98bbb286de0657219b890"
+    },
+    {
+      "chunk": [
+        -4,
+        4
+      ],
+      "block_state_sha256": "3df2e53ab6b54598d4e523098827e46250b8a826f312fde82353d1a3e839da00"
+    },
+    {
+      "chunk": [
+        -3,
+        4
+      ],
+      "block_state_sha256": "c5949dffa0f8275158a2d7ef31a5034377be630a7ea0428cfe62ace10048cf1c"
+    },
+    {
+      "chunk": [
+        -2,
+        4
+      ],
+      "block_state_sha256": "d632c53df697b9d6017d4bfeb2cd3e764dfd76975a42fc6e7b9fd74de3abf147"
+    },
+    {
+      "chunk": [
+        -1,
+        4
+      ],
+      "block_state_sha256": "c37a35fb389e961ca0d85a3deeab397fface1ccc855160a4ad3c7a109b972003"
+    },
+    {
+      "chunk": [
+        0,
+        -5
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        1,
+        -5
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        2,
+        -5
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        3,
+        -5
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        0,
+        -4
+      ],
+      "block_state_sha256": "2d0a8a1aff8acf6455b99063c22ec7ef64a5ae94a4b64944403842a2d20918fc"
+    },
+    {
+      "chunk": [
+        1,
+        -4
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        2,
+        -4
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        3,
+        -4
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        0,
+        -3
+      ],
+      "block_state_sha256": "7f7c3896e6ec2d4df28058637f3cf61e43d5904c8d2b0d5de50fcb1fa1233cf6"
+    },
+    {
+      "chunk": [
+        1,
+        -3
+      ],
+      "block_state_sha256": "0a63312ac81c22d23f9d1d35f6da1a9d372dc7ca1ad8b1a663cba1b055d828af"
+    },
+    {
+      "chunk": [
+        2,
+        -3
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        3,
+        -3
+      ],
+      "block_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "chunk": [
+        0,
+        -2
+      ],
+      "block_state_sha256": "0abfd36d26cbb5dbe603c7039cea5b2de96f33994379770e3d7ce5e430b31e40"
+    },
+    {
+      "chunk": [
+        1,
+        -2
+      ],
+      "block_state_sha256": "9b6f840a6075c03840f75b6ec78294adca3f7532942e22dff935b0b5e3d9a7b9"
+    },
+    {
+      "chunk": [
+        2,
+        -2
+      ],
+      "block_state_sha256": "49a3f6322b15850837f86a6c614e8b4c6475bf51d44578af1b8fcfd822b09f49"
+    },
+    {
+      "chunk": [
+        3,
+        -2
+      ],
+      "block_state_sha256": "f692e48adde2411a1e13eb2dea3d53f3b6f61b0071fae985180240e3fffd65f5"
+    },
+    {
+      "chunk": [
+        0,
+        -1
+      ],
+      "block_state_sha256": "5b989f1d583b217ee9bc5d51932a32b74059c9b548c5ba1148bc238284737636"
+    },
+    {
+      "chunk": [
+        1,
+        -1
+      ],
+      "block_state_sha256": "865c61f60a339564e8e4ab7868deb5d86580965c37166be3dd7e6de3d84ecd9c"
+    },
+    {
+      "chunk": [
+        2,
+        -1
+      ],
+      "block_state_sha256": "4885283af99375cc83aa3a1d5d92111935b93399a211db517973b6fe4a5fe30a"
+    },
+    {
+      "chunk": [
+        3,
+        -1
+      ],
+      "block_state_sha256": "73d26d6583084f0ab142f748167e4586f6deaa152ed0d0eb55d2d39ebd00ac4d"
+    },
+    {
+      "chunk": [
+        0,
+        0
+      ],
+      "block_state_sha256": "685dec75c8cf3c6d55df196bddd5f43d3df11523edce42a85008f43caac515b7"
+    },
+    {
+      "chunk": [
+        1,
+        0
+      ],
+      "block_state_sha256": "12068195d3506182a20cba7a9b24216df2e4f16773ab44be0417cc9a2c964ca4"
+    },
+    {
+      "chunk": [
+        2,
+        0
+      ],
+      "block_state_sha256": "609015a46a0c145eb0df99f688268d5ca76145bff2f334f44e03483202145b70"
+    },
+    {
+      "chunk": [
+        3,
+        0
+      ],
+      "block_state_sha256": "b7b78fe3ef35e78d6af9a762d7d43ca6631d42e368727682c0af2eb1eb48583f"
+    },
+    {
+      "chunk": [
+        4,
+        0
+      ],
+      "block_state_sha256": "062fde3306359fdbe8f033a60bf7d2955cef92ca2f0be99ef3931f8cc5983ea4"
+    },
+    {
+      "chunk": [
+        5,
+        0
+      ],
+      "block_state_sha256": "00f941827fa0485185d4be83963721f9814fec1da089c0ac45232c437b8289b2"
+    },
+    {
+      "chunk": [
+        0,
+        1
+      ],
+      "block_state_sha256": "0efab3e57c1b974cd7f7270bb66059ef7cd6adf530dca93dc58e59cad429e900"
+    },
+    {
+      "chunk": [
+        1,
+        1
+      ],
+      "block_state_sha256": "83ed1547de44ac20365142230e76e544a0092cbca41d2fedaf1127dad5a23a95"
+    },
+    {
+      "chunk": [
+        2,
+        1
+      ],
+      "block_state_sha256": "6dde21eb1b781f1819f7bd9c23b6224c3b92eeafa8fb3fc49761d7f687cea4d2"
+    },
+    {
+      "chunk": [
+        3,
+        1
+      ],
+      "block_state_sha256": "d6a802ab5e5d1f88822111e5cbdd1e1ba117684f892e592f8535c5b36d713e73"
+    },
+    {
+      "chunk": [
+        4,
+        1
+      ],
+      "block_state_sha256": "a7aa30d65cda8131becc30f7f6dd51846d61e32a0b1c3b722b5703be2591a0cd"
+    },
+    {
+      "chunk": [
+        5,
+        1
+      ],
+      "block_state_sha256": "363fd2a1da89fe6f871a06a02343cc8d5d61429b2511ff3f428e17e7d73eb635"
+    },
+    {
+      "chunk": [
+        0,
+        2
+      ],
+      "block_state_sha256": "9ac607450f22c7f7ac5fb18c2d598e976e22c7e5089cf80f13b76a83e9857127"
+    },
+    {
+      "chunk": [
+        1,
+        2
+      ],
+      "block_state_sha256": "ad2961b824df3cd53144c98f3c3695c834045dac7e990f47a6854a549663e3a0"
+    },
+    {
+      "chunk": [
+        2,
+        2
+      ],
+      "block_state_sha256": "0b5c1197249f8d96d9d4c00187398dbbb103fa48e555ad4a6a9055bd51a23a86"
+    },
+    {
+      "chunk": [
+        3,
+        2
+      ],
+      "block_state_sha256": "2ab9fbf9768e8896fff1ff3cde3505956310d7d082bd8dad087b3278dfdc3698"
+    },
+    {
+      "chunk": [
+        0,
+        3
+      ],
+      "block_state_sha256": "d55179b124b605750eaf01204476c1445af0404bb5b146a7b864a28835e3e857"
+    },
+    {
+      "chunk": [
+        1,
+        3
+      ],
+      "block_state_sha256": "c146ef6afc7878ec2728278db66debe64fa22a5cc7b37e83b1f75560439243e0"
+    },
+    {
+      "chunk": [
+        2,
+        3
+      ],
+      "block_state_sha256": "333224aa90875be43705cd934d9d67600a6e0648803d3cdf2b8b38b6de3d67b4"
+    },
+    {
+      "chunk": [
+        3,
+        3
+      ],
+      "block_state_sha256": "48c778ab86c6848a45eb6ec68d3497c54acdaec62ec8c68c1db9aa4530714091"
+    },
+    {
+      "chunk": [
+        0,
+        4
+      ],
+      "block_state_sha256": "e88b6325bff62fdd1d80a2c98dd4add9a638c21eb4de0b576c242bc5c8d533a8"
+    },
+    {
+      "chunk": [
+        1,
+        4
+      ],
+      "block_state_sha256": "a09cb4c28407fb7b9553ed0c5103da289a6a59ca7370cceba1c339af79b445a8"
+    },
+    {
+      "chunk": [
+        2,
+        4
+      ],
+      "block_state_sha256": "20626eb8425f1b6cbd70cdb0944ca7b480ca9f6e7dce3b026fd895f066c390fa"
+    },
+    {
+      "chunk": [
+        3,
+        4
+      ],
+      "block_state_sha256": "cc2a9fdbea265fdb61eb60c66381277ed7af213894155195e9a22f2c422adaff"
+    }
+  ]
+}

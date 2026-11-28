@@ -1,0 +1,259 @@
+{
+  "url": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "page_last_updated_visible": "2026-08-05 13:55 (page time zone unspecified)",
+  "retrieved": "2026-10-04",
+  "map": "Dead End",
+  "difficulty": "Normal",
+  "server_build": null,
+  "evidence_class": "community_compilation_not_primary_measurement",
+  "all_totals_match_existing": true,
+  "limitations": [
+    "No per-mob per-wave quotas in Dead End table. Detailed Prison wave table on same page must not be imported into Dead End.",
+    "Unclear whether listed Skelefish/Endermite count toward displayed total; no per-type counts can be inferred.",
+    "No independent source lineage established. Page edit date is not game build date.",
+    "Round 2 lists Pig Zombie, whereas existing guide introduces it in round 3. Round 5 lists Zombie Wolf absent from existing guide row. Do not resolve by majority vote.",
+    "Round 13 and 14 have missing separators in source; verbatim cell text preserved."
+  ],
+  "entries": [
+    {
+      "round": 1,
+      "mob_text": "Zombie",
+      "total": 8,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "+Z",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 2,
+      "mob_text": "Zombie、Pig Zombie",
+      "total": 10,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 3,
+      "mob_text": "Zombie、Pig Zombie",
+      "total": 12,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; +PZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 4,
+      "mob_text": "Zombie、Zombie Wolf",
+      "total": 14,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; +ZW",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 5,
+      "mob_text": "Zombie、Zombie Wolf、Lil Bombie",
+      "total": 18,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; +L'Z",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 6,
+      "mob_text": "Zombie、Pig Zombie、Zombie Wolf",
+      "total": 18,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; PZ; ZW",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 7,
+      "mob_text": "Zombie、Pig Zombie、Empowered Zombie",
+      "total": 16,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; PZ; +EmZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 8,
+      "mob_text": "Zombie、Empowered Zombie、Zombie Wolf",
+      "total": 20,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; ZW; EmZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 9,
+      "mob_text": "Zombie、Zombie Wolf",
+      "total": 26,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; ZW",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 10,
+      "mob_text": "Zombie、Pig Zombie、Zombie Wolf、Lil Bombie、Bombie",
+      "total": 26,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; PZ; ZW; L'Z; Bombie ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 11,
+      "mob_text": "Zombie、Empowered Zombie、Fire Zombie",
+      "total": 26,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; +FZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 12,
+      "mob_text": "Zombie、Empowered Zombie、Magma Zombie",
+      "total": 30,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; EmZ; +MZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 13,
+      "mob_text": "Zombie Pig Zombie、Empowered Zombie",
+      "total": 32,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; PZ; EmZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 14,
+      "mob_text": "Zombie Fire Zombie、Magma Zombie",
+      "total": 35,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; FZ; MZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 15,
+      "mob_text": "Zombie、Lil Bombie、Fire Zombie、Blaze",
+      "total": 38,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; L'Z; FZ; +BZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 16,
+      "mob_text": "Zombie、Pig Zombie、Empowered Zombie、Fire Zombie、Magma Zombie",
+      "total": 37,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; PZ; FZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 17,
+      "mob_text": "Zombie、Empowered Zombie、Zombie Wolf、Fire Zombie",
+      "total": 41,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; ZW; FZ; -EmZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 18,
+      "mob_text": "Zombie、Magma Zombie、Blaze",
+      "total": 37,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; MZ; -BZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 19,
+      "mob_text": "Zombie、Pig Zombie、Fire Zombie、Magma Zombie",
+      "total": 42,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; -PZ; FZ; MZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 20,
+      "mob_text": "Fire Zombie、Magma Zombie、Inferno",
+      "total": 50,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "-FZ; -MZ; Inferno ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 21,
+      "mob_text": "Zombie、Zombie Wolf、Skeleton、Skelefish",
+      "total": 61,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; ZW; +SZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 22,
+      "mob_text": "Guardian Zombie",
+      "total": 65,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "+GZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 23,
+      "mob_text": "Zombie、Ender Zombie、Endermite",
+      "total": 55,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; +EnZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 24,
+      "mob_text": "Zombie、Skeleton、Skelefish、Ender Zombie、Endermite",
+      "total": 68,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; SZ; EnZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 25,
+      "mob_text": "Zombie、Lil Bombie、Guardian Zombie",
+      "total": 69,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; -L'Z; GZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 26,
+      "mob_text": "Zombie Wolf",
+      "total": 78,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "ZW",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 27,
+      "mob_text": "Zombie、Guardian Zombie、Ender Zombie、Endermite",
+      "total": 76,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; GZ; EnZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 28,
+      "mob_text": "Zombie、Skeleton、Skelefish、Guardian Zombie、Ender Zombie、Endermite",
+      "total": 86,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "-SZ; GZ; EnZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 29,
+      "mob_text": "Zombie、Zombie Wolf、Guardian Zombie",
+      "total": 94,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; -ZW; GZ",
+      "per_wave_mob_quotas": null
+    },
+    {
+      "round": 30,
+      "mob_text": "Zombie、Guardian Zombie、Ender Zombie、Endermite、The Broodmother",
+      "total": 100,
+      "matches_existing_total": true,
+      "existing_guide_mob_codes": "Z; GZ; EnZ; Broodmother ",
+      "per_wave_mob_quotas": null
+    }
+  ]
+}

@@ -1,0 +1,4178 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "difficulty": "hard",
+  "status": "adopted_working_compositions_source_round_totals_not_original_per_wave_certification",
+  "runtime_integrated": false,
+  "rounds": [
+    {
+      "round": 1,
+      "scheduled_count_sum": 8,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/0/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/0/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 8,
+      "composition_certified": false
+    },
+    {
+      "round": 2,
+      "scheduled_count_sum": 10,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/1/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 2,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/1/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/1/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 10,
+      "composition_certified": false
+    },
+    {
+      "round": 3,
+      "scheduled_count_sum": 14,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 3,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 340,
+          "scheduled_count": 3,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 480,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 4,
+          "tick": 620,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1,
+            "Guard Zombie": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/2/waves/3",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 14,
+      "composition_certified": false
+    },
+    {
+      "round": 4,
+      "scheduled_count_sum": 15,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Guard Zombie": 1,
+            "Baby Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/0",
+          "source_notes": "PZ:木剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 340,
+          "scheduled_count": 2,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 1,
+            "Celled Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 480,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Baby Prisoner Pigman": 1
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/2",
+          "source_notes": "PZ:素手",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 4,
+          "tick": 620,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 1,
+            "Guard Zombie": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/3/waves/3",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 15,
+      "composition_certified": false
+    },
+    {
+      "round": 5,
+      "scheduled_count_sum": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 4,
+          "mob_quotas": {
+            "Guard Zombie": 2,
+            "Zombie Wolf": 2
+          },
+          "equipment_variants": {
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/4/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Guard Zombie": 2,
+            "Zombie Wolf": 3
+          },
+          "equipment_variants": {
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/4/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Guard Zombie": 3,
+            "Zombie Wolf": 4
+          },
+          "equipment_variants": {
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/4/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 16,
+      "composition_certified": false
+    },
+    {
+      "round": 6,
+      "scheduled_count_sum": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Celled Prisoner Zombie": 1,
+            "Guard Zombie": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_wood",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/5/waves/0",
+          "source_notes": "PZ,CZ:木剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Prisoner Zombie": 5
+          },
+          "equipment_variants": {},
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_base": 3,
+              "prison_prisoner_zombie_wood": 2
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/5/waves/1",
+          "source_notes": "(PZ:素手)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 3
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman Follower": 3
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_wood",
+            "Celled Prisoner Pigman Follower": "prison_celled_prisoner_pigman_follower_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/5/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman Follower",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 16,
+      "composition_certified": false
+    },
+    {
+      "round": 7,
+      "scheduled_count_sum": 21,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Prisoner Pigman": 3,
+            "Guard Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/6/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/6/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 600,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman": 2,
+            "Zombie Wolf": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Zombie Wolf": "prison_zombie_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/6/waves/2",
+          "source_notes": "CZ:素手",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Zombie Wolf",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription.",
+          "round7_adjustment": "Working choice: add one Zombie Wolf in the last wave to match verified round total. Video narrows the final group but does not certify this extra family; original per-wave identity remains unresolved."
+        }
+      ],
+      "source_total_as_stated": 21,
+      "composition_certified": false
+    },
+    {
+      "round": 8,
+      "scheduled_count_sum": 23,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 2,
+            "Celled Prisoner Pigman": 2,
+            "Guard Zombie": 3
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/7/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 3,
+            "Baby Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/7/waves/1",
+          "source_notes": "(PZ:石剣,鎖靴)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Prisoner Zombie": 4,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 1,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/7/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": 1
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 23,
+      "composition_certified": false
+    },
+    {
+      "round": 9,
+      "scheduled_count_sum": 24,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 2,
+            "Guard Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/8/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 6,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman": 3
+          },
+          "equipment_variants": {
+            "Celled Prisoner Zombie": "prison_celled_prisoner_zombie_base",
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/8/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "scheduled_count": 7,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/8/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 24,
+      "composition_certified": false
+    },
+    {
+      "round": 10,
+      "scheduled_count_sum": 17,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Prisoner Zombie": 5,
+            "Prisoner Pigman": 2,
+            "Guard Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Guard Zombie": "prison_guard_zombie_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_wood": 3
+            }
+          },
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/9/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 5,
+          "mob_quotas": {
+            "Celled Prisoner Zombie": 3,
+            "Celled Prisoner Pigman": 2
+          },
+          "equipment_variants": {
+            "Celled Prisoner Pigman": "prison_celled_prisoner_pigman_base"
+          },
+          "equipment_variant_quotas": {
+            "Celled Prisoner Zombie": {
+              "prison_celled_prisoner_zombie_wood": 2,
+              "prison_celled_prisoner_zombie_base": 1
+            }
+          },
+          "source_prefixes": [
+            "CELL"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/9/waves/1",
+          "source_notes": "(CZ:木剣)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Celled Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Celled Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 1,
+          "mob_quotas": {
+            "Angry Prisoner Zombie": 1
+          },
+          "equipment_variants": {
+            "Angry Prisoner Zombie": "prison_angry_prisoner_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "BOSS"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/9/waves/2",
+          "source_notes": "(分裂、召喚)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Angry Prisoner Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": "25",
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 17,
+      "composition_certified": false
+    },
+    {
+      "round": 11,
+      "scheduled_count_sum": 30,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 6,
+            "Baby Prisoner Pigman": 2,
+            "Tank Zombie": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/10/waves/0",
+          "source_notes": "PZ:石剣,鎖靴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 1,
+            "Baby Prisoner Pigman": 2,
+            "Tank Zombie": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/10/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 1,
+            "Baby Prisoner Pigman": 2,
+            "Tank Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/10/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 30,
+      "composition_certified": false
+    },
+    {
+      "round": 12,
+      "scheduled_count_sum": 35,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Prisoner Zombie": 2,
+            "Guard Zombie": 6,
+            "Tank Zombie": 6,
+            "Prisoner Skeleton": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW",
+            "POLICE"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/11/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 2,
+            "Tank Zombie": 3,
+            "Prisoner Skeleton": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/11/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Prisoner Zombie": 3,
+            "Guard Zombie": 1,
+            "Tank Zombie": 2,
+            "Prisoner Skeleton": 2
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_stone_chain_boots",
+            "Guard Zombie": "prison_guard_zombie_base",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/11/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Guard Zombie",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 35,
+      "composition_certified": false
+    },
+    {
+      "round": 13,
+      "scheduled_count_sum": 31,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 10,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 4,
+            "Human Zombie": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/12/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 4,
+            "Human Zombie": 3,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/12/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "scheduled_count": 8,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 3,
+            "Human Zombie": 3
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/12/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 31,
+      "composition_certified": false
+    },
+    {
+      "round": 14,
+      "scheduled_count_sum": 34,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 3,
+            "Human Zombie": 3,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/13/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Shady Skeleton": 3,
+            "Human Zombie": 4,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/13/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "scheduled_count": 11,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 3,
+            "Human Zombie": 2,
+            "Bomb": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_stone_chain_chest",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/13/waves/2",
+          "source_notes": "HZ:石鍬,鎖胴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 34,
+      "composition_certified": false
+    },
+    {
+      "round": 15,
+      "scheduled_count_sum": 45,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Bomb": 3,
+            "Murder Zombie": 6,
+            "Murder Pigman": 6
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Murder Zombie": "prison_murder_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/14/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Bomb": 3,
+            "Murder Zombie": 6,
+            "Murder Pigman": 6
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Murder Zombie": "prison_murder_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/14/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Bomb": 3,
+            "Murder Zombie": 6,
+            "Murder Pigman": 6
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Murder Zombie": "prison_murder_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/14/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 45,
+      "composition_certified": false
+    },
+    {
+      "round": 16,
+      "scheduled_count_sum": 45,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Prisoner Zombie": 6,
+            "Baby Prisoner Pigman": 4,
+            "Tank Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_wood",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/15/waves/0",
+          "source_notes": "PZ:木剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Prisoner Pigman": 7,
+            "Baby Prisoner Pigman": 6,
+            "Prisoner Skeleton": 6
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Baby Prisoner Pigman": "prison_baby_prisoner_pigman_stone",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/15/waves/1",
+          "source_notes": "BP:石剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Baby Prisoner Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 740,
+          "scheduled_count": 13,
+          "mob_quotas": {
+            "Prisoner Zombie": 7,
+            "Tank Zombie": 2,
+            "Prisoner Skeleton": 4
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/15/waves/2",
+          "source_notes": "PZ:鉄剣,鎖靴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 45,
+      "composition_certified": false
+    },
+    {
+      "round": 17,
+      "scheduled_count_sum": 48,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 14,
+          "mob_quotas": {
+            "Prisoner Zombie": 9,
+            "Prisoner Pigman": 2,
+            "Tank Zombie": 3
+          },
+          "equipment_variants": {
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {
+            "Prisoner Zombie": {
+              "prison_prisoner_zombie_stone_chain_boots": 2,
+              "prison_prisoner_zombie_iron_chain_boots": 7
+            }
+          },
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/16/waves/0",
+          "source_notes": "(PZ:石剣,鎖靴)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 8,
+              "subset_as_stated": 2
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Prisoner Skeleton": 9,
+            "Murder Pigman": 4,
+            "Inferno Pigman": 3
+          },
+          "equipment_variants": {
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/16/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 840,
+          "scheduled_count": 18,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Shady Skeleton": 6,
+            "Human Zombie": 8,
+            "Bomb": 2
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_stone_chain_chest",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/16/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 48,
+      "composition_certified": false
+    },
+    {
+      "round": 18,
+      "scheduled_count_sum": 46,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Prisoner Zombie": 8,
+            "Prisoner Pigman": 3,
+            "Tank Zombie": 4
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Prisoner Pigman": "prison_prisoner_pigman_base",
+            "Tank Zombie": "prison_tank_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/17/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Prisoner Pigman",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Prisoner Skeleton": 7,
+            "Murder Pigman": 4,
+            "Inferno Pigman": 4
+          },
+          "equipment_variants": {
+            "Prisoner Skeleton": "prison_prisoner_skeleton_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/17/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 16,
+          "mob_quotas": {
+            "Shady Skeleton": 7,
+            "Human Zombie": 6,
+            "Bomb": 3
+          },
+          "equipment_variants": {
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Human Zombie": "prison_human_zombie_base",
+            "Bomb": "prison_bomb_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/17/waves/2",
+          "source_notes": "HZ:木鍬",
+          "source_mobs": [
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 3,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 46,
+      "composition_certified": false
+    },
+    {
+      "round": 19,
+      "scheduled_count_sum": 61,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 17,
+          "mob_quotas": {
+            "Tank Zombie": 6,
+            "Murder Pigman": 7,
+            "King Drowned": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "King Drowned": "prison_king_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/18/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Prisoner Zombie": 7,
+            "Shady Skeleton": 7,
+            "Bomb": 4,
+            "Inferno Pigman": 6
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Bomb": "prison_bomb_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/18/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 20,
+          "mob_quotas": {
+            "Human Zombie": 6,
+            "Basketball Zombie": 7,
+            "Tank Drowned": 7
+          },
+          "equipment_variants": {
+            "Human Zombie": "prison_human_zombie_base",
+            "Basketball Zombie": "prison_basketball_zombie_base",
+            "Tank Drowned": "prison_tank_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/18/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Basketball Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 61,
+      "composition_certified": false
+    },
+    {
+      "round": 20,
+      "scheduled_count_sum": 43,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 18,
+          "mob_quotas": {
+            "Tank Zombie": 7,
+            "Murder Pigman": 7,
+            "King Drowned": 4
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Murder Pigman": "prison_murder_pigman_base",
+            "King Drowned": "prison_king_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/19/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Murder Pigman",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Prisoner Zombie": 7,
+            "Shady Skeleton": 7,
+            "Bomb": 4,
+            "Inferno Pigman": 6
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_chain_boots",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Bomb": "prison_bomb_base",
+            "Inferno Pigman": "prison_inferno_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/19/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Inferno Pigman",
+              "count": 5,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 1,
+          "mob_quotas": {
+            "Corrupeted Pigman": 1
+          },
+          "equipment_variants": {
+            "Corrupeted Pigman": "prison_corrupeted_pigman_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "BOSS",
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/19/waves/2",
+          "source_notes": "(召喚)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Corrupeted Pigman",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": "+3x",
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 43,
+      "composition_certified": false
+    },
+    {
+      "round": 21,
+      "scheduled_count_sum": 70,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 9,
+          "mob_quotas": {
+            "Frost Zombie": 9
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 400,
+          "scheduled_count": 12,
+          "mob_quotas": {
+            "Frost Zombie": 12
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 700,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Frost Zombie": 15
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 4,
+          "tick": 1100,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Frost Zombie": 15
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/3",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 5,
+          "tick": 1500,
+          "scheduled_count": 19,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Frost Zombie": 15
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/20/waves/4",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 70,
+      "composition_certified": false
+    },
+    {
+      "round": 22,
+      "scheduled_count_sum": 78,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "King Drowned": 1,
+            "Drowned": 7,
+            "Scuba Zombie": 7
+          },
+          "equipment_variants": {
+            "King Drowned": "prison_king_drowned_base",
+            "Drowned": "prison_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/21/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "King Drowned",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 29,
+          "mob_quotas": {
+            "Prisoner Zombie": 9,
+            "King Drowned": 2,
+            "Drowned": 9,
+            "Scuba Zombie": 9
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "King Drowned": "prison_king_drowned_base",
+            "Drowned": "prison_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/21/waves/1",
+          "source_notes": "PZ:鉄剣,鉄靴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 800,
+          "scheduled_count": 34,
+          "mob_quotas": {
+            "Prisoner Zombie": 14,
+            "King Drowned": 2,
+            "Drowned": 9,
+            "Scuba Zombie": 9
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "King Drowned": "prison_king_drowned_base",
+            "Drowned": "prison_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/21/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "King Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 78,
+      "composition_certified": false
+    },
+    {
+      "round": 23,
+      "scheduled_count_sum": 72,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 15,
+          "mob_quotas": {
+            "Tank Drowned": 1,
+            "Scuba Zombie": 7,
+            "Drowned Wolf": 7
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/22/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 1,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Prisoner Zombie": 7,
+            "Tank Drowned": 2,
+            "Scuba Zombie": 9,
+            "Drowned Wolf": 9
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/22/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 30,
+          "mob_quotas": {
+            "Prisoner Zombie": 10,
+            "Tank Drowned": 2,
+            "Scuba Zombie": 9,
+            "Drowned Wolf": 9
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_iron_boots",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/22/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 9,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 72,
+      "composition_certified": false
+    },
+    {
+      "round": 24,
+      "scheduled_count_sum": 78,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 22,
+          "mob_quotas": {
+            "Tank Drowned": 7,
+            "Frost Zombie": 4,
+            "Scuba Zombie": 9,
+            "Knight Drowned": 2
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/23/waves/0",
+          "source_notes": "FRZ:石剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 29,
+          "mob_quotas": {
+            "Tank Drowned": 9,
+            "Scuba Zombie": 9,
+            "Drowned Wolf": 9,
+            "Knight Drowned": 2
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/23/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Tank Drowned": 2,
+            "Scuba Zombie": 9,
+            "Drowned Wolf": 9,
+            "Knight Drowned": 7
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/23/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 78,
+      "composition_certified": false
+    },
+    {
+      "round": 25,
+      "scheduled_count_sum": 83,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Tank Drowned": 8,
+            "Knight Drowned": 6,
+            "Fly Zombie": 9
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/24/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 27,
+          "mob_quotas": {
+            "Tank Zombie": 2,
+            "Bomb": 9,
+            "Scuba Zombie": 7,
+            "Drowned Wolf": 9
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Bomb": "prison_bomb_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/24/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 29,
+          "mob_quotas": {
+            "Tank Drowned": 9,
+            "Knight Drowned": 8,
+            "Fly Pigman": 8,
+            "Nurse Zombie": 4
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Pigman": "prison_fly_pigman_base",
+            "Nurse Zombie": "prison_nurse_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/24/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Pigman",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Nurse Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 83,
+      "composition_certified": false
+    },
+    {
+      "round": 26,
+      "scheduled_count_sum": 84,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 32,
+          "mob_quotas": {
+            "Prisoner Zombie": 4,
+            "Human Zombie": 3,
+            "Basketball Zombie": 10,
+            "Knight Drowned": 6,
+            "Fly Zombie": 9
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+            "Human Zombie": "prison_human_zombie_stone_chain_chest",
+            "Basketball Zombie": "prison_basketball_zombie_base",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/25/waves/0",
+          "source_notes": "PZ:鉄剣,D靴HZ:石鍬,鎖胴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Human Zombie",
+              "count": 3,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Basketball Zombie",
+              "count": 9,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 5,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Tank Drowned": 16,
+            "Drowned Wolf": 2,
+            "Knight Drowned": 4
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/25/waves/1",
+          "source_notes": "PZ:鉄剣,D靴HZ:石鍬,鎖胴",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 14,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Tank Drowned": 4,
+            "Drowned Wolf": 4,
+            "Fly Pigman": 16,
+            "Nurse Zombie": 2
+          },
+          "equipment_variants": {
+            "Tank Drowned": "prison_tank_drowned_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Fly Pigman": "prison_fly_pigman_base",
+            "Nurse Zombie": "prison_nurse_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/25/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Drowned",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Pigman",
+              "count": 14,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Nurse Zombie",
+              "count": 2,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 84,
+      "composition_certified": false
+    },
+    {
+      "round": 27,
+      "scheduled_count_sum": 92,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 22,
+          "mob_quotas": {
+            "Prisoner Zombie": 7,
+            "Frost Zombie": 8,
+            "Fly Zombie": 7
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/26/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 500,
+          "scheduled_count": 26,
+          "mob_quotas": {
+            "Bomb": 7,
+            "Frost Zombie": 8,
+            "Knight Drowned": 2,
+            "Fly Zombie": 9
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/26/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 900,
+          "scheduled_count": 44,
+          "mob_quotas": {
+            "Tank Zombie": 7,
+            "Scuba Zombie": 14,
+            "Drowned Wolf": 14,
+            "Knight Drowned": 9
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/26/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 6,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 92,
+      "composition_certified": false
+    },
+    {
+      "round": 28,
+      "scheduled_count_sum": 95,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 21,
+          "mob_quotas": {
+            "Bomb": 4,
+            "Frost Zombie": 8,
+            "Fly Zombie": 9
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/27/waves/0",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 18,
+          "mob_quotas": {
+            "Frost Zombie": 8,
+            "Knight Drowned": 2,
+            "Fly Zombie": 8
+          },
+          "equipment_variants": {
+            "Frost Zombie": "prison_frost_zombie_stone",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/27/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 7,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 1000,
+          "scheduled_count": 56,
+          "mob_quotas": {
+            "Prisoner Zombie": 14,
+            "Tank Zombie": 12,
+            "Scuba Zombie": 12,
+            "Drowned Wolf": 9,
+            "Knight Drowned": 9
+          },
+          "equipment_variants": {
+            "Prisoner Zombie": "prison_prisoner_zombie_iron_diamond_boots",
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/27/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Prisoner Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 95,
+      "composition_certified": false
+    },
+    {
+      "round": 29,
+      "scheduled_count_sum": 108,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 24,
+          "mob_quotas": {
+            "Bomb": 9,
+            "Frost Zombie": 15
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_diamond"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/28/waves/0",
+          "source_notes": "FRZ:D剣",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 13,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 2,
+          "tick": 600,
+          "scheduled_count": 32,
+          "mob_quotas": {
+            "Bomb": 9,
+            "Frost Zombie": 12,
+            "Knight Drowned": 2,
+            "Fly Zombie": 9
+          },
+          "equipment_variants": {
+            "Bomb": "prison_bomb_base",
+            "Frost Zombie": "prison_frost_zombie_diamond",
+            "Knight Drowned": "prison_knight_drowned_base",
+            "Fly Zombie": "prison_fly_zombie_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/28/waves/1",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Bomb",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Frost Zombie",
+              "count": 10,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Fly Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        },
+        {
+          "wave": 3,
+          "tick": 1100,
+          "scheduled_count": 52,
+          "mob_quotas": {
+            "Tank Zombie": 9,
+            "Shady Skeleton": 2,
+            "Bomb": 4,
+            "Scuba Zombie": 14,
+            "Drowned Wolf": 14,
+            "Knight Drowned": 9
+          },
+          "equipment_variants": {
+            "Tank Zombie": "prison_tank_zombie_base",
+            "Shady Skeleton": "prison_shady_skeleton_base",
+            "Bomb": "prison_bomb_base",
+            "Scuba Zombie": "prison_scuba_zombie_base",
+            "Drowned Wolf": "prison_drowned_wolf_base",
+            "Knight Drowned": "prison_knight_drowned_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/28/waves/2",
+          "source_notes": "",
+          "source_mobs": [
+            {
+              "name_as_stated": "Tank Zombie",
+              "count": 8,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Shady Skeleton",
+              "count": 2,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Bomb",
+              "count": 4,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Scuba Zombie",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Drowned Wolf",
+              "count": 12,
+              "subset_as_stated": null
+            },
+            {
+              "name_as_stated": "Knight Drowned",
+              "count": 8,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": null,
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 108,
+      "composition_certified": false
+    },
+    {
+      "round": 30,
+      "scheduled_count_sum": 1,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "scheduled_count": 1,
+          "mob_quotas": {
+            "Warden": 1
+          },
+          "equipment_variants": {
+            "Warden": "prison_warden_base"
+          },
+          "equipment_variant_quotas": {},
+          "source_prefixes": [
+            "BOSS"
+          ],
+          "source_pointer": "docs/research/prison/extracted/normal-wave-candidates.json#/rounds/29/waves/0",
+          "source_notes": "(召喚)",
+          "source_mobs": [
+            {
+              "name_as_stated": "Warden",
+              "count": 1,
+              "subset_as_stated": null
+            }
+          ],
+          "dynamic_children_as_stated": "+12x",
+          "composition_origin": "Working inference: floor each Normal equipment subgroup * 6/5; preserve named boss quota except source RIP R30 two Wardens.",
+          "source_mobs_origin": "Retained source_mobs field describes the Normal template only, not a Hard/RIP per-wave transcription."
+        }
+      ],
+      "source_total_as_stated": 1,
+      "composition_certified": false
+    }
+  ],
+  "source_files": [
+    {
+      "path": "docs/implementation-kit/prison/data/rounds-designed-normal.json",
+      "sha256": "f38aa96b854295ffe8641c28ec38db2b109916ee15643418cf8b255123e9faaf"
+    },
+    {
+      "path": "docs/research/prison/extracted/kr-round-and-health-candidates.json",
+      "sha256": "b9c0542e5151bf6026e832dee0dc49e2da909f51c8fcdf421ccf66cc51a3fe74"
+    },
+    {
+      "path": "docs/research/prison/extracted/difficulty-wave-hypotheses.json",
+      "sha256": "01b3aa70663c7075d136c65c0a3b63e67bd8585eecaea73355bc09e7412516a7"
+    },
+    {
+      "path": "docs/research/prison/extracted/hard-rip-video-sources.json",
+      "sha256": "77c59b622dabf4b3b7d32bf87064c558756dc398d1f46ff65e78640defff5b53"
+    },
+    {
+      "path": "docs/research/prison/sources/nmz-wave_times.json",
+      "sha256": "e2a03070f5e9ef1eddd2a2e6914148c79a90825f88896c06f56c166343819aa5"
+    }
+  ],
+  "source_round_total_comparisons": [
+    {
+      "round": 1,
+      "adopted_total": 8,
+      "source_total": 8
+    },
+    {
+      "round": 2,
+      "adopted_total": 10,
+      "source_total": 10
+    },
+    {
+      "round": 3,
+      "adopted_total": 14,
+      "source_total": 14
+    },
+    {
+      "round": 4,
+      "adopted_total": 15,
+      "source_total": 15
+    },
+    {
+      "round": 5,
+      "adopted_total": 16,
+      "source_total": 16
+    },
+    {
+      "round": 6,
+      "adopted_total": 16,
+      "source_total": 16
+    },
+    {
+      "round": 7,
+      "adopted_total": 21,
+      "source_total": 21
+    },
+    {
+      "round": 8,
+      "adopted_total": 23,
+      "source_total": 23
+    },
+    {
+      "round": 9,
+      "adopted_total": 24,
+      "source_total": 24
+    },
+    {
+      "round": 10,
+      "adopted_total": 17,
+      "source_total": 17
+    },
+    {
+      "round": 11,
+      "adopted_total": 30,
+      "source_total": 30
+    },
+    {
+      "round": 12,
+      "adopted_total": 35,
+      "source_total": 35
+    },
+    {
+      "round": 13,
+      "adopted_total": 31,
+      "source_total": 31
+    },
+    {
+      "round": 14,
+      "adopted_total": 34,
+      "source_total": 34
+    },
+    {
+      "round": 15,
+      "adopted_total": 45,
+      "source_total": 45
+    },
+    {
+      "round": 16,
+      "adopted_total": 45,
+      "source_total": 45
+    },
+    {
+      "round": 17,
+      "adopted_total": 48,
+      "source_total": 48
+    },
+    {
+      "round": 18,
+      "adopted_total": 46,
+      "source_total": 46
+    },
+    {
+      "round": 19,
+      "adopted_total": 61,
+      "source_total": 61
+    },
+    {
+      "round": 20,
+      "adopted_total": 43,
+      "source_total": 43
+    },
+    {
+      "round": 21,
+      "adopted_total": 70,
+      "source_total": 70
+    },
+    {
+      "round": 22,
+      "adopted_total": 78,
+      "source_total": 78
+    },
+    {
+      "round": 23,
+      "adopted_total": 72,
+      "source_total": 72
+    },
+    {
+      "round": 24,
+      "adopted_total": 78,
+      "source_total": 78
+    },
+    {
+      "round": 25,
+      "adopted_total": 83,
+      "source_total": 83
+    },
+    {
+      "round": 26,
+      "adopted_total": 84,
+      "source_total": 84
+    },
+    {
+      "round": 27,
+      "adopted_total": 92,
+      "source_total": 92
+    },
+    {
+      "round": 28,
+      "adopted_total": 95,
+      "source_total": 95
+    },
+    {
+      "round": 29,
+      "adopted_total": 108,
+      "source_total": 108
+    },
+    {
+      "round": 30,
+      "adopted_total": 1,
+      "source_total": 1
+    }
+  ],
+  "adopted_choices": [
+    "Normal wave times adopted; fixed community helper independently matches all30 Normal timer rows but does not prove difficulty-specific timing.",
+    "Equipment subgroup scaling matches source totals in29of30 rounds before adjustment. This supports a working allocation, not source certification of each wave.",
+    "R7 adds one Zombie Wolf to the last wave. Hard21/RIP26 totals are video-confirmed; exact additional family is a selected working value.",
+    "Appearance progression follows the Normal equipment bindings; Hard/RIP-specific wardrobe timings are not independently certified.",
+    "Normal source_mobs/notes/pointers remain provenance of the derivation, not a direct transcript of this difficulty."
+  ],
+  "full_profile_compiled": false,
+  "original_per_wave_compositions_certified": false,
+  "released": false
+}

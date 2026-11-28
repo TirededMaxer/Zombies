@@ -1,0 +1,2260 @@
+{
+  "difficulty": "rip",
+  "source": "https://pastebin.com/2zkTRprC",
+  "source_date": "Normal paste displays 2023-10-15; Hard/RIP paste dates not yet verified; no server build ID",
+  "status": "community_recorded_quotas_and_attributes; runtime not yet integrated",
+  "child_rule": "Spawns lines are separate parent-child evidence, excluded from primary quotas; exact trigger/interval comes from mechanic evidence",
+  "rounds": [
+    {
+      "round": 1,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 1,
+            "Slime": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 7
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Slime Zombie": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 6
+        }
+      ],
+      "scheduled_count_sum": 13
+    },
+    {
+      "round": 2,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 4,
+            "Slime": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 8
+        }
+      ],
+      "scheduled_count_sum": 20
+    },
+    {
+      "round": 3,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 4,
+            "Slime": 4,
+            "Witch": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 15
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 4,
+            "Slime": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 10
+        }
+      ],
+      "scheduled_count_sum": 25
+    },
+    {
+      "round": 4,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 7
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 2,
+            "Slime": 3,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 2,
+            "Slime": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 8
+        }
+      ],
+      "scheduled_count_sum": 27
+    },
+    {
+      "round": 5,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 4,
+            "Werewolf": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 4,
+            "Werewolf": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 6
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 4,
+            "Werewolf": 2,
+            "Lily": 1
+          },
+          "spawn_children": [
+            {
+              "parent": "Lily",
+              "mob": "Ellie",
+              "count_per_parent": 3,
+              "source_line": 57,
+              "attributes": {
+                "attack_attribute": 4.0,
+                "health": 65.0,
+                "movement_attribute": 0.39,
+                "armor_points": 0.0,
+                "strength_as_recorded": 35
+              }
+            }
+          ],
+          "scheduled_count": 7
+        }
+      ],
+      "scheduled_count_sum": 19
+    },
+    {
+      "round": 6,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Slime Zombie": 2,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 10
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Slime Zombie": 2,
+            "Slime": 4,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 3,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 7
+        }
+      ],
+      "scheduled_count_sum": 30
+    },
+    {
+      "round": 7,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 4,
+            "Slime": 3,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 11
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 4,
+            "Slime": 3,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 11
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 3,
+            "Slime": 3,
+            "Witch": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 10
+        }
+      ],
+      "scheduled_count_sum": 32
+    },
+    {
+      "round": 8,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 4,
+            "Empowered Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 10
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 4,
+            "Empowered Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 10
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Pig Zombie": 3,
+            "Empowered Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 9
+        }
+      ],
+      "scheduled_count_sum": 29
+    },
+    {
+      "round": 9,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 4,
+            "Slime": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 11
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 4,
+            "Slime": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 11
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "SLIME"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 4,
+            "Slime": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 11
+        }
+      ],
+      "scheduled_count_sum": 33
+    },
+    {
+      "round": 10,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Slime Zombie": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 11
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Witch": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Slime Zombie": 5,
+            "Witch": 8,
+            "King Slime": 2
+          },
+          "spawn_children": [
+            {
+              "parent": "King Slime",
+              "mob": "Slime",
+              "count_per_parent": 1,
+              "source_line": 123,
+              "attributes": {
+                "attack_attribute": 0.0,
+                "health": 9.0,
+                "movement_attribute": 0.39,
+                "armor_points": 0.0
+              }
+            }
+          ],
+          "scheduled_count": 15
+        }
+      ],
+      "scheduled_count_sum": 38
+    },
+    {
+      "round": 11,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        }
+      ],
+      "scheduled_count_sum": 36
+    },
+    {
+      "round": 12,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        }
+      ],
+      "scheduled_count_sum": 36
+    },
+    {
+      "round": 13,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 6,
+            "Wither Skeleton": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 6,
+            "Wither Skeleton": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 6,
+            "Wither Skeleton": 6
+          },
+          "spawn_children": [],
+          "scheduled_count": 12
+        }
+      ],
+      "scheduled_count_sum": 36
+    },
+    {
+      "round": 14,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 9
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Witch": 5,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Witch": 5,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        }
+      ],
+      "scheduled_count_sum": 37
+    },
+    {
+      "round": 15,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 10,
+            "Werewolf": 3,
+            "King Slime": 3
+          },
+          "spawn_children": [
+            {
+              "parent": "King Slime",
+              "mob": "Slime",
+              "count_per_parent": 1,
+              "source_line": 176,
+              "attributes": {
+                "attack_attribute": 0.0,
+                "health": 9.0,
+                "movement_attribute": 0.39,
+                "armor_points": 0.0
+              }
+            }
+          ],
+          "scheduled_count": 16
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 10,
+            "Werewolf": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 10,
+            "Werewolf": 3
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        }
+      ],
+      "scheduled_count_sum": 42
+    },
+    {
+      "round": 16,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 5,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        }
+      ],
+      "scheduled_count_sum": 39
+    },
+    {
+      "round": 17,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Witch": 6,
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 16
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Witch": 6,
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 16
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Witch": 6,
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 16
+        }
+      ],
+      "scheduled_count_sum": 48
+    },
+    {
+      "round": 18,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 4,
+            "Empowered Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 4,
+            "Empowered Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Pig Zombie": 4,
+            "Empowered Zombie": 2
+          },
+          "spawn_children": [],
+          "scheduled_count": 13
+        }
+      ],
+      "scheduled_count_sum": 39
+    },
+    {
+      "round": 19,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 7,
+            "Wither Skeleton": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 7,
+            "Wither Skeleton": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Wither Zombie": 7,
+            "Wither Skeleton": 7
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        }
+      ],
+      "scheduled_count_sum": 42
+    },
+    {
+      "round": 20,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Wither Zombie": 4,
+            "Wither Skeleton": 5,
+            "Wither": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 14
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "WITHER_SKELETON",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie": 4,
+            "Wither Zombie": 5,
+            "Wither Skeleton": 5,
+            "Wither": 1
+          },
+          "spawn_children": [],
+          "scheduled_count": 15
+        }
+      ],
+      "scheduled_count_sum": 43
+    },
+    {
+      "round": 21,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 6,
+            "Invisible Zombie": 12
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 6,
+            "Invisible Zombie": 12
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 6,
+            "Invisible Zombie": 12
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        }
+      ],
+      "scheduled_count_sum": 54
+    },
+    {
+      "round": 22,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Creeper": 5,
+            "Charged Creeper": 13
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Creeper": 5,
+            "Charged Creeper": 13
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Creeper": 5,
+            "Charged Creeper": 13
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        }
+      ],
+      "scheduled_count_sum": 54
+    },
+    {
+      "round": 23,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 9,
+            "Charged Creeper": 9
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 9,
+            "Charged Creeper": 9
+          },
+          "spawn_children": [],
+          "scheduled_count": 18
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 8,
+            "Charged Creeper": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 16
+        }
+      ],
+      "scheduled_count_sum": 52
+    },
+    {
+      "round": 24,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 9,
+            "Herobrine's Minion": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 17
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 9,
+            "Herobrine's Minion": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 17
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 9,
+            "Herobrine's Minion": 8
+          },
+          "spawn_children": [],
+          "scheduled_count": 17
+        }
+      ],
+      "scheduled_count_sum": 51
+    },
+    {
+      "round": 25,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 15,
+            "Werewolf": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 20
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 16,
+            "Werewolf": 5
+          },
+          "spawn_children": [],
+          "scheduled_count": 21
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie Wolf": 15,
+            "Werewolf": 5,
+            "King Slime": 5
+          },
+          "spawn_children": [
+            {
+              "parent": "King Slime",
+              "mob": "Slime",
+              "count_per_parent": 1,
+              "source_line": 308,
+              "attributes": {
+                "attack_attribute": 0.0,
+                "health": 14.0,
+                "movement_attribute": 0.39,
+                "armor_points": 0.0
+              }
+            }
+          ],
+          "scheduled_count": 25
+        }
+      ],
+      "scheduled_count_sum": 66
+    },
+    {
+      "round": 26,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Herobrine's Minion": 15
+          },
+          "spawn_children": [],
+          "scheduled_count": 15
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Herobrine's Minion": 15
+          },
+          "spawn_children": [],
+          "scheduled_count": 15
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Herobrine's Minion": 15
+          },
+          "spawn_children": [],
+          "scheduled_count": 15
+        }
+      ],
+      "scheduled_count_sum": 45
+    },
+    {
+      "round": 27,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 10,
+            "Herobrine's Minion": 10
+          },
+          "spawn_children": [],
+          "scheduled_count": 20
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 10,
+            "Herobrine's Minion": 10
+          },
+          "spawn_children": [],
+          "scheduled_count": 20
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 10,
+            "Herobrine's Minion": 10
+          },
+          "spawn_children": [],
+          "scheduled_count": 20
+        }
+      ],
+      "scheduled_count_sum": 60
+    },
+    {
+      "round": 28,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 10,
+            "Pig Zombie": 12,
+            "Empowered Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 26
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 10,
+            "Pig Zombie": 12,
+            "Empowered Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 26
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW"
+          ],
+          "mob_quotas": {
+            "Zombie": 10,
+            "Pig Zombie": 12,
+            "Empowered Zombie": 4
+          },
+          "spawn_children": [],
+          "scheduled_count": 26
+        }
+      ],
+      "scheduled_count_sum": 78
+    },
+    {
+      "round": 29,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 9,
+            "Charged Creeper": 9,
+            "Herobrine's Minion": 9
+          },
+          "spawn_children": [],
+          "scheduled_count": 27
+        },
+        {
+          "wave": 2,
+          "tick": 480,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 9,
+            "Charged Creeper": 9,
+            "Herobrine's Minion": 9
+          },
+          "spawn_children": [],
+          "scheduled_count": 27
+        },
+        {
+          "wave": 3,
+          "tick": 760,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Invisible Zombie": 9,
+            "Charged Creeper": 9,
+            "Herobrine's Minion": 9
+          },
+          "spawn_children": [],
+          "scheduled_count": 27
+        }
+      ],
+      "scheduled_count_sum": 81
+    },
+    {
+      "round": 30,
+      "waves": [
+        {
+          "wave": 1,
+          "tick": 200,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 10,
+            "Herobrine's Minion": 10,
+            "Herobrine": 1
+          },
+          "spawn_children": [
+            {
+              "parent": "Herobrine",
+              "mob": "Invisible Zombie",
+              "count_per_parent": 1,
+              "source_line": 363,
+              "attributes": {
+                "attack_attribute": 3.0,
+                "health": 40.0,
+                "movement_attribute": 0.34,
+                "armor_points": 2.0,
+                "invisibility_as_recorded": 0,
+                "equipment_as_recorded": "a player skull"
+              }
+            },
+            {
+              "parent": "Herobrine",
+              "mob": "Herobrine's Minion",
+              "count_per_parent": 1,
+              "source_line": 364,
+              "attributes": {
+                "attack_attribute": 3.0,
+                "health": 60.0,
+                "movement_attribute": 0.33,
+                "armor_points": 8.0,
+                "strength_as_recorded": 10,
+                "equipment_as_recorded": "a player skull + black leather armour",
+                "hand_as_recorded": "a diamond sword"
+              }
+            }
+          ],
+          "scheduled_count": 28
+        },
+        {
+          "wave": 2,
+          "tick": 440,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM",
+            "BOSS"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 10,
+            "Herobrine's Minion": 10,
+            "Herobrine": 1
+          },
+          "spawn_children": [
+            {
+              "parent": "Herobrine",
+              "mob": "Invisible Zombie",
+              "count_per_parent": 1,
+              "source_line": 370,
+              "attributes": {
+                "attack_attribute": 3.0,
+                "health": 40.0,
+                "movement_attribute": 0.34,
+                "armor_points": 2.0,
+                "invisibility_as_recorded": 0,
+                "equipment_as_recorded": "a player skull"
+              }
+            },
+            {
+              "parent": "Herobrine",
+              "mob": "Herobrine's Minion",
+              "count_per_parent": 1,
+              "source_line": 371,
+              "attributes": {
+                "attack_attribute": 3.0,
+                "health": 60.0,
+                "movement_attribute": 0.33,
+                "armor_points": 8.0,
+                "strength_as_recorded": 10,
+                "equipment_as_recorded": "a player skull + black leather armour",
+                "hand_as_recorded": "a diamond sword"
+              }
+            }
+          ],
+          "scheduled_count": 28
+        },
+        {
+          "wave": 3,
+          "tick": 680,
+          "source_prefixes": [
+            "WINDOW",
+            "HBM"
+          ],
+          "mob_quotas": {
+            "Zombie": 7,
+            "Invisible Zombie": 10,
+            "Herobrine's Minion": 10
+          },
+          "spawn_children": [],
+          "scheduled_count": 27
+        }
+      ],
+      "scheduled_count_sum": 83
+    }
+  ],
+  "attribute_deltas": [
+    {
+      "mob": "Zombie",
+      "round": 1,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 25.0,
+        "movement_attribute": 0.26,
+        "armor_points": 2.0,
+        "strength_as_recorded": 11
+      },
+      "source_line": 5,
+      "verbatim": "attack damage 3.0, health 25.0, speed 0.26, armour 2.0, has strength 11"
+    },
+    {
+      "mob": "Slime Zombie",
+      "round": 1,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 27.0,
+        "movement_attribute": 0.31,
+        "armor_points": 8.0,
+        "strength_as_recorded": 10,
+        "equipment_as_recorded": "player skull + lime leather armour",
+        "hand_as_recorded": "a slimeball (unbreaking 1)"
+      },
+      "source_line": 6,
+      "verbatim": "attack damage 3.0, health 27.0, speed 0.31, armour 8.0, wears player skull + lime leather armour, holds a slimeball (unbreaking 1), has strength 10"
+    },
+    {
+      "mob": "Slime",
+      "round": 1,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 0.0,
+        "health": 9.0,
+        "movement_attribute": 0.39,
+        "armor_points": 0.0
+      },
+      "source_line": 7,
+      "verbatim": "attack damage 0.0, health 9.0, speed 0.39, armour 0.0"
+    },
+    {
+      "mob": "Zombie",
+      "round": 2,
+      "wave": 2,
+      "child_of": null,
+      "fields": {
+        "armor_points": 4.0,
+        "strength_as_recorded": 8,
+        "equipment_as_recorded": "black leather leggings"
+      },
+      "source_line": 18,
+      "verbatim": "armour 4.0, wears black leather leggings, has strength 8"
+    },
+    {
+      "mob": "Witch",
+      "round": 3,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 2.0,
+        "health": 25.0,
+        "movement_attribute": 0.26,
+        "armor_points": 0.0
+      },
+      "source_line": 26,
+      "verbatim": "attack damage 2.0, health 25.0, speed 0.26, armour 0.0"
+    },
+    {
+      "mob": "Zombie",
+      "round": 4,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "hand_as_recorded": "a wooden axe"
+      },
+      "source_line": 34,
+      "verbatim": "holds a wooden axe"
+    },
+    {
+      "mob": "Slime Zombie",
+      "round": 4,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.32,
+        "strength_as_recorded": 25
+      },
+      "source_line": 35,
+      "verbatim": "speed 0.32, has strength 25"
+    },
+    {
+      "mob": "Zombie Wolf",
+      "round": 5,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 4.0,
+        "health": 21.0,
+        "movement_attribute": 0.37,
+        "armor_points": 0.0,
+        "strength_as_recorded": 5
+      },
+      "source_line": 48,
+      "verbatim": "attack damage 4.0, health 21.0, speed 0.37, armour 0.0, has strength 5"
+    },
+    {
+      "mob": "Werewolf",
+      "round": 5,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 50.0,
+        "movement_attribute": 0.32,
+        "armor_points": 8.0,
+        "strength_as_recorded": 10,
+        "equipment_as_recorded": "player skull + grey leather armour",
+        "hand_as_recorded": "a stone sword"
+      },
+      "source_line": 49,
+      "verbatim": "attack damage 3.0, health 50.0, speed 0.32, armour 8.0, wears player skull + grey leather armour, holds a stone sword, has strength 10"
+    },
+    {
+      "mob": "Lily",
+      "round": 5,
+      "wave": 3,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 145.0,
+        "movement_attribute": 0.33,
+        "armor_points": 12.0,
+        "strength_as_recorded": 0,
+        "equipment_as_recorded": "player skull + chain armour",
+        "hand_as_recorded": "an iron sword"
+      },
+      "source_line": 56,
+      "verbatim": "attack damage 3.0, health 145.0, speed 0.33, armour 12.0, wears player skull + chain armour, holds an iron sword, has strength 0"
+    },
+    {
+      "mob": "Ellie",
+      "round": 5,
+      "wave": 3,
+      "child_of": "Lily",
+      "fields": {
+        "attack_attribute": 4.0,
+        "health": 65.0,
+        "movement_attribute": 0.39,
+        "armor_points": 0.0,
+        "strength_as_recorded": 35
+      },
+      "source_line": 57,
+      "verbatim": "attack damage 4.0, health 65.0, speed 0.39, armour 0.0, has strength 35"
+    },
+    {
+      "mob": "Zombie",
+      "round": 6,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "armor_points": 7.0,
+        "strength_as_recorded": 9,
+        "equipment_as_recorded": "black leather chestplate and leggings"
+      },
+      "source_line": 61,
+      "verbatim": "armour 7.0, wears black leather chestplate and leggings, has strength 9"
+    },
+    {
+      "mob": "Slime Zombie",
+      "round": 7,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.33,
+        "strength_as_recorded": 32
+      },
+      "source_line": 75,
+      "verbatim": "speed 0.33, has strength 32"
+    },
+    {
+      "mob": "Zombie",
+      "round": 8,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "armor_points": 8.0,
+        "strength_as_recorded": 11,
+        "equipment_as_recorded": "black leather armour (no helm)"
+      },
+      "source_line": 89,
+      "verbatim": "armour 8.0, wears black leather armour (no helm), has strength 11"
+    },
+    {
+      "mob": "Pig Zombie",
+      "round": 8,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 5.0,
+        "health": 25.0,
+        "movement_attribute": 0.36,
+        "armor_points": 11.0,
+        "strength_as_recorded": 7,
+        "equipment_as_recorded": "gold armour (no helm)",
+        "hand_as_recorded": "a gold sword"
+      },
+      "source_line": 90,
+      "verbatim": "attack damage 5.0, health 25.0, speed 0.36, armour 11.0, wears gold armour (no helm), holds a gold sword, has strength 7"
+    },
+    {
+      "mob": "Empowered Zombie",
+      "round": 8,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 25.0,
+        "movement_attribute": 0.31,
+        "armor_points": 8.0,
+        "strength_as_recorded": 15,
+        "equipment_as_recorded": "red leather armour (no helm)",
+        "hand_as_recorded": "a diamond sword"
+      },
+      "source_line": 91,
+      "verbatim": "attack damage 3.0, health 25.0, speed 0.31, armour 8.0, wears red leather armour (no helm), holds a diamond sword, has strength 15"
+    },
+    {
+      "mob": "Zombie",
+      "round": 10,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.27,
+        "strength_as_recorded": 12,
+        "hand_as_recorded": "a stone axe"
+      },
+      "source_line": 114,
+      "verbatim": "speed 0.27, holds a stone axe, has strength 12"
+    },
+    {
+      "mob": "King Slime",
+      "round": 10,
+      "wave": 3,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 405.0,
+        "movement_attribute": 0.32,
+        "armor_points": 8.0,
+        "strength_as_recorded": 30,
+        "equipment_as_recorded": "player skull + lime leather armour"
+      },
+      "source_line": 122,
+      "verbatim": "attack damage 3.0, health 405.0, speed 0.32, armour 8.0, wears player skull + lime leather armour, has strength 30"
+    },
+    {
+      "mob": "Zombie",
+      "round": 11,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 28.0,
+        "movement_attribute": 0.28,
+        "armor_points": 10.0,
+        "equipment_as_recorded": "chain chestplate + black leather armour (no helm)"
+      },
+      "source_line": 127,
+      "verbatim": "health 28.0, speed 0.28, armour 10.0, wears chain chestplate + black leather armour (no helm)"
+    },
+    {
+      "mob": "Wither Zombie",
+      "round": 11,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 28.0,
+        "movement_attribute": 0.35,
+        "armor_points": 8.0,
+        "strength_as_recorded": 20,
+        "equipment_as_recorded": "player skull + black leather armour",
+        "hand_as_recorded": "a diamond sword"
+      },
+      "source_line": 128,
+      "verbatim": "attack damage 3.0, health 28.0, speed 0.35, armour 8.0, wears player skull + black leather armour, holds a diamond sword, has strength 20"
+    },
+    {
+      "mob": "Zombie",
+      "round": 12,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "strength_as_recorded": 13,
+        "hand_as_recorded": "an iron axe"
+      },
+      "source_line": 138,
+      "verbatim": "holds an iron axe, has strength 13"
+    },
+    {
+      "mob": "Wither Skeleton",
+      "round": 12,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 2.0,
+        "health": 48.0,
+        "movement_attribute": 0.34,
+        "armor_points": 13.0,
+        "strength_as_recorded": 20,
+        "equipment_as_recorded": "pumpkin + iron armour",
+        "hand_as_recorded": "a stone sword"
+      },
+      "source_line": 139,
+      "verbatim": "attack damage 2.0, health 48.0, speed 0.34, armour 13.0, wears pumpkin + iron armour, holds a stone sword, has strength 20"
+    },
+    {
+      "mob": "Witch",
+      "round": 14,
+      "wave": 2,
+      "child_of": null,
+      "fields": {
+        "health": 28.0
+      },
+      "source_line": 164,
+      "verbatim": "health 28.0"
+    },
+    {
+      "mob": "Zombie Wolf",
+      "round": 15,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 28.0,
+        "movement_attribute": 0.39,
+        "strength_as_recorded": 35
+      },
+      "source_line": 173,
+      "verbatim": "health 28.0, speed 0.39, has strength 35"
+    },
+    {
+      "mob": "Werewolf",
+      "round": 15,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 53.0,
+        "strength_as_recorded": 10
+      },
+      "source_line": 174,
+      "verbatim": "health 53.0, has strength 10"
+    },
+    {
+      "mob": "King Slime",
+      "round": 15,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 408.0
+      },
+      "source_line": 175,
+      "verbatim": "health 408.0"
+    },
+    {
+      "mob": "Zombie",
+      "round": 16,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.29,
+        "armor_points": 12.0,
+        "strength_as_recorded": 15,
+        "equipment_as_recorded": "chain armour (no helm)"
+      },
+      "source_line": 186,
+      "verbatim": "speed 0.29, armour 12.0, wears chain armour (no helm), has strength 15"
+    },
+    {
+      "mob": "Wither Zombie",
+      "round": 16,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "strength_as_recorded": 20
+      },
+      "source_line": 187,
+      "verbatim": "has strength 20"
+    },
+    {
+      "mob": "Zombie",
+      "round": 18,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.3,
+        "armor_points": 13.0,
+        "strength_as_recorded": 16,
+        "equipment_as_recorded": "iron chestplate + chain armour (no helm)"
+      },
+      "source_line": 214,
+      "verbatim": "speed 0.3, armour 13.0, wears iron chestplate + chain armour (no helm), has strength 16"
+    },
+    {
+      "mob": "Pig Zombie",
+      "round": 18,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 30.0,
+        "movement_attribute": 0.35,
+        "strength_as_recorded": 9
+      },
+      "source_line": 215,
+      "verbatim": "health 30.0, speed 0.35, has strength 9"
+    },
+    {
+      "mob": "Empowered Zombie",
+      "round": 18,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 28.0,
+        "movement_attribute": 0.33,
+        "strength_as_recorded": 22
+      },
+      "source_line": 216,
+      "verbatim": "health 28.0, speed 0.33, has strength 22"
+    },
+    {
+      "mob": "Zombie",
+      "round": 20,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.31,
+        "armor_points": 15.0,
+        "strength_as_recorded": 17,
+        "equipment_as_recorded": "iron armour (no helm)"
+      },
+      "source_line": 239,
+      "verbatim": "speed 0.31, armour 15.0, wears iron armour (no helm), has strength 17"
+    },
+    {
+      "mob": "Wither",
+      "round": 20,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 2.0,
+        "health": 1908.0,
+        "movement_attribute": 0.63,
+        "armor_points": 4.0
+      },
+      "source_line": 242,
+      "verbatim": "attack damage 2.0, health 1908.0, speed 0.63, armour 4.0"
+    },
+    {
+      "mob": "Zombie",
+      "round": 21,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 30.0
+      },
+      "source_line": 255,
+      "verbatim": "health 30.0"
+    },
+    {
+      "mob": "Invisible Zombie",
+      "round": 21,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 40.0,
+        "movement_attribute": 0.34,
+        "armor_points": 2.0,
+        "invisibility_as_recorded": 0,
+        "equipment_as_recorded": "a player skull"
+      },
+      "source_line": 256,
+      "verbatim": "attack damage 3.0, health 40.0, speed 0.34, armour 2.0, wears a player skull, has invisibility 0 + strength 60"
+    },
+    {
+      "mob": "Creeper",
+      "round": 22,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 2.0,
+        "health": 30.0,
+        "movement_attribute": 0.31,
+        "armor_points": 0.0
+      },
+      "source_line": 266,
+      "verbatim": "attack damage 2.0, health 30.0, speed 0.31, armour 0.0"
+    },
+    {
+      "mob": "Charged Creeper",
+      "round": 22,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 2.0,
+        "health": 30.0,
+        "movement_attribute": 0.31,
+        "armor_points": 0.0,
+        "strength_as_recorded": 60
+      },
+      "source_line": 267,
+      "verbatim": "attack damage 2.0, health 30.0, speed 0.31, armour 0.0, has strength 60"
+    },
+    {
+      "mob": "Zombie",
+      "round": 24,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.32
+      },
+      "source_line": 288,
+      "verbatim": "speed 0.32"
+    },
+    {
+      "mob": "Herobrine's Minion",
+      "round": 24,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 60.0,
+        "movement_attribute": 0.33,
+        "armor_points": 8.0,
+        "strength_as_recorded": 10,
+        "equipment_as_recorded": "a player skull + black leather armour",
+        "hand_as_recorded": "a diamond sword"
+      },
+      "source_line": 289,
+      "verbatim": "attack damage 3.0, health 60.0, speed 0.33, armour 8.0, wears a player skull + black leather armour, holds a diamond sword, has strength 10"
+    },
+    {
+      "mob": "Zombie Wolf",
+      "round": 25,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 38.0,
+        "movement_attribute": 0.47,
+        "strength_as_recorded": 44
+      },
+      "source_line": 299,
+      "verbatim": "health 38.0, speed 0.47, has strength 44"
+    },
+    {
+      "mob": "Werewolf",
+      "round": 25,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 70.0,
+        "movement_attribute": 0.33,
+        "strength_as_recorded": 16
+      },
+      "source_line": 300,
+      "verbatim": "health 70.0, speed 0.33, has strength 16"
+    },
+    {
+      "mob": "King Slime",
+      "round": 25,
+      "wave": 3,
+      "child_of": null,
+      "fields": {
+        "health": 410.0
+      },
+      "source_line": 307,
+      "verbatim": "health 410.0"
+    },
+    {
+      "mob": "Slime",
+      "round": 25,
+      "wave": 3,
+      "child_of": "King Slime",
+      "fields": {
+        "health": 14.0
+      },
+      "source_line": 308,
+      "verbatim": "health 14.0"
+    },
+    {
+      "mob": "Zombie",
+      "round": 28,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.33,
+        "strength_as_recorded": 19
+      },
+      "source_line": 331,
+      "verbatim": "speed 0.33, has strength 19"
+    },
+    {
+      "mob": "Pig Zombie",
+      "round": 28,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 32.0,
+        "movement_attribute": 0.37
+      },
+      "source_line": 332,
+      "verbatim": "health 32.0, speed 0.37"
+    },
+    {
+      "mob": "Empowered Zombie",
+      "round": 28,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "health": 30.0
+      },
+      "source_line": 333,
+      "verbatim": "health 30.0"
+    },
+    {
+      "mob": "Zombie",
+      "round": 30,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "movement_attribute": 0.34,
+        "strength_as_recorded": 21
+      },
+      "source_line": 359,
+      "verbatim": "speed 0.34, has strength 21"
+    },
+    {
+      "mob": "Herobrine",
+      "round": 30,
+      "wave": 1,
+      "child_of": null,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 1910.0,
+        "movement_attribute": 0.38,
+        "armor_points": 2.0,
+        "strength_as_recorded": 18,
+        "equipment_as_recorded": "a player skull",
+        "hand_as_recorded": "a diamond sword"
+      },
+      "source_line": 362,
+      "verbatim": "attack damage 3.0, health 1910.0, speed 0.38, armour 2.0, wears a player skull, holds a diamond sword, has strength 18"
+    }
+  ],
+  "area_triggered_mobs": [
+    {
+      "mob": "Adam",
+      "source_line": 378,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 105.0,
+        "movement_attribute": 0.33,
+        "armor_points": 8.0,
+        "strength_as_recorded": 32,
+        "equipment_as_recorded": "a player skull + blue leather chestplate + grey leather pants + black leather boots",
+        "hand_as_recorded": "an iron sword"
+      },
+      "verbatim": "attack damage 3.0, health 105.0, speed 0.33, armour 8.0, wears a player skull + blue leather chestplate + grey leather pants + black leather boots, holds an iron sword, has strength 32"
+    },
+    {
+      "mob": "Steve",
+      "source_line": 379,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 105.0,
+        "movement_attribute": 0.33,
+        "armor_points": 8.0,
+        "strength_as_recorded": 32,
+        "equipment_as_recorded": "a player skull + red leather chestplate + grey leather pants + black leather boots",
+        "hand_as_recorded": "an iron sword"
+      },
+      "verbatim": "attack damage 3.0, health 105.0, speed 0.33, armour 8.0, wears a player skull + red leather chestplate + grey leather pants + black leather boots, holds an iron sword, has strength 32"
+    },
+    {
+      "mob": "Clarence",
+      "source_line": 380,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 505.0,
+        "movement_attribute": 0.34,
+        "armor_points": 8.0,
+        "strength_as_recorded": 40,
+        "equipment_as_recorded": "a player skull + yellow leather armour + purple leather boots",
+        "hand_as_recorded": "an iron sword"
+      },
+      "verbatim": "attack damage 3.0, health 505.0, speed 0.34, armour 8.0, wears a player skull + yellow leather armour + purple leather boots, holds an iron sword, has strength 40"
+    },
+    {
+      "mob": "Gertrude",
+      "source_line": 381,
+      "fields": {
+        "attack_attribute": 3.0,
+        "health": 405.0,
+        "movement_attribute": 0.34,
+        "armor_points": 8.0,
+        "strength_as_recorded": 40,
+        "equipment_as_recorded": "a player skull + grey leather armour",
+        "hand_as_recorded": "an iron sword"
+      },
+      "verbatim": "attack damage 3.0, health 405.0, speed 0.34, armour 8.0, wears a player skull + grey leather armour, holds an iron sword, has strength 40"
+    },
+    {
+      "mob": "Cave Spider",
+      "source_line": 382,
+      "fields": {
+        "attack_attribute": 2.0,
+        "health": 25.0,
+        "movement_attribute": 0.33,
+        "armor_points": 0.0,
+        "strength_as_recorded": 22
+      },
+      "verbatim": "attack damage 2.0, health 25.0, speed 0.33, armour 0.0, has strength 22"
+    }
+  ]
+}

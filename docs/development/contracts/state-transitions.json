@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "default": "Reject unlisted mutation; explicit self-handlers may update state but must not bypass guards.",
+  "transitions": [
+    {
+      "machine": "Arena",
+      "from": "PREPARING",
+      "event": "world_ready",
+      "guard": "template and preload validated",
+      "to": "WAITING",
+      "effects": "open admission"
+    },
+    {
+      "machine": "Arena",
+      "from": "PREPARING",
+      "event": "load_failed",
+      "guard": "irrecoverable",
+      "to": "ABORTED",
+      "effects": "return protected entrants"
+    },
+    {
+      "machine": "Arena",
+      "from": "WAITING",
+      "event": "start",
+      "guard": "leader or4ready",
+      "to": "COUNTDOWN",
+      "effects": "lock difficulty and400state ticks"
+    },
+    {
+      "machine": "Arena",
+      "from": "COUNTDOWN",
+      "event": "auto_party_shrank",
+      "guard": "auto and count<4",
+      "to": "WAITING",
+      "effects": "unlock difficulty"
+    },
+    {
+      "machine": "Arena",
+      "from": "COUNTDOWN",
+      "event": "manual_empty",
+      "guard": "manual and count=0",
+      "to": "WAITING",
+      "effects": "cancel"
+    },
+    {
+      "machine": "Arena",
+      "from": "COUNTDOWN",
+      "event": "timer_due",
+      "guard": "at least1 ready",
+      "to": "ROUND_ACTIVE",
+      "effects": "R1 transaction"
+    },
+    {
+      "machine": "Arena",
+      "from": "ROUND_ACTIVE",
+      "event": "clear",
+      "guard": "round<30 and full clear predicate",
+      "to": "INTERMISSION",
+      "effects": "count stats once and pending migration"
+    },
+    {
+      "machine": "Arena",
+      "from": "INTERMISSION",
+      "event": "timer_and_chest_ready",
+      "guard": "age>=200 and migration finalized",
+      "to": "ROUND_ACTIVE",
+      "effects": "next tick atomic roundStart"
+    },
+    {
+      "machine": "Arena",
+      "from": "ROUND_ACTIVE",
+      "event": "clear30",
+      "guard": "clear predicate and no higher terminal",
+      "to": "WON",
+      "effects": "terminal once"
+    },
+    {
+      "machine": "Arena",
+      "from": "ROUND_ACTIVE",
+      "event": "wipe_or_timeout",
+      "guard": "priority arbiter",
+      "to": "LOST",
+      "effects": "terminal once"
+    },
+    {
+      "machine": "Arena",
+      "from": "INTERMISSION",
+      "event": "wipe_or_timeout",
+      "guard": "priority arbiter",
+      "to": "LOST",
+      "effects": "terminal once"
+    },
+    {
+      "machine": "Arena",
+      "from": "ROUND_ACTIVE",
+      "event": "recoverable_fault",
+      "guard": "chunk or IO retryable",
+      "to": "TECHNICAL_PAUSE",
+      "effects": "save state ages freeze simulation"
+    },
+    {
+      "machine": "Arena",
+      "from": "INTERMISSION",
+      "event": "recoverable_fault",
+      "guard": "chunk or IO retryable",
+      "to": "TECHNICAL_PAUSE",
+      "effects": "save state ages freeze simulation"
+    },
+    {
+      "machine": "Arena",
+      "from": "TECHNICAL_PAUSE",
+      "event": "recovered_active",
+      "guard": "pausedState=ROUND_ACTIVE",
+      "to": "ROUND_ACTIVE",
+      "effects": "resume same clocks"
+    },
+    {
+      "machine": "Arena",
+      "from": "TECHNICAL_PAUSE",
+      "event": "recovered_intermission",
+      "guard": "pausedState=INTERMISSION",
+      "to": "INTERMISSION",
+      "effects": "resume same clocks"
+    },
+    {
+      "machine": "Arena",
+      "from": "TECHNICAL_PAUSE",
+      "event": "wipe",
+      "guard": "no alive and no higher fault",
+      "to": "LOST",
+      "effects": "terminal once"
+    },
+    {
+      "machine": "Arena",
+      "from": "TECHNICAL_PAUSE",
+      "event": "recovery_failed",
+      "guard": "200service ticks or irreversible",
+      "to": "ABORTED",
+      "effects": "no rank"
+    },
+    {
+      "machine": "Arena",
+      "from": "WON",
+      "event": "result_due",
+      "guard": "400service ticks or everyone left",
+      "to": "DISPOSING",
+      "effects": "restore then world cleanup"
+    },
+    {
+      "machine": "Arena",
+      "from": "LOST",
+      "event": "result_due",
+      "guard": "400service ticks or everyone left",
+      "to": "DISPOSING",
+      "effects": "restore then world cleanup"
+    },
+    {
+      "machine": "Arena",
+      "from": "ABORTED",
+      "event": "restore_scheduled",
+      "guard": "immediate",
+      "to": "DISPOSING",
+      "effects": "protected recovery"
+    },
+    {
+      "machine": "Arena",
+      "from": "DISPOSING",
+      "event": "resources_closed",
+      "guard": "pending restoration durably tracked",
+      "to": "DISPOSED",
+      "effects": "release arena registry"
+    },
+    {
+      "machine": "Arena",
+      "from": "WAITING",
+      "event": "admin_stop_or_shutdown_or_irrecoverable",
+      "guard": "accepted administrative or technical reason",
+      "to": "ABORTED",
+      "effects": "no rank; restore originals"
+    },
+    {
+      "machine": "Arena",
+      "from": "COUNTDOWN",
+      "event": "admin_stop_or_shutdown_or_irrecoverable",
+      "guard": "accepted administrative or technical reason",
+      "to": "ABORTED",
+      "effects": "no rank; restore originals"
+    },
+    {
+      "machine": "Arena",
+      "from": "ROUND_ACTIVE",
+      "event": "admin_stop_or_shutdown_or_irrecoverable",
+      "guard": "accepted administrative or technical reason",
+      "to": "ABORTED",
+      "effects": "no rank; restore originals"
+    },
+    {
+      "machine": "Arena",
+      "from": "INTERMISSION",
+      "event": "admin_stop_or_shutdown_or_irrecoverable",
+      "guard": "accepted administrative or technical reason",
+      "to": "ABORTED",
+      "effects": "no rank; restore originals"
+    },
+    {
+      "machine": "Life",
+      "from": "ALIVE",
+      "event": "lethal_damage",
+      "guard": "positive and legal",
+      "to": "DOWNED",
+      "effects": "downGeneration++;HP1;bleed500;corpse"
+    },
+    {
+      "machine": "Life",
+      "from": "DOWNED",
+      "event": "rescue_complete",
+      "guard": "owner valid required progress",
+      "to": "ALIVE",
+      "effects": "retain current loadout/perks fullHP invul60"
+    },
+    {
+      "machine": "Life",
+      "from": "DOWNED",
+      "event": "bleed0",
+      "guard": "no owner",
+      "to": "DEAD",
+      "effects": "disable effects retain owned current round"
+    },
+    {
+      "machine": "Life",
+      "from": "ALIVE",
+      "event": "disconnect",
+      "guard": "active match",
+      "to": "DEAD",
+      "effects": "cancel actions corpse reserve"
+    },
+    {
+      "machine": "Life",
+      "from": "DOWNED",
+      "event": "disconnect",
+      "guard": "active match",
+      "to": "DEAD",
+      "effects": "cancel owner keep corpse"
+    },
+    {
+      "machine": "Life",
+      "from": "DOWNED",
+      "event": "machine",
+      "guard": "connected planned target",
+      "to": "ALIVE",
+      "effects": "same round retained perks"
+    },
+    {
+      "machine": "Life",
+      "from": "DEAD",
+      "event": "machine",
+      "guard": "connected planned target",
+      "to": "ALIVE",
+      "effects": "current owned perks only"
+    },
+    {
+      "machine": "Life",
+      "from": "DOWNED",
+      "event": "round_boundary",
+      "guard": "connected",
+      "to": "ALIVE",
+      "effects": "retain perks"
+    },
+    {
+      "machine": "Life",
+      "from": "DEAD",
+      "event": "round_boundary",
+      "guard": "connected",
+      "to": "ALIVE",
+      "effects": "clear perks slot3 before HP"
+    },
+    {
+      "machine": "Life",
+      "from": "DEAD",
+      "event": "round_boundary",
+      "guard": "offline",
+      "to": "DEAD",
+      "effects": "clear perks remain offline"
+    },
+    {
+      "machine": "Life",
+      "from": "DEAD",
+      "event": "reconnect",
+      "guard": "eligible original seat",
+      "to": "DEAD",
+      "effects": "connected clear perks and slot3"
+    },
+    {
+      "machine": "ChestController",
+      "from": "IDLE",
+      "event": "paid_roll",
+      "guard": "all guards and no migration",
+      "to": "ROLLING",
+      "effects": "choose once store award/end"
+    },
+    {
+      "machine": "ChestController",
+      "from": "ROLLING",
+      "event": "award_due",
+      "guard": "tick>=start+80",
+      "to": "CLAIMABLE",
+      "effects": "display fixed prize"
+    },
+    {
+      "machine": "ChestController",
+      "from": "CLAIMABLE",
+      "event": "claim",
+      "guard": "owner valid now<deadline",
+      "to": "IDLE",
+      "effects": "transaction CLAIMED;apply once"
+    },
+    {
+      "machine": "ChestController",
+      "from": "CLAIMABLE",
+      "event": "expire",
+      "guard": "now>=deadline",
+      "to": "IDLE",
+      "effects": "transaction EXPIRED;private once"
+    },
+    {
+      "machine": "ChestController",
+      "from": "IDLE",
+      "event": "pending_migration",
+      "guard": "nonterminal round clear",
+      "to": "MIGRATING",
+      "effects": "choose other region or current"
+    },
+    {
+      "machine": "ChestController",
+      "from": "MIGRATING",
+      "event": "migration_due",
+      "guard": "20ticks",
+      "to": "IDLE",
+      "effects": "swap active site;clear pending"
+    },
+    {
+      "machine": "ChestController",
+      "from": "IDLE",
+      "event": "terminal",
+      "guard": "arena terminal",
+      "to": "IDLE",
+      "effects": "cancel visuals;transaction ABORTED unless already final;no new reward"
+    },
+    {
+      "machine": "ChestController",
+      "from": "ROLLING",
+      "event": "terminal",
+      "guard": "arena terminal",
+      "to": "IDLE",
+      "effects": "cancel visuals;transaction ABORTED unless already final;no new reward"
+    },
+    {
+      "machine": "ChestController",
+      "from": "CLAIMABLE",
+      "event": "terminal",
+      "guard": "arena terminal",
+      "to": "IDLE",
+      "effects": "cancel visuals;transaction ABORTED unless already final;no new reward"
+    },
+    {
+      "machine": "ChestController",
+      "from": "MIGRATING",
+      "event": "terminal",
+      "guard": "arena terminal",
+      "to": "IDLE",
+      "effects": "cancel visuals;transaction ABORTED unless already final;no new reward"
+    },
+    {
+      "machine": "Skill",
+      "from": "READY",
+      "event": "eligible_target",
+      "guard": "emitter alive and arena active",
+      "to": "WINDUP",
+      "effects": "set windup end stop melee"
+    },
+    {
+      "machine": "Skill",
+      "from": "WINDUP",
+      "event": "windup_due",
+      "guard": "emitter alive and arena active",
+      "to": "EMITTING",
+      "effects": "emit first scheduled shot"
+    },
+    {
+      "machine": "Skill",
+      "from": "WINDUP",
+      "event": "target_invalid",
+      "guard": "emitter alive and arena active",
+      "to": "COOLDOWN",
+      "effects": "cancel unlaunched set cooldown"
+    },
+    {
+      "machine": "Skill",
+      "from": "EMITTING",
+      "event": "last_shot",
+      "guard": "emitter alive and arena active",
+      "to": "COOLDOWN",
+      "effects": "start cooldown"
+    },
+    {
+      "machine": "Skill",
+      "from": "EMITTING",
+      "event": "target_invalid",
+      "guard": "emitter alive and arena active",
+      "to": "COOLDOWN",
+      "effects": "cancel remaining"
+    },
+    {
+      "machine": "Skill",
+      "from": "COOLDOWN",
+      "event": "cooldown_due",
+      "guard": "emitter alive and arena active",
+      "to": "READY",
+      "effects": "next AI may try"
+    }
+  ]
+}

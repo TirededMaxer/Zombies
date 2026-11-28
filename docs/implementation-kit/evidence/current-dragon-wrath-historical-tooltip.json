@@ -1,0 +1,127 @@
+{
+  "source": {
+    "id": "AHoXkny_EjU",
+    "url": "https://www.youtube.com/watch?v=AHoXkny_EjU",
+    "uploader": "HavranBartek",
+    "publication_date": "2018-02-20",
+    "scoreboard_date_visible": "02/17/18",
+    "map": null,
+    "difficulty_claim": "Endless Normal (scoreboard)",
+    "duration_seconds": 47.761,
+    "language": "English; exact client locale not observed",
+    "resource_pack": "木纹容器界面、自定义字体/物品纹理",
+    "mods": "高级物品提示；其他未知",
+    "video_downloaded": false,
+    "audio_extracted": false,
+    "observations": [
+      {
+        "file": "images/AHoXkny_EjU-36.463-dragon-wrath-tooltip.png",
+        "video_time_seconds": 36.463136,
+        "state": "endless_normal_round_40",
+        "observations": [
+          "完整英文Dragon's Wrath悬停；当前4000 Gold，零基15槽；木纹GUI和字体均已修改。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/AHoXkny_EjU-38.973-activation.png",
+        "video_time_seconds": 38.972555,
+        "state": "endless_normal_round_40",
+        "observations": [
+          "激活聊天已出现，余额3267，剩余敌人106；未精确测量购买时刻或延迟。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      },
+      {
+        "file": "images/AHoXkny_EjU-41.380-kill-result.png",
+        "video_time_seconds": 41.380126,
+        "state": "endless_normal_round_40",
+        "observations": [
+          "绿色Killed 104 enemies!；画面是作者放大剪辑，红色104!为后期注释，不是游戏UI。"
+        ],
+        "format_codes": null,
+        "world_coordinates": null
+      }
+    ],
+    "limitations": [
+      "地图名没有出现在已检查计分板；不得归入已确认Dead End故事模式证据。",
+      "最高可用720p60；文字已缩放及压缩，精确颜色代码与NBT数量不从画面补猜。",
+      "作者添加配乐、字幕、放大剪辑；不能作为游戏原始音效或准确延迟测量。"
+    ]
+  },
+  "tooltip": {
+    "frame": "images/AHoXkny_EjU-36.463-dragon-wrath-tooltip.png",
+    "menu_title": "Team Machine",
+    "slot_zero_based": 15,
+    "visible_item": "dragon egg; advanced tooltip #0122 and minecraft:dragon_egg visible",
+    "lines": [
+      {
+        "text": "Dragon's Wrath",
+        "visible_color": "green"
+      },
+      {
+        "text": "Kills all enemies within a 15",
+        "visible_color": "gray"
+      },
+      {
+        "text": "block radius after a short",
+        "visible_color": "gray"
+      },
+      {
+        "text": "delay.",
+        "visible_color": "gray"
+      },
+      {
+        "text": "",
+        "visible_color": null
+      },
+      {
+        "text": "Cost: ",
+        "visible_color": "gray",
+        "suffix": {
+          "text": "4000 Gold",
+          "visible_color": "gold"
+        }
+      },
+      {
+        "text": "",
+        "visible_color": null
+      },
+      {
+        "text": "Click to purchase!",
+        "visible_color": "yellow"
+      }
+    ],
+    "client_debug_separate": [
+      "(#0122)",
+      "minecraft:dragon_egg",
+      "NBT line visible but count not transcribed"
+    ],
+    "exact_format_codes": null,
+    "chinese_translation": null
+  },
+  "result": {
+    "chat": "havranbartek activated Dragon's Wrath from the Team Machine!",
+    "kill_text": "Killed 104 enemies!",
+    "kill_text_visible_color": "green",
+    "author_annotation_excluded": "104! (red edited overlay)",
+    "price_observed": 4000,
+    "initial_price": null,
+    "purchase_count": null
+  },
+  "what_it_proves": [
+    "该历史录像的原服菜单确有上述文字及4000标价。",
+    "该次激活后显示104击杀结果消息。"
+  ],
+  "what_it_does_not_prove": [
+    "Dead End故事模式相同参数",
+    "4000是初始价格",
+    "涨价按个人还是全队累计、增长量和重置点",
+    "15格以机器、购买者还是每位队友为中心",
+    "距离是球体还是水平圆柱、边界是否包含、遮挡处理",
+    "精确延迟、实际伤害数值、Boss是否例外、是否真正击杀所有敌人",
+    "2018与2021/2022菜单属于同一服务器版本"
+  ]
+}

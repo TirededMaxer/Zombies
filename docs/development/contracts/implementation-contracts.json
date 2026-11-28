@@ -1,0 +1,1082 @@
+{
+  "schema_version": 1,
+  "scope": "Normative complete-plugin responsibility; not a code-completion report",
+  "dependency_semantics": "constructor capability ordering; cross-service callbacks bind only in ServiceGraph",
+  "modules": [
+    {
+      "id": "DefinitionCompiler",
+      "depends_on": [],
+      "chapter": "details/12-definition-compiler.md",
+      "actions": [],
+      "inputs": "27采用JSON、6打包工程合同、sourceMap/hash",
+      "methods": [
+        "compile",
+        "resolve",
+        "freeze"
+      ],
+      "guards": "schema、单位、引用、用户固定规则",
+      "commit": "不可变ProfileSnapshot和revision",
+      "cancel": "新资料失败保留旧snapshot",
+      "failure": "字段路径错误禁止Gameplay",
+      "cleanup": "关闭只释放本次资源引用",
+      "verification_levels": [
+        "domain",
+        "documentation"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "RuntimeConfiguration",
+      "depends_on": [
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/09-build-config.md",
+      "actions": [],
+      "inputs": "config.schema、当前运维配置",
+      "methods": [
+        "parse",
+        "planReload",
+        "setLobby"
+      ],
+      "guards": "未知键、重复房间、未来schema、固定模板路径",
+      "commit": "完整不可变配置原子swap",
+      "cancel": "reload退休空旧场，新snapshot一次切换",
+      "failure": "错误保持旧配置和接入状态",
+      "cleanup": "不清restore记录",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "NativePlatform",
+      "depends_on": [],
+      "chapter": "details/06-platform-packets.md",
+      "actions": [],
+      "inputs": "固定v1_8_R3源码、BuildTools指纹、ProtocolLib4.8.0",
+      "methods": [
+        "bind",
+        "probe",
+        "geometry",
+        "NBT",
+        "packet"
+      ],
+      "guards": "全部签名与协议fixture通过",
+      "commit": "实际碰撞/属性/编码能力",
+      "cancel": "技术暂停pin而不推进领域时钟",
+      "failure": "绑定失败保留恢复或DISABLED",
+      "cleanup": "所有fake ID、native handle、监听owner清理",
+      "verification_levels": [
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "RestoreCoordinator",
+      "depends_on": [
+        "NativePlatform"
+      ],
+      "chapter": "details/19-restoration-execution.md",
+      "actions": [],
+      "inputs": "完整PlayerSnapshot、受控store、连接generation",
+      "methods": [
+        "capture",
+        "enter",
+        "rebind",
+        "restore",
+        "save",
+        "release"
+      ],
+      "guards": "原状先durable，锁先于异步查盘",
+      "commit": "完整原资产与真实playerdata核验",
+      "cancel": "离线pending，旧连接不解新锁",
+      "failure": "文件损坏/未来schema拒绝，关闭保留pending",
+      "cleanup": "RESTORED_DURABLE只release，不重放旧资产",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "WorldLifecycle",
+      "depends_on": [
+        "NativePlatform"
+      ],
+      "chapter": "details/05-spatial-algorithms.md",
+      "actions": [],
+      "inputs": "固定模板5文件、81chunk、match/world归属",
+      "methods": [
+        "clone",
+        "register",
+        "preload",
+        "unload",
+        "delete"
+      ],
+      "guards": "无地形生成、最多2chunk每serviceTick",
+      "commit": "唯一WorldRef和READY",
+      "cancel": "复制取消回执不能复活旧场",
+      "failure": "缺块/1200tick/卸载失败隔离重试",
+      "cleanup": "无玩家且卸载成功才删自有目录",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "RegionGraph",
+      "depends_on": [
+        "WorldLifecycle",
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/05-spatial-algorithms.md",
+      "actions": [],
+      "inputs": "8区/8门/地板代理与真实支撑",
+      "methods": [
+        "locate",
+        "open",
+        "revision",
+        "safePoint"
+      ],
+      "guards": "脚点实际支撑、开放区、危险块、AABB",
+      "commit": "唯一区域拓扑revision",
+      "cancel": "场终局拒绝新修改",
+      "failure": "无安全点不扩锁区/猜整块碰撞",
+      "cleanup": "世界销毁后清缓存",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "TransactionService",
+      "depends_on": [],
+      "chapter": "details/03-operation-branches.md",
+      "actions": [],
+      "inputs": "钱包、commandId、before/MutationPlan",
+      "methods": [
+        "validate",
+        "debit",
+        "apply",
+        "receipt",
+        "undo"
+      ],
+      "guards": "拒绝零收费、actor/对象/连接去重",
+      "commit": "金币与效果原子提交",
+      "cancel": "失败恢复全部before",
+      "failure": "undo失败立即技术故障",
+      "cleanup": "本场回执保留到完全回收",
+      "verification_levels": [
+        "domain"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ArenaManager",
+      "depends_on": [
+        "RestoreCoordinator",
+        "WorldLifecycle",
+        "RuntimeConfiguration"
+      ],
+      "chapter": "details/13-service-assembly.md",
+      "actions": [
+        "JOIN",
+        "LEAVE",
+        "RESULT_RETURN"
+      ],
+      "inputs": "房间目录、席位reservation、UUID绑定",
+      "methods": [
+        "reserve",
+        "join",
+        "leave",
+        "return",
+        "nextMatch"
+      ],
+      "guards": "唯一绑定、1..4、durable ready、房间状态",
+      "commit": "固定roster/joinOrder/host/restoreId",
+      "cancel": "离场取消旧回执，重入沿用原状",
+      "failure": "入场失败走恢复，不应用无快照库存",
+      "cleanup": "返还/回收完才释放并发容量",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "LifeStateMachine",
+      "depends_on": [
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/17-player-execution.md",
+      "actions": [
+        "REJOIN",
+        "DISCONNECT",
+        "BLEED_EXPIRE",
+        "DO_DOWN"
+      ],
+      "inputs": "固定roster、loadout、位置/连接快照",
+      "methods": [
+        "damage",
+        "down",
+        "dead",
+        "rejoin",
+        "bleed",
+        "regen"
+      ],
+      "guards": "ALIVE、正伤害、无敌/冷却、生命代际",
+      "commit": "单一生命/HP/技能权威与downAnchor",
+      "cancel": "倒地/掉线立即撤动作锁",
+      "failure": "非法第4复活路径拒绝",
+      "cleanup": "终局清锁和负状态，原资产由restore管",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "MatchStateMachine",
+      "depends_on": [
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/01-kernel.md",
+      "actions": [
+        "START",
+        "SELECT_DIFFICULTY"
+      ],
+      "inputs": "ready/host、四时钟、难度、终局仲裁",
+      "methods": [
+        "countdown",
+        "start",
+        "changeDifficulty",
+        "transition"
+      ],
+      "guards": "1..4全部ready；活动难度固定",
+      "commit": "唯一状态和terminal，倒数取消条件",
+      "cancel": "技术暂停保留stateAge",
+      "failure": "团灭/超时/技术故障优先于clear",
+      "cleanup": "不发布重复胜败或新结果",
+      "verification_levels": [
+        "domain"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ArenaEventLoop",
+      "depends_on": [
+        "MatchStateMachine",
+        "LifeStateMachine"
+      ],
+      "chapter": "details/01-kernel.md",
+      "actions": [
+        "TECH_PAUSE",
+        "TECH_RESUME"
+      ],
+      "inputs": "InputQueue、安全控制、十阶段Services",
+      "methods": [
+        "tick",
+        "pause",
+        "resume",
+        "attach"
+      ],
+      "guards": "owner线程、一次tick、同match/life",
+      "commit": "固定P1..P10与时钟推进",
+      "cancel": "暂停仅service安全维护；终局停止奖励",
+      "failure": "阶段异常进入同一故障/仲裁入口",
+      "cleanup": "取消业务任务，清理失败维护重试",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "LocaleService",
+      "depends_on": [
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/07-ui-renderer.md",
+      "actions": [
+        "SET_LOCALE"
+      ],
+      "inputs": "UUID语言偏好、TextCatalog、viewer generation",
+      "methods": [
+        "resolve",
+        "setLocale",
+        "savePreference"
+      ],
+      "guards": "仅zh_cn/en_us，token上下文完整",
+      "commit": "每viewer下一tick刷新，durable偏好",
+      "cancel": "旧语言显示批失效",
+      "failure": "不回退错误名称/注入色码",
+      "cleanup": "清view缓存，偏好与场数据独立",
+      "verification_levels": [
+        "domain",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "DoorService",
+      "depends_on": [
+        "RegionGraph",
+        "TransactionService"
+      ],
+      "chapter": "details/05-spatial-algorithms.md",
+      "actions": [
+        "BUY_DOOR"
+      ],
+      "inputs": "门原块、钱包、opened区和revision",
+      "methods": [
+        "quote",
+        "open",
+        "undo"
+      ],
+      "guards": "实际3格与ALIVE；双开连接免费",
+      "commit": "完整门块/区域同步提交",
+      "cancel": "失败全还原，不留半开门",
+      "failure": "原块undo失败技术中止",
+      "cleanup": "场关闭只销毁自有块/world资源",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "WindowService",
+      "depends_on": [
+        "RegionGraph",
+        "TransactionService"
+      ],
+      "chapter": "details/14-mob-execution.md",
+      "actions": [
+        "REPAIR_START",
+        "REPAIR_COMPLETE",
+        "BREAK_BOARD",
+        "REPAIR_CANCEL",
+        "BREAK_CANCEL"
+      ],
+      "inputs": "30窗板、实际眼/脚、敌AABB、owner",
+      "methods": [
+        "claimBreak",
+        "breaks",
+        "claimRepair",
+        "repairs",
+        "cancel"
+      ],
+      "guards": "20拆/30修；一个breaker/repairer；正伤害取消",
+      "commit": "板状态/金币cap/整窗完成事件",
+      "cancel": "松shift、失距、眩晕、死亡清进度",
+      "failure": "块提交失败还原，不能预发奖励",
+      "cleanup": "清双向owners和本轮cap",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "RoundController",
+      "depends_on": [
+        "DefinitionCompiler"
+      ],
+      "chapter": "04-match.md",
+      "actions": [
+        "ROUND_START",
+        "ROUND_CLEAR"
+      ],
+      "inputs": "90回合266波、roundTick、主/子/弹计数",
+      "methods": [
+        "startRound",
+        "release",
+        "spawnRetry",
+        "clear"
+      ],
+      "guards": "主128、子96、每tick4、固定FIFO",
+      "commit": "每主配额token守恒、边界复活",
+      "cancel": "重试20、10失败、无窗600故障",
+      "failure": "生成回滚故障立刻中止，不吞配额",
+      "cleanup": "取消未派发计划，无奖清实体",
+      "verification_levels": [
+        "domain",
+        "adapter"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "MobFactory",
+      "depends_on": [
+        "NativePlatform",
+        "RegionGraph",
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/14-mob-execution.md",
+      "actions": [
+        "SPAWN"
+      ],
+      "inputs": "SpawnPlan/冻结属性与28外观/实际窗",
+      "methods": [
+        "create",
+        "register",
+        "rollback"
+      ],
+      "guards": "临时owner先登记、无自然装备/伤害AI",
+      "commit": "真实native+AABB与Hostile原子注册",
+      "cancel": "普通失败保留token，fatal orphan保留",
+      "failure": "原生rollback失败不可恢复",
+      "cleanup": "无掉落/自然分裂，所有临时实体可重试删",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "MobController",
+      "depends_on": [
+        "DefinitionCompiler",
+        "RegionGraph",
+        "NativePlatform"
+      ],
+      "chapter": "details/14-mob-execution.md",
+      "actions": [
+        "MOB_DEATH",
+        "CHILD_EXPIRE",
+        "VAULT_BEGIN",
+        "VAULT_END"
+      ],
+      "inputs": "Hostile registry、子怪预留、状态、实际geometry",
+      "methods": [
+        "frame",
+        "vault",
+        "death",
+        "periodic",
+        "children",
+        "expire"
+      ],
+      "guards": "越窗条件、96预留、600寿命、COMBAT原因",
+      "commit": "一次击杀；子token先于主配额释放",
+      "cancel": "stun撤breaker/未发技能，周期不积攒",
+      "failure": "实体失踪或无合法安全恢复位置时中止",
+      "cleanup": "所有entries/orphans逐个重试清理",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "EnemyCombatService",
+      "depends_on": [
+        "LifeStateMachine",
+        "DefinitionCompiler",
+        "RegionGraph"
+      ],
+      "chapter": "details/21-enemy-combat.md",
+      "actions": [],
+      "inputs": "冻结技能、实际眼/AABB、enemy_spread",
+      "methods": [
+        "melee",
+        "launch",
+        "blast",
+        "fire",
+        "tick"
+      ],
+      "guards": "同场ALIVE、LOS/范围、无敌/冷却",
+      "commit": "正伤害事件、实际火/飞行计划",
+      "cancel": "发射源亡弹保留，目标复活火清",
+      "failure": "模拟/原生重复伤害禁止",
+      "cleanup": "终局清飞弹/火；已提交事件保留到消费",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "DamageService",
+      "depends_on": [
+        "DefinitionCompiler",
+        "TransactionService"
+      ],
+      "chapter": "details/04-combat-algorithms.md",
+      "actions": [
+        "DAMAGE",
+        "WRATH_RESOLVE"
+      ],
+      "inputs": "ShotSnapshot、实际命中、Hostile、原场钱包",
+      "methods": [
+        "apply",
+        "periodic",
+        "kill",
+        "wrathResolve"
+      ],
+      "guards": "目标存活、dedupe、护甲/免疫/Boss边界",
+      "commit": "正伤害/金币；同步唯一MobKilled",
+      "cancel": "来源断线不转金币给另一场",
+      "failure": "伤害/子怪致死回调同步失败进入技术故障",
+      "cleanup": "清状态、已发弹归场终局取消",
+      "verification_levels": [
+        "domain"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "WeaponService",
+      "depends_on": [
+        "DamageService",
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/15-weapon-execution.md",
+      "actions": [
+        "SELECT_SLOT",
+        "FIRE",
+        "MELEE",
+        "UPGRADE"
+      ],
+      "inputs": "13族30等级、权威instance/实际aim",
+      "methods": [
+        "select",
+        "fire",
+        "melee",
+        "upgrade",
+        "replace"
+      ],
+      "guards": "当前槽/generation、ALIVE、冷却、ammo",
+      "commit": "一次扣弹、路径/命中/金币与特殊枪计划",
+      "cancel": "取消未发burst，保留已发rocket",
+      "failure": "原版攻击取消，不能测试端口入场",
+      "cleanup": "终局任务/impulse/回执回收",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ReloadService",
+      "depends_on": [
+        "WeaponService"
+      ],
+      "chapter": "details/15-weapon-execution.md",
+      "actions": [
+        "RELOAD",
+        "RELOAD_COMPLETE"
+      ],
+      "inputs": "clip/reserve/capacity、reloadGeneration/due",
+      "methods": [
+        "request",
+        "complete",
+        "cancel",
+        "fill"
+      ],
+      "guards": "正式实例、非满clip、reserve>0",
+      "commit": "P4搬min容量差/reserve，弹药守恒",
+      "cancel": "换枪/倒地/强化/补弹撤旧due",
+      "failure": "旧连接/旧instance回执拒绝",
+      "cleanup": "终局清reload而不扣预备弹",
+      "verification_levels": [
+        "domain"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ShopService",
+      "depends_on": [
+        "TransactionService",
+        "WeaponService",
+        "RegionGraph"
+      ],
+      "chapter": "details/16-economy-execution.md",
+      "actions": [
+        "BUY_WEAPON",
+        "REFILL",
+        "BUY_ARMOR",
+        "POWER_ON",
+        "TEAM_AMMO",
+        "TEAM_WRATH"
+      ],
+      "inputs": "墙枪/护甲/电力/队伍按钮当前报价",
+      "methods": [
+        "buy",
+        "refill",
+        "armor",
+        "power",
+        "teamAmmo",
+        "teamWrath"
+      ],
+      "guards": "3格、开放区、电力、ALIVE、nonce/revision",
+      "commit": "before全原子；team20冷却；Wrath定点40",
+      "cancel": "成功才取消救援/修窗，失败不取消",
+      "failure": "无效果/无目标不扣费，旧高价刷新",
+      "cleanup": "终局撤法术、无退款/跨回合攻击",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "PerkService",
+      "depends_on": [
+        "TransactionService",
+        "LifeStateMachine"
+      ],
+      "chapter": "details/16-economy-execution.md",
+      "actions": [
+        "BUY_PERK"
+      ],
+      "inputs": "7perk、owned/effective、槽6/7/8",
+      "methods": [
+        "buy",
+        "replace",
+        "derive",
+        "clear"
+      ],
+      "guards": "同perk拒绝，满槽必须手持合法perk槽",
+      "commit": "一次完整集合派生HP/speed/额外枪",
+      "cancel": "失ExtraWeapon删slot3及任务",
+      "failure": "不叠双Speed/Health、不发中间死亡",
+      "cleanup": "下一回合DEAD/重连清owned，机器当回合保留",
+      "verification_levels": [
+        "domain",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ReviveService",
+      "depends_on": [
+        "LifeStateMachine",
+        "RegionGraph",
+        "TransactionService"
+      ],
+      "chapter": "details/17-player-execution.md",
+      "actions": [
+        "TEAM_REVIVE",
+        "RESCUE_START",
+        "RESCUE_CANCEL",
+        "RESCUE_COMPLETE"
+      ],
+      "inputs": "球形脚距、shift、双向owner、技能/安全点",
+      "methods": [
+        "claim",
+        "cancel",
+        "progress",
+        "rescue",
+        "machine",
+        "boundary"
+      ],
+      "guards": "2格球无LOS、最先owner、Fast始终6",
+      "commit": "30/6进度；满HP/60无敌；三路径",
+      "cancel": "正伤害/松shift/掉线清零，取消续bleed",
+      "failure": "无安全点不半复活/半扣费",
+      "cleanup": "清owners/尸体/负状态，保留权威ammo",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ChestController",
+      "depends_on": [
+        "TransactionService",
+        "WeaponService",
+        "RegionGraph"
+      ],
+      "chapter": "details/16-economy-execution.md",
+      "actions": [
+        "CHEST_ROLL",
+        "CHEST_AWARD",
+        "CHEST_CLAIM",
+        "CHEST_EXPIRE",
+        "CHEST_MIGRATE",
+        "MIGRATION_COMPLETE"
+      ],
+      "inputs": "5箱位、8等权池、开奖/期限/迁移状态",
+      "methods": [
+        "roll",
+        "settleAward",
+        "claim",
+        "expire",
+        "migrate"
+      ],
+      "guards": "owner/3格/ALIVE、award<=now<deadline",
+      "commit": "一次1000，固定奖，80开奖，200领取",
+      "cancel": "付费单跨间歇，结案才迁移20",
+      "failure": "无槽不消奖、无候选原位，不重抽",
+      "cleanup": "终局奖清，过期一次私聊，receipt不重放",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "PowerupController",
+      "depends_on": [
+        "DamageService",
+        "LifeStateMachine",
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/16-economy-execution.md",
+      "actions": [
+        "POWERUP_PICKUP",
+        "BUFF_EXPIRE",
+        "DROP_EXPIRE"
+      ],
+      "inputs": "drop合格回合/第一击杀、触碰快照、buff",
+      "methods": [
+        "create",
+        "pickup",
+        "expire",
+        "refresh"
+      ],
+      "guards": "在线ALIVE，事件顺序/UUID首触碰",
+      "commit": "每合格round至多一次drop；buff刷新不叠",
+      "cancel": "Boss回合清地面drop不清已持buff",
+      "failure": "DEAD不捡，过期不补奖励",
+      "cleanup": "终局地面/持有buff全清",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "TerminalArbiter",
+      "depends_on": [
+        "MatchStateMachine",
+        "LifeStateMachine"
+      ],
+      "chapter": "details/01-kernel.md",
+      "actions": [
+        "TERMINATE"
+      ],
+      "inputs": "故障/团灭/超时/clear同帧事实",
+      "methods": [
+        "evaluate",
+        "terminate",
+        "freezeResult"
+      ],
+      "guards": "ABORT先、WIPE、TIMEOUT、CLEAR30",
+      "commit": "一次terminal/七项结果，停止业务",
+      "cancel": "WON/LOST+400serviceTick返还，ABORT立即",
+      "failure": "清理故障不生成第二result",
+      "cleanup": "保留失败资源owner维护到释放",
+      "verification_levels": [
+        "domain",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "UiService",
+      "depends_on": [
+        "LocaleService",
+        "NativePlatform"
+      ],
+      "chapter": "details/18-presentation-execution.md",
+      "actions": [
+        "SPECTATOR_TELEPORT",
+        "SPECTATOR_SPEED"
+      ],
+      "inputs": "不可变ReadView、layouts/holograms、viewer",
+      "methods": [
+        "inventory",
+        "menu",
+        "book",
+        "HUD",
+        "spectate",
+        "diff"
+      ],
+      "guards": "nonce/connection/chunk、实际安全观战点",
+      "commit": "40槽/4menu/31锚点、标题/ActionBar仲裁",
+      "cancel": "语言/生命变化失效旧view",
+      "failure": "呈现失败desired保留，重建不重复交易",
+      "cleanup": "自有板/Tab/ID/床/边界/view全部释放",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "CorpseRenderer",
+      "depends_on": [
+        "UiService",
+        "NativePlatform"
+      ],
+      "chapter": "details/06-platform-packets.md",
+      "actions": [],
+      "inputs": "倒地外观皮肤/装备、viewer已收chunk",
+      "methods": [
+        "spawn",
+        "sleep",
+        "refresh",
+        "destroy"
+      ],
+      "guards": "同场48格、downGeneration、实际chunk",
+      "commit": "一具水平fake player+虚拟床/Tab",
+      "cancel": "救起/跨回合/离场销毁旧generation",
+      "failure": "包错保留重建，不回滚life",
+      "cleanup": "床引用最后释放还原live块、不全服show",
+      "verification_levels": [
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "EffectService",
+      "depends_on": [
+        "NativePlatform",
+        "DefinitionCompiler"
+      ],
+      "chapter": "details/11-effects-runtime.md",
+      "actions": [],
+      "inputs": "52event/24preset、实际轨迹、visual流",
+      "methods": [
+        "plan",
+        "sample",
+        "budget",
+        "emit",
+        "cancel"
+      ],
+      "guards": "silent列表、同world听众、强化同效果",
+      "commit": "160粒子/96包/6声预算、真实路径",
+      "cancel": "旧generation延时失效，终局声音service时钟",
+      "failure": "装饰失败不改变碰撞/伤害/随机奖",
+      "cleanup": "停止ambient/windup，不吞关键销毁包",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client",
+        "performance"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "JournalStore",
+      "depends_on": [],
+      "chapter": "details/08-storage-recovery.md",
+      "actions": [],
+      "inputs": "不可变event、sequence/hash链、单IO队列",
+      "methods": [
+        "append",
+        "fsync",
+        "rotate",
+        "recover"
+      ],
+      "guards": "受控目录、完整行/校验/未知schema拒绝",
+      "commit": "可验证有序journal，不做异步领域修改",
+      "cancel": "背压暂停simulation，安全leave不等待日志",
+      "failure": "IO故障技术暂停/中止，保留cause",
+      "cleanup": "默认30天；pending restore/result不得轮转删",
+      "verification_levels": [
+        "domain",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ResultStore",
+      "depends_on": [
+        "JournalStore"
+      ],
+      "chapter": "details/19-restoration-execution.md",
+      "actions": [],
+      "inputs": "immutable terminal、resultId、7stats",
+      "methods": [
+        "commit",
+        "load",
+        "reconcile"
+      ],
+      "guards": "同resultId同payload；ABORT/unranked过滤",
+      "commit": "durable唯一result，不改冻结统计",
+      "cancel": "重复提交无额外wins/deaths",
+      "failure": "同ID异payload拒绝，不覆盖旧结果",
+      "cleanup": "未聚合result保留重试",
+      "verification_levels": [
+        "domain",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "StatsStore",
+      "depends_on": [
+        "ResultStore"
+      ],
+      "chapter": "12-persistence.md",
+      "actions": [],
+      "inputs": "durable result、UUID、难度/排名规则",
+      "methods": [
+        "aggregate",
+        "query",
+        "top"
+      ],
+      "guards": "resultId去重、未知玩家不上网解析",
+      "commit": "累计7项、各难度最快榜、最多10",
+      "cancel": "异步查询回当前connection，旧view丢弃",
+      "failure": "聚合失败由result重试，不给虚假排名",
+      "cleanup": "统计不因场销毁清，审计可重算",
+      "verification_levels": [
+        "domain",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "CommandRouter",
+      "depends_on": [
+        "ArenaManager",
+        "UiService",
+        "StatsStore"
+      ],
+      "chapter": "11-operations.md",
+      "actions": [],
+      "inputs": "/zombies与/z、player/console、权限",
+      "methods": [
+        "parse",
+        "dispatch",
+        "complete",
+        "admin",
+        "internalBook"
+      ],
+      "guards": "参数数量/权限、host、book nonce20s",
+      "commit": "类型化intent；查询不变业务状态",
+      "cancel": "安全leave绕限流，旧nonce不能换人",
+      "failure": "玩家不显示路径/堆栈，admin诊断无凭据",
+      "cleanup": "正式包无免费金币/跳关入口",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    },
+    {
+      "id": "ServiceGraph",
+      "depends_on": [
+        "CommandRouter",
+        "EffectService",
+        "CorpseRenderer",
+        "RoundController",
+        "MobFactory",
+        "MobController",
+        "EnemyCombatService",
+        "ShopService",
+        "PerkService",
+        "ReviveService",
+        "ChestController",
+        "PowerupController",
+        "TerminalArbiter",
+        "DoorService",
+        "WindowService",
+        "ReloadService",
+        "ArenaEventLoop"
+      ],
+      "chapter": "details/13-service-assembly.md",
+      "actions": [],
+      "inputs": "全部mandatory ports、环境探针、恢复审计",
+      "methods": [
+        "install",
+        "attach",
+        "publish",
+        "close"
+      ],
+      "guards": "全部完成且有效大厅才READY，无test/no-op端口",
+      "commit": "单场UUID/同life/同loop一次attach、双房隔离",
+      "cancel": "stopIngress先，保留恢复监听到资产安全",
+      "failure": "安装失败逆序回收，单场错误不关其他场",
+      "cleanup": "resource registry各类别归零或有具体pending责任",
+      "verification_levels": [
+        "domain",
+        "adapter",
+        "client",
+        "performance",
+        "recovery"
+      ],
+      "runtime_completion": "requires recorded evidence; class presence is insufficient"
+    }
+  ],
+  "action_owner": {
+    "JOIN": "ArenaManager",
+    "REJOIN": "LifeStateMachine",
+    "LEAVE": "ArenaManager",
+    "DISCONNECT": "LifeStateMachine",
+    "START": "MatchStateMachine",
+    "SELECT_DIFFICULTY": "MatchStateMachine",
+    "SET_LOCALE": "LocaleService",
+    "SELECT_SLOT": "WeaponService",
+    "FIRE": "WeaponService",
+    "MELEE": "WeaponService",
+    "RELOAD": "ReloadService",
+    "RELOAD_COMPLETE": "ReloadService",
+    "DAMAGE": "DamageService",
+    "BUY_DOOR": "DoorService",
+    "BUY_WEAPON": "ShopService",
+    "REFILL": "ShopService",
+    "BUY_ARMOR": "ShopService",
+    "BUY_PERK": "PerkService",
+    "POWER_ON": "ShopService",
+    "UPGRADE": "WeaponService",
+    "TEAM_AMMO": "ShopService",
+    "TEAM_REVIVE": "ReviveService",
+    "TEAM_WRATH": "ShopService",
+    "WRATH_RESOLVE": "DamageService",
+    "CHEST_ROLL": "ChestController",
+    "CHEST_AWARD": "ChestController",
+    "CHEST_CLAIM": "ChestController",
+    "CHEST_EXPIRE": "ChestController",
+    "CHEST_MIGRATE": "ChestController",
+    "REPAIR_START": "WindowService",
+    "REPAIR_COMPLETE": "WindowService",
+    "BREAK_BOARD": "WindowService",
+    "RESCUE_START": "ReviveService",
+    "RESCUE_CANCEL": "ReviveService",
+    "RESCUE_COMPLETE": "ReviveService",
+    "BLEED_EXPIRE": "LifeStateMachine",
+    "ROUND_START": "RoundController",
+    "SPAWN": "MobFactory",
+    "POWERUP_PICKUP": "PowerupController",
+    "SPECTATOR_TELEPORT": "UiService",
+    "SPECTATOR_SPEED": "UiService",
+    "TERMINATE": "TerminalArbiter",
+    "DO_DOWN": "LifeStateMachine",
+    "MOB_DEATH": "MobController",
+    "CHILD_EXPIRE": "MobController",
+    "REPAIR_CANCEL": "WindowService",
+    "BREAK_CANCEL": "WindowService",
+    "VAULT_BEGIN": "MobController",
+    "VAULT_END": "MobController",
+    "BUFF_EXPIRE": "PowerupController",
+    "DROP_EXPIRE": "PowerupController",
+    "ROUND_CLEAR": "RoundController",
+    "MIGRATION_COMPLETE": "ChestController",
+    "TECH_PAUSE": "ArenaEventLoop",
+    "TECH_RESUME": "ArenaEventLoop",
+    "RESULT_RETURN": "ArenaManager"
+  },
+  "minecraft_executed": false
+}

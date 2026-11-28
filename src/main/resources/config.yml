@@ -1,0 +1,28 @@
+# JSON syntax is valid YAML. Each arena uses its own map profile and template.
+{
+  "schemaVersion": 1,
+  "languageDefault": "zh_cn",
+  "maxConcurrentArenas": 3,
+  "lobbyLocation": null,
+  "templatePath": "templates/dead_end",
+  "logRetentionDays": 30,
+  "diagnosticsEnabled": false,
+  "profileId": "dead_end_v1",
+  "arenas": [
+    {
+      "id": "dead_end_1",
+      "profileId": "dead_end_v1",
+      "enabled": true
+    },
+    {
+      "id": "bad_blood_1",
+      "profileId": "bad_blood_v1",
+      "enabled": true
+    },
+    {
+      "id": "prison_1",
+      "profileId": "prison_v1",
+      "enabled": true
+    }
+  ]
+}

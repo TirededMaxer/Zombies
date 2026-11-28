@@ -1,0 +1,449 @@
+{
+  "date": "2026-10-08",
+  "primary": {
+    "url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+    "title": "EASY Guide to WIN Zombies in Dead End SOLO (NO Teammates Required)!",
+    "channel": "Moon amour",
+    "published": "2023-04-07",
+    "in_game_date": "04/05/23",
+    "duration_seconds": 2678.721
+  },
+  "frames": [
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 10,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0010-round1.jpg",
+      "sha256": "052882a6546036f772664927c9f6aab2e8b25826f43a3f1e9669c1dfa3c4cb2c",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 216.024193,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0216-armor.jpg",
+      "sha256": "434e2eb18c9d14dba784aca606059672626432d2ddc74dcf137ed836e9befb4d",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 446.449999,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0446-sniper.jpg",
+      "sha256": "cd90cb3f1cc0986bec1ed89205485d9bf123d18e235f86bb32eea36ca4717a91",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 896.500403,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0896-power.jpg",
+      "sha256": "b038cb6f7ba5b9d7aa27b35d2b09541038b29e1881c09c3a15a0bc8c784c4e49",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 901.901008,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0901-power-on.jpg",
+      "sha256": "9e3ec7d255a78e5d90be42e094a4889d523d746a77e1ef5c9138a1a04ce73165",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 968.508467,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0968-quickfire.jpg",
+      "sha256": "e4bb64a40378493b191f8a52d449ff62ac82deda0dbac2f3b92f2d69d60980ad",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1060.318749,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1060-extraweapon.jpg",
+      "sha256": "e4629f04ec18e8ba11c77d6a48ef6ca749f4ad08fa927f096e2fc32c80c397d7",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1074.720362,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1074-garden.jpg",
+      "sha256": "ca492448cd777dfe16ec10d50920799bf9f961529d44ff859ff8ce6450f4fbac",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1080.120967,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1080-ultimate.jpg",
+      "sha256": "4ab97bf6d97aae460d8a486b31ec1b10d35c126beae91fc32712135b080a1c64",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1108.924193,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1108-chest-roll.jpg",
+      "sha256": "7836d04183e44ae141b01b3257d8241754069d59df992f8f44055e35d59fc56f",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1117.925201,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1117-chest-claim.jpg",
+      "sha256": "da9ef58f202d64252888bf2950cf7e10e88b36c2f938d7f3580da4f3f5130160",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 973.909072,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0973-quickfire.jpg",
+      "sha256": "017144d90294c794acbda60adcebda61fccb33f754b3bc62f9565c7fe75688da",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1112.524596,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1112-chest-award.jpg",
+      "sha256": "a65c14274934541558c5426491cc4d622037957b6adcdb19b581e87462cacf1b",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1063.919153,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1063-extraweapon-machine.jpg",
+      "sha256": "513997bb5e7389050f701733418401eca0c5df25da56922bd422e52bb156ce25",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 991.911088,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-0991-rooftop.jpg",
+      "sha256": "4babe8f366b085de51bfa5c598d836f3200c37f5b1ebd5d26a15e066ebafab96",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1578.776814,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1578-team-menu.jpg",
+      "sha256": "95910d5a928453d0df00fff2a5c539e698271091e07c9413c62fa3324451fe5b",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1652.58508,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1652-inferno.jpg",
+      "sha256": "3d50ddcb09f855a14ff34f8108fa2158de713971dc432bc5529a234f5bdc2483",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 1580.577016,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-1580-team-hover.jpg",
+      "sha256": "1f683e19f89d0890c96f7551f461de3538b3d7e26eb575ae3933a2b0f94b2cbd",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2678.721,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": 56
+      },
+      "time": 2540.084475,
+      "videoHeight": 1080,
+      "videoWidth": 1920,
+      "file": "moon-2540-broodmother.jpg",
+      "sha256": "1265590e80f133ba6dd26fe368547ca5f4f5be5b281b721c391499eeea9a9cdc",
+      "video_url": "https://www.youtube.com/watch?v=DCWBqMcMgZU",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    },
+    {
+      "duration": 2891.181,
+      "paused": true,
+      "readyState": 4,
+      "rect": {
+        "height": 658,
+        "width": 1170,
+        "x": 171,
+        "y": -216.5
+      },
+      "time": 6.662538,
+      "videoHeight": 360,
+      "videoWidth": 640,
+      "file": "vanilla-0006-start.jpg",
+      "sha256": "d2c469d7e6446495c6d2bc1d86f2f5f5f62e0c8a154d72b59329d21e0892cd49",
+      "video_url": "https://www.youtube.com/watch?v=qbc3o0lCQ1I",
+      "use": "bounded visual reference; filename is capture intention, not a claim that named event is visible"
+    }
+  ],
+  "observations": [
+    {
+      "id": "perk_palette",
+      "frames": [
+        "moon-1063-extraweapon-machine.jpg",
+        "moon-0991-rooftop.jpg"
+      ],
+      "observation": "Skill header blue (&9); owned state green ACTIVE (&a)."
+    },
+    {
+      "id": "machine_palette",
+      "frames": [
+        "moon-1074-garden.jpg",
+        "moon-1578-team-menu.jpg"
+      ],
+      "observation": "Ultimate/Team Machine green bold (&a&l); price gold (&6), 1,500 separator; Team prompt yellow (&e)."
+    },
+    {
+      "id": "chest_palette",
+      "frames": [
+        "moon-1108-chest-roll.jpg",
+        "moon-1117-chest-claim.jpg"
+      ],
+      "observation": "Lucky Chest dark purple (&5); rolling player sentence yellow bold (&e&l); weapon gold (&6)."
+    },
+    {
+      "id": "weapon_upgrade",
+      "frames": [
+        "moon-1080-ultimate.jpg",
+        "moon-2540-broodmother.jpg"
+      ],
+      "observation": "Shotgun Ultimate and Sniper Ultimate use suffix; gold bold held name and enchanted glint."
+    },
+    {
+      "id": "inventory",
+      "frames": [
+        "moon-0010-round1.jpg",
+        "moon-1060-extraweapon.jpg"
+      ],
+      "observation": "Before Extra Weapon slot3 is empty; skill slots6-8; empty gun light gray dye silhouette and empty perk gray dye silhouette, selected by vanilla reference comparison, not raw item-NBT recovery."
+    },
+    {
+      "id": "team_layout",
+      "frames": [
+        "moon-1578-team-menu.jpg",
+        "moon-1580-team-hover.jpg"
+      ],
+      "observation": "27 upper slots: arrow11, golden apple13, dragon egg15, barrier22. No tooltip is visible in either frame."
+    },
+    {
+      "id": "armor_palette",
+      "frames": [
+        "moon-0216-armor.jpg",
+        "moon-1112-chest-award.jpg"
+      ],
+      "observation": "Armor name green (&a); price and UNLOCKED gold (&6)."
+    },
+    {
+      "id": "sidebar",
+      "frames": [
+        "moon-0010-round1.jpg",
+        "moon-1652-inferno.jpg"
+      ],
+      "observation": "2023 order: date/server, round, remaining mobs, roster with per-player gold/state, kills, time, map, footer. Gold uses commas."
+    }
+  ],
+  "limitations": [
+    "The author explicitly says at23:53 that his resource pack makes Zombie Zapper red. Exclude this color/texture and do not certify the whole recording as vanilla.",
+    "Video compression/lighting cannot recover raw leather RGB or signed custom-head texture properties. The3MHF skins and24equipment RGB variants remain adopted choices.",
+    "Round20/30 capture filenames do not certify close-up Inferno/Broodmother textures.",
+    "Supplement qbc3o0lCQ1I also has modified hearts/perk sprites; rejected as vanilla texture authority.",
+    "Color codes are standard Minecraft palette mappings corroborated visually, not raw server text interception.",
+    "Chinese is project translation; unseen states retain explicit authored/source status."
+  ],
+  "official_texture_manifest": "sources/vanilla-1.8.9/manifest.json",
+  "minecraft_executed": false
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2026-10-08",
+  "authority": "working-profile adopted values plus documentation decisions",
+  "files": [
+    {
+      "path": "docs/implementation-kit/replica-supplement/data/phloxz-config-1.8.json",
+      "bytes": 31700,
+      "sha256": "efe0969a08024d1c36468d8ec117d145da6269d14867fdd42d93ffaca0e7e4dd"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/adoption-policy.json",
+      "bytes": 1357,
+      "sha256": "1b1becfc17ff8de2a41db97271d40e2da32ffdbc2bb85afb912122fea11771e9"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/ai-combat-adopted.json",
+      "bytes": 2224,
+      "sha256": "4ee8215157fb94f93425b52e6e0f0de944a959a412c30c5ab51946399e7d0f7c"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/bilingual-starter.json",
+      "bytes": 30488,
+      "sha256": "eef8c202838f2acfb092a3746fdead1ced1633189ca3e605166d23649b696d45"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/chest-migration.json",
+      "bytes": 7833,
+      "sha256": "7ce35e908eb612f43c71a7e369c38a05bc8dc5dea0647f564f2c3a6afe5de9db"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/color-audit-summary.json",
+      "bytes": 4237,
+      "sha256": "0ee01905808ad138902efad07fd491f313b1a77302a933d63d2a21f3e32a97e8"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/color-contract.json",
+      "bytes": 10087,
+      "sha256": "8dabb3ae64a1d045fbda0638db77857814e267656c1d8a8dc6ce6fc08d4f40e2"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/corpse-model.json",
+      "bytes": 1707,
+      "sha256": "81fa567872917f0ef8c43039d771f1ebdf78769af3ff4443ef37561f8742d54e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/development-status.json",
+      "bytes": 159596,
+      "sha256": "260e91a30a365d26bfc418261cb4c6f4b19d9af844737ab9bb4421ccf99b8b95"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/economy-adopted.json",
+      "bytes": 4552,
+      "sha256": "26f108e93691622af87397ebc3d9e61123ed75cd7b74ab0bacae2b39b07c1ce5"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/effects-adopted.json",
+      "bytes": 38037,
+      "sha256": "51f57fd8b9ce8ea671cb065c78b0972eee6321cf9d89048d0c96a99158310148"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/format-sources.json",
+      "bytes": 1577,
+      "sha256": "d45f101611e402603b8f6b16444b535fac7b6e3f1151557710be919b4bad3853"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/gameplay-decisions.json",
+      "bytes": 1878,
+      "sha256": "9e160a2d08c3a037489bc5ff763889a002156ddb682a7f2e5835b7c4ba6cfaa3"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/holograms-adopted.json",
+      "bytes": 27441,
+      "sha256": "cab854f67bb58959cb625176ab696268fce76779080a1e81a38daf826ba0b35d"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/map-conversion-report.json",
+      "bytes": 2685,
+      "sha256": "c5d5bed19a8723db8ae7651d576474e60e0371fef84e0273c7bae59e9a949a1f"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/map-models-adopted.json",
+      "bytes": 379262,
+      "sha256": "ef37740c47e3dbb103324cd77ca6737a30c2c1a182f1929f36d9cddefd7f596e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/map-preserved-chunk-hashes.json",
+      "bytes": 34771,
+      "sha256": "e5eeaa74e2230a878a23485bd3a43917a5825986d166e5b865553cc298b1a07f"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/map-text-color-audit.json",
+      "bytes": 51775,
+      "sha256": "96652aab569b2449b017887b1c98e9739fe09d8d6c90c726e9ebf442d25b3da1"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/map-y8-replacements.json",
+      "bytes": 3768186,
+      "sha256": "d44d44ff10088b1d4c0cd8df7d6f4408b61b315beeff00b1b9923db853fbd089"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/match-flow-adopted.json",
+      "bytes": 2461,
+      "sha256": "982825c0568c69f9a0d8a6ba0508fc627c2da1fc5a85272b786c783fbe170cfc"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/mob-attributes-adopted.json",
+      "bytes": 31014,
+      "sha256": "ae6bd248f87bd175af5b128010d8f3a6911c9e50e6676110e23992a038bc256e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/mob-combat-adopted.json",
+      "bytes": 25309,
+      "sha256": "ff6eaf07177262df164251c8b238ed8a9ab1dd7e5a21acda3ae1b64c32937984"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/mob-head-textures.json",
+      "bytes": 6423,
+      "sha256": "d7e28695490336f7c372b2c322310ed7009f3b106d9ff951fbc4c197d9a86d0f"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/mob-visuals-adopted.json",
+      "bytes": 27424,
+      "sha256": "83c9d048adf7aec94a6665d5a23fb5f7975097a7cdde81cf06f7dd1fd5b1bd03"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/particle-presets.json",
+      "bytes": 27353,
+      "sha256": "388a94dd48b14ed0faa09ddc5938394717e6ad864ace2e713d748c91bd9a924c"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/perks-player-adopted.json",
+      "bytes": 6814,
+      "sha256": "d395baff148b7dfc36e9b256e01f3e6d830a926bee2bc73b64d72f4abf4089fa"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/powerups-adopted.json",
+      "bytes": 1538,
+      "sha256": "bc6a8144a6c1580550c93dbbd722c4b5c983b5ca9199091642c0a37bc811503a"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/production-scope.json",
+      "bytes": 2557,
+      "sha256": "b320aabcbe505afaaa45f91864f6ad9aa83eabf53e58ef3f456749cd4230825b"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/remaining-checks.json",
+      "bytes": 6491,
+      "sha256": "33e456724415bd4b7224402c308f6ef3c0783b42388e18fe7f6a66675071f1de"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/revive-death.json",
+      "bytes": 7064,
+      "sha256": "3c1ba98778b6dcad9fae6ec7e76e800e0bc24fea2a78e2c7203a6d85eb7827df"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/rounds-designed-hard.json",
+      "bytes": 58674,
+      "sha256": "f64400774b646c5675dc90c26cead08dcbf394c78becd8e9f771664337d6be4e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/rounds-designed-normal.json",
+      "bytes": 58477,
+      "sha256": "fb160df9fab425f3f47a755e8511f3e9caf53f4b29970281d69e5678a8d923db"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/rounds-designed-rip.json",
+      "bytes": 59965,
+      "sha256": "20c41c0d161e63e2e4aaa653da639fbb8cbed5617fe4a530c65cd03e07c7559d"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/source-recheck-2026-10-08.json",
+      "bytes": 1723,
+      "sha256": "1c4946e6793e5edd4854e2a035d3ed97f656041b5471f84d029624d37d17a9e8"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/spatial-adopted.json",
+      "bytes": 377682,
+      "sha256": "f5f88a4152713bae74f97c3a261878dea33ba7f920bb6db4c408591a1bd31713"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/ui-catalog.json",
+      "bytes": 294998,
+      "sha256": "e45cca1bd84dff4969247d739cf43ec5f5fd44baee4f913568f33d31d2efd43e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/ui-layouts.json",
+      "bytes": 133925,
+      "sha256": "1ac917ee07f805678ca84ef2e93583e8960a2e964b95d1809164754de592ba2c"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/video-visual-audit.json",
+      "bytes": 14781,
+      "sha256": "e2d953557fe66ffa8e618916e1488c31fd6ef23798abc1e4ecfad082ce905a4b"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/wave-design.json",
+      "bytes": 6419,
+      "sha256": "e24d06a04b481e4fcf591c89dab2f00d1f6fb88063c34ae070ae6bae329f8d51"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/weapon-runtime-adopted.json",
+      "bytes": 32257,
+      "sha256": "9552a6dd4b68174b6b4b6c4c697890111d898f08a5d71427b1badfb6e04b6f3a"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/wiki-recheck.json",
+      "bytes": 758,
+      "sha256": "86e4e0932723c8ea96b686fc3049dec592c5c6fa6118a12ea0b1f465ab598c1e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/data/windows-adopted.json",
+      "bytes": 2408,
+      "sha256": "01556b55133b8e84efaaab1498d6227a9a76ac0ee3d15626126f3891b70f0e6a"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/sources/mob-heads/MHF_Blaze.json",
+      "bytes": 1292,
+      "sha256": "bf2b068df62bcb47aba3d19bb5a290e7f86589669c7f9a9fa8efaeb9f8db704e"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/sources/mob-heads/MHF_Enderman.json",
+      "bytes": 1299,
+      "sha256": "9c5182e7ffb43146d60f369fa4e5eebcb8368de956179ddeb580c7b1cd6dd5ae"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/sources/mob-heads/MHF_Guardian.json",
+      "bytes": 1364,
+      "sha256": "1f4526eee7f1354764ba02a018e08ed07140db2d3b847be1906914da031cb506"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/sources/mob-heads/MHF_LavaSlime.json",
+      "bytes": 1300,
+      "sha256": "4655a77c7dbe9c8bcae510b3d4556850731245f4d29a0c87388a6c4eae703aa1"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/worlds/DeadEnd-1.8.9/level.dat",
+      "bytes": 545,
+      "sha256": "8f57d19f20ad143b36025483d82ec7f28f1e08b4ccc1b069d475fce34f282530"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/worlds/DeadEnd-1.8.9/region/r.-1.-1.mca",
+      "bytes": 180224,
+      "sha256": "f151e8b8ddaadbef4d8a7a280a4cddefefb16f934e0eeb8c82ab0701b0bab1ed"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/worlds/DeadEnd-1.8.9/region/r.-1.0.mca",
+      "bytes": 303104,
+      "sha256": "c66db486939b660740dc4a77c0a740a41734977bb9677bf3bb2ad1e8e195ea27"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/worlds/DeadEnd-1.8.9/region/r.0.-1.mca",
+      "bytes": 237568,
+      "sha256": "79ddf5141ed57d9bec9cc43402f4fc25a14c0c36720b5dd476035cf8d8a82cba"
+    },
+    {
+      "path": "docs/implementation-kit/working-profile/worlds/DeadEnd-1.8.9/region/r.0.0.mca",
+      "bytes": 413696,
+      "sha256": "c95e3fcd4aaf36091dd420e8ebc2ffaa8b6754d3ca0f1ff5408d3595b71b4316"
+    }
+  ]
+}

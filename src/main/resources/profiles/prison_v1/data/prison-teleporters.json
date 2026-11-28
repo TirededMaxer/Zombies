@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "profileId": "prison_v1",
+  "charge_ticks": 60,
+  "passenger_half_width": 1.5,
+  "passenger_height_tolerance": 0.25,
+  "interaction_reach": 4.5,
+  "pads": [
+    {
+      "id": "teleporter_shower_room",
+      "region_id": "shower_room",
+      "landing": [
+        51.5,
+        72.0,
+        9.5
+      ],
+      "selection": [
+        51.5,
+        71.99,
+        9.5
+      ],
+      "click_blocks": [
+        [
+          50,
+          71,
+          8
+        ],
+        [
+          50,
+          71,
+          9
+        ],
+        [
+          50,
+          71,
+          10
+        ],
+        [
+          51,
+          71,
+          8
+        ],
+        [
+          51,
+          71,
+          9
+        ],
+        [
+          51,
+          71,
+          10
+        ],
+        [
+          52,
+          71,
+          8
+        ],
+        [
+          52,
+          71,
+          9
+        ],
+        [
+          52,
+          71,
+          10
+        ]
+      ],
+      "model_uuids": [
+        "70bb0390-7c7c-4748-9b2f-e0a6db696da9",
+        "bde27768-0249-42e9-815d-c02f887c2c50",
+        "d891c6ab-07c8-454f-a219-ad8c326a84df",
+        "e5a27824-4faf-4f40-a57d-fb5d51b62513",
+        "17bd07a4-3e33-4946-be16-18ca773af061",
+        "1df46db2-b61d-44a1-bc79-137493e44ab3",
+        "8e91323e-79b6-4a47-8c5b-d315193a523f",
+        "c998a22b-0cf5-4e87-83d7-32e21c93d68e",
+        "7efa1c9e-6502-4d59-bf90-53e09263bcd7",
+        "987face2-3382-406d-836b-d69878b8be54",
+        "a22c500c-f09a-4e20-8f0b-a91d4b71071a",
+        "b828522f-39ce-4d70-8f2b-b51e9605a6b5"
+      ]
+    },
+    {
+      "id": "teleporter_yard",
+      "region_id": "yard",
+      "landing": [
+        55.5,
+        72.0,
+        22.5
+      ],
+      "selection": [
+        55.5,
+        71.99,
+        22.5
+      ],
+      "click_blocks": [
+        [
+          54,
+          71,
+          21
+        ],
+        [
+          54,
+          71,
+          22
+        ],
+        [
+          54,
+          71,
+          23
+        ],
+        [
+          55,
+          71,
+          21
+        ],
+        [
+          55,
+          71,
+          22
+        ],
+        [
+          55,
+          71,
+          23
+        ],
+        [
+          56,
+          71,
+          21
+        ],
+        [
+          56,
+          71,
+          22
+        ],
+        [
+          56,
+          71,
+          23
+        ]
+      ],
+      "model_uuids": [
+        "448f6771-a6d7-4c32-b131-720220209259",
+        "f23a7cba-b53f-4ea2-b6c7-fd3ee172efdf",
+        "f4d4ec70-6d54-43ce-9a14-569cc8ef0a16",
+        "868cb1f4-1527-41e5-9ba9-642a974a155d",
+        "b5bd1260-dbc9-48b1-8bbc-ffef0399e051",
+        "e547000c-c802-4e0d-a447-dc18d721e4e2",
+        "547f5439-3424-4977-a890-0e37a0dbf89a",
+        "6910bece-28e4-4b1d-b120-7eb4bce07239",
+        "9b329c08-2c9d-4229-a150-453b3a45b4a6",
+        "5752cc85-6f9a-441a-b8d6-131371fa5ca2",
+        "cb15be25-3be7-4fe8-ac57-68bbf450fd6e",
+        "dec1395d-d0bc-4796-903d-5d00607ece45"
+      ]
+    },
+    {
+      "id": "teleporter_the_courts",
+      "region_id": "the_courts",
+      "landing": [
+        97.5,
+        72.0,
+        66.5
+      ],
+      "selection": [
+        97.5,
+        71.99,
+        66.5
+      ],
+      "click_blocks": [
+        [
+          96,
+          71,
+          65
+        ],
+        [
+          96,
+          71,
+          66
+        ],
+        [
+          96,
+          71,
+          67
+        ],
+        [
+          97,
+          71,
+          65
+        ],
+        [
+          97,
+          71,
+          66
+        ],
+        [
+          97,
+          71,
+          67
+        ],
+        [
+          98,
+          71,
+          65
+        ],
+        [
+          98,
+          71,
+          66
+        ],
+        [
+          98,
+          71,
+          67
+        ]
+      ],
+      "model_uuids": [
+        "5c23e88b-009a-4346-a8a2-318fe8448287",
+        "b422f9a6-b0c9-46c8-b34f-a0d4c86d5b73",
+        "417294ce-167f-4c1a-a60a-084d345a4d75",
+        "f7a72c0a-f9f2-453b-b0d8-395afc26b897",
+        "6783f6ea-cf95-45b9-add1-6c803e413264",
+        "b6d4ec87-d3ac-49a0-a095-29af6a03715d",
+        "cfbe71cc-73c8-45f2-b7ff-525d7b384896",
+        "32ae3fb3-3dfd-4605-9ad2-6a61b5b87a15",
+        "95bd95be-2de5-45c2-a06e-587a22e33c68",
+        "5828a466-26ee-4bf7-9ee8-dcba4d66a760",
+        "861732d7-b8a0-4cd1-8cd9-80b3caca2d34",
+        "3bb0f45d-15c9-49ac-b53e-313a669180ff"
+      ]
+    },
+    {
+      "id": "teleporter_basement_corridor",
+      "region_id": "basement_corridor",
+      "landing": [
+        119.5,
+        65.0,
+        8.5
+      ],
+      "selection": [
+        119.5,
+        64.99,
+        8.5
+      ],
+      "click_blocks": [
+        [
+          118,
+          64,
+          7
+        ],
+        [
+          118,
+          64,
+          8
+        ],
+        [
+          118,
+          64,
+          9
+        ],
+        [
+          119,
+          64,
+          7
+        ],
+        [
+          119,
+          64,
+          8
+        ],
+        [
+          119,
+          64,
+          9
+        ],
+        [
+          120,
+          64,
+          7
+        ],
+        [
+          120,
+          64,
+          8
+        ],
+        [
+          120,
+          64,
+          9
+        ]
+      ],
+      "model_uuids": [
+        "594512dd-25a8-4b67-b895-7b42a8c6a1c1",
+        "f13bd05e-de8d-4fb1-8bf5-245c7a71d931",
+        "51246f4b-aa8d-4812-9f18-f637f39f688f",
+        "58342c7f-5bde-41f5-a159-8b24986df65f",
+        "b1859e4c-16a9-4828-adee-edc38e54a36d",
+        "2dbb1aec-4140-4295-bfe3-3757486c6e14",
+        "e15f3c55-dec8-4417-8366-20c1d511d978",
+        "344b9053-291f-4ae9-a546-be46f1b79fa4",
+        "2e513b3f-2476-4815-b649-5966770c040f",
+        "f399b3e7-e690-4306-a0c8-a477c3bed597",
+        "95198853-9db7-4f8f-b268-6f17a6916c9c",
+        "72bfae37-eb80-409b-9287-33589bdbd893"
+      ]
+    },
+    {
+      "id": "teleporter_corridors",
+      "region_id": "corridors",
+      "landing": [
+        122.5,
+        79.0,
+        11.5
+      ],
+      "selection": [
+        122.5,
+        78.99,
+        11.5
+      ],
+      "click_blocks": [
+        [
+          121,
+          78,
+          10
+        ],
+        [
+          121,
+          78,
+          11
+        ],
+        [
+          121,
+          78,
+          12
+        ],
+        [
+          122,
+          78,
+          10
+        ],
+        [
+          122,
+          78,
+          11
+        ],
+        [
+          122,
+          78,
+          12
+        ],
+        [
+          123,
+          78,
+          10
+        ],
+        [
+          123,
+          78,
+          11
+        ],
+        [
+          123,
+          78,
+          12
+        ]
+      ],
+      "model_uuids": [
+        "3c878d35-0536-4c28-9c04-c7454b6a8dff",
+        "a6b8ce54-fc2b-439f-b261-52618b6a65d7",
+        "eaf7264c-ceab-4be0-a2e3-9e6e7d03c117",
+        "0a41262b-01d9-433b-a073-2687e4f2986d",
+        "21c39f87-1519-4fd6-a31a-a7d1516636d9",
+        "c3bee324-1c4c-4854-8154-4db09d9588e4",
+        "e2821b79-0ac4-499b-8601-09f7ce4477dc",
+        "212e2080-2238-44ca-a5dd-95d6b79f9839",
+        "bad04689-bc0d-4f89-a048-5134df6f1f49",
+        "c308244b-ea7c-445c-93d4-1649570e62cd",
+        "b7793c6c-2d56-4b88-b61a-2971e4cb9baf",
+        "7ae4a540-2f06-4435-887a-9140cd6e7f4b"
+      ]
+    },
+    {
+      "id": "teleporter_the_deep",
+      "region_id": "the_deep",
+      "landing": [
+        93.5,
+        63.0,
+        -17.5
+      ],
+      "selection": [
+        93.5,
+        62.99,
+        -17.5
+      ],
+      "click_blocks": [
+        [
+          92,
+          62,
+          -18
+        ],
+        [
+          92,
+          62,
+          -17
+        ],
+        [
+          92,
+          62,
+          -16
+        ],
+        [
+          93,
+          62,
+          -18
+        ],
+        [
+          93,
+          62,
+          -17
+        ],
+        [
+          93,
+          62,
+          -16
+        ],
+        [
+          94,
+          62,
+          -18
+        ],
+        [
+          94,
+          62,
+          -17
+        ],
+        [
+          94,
+          62,
+          -16
+        ]
+      ],
+      "model_uuids": [
+        "32be3c1b-523f-4a21-8985-a4c24eec602b",
+        "9505e147-1339-4ab3-bc2d-92bd0164f4da",
+        "bb93821b-bfbd-4d83-90f1-b4c190571adb",
+        "6e84f7de-f8f3-4d89-8cd5-e12ffaadc457",
+        "5cbb977b-6648-4096-b1b7-304995da1c6f",
+        "4b5f250e-5b62-4bbc-860a-860cfbb9f39d",
+        "70a8291d-8f9e-4a8c-bfed-0e59d27a20f2",
+        "ae9202b7-6eb3-42c7-a39e-c004df4ff3bc",
+        "95bd2213-95af-4814-b08f-0d2f3e1213a0",
+        "26cb1a7d-12d6-42ba-b6f1-60820310e86d",
+        "aa2ecc8e-4737-44a2-868f-90e2e71e674d",
+        "6eb7f59e-c5d3-4ac4-a053-83c87d609d35"
+      ]
+    }
+  ],
+  "status": "six_measured_centers_with_explicit_working_charge_and_pad_bounds",
+  "source": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "source_rule": "250 Gold, requires power, after a few seconds all players standing on a pad travel to one other random pad. Payment by activator only.",
+  "adopted_rule": "60 simulation ticks, feet within 3x3 horizontal pad bounds and0.25 vertical tolerance; only open-region native-safe destinations; no collision-model changes. Exact original delay, bounds and locked-room eligibility unmeasured.",
+  "inputs": [
+    {
+      "path": "docs/research/prison/extracted/map-teleporter-survey.json",
+      "sha256": "463eee4cc3258f0c47abe639006ffc262bc102394cf827081d2bda98ef28a740"
+    },
+    {
+      "path": "docs/research/prison/extracted/downloaded-map-entities.json",
+      "sha256": "54f4d48755a7190749eff3cda55d941988addaf5adeab5a080fcafc9a2e2baa6"
+    }
+  ],
+  "original_delay_certified": false,
+  "original_bounds_certified": false,
+  "native_player_transport_validated": false,
+  "released": false
+}

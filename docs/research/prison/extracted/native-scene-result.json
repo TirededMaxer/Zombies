@@ -1,0 +1,2475 @@
+{
+  "status": "native_spatial_observations_completed",
+  "region_floor_samples": 12428,
+  "region_failures": [],
+  "interactions": [
+    {
+      "id": "perk_flame_bullets",
+      "stand_safe": true,
+      "expected_region": "cafeteria",
+      "actual_region": "cafeteria",
+      "native_selection_rays": [
+        {
+          "aimed_block": [
+            112.5,
+            72.5,
+            35.5
+          ],
+          "selected_block": [
+            112.5,
+            72.5,
+            35.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            112.5,
+            72.5,
+            36.5
+          ],
+          "selected_block": [
+            112.5,
+            72.5,
+            35.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            112.5,
+            73.5,
+            35.5
+          ],
+          "selected_block": [
+            112.5,
+            74.5,
+            36.5
+          ],
+          "selected_machine": false
+        }
+      ]
+    },
+    {
+      "id": "perk_frozen_bullets",
+      "stand_safe": true,
+      "expected_region": "kitchen",
+      "actual_region": "kitchen",
+      "native_selection_rays": [
+        {
+          "aimed_block": [
+            132.5,
+            72.5,
+            34.5
+          ],
+          "selected_block": [
+            132.5,
+            72.5,
+            34.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            133.5,
+            72.5,
+            34.5
+          ],
+          "selected_block": [
+            132.5,
+            72.5,
+            34.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            132.5,
+            73.5,
+            34.5
+          ],
+          "selected_block": [
+            133.5,
+            74.5,
+            34.5
+          ],
+          "selected_machine": false
+        }
+      ]
+    },
+    {
+      "id": "power_switch",
+      "stand_safe": true,
+      "expected_region": "the_deep",
+      "actual_region": "the_deep",
+      "native_selection_rays": [
+        {
+          "aimed_block": [
+            95.5,
+            60.5,
+            -2.5
+          ],
+          "selected_block": [
+            95.5,
+            60.5,
+            -2.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            95.5,
+            60.5,
+            -1.5
+          ],
+          "selected_block": [
+            95.5,
+            60.5,
+            -1.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            94.5,
+            61.5,
+            -2.5
+          ],
+          "selected_block": [
+            94.5,
+            61.5,
+            -2.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            94.5,
+            61.5,
+            -1.5
+          ],
+          "selected_block": [
+            94.5,
+            61.5,
+            -1.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            95.5,
+            61.5,
+            -2.5
+          ],
+          "selected_block": [
+            94.5,
+            61.5,
+            -2.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            95.5,
+            61.5,
+            -1.5
+          ],
+          "selected_block": [
+            95.5,
+            61.5,
+            -1.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            95.5,
+            62.5,
+            -2.5
+          ],
+          "selected_block": [
+            95.5,
+            62.5,
+            -2.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            95.5,
+            62.5,
+            -1.5
+          ],
+          "selected_block": [
+            95.5,
+            62.5,
+            -1.5
+          ],
+          "selected_machine": true
+        }
+      ]
+    },
+    {
+      "id": "weapon_black_hole_gun",
+      "stand_safe": true,
+      "expected_region": "secret_room",
+      "actual_region": "secret_room",
+      "native_selection_rays": [
+        {
+          "aimed_block": [
+            98.5,
+            62.5,
+            -37.5
+          ],
+          "selected_block": [
+            99.5,
+            62.5,
+            -37.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            99.5,
+            62.5,
+            -37.5
+          ],
+          "selected_block": [
+            99.5,
+            62.5,
+            -37.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            100.5,
+            62.5,
+            -37.5
+          ],
+          "selected_block": [
+            99.5,
+            62.5,
+            -37.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            98.5,
+            63.5,
+            -37.5
+          ],
+          "selected_block": [
+            99.5,
+            63.5,
+            -37.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            99.5,
+            63.5,
+            -37.5
+          ],
+          "selected_block": [
+            99.5,
+            63.5,
+            -37.5
+          ],
+          "selected_machine": true
+        },
+        {
+          "aimed_block": [
+            100.5,
+            63.5,
+            -37.5
+          ],
+          "selected_block": [
+            100.5,
+            63.5,
+            -37.5
+          ],
+          "selected_machine": true
+        }
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_01",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "guards_gunroom",
+      "expected_region": "guards_gunroom"
+    },
+    {
+      "id": "window_02",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "isolation",
+      "expected_region": "isolation"
+    },
+    {
+      "id": "window_03",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "guards_gunroom",
+      "expected_region": "guards_gunroom"
+    },
+    {
+      "id": "window_04",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "shower_room",
+      "expected_region": "shower_room"
+    },
+    {
+      "id": "window_05",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "shower_room",
+      "expected_region": "shower_room"
+    },
+    {
+      "id": "window_06",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "guards_quarters",
+      "expected_region": "guards_quarters"
+    },
+    {
+      "id": "window_07",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "guards_gunroom",
+      "expected_region": "guards_gunroom"
+    },
+    {
+      "id": "window_08",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "guards_quarters",
+      "expected_region": "guards_quarters"
+    },
+    {
+      "id": "window_09",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "offices",
+      "expected_region": "offices"
+    },
+    {
+      "id": "window_10",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "isolation",
+      "expected_region": "isolation"
+    },
+    {
+      "id": "window_11",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "head_managers_office",
+      "expected_region": "head_managers_office"
+    },
+    {
+      "id": "window_12",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "head_managers_office",
+      "expected_region": "head_managers_office"
+    },
+    {
+      "id": "window_13",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "offices",
+      "expected_region": "offices"
+    },
+    {
+      "id": "window_14",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "boiler_room",
+      "expected_region": "boiler_room"
+    },
+    {
+      "id": "window_15",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "yard",
+      "expected_region": "yard"
+    },
+    {
+      "id": "window_16",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "cell_block",
+      "expected_region": "cell_block"
+    },
+    {
+      "id": "window_17",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "cell_block",
+      "expected_region": "cell_block"
+    },
+    {
+      "id": "window_18",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "alleyway",
+      "expected_region": "alleyway"
+    },
+    {
+      "id": "window_19",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "offices",
+      "expected_region": "offices"
+    },
+    {
+      "id": "window_20",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "boiler_room",
+      "expected_region": "boiler_room"
+    },
+    {
+      "id": "window_21",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "boiler_room",
+      "expected_region": "boiler_room"
+    },
+    {
+      "id": "window_22",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "boiler_room",
+      "expected_region": "boiler_room"
+    },
+    {
+      "id": "window_23",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "alleyway",
+      "expected_region": "alleyway"
+    },
+    {
+      "id": "window_24",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "offices",
+      "expected_region": "offices"
+    },
+    {
+      "id": "window_25",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "offices",
+      "expected_region": "offices"
+    },
+    {
+      "id": "window_26",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "the_deep",
+      "expected_region": "the_deep"
+    },
+    {
+      "id": "window_27",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "the_deep",
+      "expected_region": "the_deep"
+    },
+    {
+      "id": "window_28",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "head_managers_office",
+      "expected_region": "head_managers_office"
+    },
+    {
+      "id": "window_29",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "head_managers_office",
+      "expected_region": "head_managers_office"
+    },
+    {
+      "id": "window_30",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "yard",
+      "expected_region": "yard"
+    },
+    {
+      "id": "window_31",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "yard",
+      "expected_region": "yard"
+    },
+    {
+      "id": "window_32",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "the_deep",
+      "expected_region": "the_deep"
+    },
+    {
+      "id": "window_33",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "cell_block",
+      "expected_region": "cell_block"
+    },
+    {
+      "id": "window_34",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "cell_block",
+      "expected_region": "cell_block"
+    },
+    {
+      "id": "window_35",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "secret_room",
+      "expected_region": "secret_room"
+    },
+    {
+      "id": "window_36",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_37",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "cafeteria",
+      "expected_region": "cafeteria"
+    },
+    {
+      "id": "window_38",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "basement_corridor",
+      "expected_region": "basement_corridor"
+    },
+    {
+      "id": "window_39",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "monitor_room",
+      "expected_region": "monitor_room"
+    },
+    {
+      "id": "window_40",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "secret_room",
+      "expected_region": "secret_room"
+    },
+    {
+      "id": "window_41",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "monitor_room",
+      "expected_region": "monitor_room"
+    },
+    {
+      "id": "window_42",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "medical_bay",
+      "expected_region": "medical_bay"
+    },
+    {
+      "id": "window_43",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "the_courts",
+      "expected_region": "the_courts"
+    },
+    {
+      "id": "window_44",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "stockage",
+      "expected_region": "stockage"
+    },
+    {
+      "id": "window_45",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_46",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_47",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "basement_corridor",
+      "expected_region": "basement_corridor"
+    },
+    {
+      "id": "window_48",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_49",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "stockage",
+      "expected_region": "stockage"
+    },
+    {
+      "id": "window_50",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "cafeteria",
+      "expected_region": "cafeteria"
+    },
+    {
+      "id": "window_51",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_52",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_53",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "medical_bay",
+      "expected_region": "medical_bay"
+    },
+    {
+      "id": "window_54",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "the_courts",
+      "expected_region": "the_courts"
+    },
+    {
+      "id": "window_55",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "visitors_room",
+      "expected_region": "visitors_room"
+    },
+    {
+      "id": "window_56",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "kitchen",
+      "expected_region": "kitchen"
+    },
+    {
+      "id": "window_57",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "library",
+      "expected_region": "library"
+    },
+    {
+      "id": "window_58",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "library",
+      "expected_region": "library"
+    },
+    {
+      "id": "window_59",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "visitors_room",
+      "expected_region": "visitors_room"
+    },
+    {
+      "id": "window_60",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "kitchen",
+      "expected_region": "kitchen"
+    },
+    {
+      "id": "window_61",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "corridors",
+      "expected_region": "corridors"
+    },
+    {
+      "id": "window_62",
+      "spawn_safe": true,
+      "approach_safe": true,
+      "landing_safe": true,
+      "landing_region": "the_courts",
+      "expected_region": "the_courts"
+    }
+  ],
+  "doors": [
+    {
+      "id": "door_alley_courts",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            91.0,
+            72.0,
+            66.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "alleyway",
+          "to_region": "the_courts",
+          "from": [
+            89.5,
+            71.0,
+            66.5
+          ],
+          "to": [
+            92.5,
+            71.0,
+            66.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            92.5,
+            71.0,
+            66.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "the_courts",
+          "to_region": "alleyway",
+          "from": [
+            92.5,
+            71.0,
+            66.5
+          ],
+          "to": [
+            89.5,
+            71.0,
+            66.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            89.5,
+            71.0,
+            66.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_basement_corridor_corridors",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            122.5,
+            64.0,
+            11.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "basement_corridor"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "basement_corridor",
+          "to_region": "corridors",
+          "from": [
+            121.5,
+            64.0,
+            11.5
+          ],
+          "to": [
+            123.5,
+            64.0,
+            11.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            123.5,
+            64.0,
+            11.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "corridors",
+          "to_region": "basement_corridor",
+          "from": [
+            123.5,
+            64.0,
+            11.5
+          ],
+          "to": [
+            121.5,
+            64.0,
+            11.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            121.5,
+            64.0,
+            11.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_boiler_room_the_deep",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            70.5,
+            62.0,
+            1.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "boiler_room"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "boiler_room",
+          "to_region": "the_deep",
+          "from": [
+            69.5,
+            62.0,
+            1.5
+          ],
+          "to": [
+            71.5,
+            62.0,
+            1.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            71.5,
+            62.0,
+            1.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "the_deep",
+          "to_region": "boiler_room",
+          "from": [
+            71.5,
+            62.0,
+            1.5
+          ],
+          "to": [
+            69.5,
+            62.0,
+            1.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            69.5,
+            62.0,
+            1.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_cafeteria_kitchen",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            122.5,
+            71.0,
+            32.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "cafeteria"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "cafeteria",
+          "to_region": "kitchen",
+          "from": [
+            121.5,
+            71.0,
+            32.5
+          ],
+          "to": [
+            123.5,
+            71.0,
+            32.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            123.5,
+            71.0,
+            32.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "kitchen",
+          "to_region": "cafeteria",
+          "from": [
+            123.5,
+            71.0,
+            32.5
+          ],
+          "to": [
+            121.5,
+            71.0,
+            32.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            121.5,
+            71.0,
+            32.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_cell_block_corridors",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            102.5,
+            71.0,
+            0.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "cell_block"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "cell_block",
+          "to_region": "corridors",
+          "from": [
+            101.5,
+            71.0,
+            0.5
+          ],
+          "to": [
+            103.5,
+            71.0,
+            0.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            103.5,
+            71.0,
+            0.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "corridors",
+          "to_region": "cell_block",
+          "from": [
+            103.5,
+            71.0,
+            0.5
+          ],
+          "to": [
+            101.5,
+            71.0,
+            0.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            101.5,
+            71.0,
+            0.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_corridors_cafeteria",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            116.5,
+            71.0,
+            13.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "cafeteria"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "corridors",
+          "to_region": "cafeteria",
+          "from": [
+            116.5,
+            71.0,
+            12.5
+          ],
+          "to": [
+            116.5,
+            71.0,
+            14.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            116.5,
+            71.0,
+            14.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "cafeteria",
+          "to_region": "corridors",
+          "from": [
+            116.5,
+            71.0,
+            14.5
+          ],
+          "to": [
+            116.5,
+            71.0,
+            12.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            116.5,
+            71.0,
+            12.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_corridors_library",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            120.5,
+            78.0,
+            -3.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "corridors"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "corridors",
+          "to_region": "library",
+          "from": [
+            119.5,
+            78.0,
+            -3.5
+          ],
+          "to": [
+            121.5,
+            78.0,
+            -3.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            121.5,
+            78.0,
+            -3.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "library",
+          "to_region": "corridors",
+          "from": [
+            121.5,
+            78.0,
+            -3.5
+          ],
+          "to": [
+            119.5,
+            78.0,
+            -3.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            119.5,
+            78.0,
+            -3.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_corridors_visitors_room",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            120.5,
+            71.0,
+            -4.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "corridors"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "corridors",
+          "to_region": "visitors_room",
+          "from": [
+            119.5,
+            71.0,
+            -4.5
+          ],
+          "to": [
+            121.5,
+            71.0,
+            -4.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            121.5,
+            71.0,
+            -4.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "visitors_room",
+          "to_region": "corridors",
+          "from": [
+            121.5,
+            71.0,
+            -4.5
+          ],
+          "to": [
+            119.5,
+            71.0,
+            -4.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            119.5,
+            71.0,
+            -4.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_guards_gunroom_boiler_room",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            53.5,
+            62.0,
+            7.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "boiler_room"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "guards_gunroom",
+          "to_region": "boiler_room",
+          "from": [
+            52.5,
+            62.0,
+            7.5
+          ],
+          "to": [
+            54.5,
+            62.0,
+            7.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            54.5,
+            62.0,
+            7.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "boiler_room",
+          "to_region": "guards_gunroom",
+          "from": [
+            54.5,
+            62.0,
+            7.5
+          ],
+          "to": [
+            52.5,
+            62.0,
+            7.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            52.5,
+            62.0,
+            7.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_guards_gunroom_guards_quarters",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            26.5,
+            73.0,
+            37.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "guards_gunroom"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "guards_gunroom",
+          "to_region": "guards_quarters",
+          "from": [
+            25.5,
+            73.0,
+            37.5
+          ],
+          "to": [
+            27.5,
+            73.0,
+            37.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            27.5,
+            73.0,
+            37.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "guards_quarters",
+          "to_region": "guards_gunroom",
+          "from": [
+            27.5,
+            73.0,
+            37.5
+          ],
+          "to": [
+            25.5,
+            73.0,
+            37.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            25.5,
+            73.0,
+            37.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_guards_quarters_yard",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            42.5,
+            73.0,
+            22.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "guards_quarters"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "guards_quarters",
+          "to_region": "yard",
+          "from": [
+            41.5,
+            73.0,
+            22.5
+          ],
+          "to": [
+            43.5,
+            73.0,
+            22.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            43.5,
+            73.0,
+            22.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "yard",
+          "to_region": "guards_quarters",
+          "from": [
+            43.5,
+            73.0,
+            22.5
+          ],
+          "to": [
+            41.5,
+            73.0,
+            22.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            41.5,
+            73.0,
+            22.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_medical_bay_corridors",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            126.5,
+            78.0,
+            30.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "corridors"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "medical_bay",
+          "to_region": "corridors",
+          "from": [
+            125.5,
+            78.0,
+            30.5
+          ],
+          "to": [
+            127.5,
+            78.0,
+            30.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            127.5,
+            78.0,
+            30.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "corridors",
+          "to_region": "medical_bay",
+          "from": [
+            127.5,
+            78.0,
+            30.5
+          ],
+          "to": [
+            125.5,
+            78.0,
+            30.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            125.5,
+            78.0,
+            30.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_medical_courts",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            121.0,
+            79.0,
+            38.0
+          ],
+          "adult_safe": true,
+          "tall_safe": true
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "medical_bay",
+          "to_region": "the_courts",
+          "from": [
+            120.5,
+            78.5,
+            36.5
+          ],
+          "to": [
+            120.5,
+            78.0,
+            39.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            120.5,
+            78.0,
+            39.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "the_courts",
+          "to_region": "medical_bay",
+          "from": [
+            120.5,
+            78.0,
+            39.5
+          ],
+          "to": [
+            120.5,
+            78.5,
+            36.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            120.5,
+            79.0,
+            36.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_medical_yard_north",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            97.0,
+            79.0,
+            20.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "medical_bay"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "medical_bay",
+          "to_region": "yard",
+          "from": [
+            98.5,
+            80.0,
+            20.5
+          ],
+          "to": [
+            95.5,
+            71.0,
+            20.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            95.5,
+            78.0,
+            20.5
+          ],
+          "reaches_target": false
+        },
+        {
+          "from_region": "yard",
+          "to_region": "medical_bay",
+          "from": [
+            95.5,
+            71.0,
+            20.5
+          ],
+          "to": [
+            98.5,
+            80.0,
+            20.5
+          ],
+          "declared_direction_allowed": false,
+          "path_nodes": 0,
+          "reaches_target": false
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_medical_yard_south",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            97.0,
+            79.0,
+            31.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "medical_bay"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "medical_bay",
+          "to_region": "yard",
+          "from": [
+            98.5,
+            79.5,
+            32.5
+          ],
+          "to": [
+            95.5,
+            71.0,
+            31.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 5,
+          "end": [
+            95.5,
+            78.0,
+            31.5
+          ],
+          "reaches_target": false
+        },
+        {
+          "from_region": "yard",
+          "to_region": "medical_bay",
+          "from": [
+            95.5,
+            71.0,
+            31.5
+          ],
+          "to": [
+            98.5,
+            79.5,
+            32.5
+          ],
+          "declared_direction_allowed": false,
+          "path_nodes": 2,
+          "end": [
+            95.5,
+            71.0,
+            32.5
+          ],
+          "reaches_target": false
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_monitor_room_corridors",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            112.5,
+            78.0,
+            8.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "corridors"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "monitor_room",
+          "to_region": "corridors",
+          "from": [
+            111.5,
+            78.0,
+            8.5
+          ],
+          "to": [
+            113.5,
+            78.0,
+            8.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            113.5,
+            78.0,
+            8.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "corridors",
+          "to_region": "monitor_room",
+          "from": [
+            113.5,
+            78.0,
+            8.5
+          ],
+          "to": [
+            111.5,
+            78.0,
+            8.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            111.5,
+            78.0,
+            8.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_offices_head_managers_office",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            64.5,
+            78.0,
+            79.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "head_managers_office"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "offices",
+          "to_region": "head_managers_office",
+          "from": [
+            64.5,
+            78.0,
+            78.5
+          ],
+          "to": [
+            64.5,
+            78.0,
+            80.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            64.5,
+            78.0,
+            80.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "head_managers_office",
+          "to_region": "offices",
+          "from": [
+            64.5,
+            78.0,
+            80.5
+          ],
+          "to": [
+            64.5,
+            78.0,
+            78.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            64.5,
+            78.0,
+            78.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_offices_the_courts",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            91.5,
+            72.0,
+            87.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "offices"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "offices",
+          "to_region": "the_courts",
+          "from": [
+            90.5,
+            72.0,
+            87.5
+          ],
+          "to": [
+            92.5,
+            72.0,
+            87.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            92.5,
+            72.0,
+            87.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "the_courts",
+          "to_region": "offices",
+          "from": [
+            92.5,
+            72.0,
+            87.5
+          ],
+          "to": [
+            90.5,
+            72.0,
+            87.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            90.5,
+            72.0,
+            87.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_shower_room_cell_block",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            52.5,
+            71.0,
+            -3.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "cell_block"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "shower_room",
+          "to_region": "cell_block",
+          "from": [
+            51.5,
+            71.0,
+            -3.5
+          ],
+          "to": [
+            53.5,
+            71.0,
+            -3.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            53.5,
+            71.0,
+            -3.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "cell_block",
+          "to_region": "shower_room",
+          "from": [
+            53.5,
+            71.0,
+            -3.5
+          ],
+          "to": [
+            51.5,
+            71.0,
+            -3.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            51.5,
+            71.0,
+            -3.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_stockage_basement_corridor",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            114.5,
+            64.0,
+            5.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "basement_corridor"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "stockage",
+          "to_region": "basement_corridor",
+          "from": [
+            114.5,
+            64.0,
+            4.5
+          ],
+          "to": [
+            114.5,
+            64.0,
+            6.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            114.5,
+            64.0,
+            6.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "basement_corridor",
+          "to_region": "stockage",
+          "from": [
+            114.5,
+            64.0,
+            6.5
+          ],
+          "to": [
+            114.5,
+            64.0,
+            4.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            114.5,
+            64.0,
+            4.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_stockage_secret",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            99.5,
+            64.0,
+            -20.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "secret_room"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "stockage",
+          "to_region": "secret_room",
+          "from": [
+            99.5,
+            64.0,
+            -19.5
+          ],
+          "to": [
+            99.5,
+            64.0,
+            -21.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            99.5,
+            64.0,
+            -21.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "secret_room",
+          "to_region": "stockage",
+          "from": [
+            99.5,
+            64.0,
+            -21.5
+          ],
+          "to": [
+            99.5,
+            64.0,
+            -19.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            99.5,
+            64.0,
+            -19.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_the_deep_basement_corridor",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            96.5,
+            64.0,
+            -11.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "basement_corridor"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "the_deep",
+          "to_region": "basement_corridor",
+          "from": [
+            95.5,
+            64.0,
+            -11.5
+          ],
+          "to": [
+            97.5,
+            64.0,
+            -11.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            97.5,
+            64.0,
+            -11.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "basement_corridor",
+          "to_region": "the_deep",
+          "from": [
+            97.5,
+            64.0,
+            -11.5
+          ],
+          "to": [
+            95.5,
+            64.0,
+            -11.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            95.5,
+            64.0,
+            -11.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_yard_cafeteria",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            96.5,
+            71.0,
+            32.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "cafeteria"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "yard",
+          "to_region": "cafeteria",
+          "from": [
+            95.5,
+            71.0,
+            32.5
+          ],
+          "to": [
+            97.5,
+            71.0,
+            32.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            97.5,
+            71.0,
+            32.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "cafeteria",
+          "to_region": "yard",
+          "from": [
+            97.5,
+            71.0,
+            32.5
+          ],
+          "to": [
+            95.5,
+            71.0,
+            32.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            95.5,
+            71.0,
+            32.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_yard_courts",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            93.0,
+            72.0,
+            50.0
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "the_courts"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "yard",
+          "to_region": "the_courts",
+          "from": [
+            91.5,
+            72.0,
+            49.5
+          ],
+          "to": [
+            94.5,
+            72.0,
+            49.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            94.5,
+            72.0,
+            49.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "the_courts",
+          "to_region": "yard",
+          "from": [
+            94.5,
+            72.0,
+            49.5
+          ],
+          "to": [
+            91.5,
+            72.0,
+            49.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 4,
+          "end": [
+            91.5,
+            72.0,
+            49.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    },
+    {
+      "id": "door_yard_isolation",
+      "open_center_surfaces": [
+        {
+          "feet": [
+            47.5,
+            71.0,
+            40.5
+          ],
+          "adult_safe": true,
+          "tall_safe": true,
+          "region": "isolation"
+        }
+      ],
+      "native_zombie_path_queries": [
+        {
+          "from_region": "yard",
+          "to_region": "isolation",
+          "from": [
+            47.5,
+            71.0,
+            39.5
+          ],
+          "to": [
+            47.5,
+            71.0,
+            41.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            47.5,
+            71.0,
+            41.5
+          ],
+          "reaches_target": true
+        },
+        {
+          "from_region": "isolation",
+          "to_region": "yard",
+          "from": [
+            47.5,
+            71.0,
+            41.5
+          ],
+          "to": [
+            47.5,
+            71.0,
+            39.5
+          ],
+          "declared_direction_allowed": true,
+          "path_nodes": 3,
+          "end": [
+            47.5,
+            71.0,
+            39.5
+          ],
+          "reaches_target": true
+        }
+      ],
+      "all_closed_blocks_restored": true
+    }
+  ],
+  "teleporters": [
+    {
+      "id": "teleporter_shower_room",
+      "safe": true,
+      "expected_region": "shower_room",
+      "actual_region": "shower_room"
+    },
+    {
+      "id": "teleporter_yard",
+      "safe": true,
+      "expected_region": "yard",
+      "actual_region": "yard"
+    },
+    {
+      "id": "teleporter_the_courts",
+      "safe": true,
+      "expected_region": "the_courts",
+      "actual_region": "the_courts"
+    },
+    {
+      "id": "teleporter_basement_corridor",
+      "safe": true,
+      "expected_region": "basement_corridor",
+      "actual_region": "basement_corridor"
+    },
+    {
+      "id": "teleporter_corridors",
+      "safe": true,
+      "expected_region": "corridors",
+      "actual_region": "corridors"
+    },
+    {
+      "id": "teleporter_the_deep",
+      "safe": true,
+      "expected_region": "the_deep",
+      "actual_region": "the_deep"
+    }
+  ],
+  "full_gameplay_validated": false,
+  "evidence_inputs": {
+    "world_hashes": [
+      {
+        "path": "level.dat",
+        "sha256": "512fdfb24eafd45fbe11f7bc59194e8fefb602aa5d58fb62d4edaf56c53b6220"
+      },
+      {
+        "path": "region/r.-1.-1.mca",
+        "sha256": "ed27b7ba11c4a0953eb36243f20f9b8efa2ee75033f11289deb86e2a2ccae50d"
+      },
+      {
+        "path": "region/r.-1.0.mca",
+        "sha256": "4a7f9937b540c1dc494d1fa478568745dddca7597d398f699e9bdcfa9ffd1168"
+      },
+      {
+        "path": "region/r.0.-1.mca",
+        "sha256": "ad95fd11459f478a2d2ee400772c44db0a050c8001108fc331a1fe14f0618adf"
+      },
+      {
+        "path": "region/r.0.0.mca",
+        "sha256": "c436f17fbd81c5f331d812d1cb1fd5f62a18209a0915c06bd5585eb83f1029bd"
+      }
+    ],
+    "spatial_sha256": "2e28f8cc72bf29808bb07286b1552f67a10d0fd3ed89df185095a316dcd1faf6",
+    "probe_source_hashes": [
+      {
+        "path": "tools/prison/native-survey/prepare.py",
+        "sha256": "72b2301c68ed2a87fbc118cd29b504e683900d7a3779a0a2921e36d24a94a8dd"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonWorkbenchSurvey.java",
+        "sha256": "e79f234a472aea1a5b9807c7bc5947a33706f4a45e8b1e94a665cd3136ebc7ba"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonMapSurvey.java",
+        "sha256": "653f6f273d95cc9b0ce50289b51d1d0db6500ae3a72a4182e06e0d037b314ca1"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonWindowMotionSurvey.java",
+        "sha256": "eea966d0dfd61bf8ba3c8a4f0a98f2f2e6fbc099495a53868156bcd18ddff445"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonPartsSurvey.java",
+        "sha256": "13ce494d1bf72d279cbaa2cb72662f07c2f39d3bc38f749c0de739b2f280ab20"
+      },
+      {
+        "path": "tools/prison/native-survey/PrisonGateMotionSurvey.java",
+        "sha256": "f628135a1b729c5a99ea20337c8024b20d0eae9310cc46ae5e1021778cc46d47"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/NativeMobPlatform.java",
+        "sha256": "8b4c571dabee0502a6bd6fa4950bab44513312a9d814f1fc0fb71c2bf19b0d86"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/DoorNavigation.java",
+        "sha256": "b9e910e51098f894ab46e35f98e935101b02e773aa244cccd35bf5a6a6dbd701"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/world/PrisonWorkbenchAccess.java",
+        "sha256": "d61111467895753fd90f38b19211a9470883c4e6ca28386f5b3d3558775c09a5"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonWorkbenchContent.java",
+        "sha256": "25eed6023de2dbb887abefa674fd47775cddda07b0285f468b646878b932aaf5"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/economy/PrisonBuildables.java",
+        "sha256": "ae24bd9c983f2dc582295a398ebc4ade85722f191f24b79cfacea1ff9ea3c243"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/definition/PrisonPartsContent.java",
+        "sha256": "e5d7869acedfc2e28e6c51c6e365c69c14cec0f0411d8d070a1ec2ce070a9fdd"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitPrisonParts.java",
+        "sha256": "fb1e0d845ccb7bc71a3eff043128214710629875d973cfd02dee532545654c15"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitArenaGraph.java",
+        "sha256": "bec387ed408af588d4812c0009092904e664d3d2d92c117aa51d0a25d831ac2e"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/BukkitWorldLifecycle.java",
+        "sha256": "9bbc81b6d1539f1d0ff3df8f3b9ae6cdbf7e28887da072b17d65d76bb802c2a8"
+      },
+      {
+        "path": "src/main/java/io/github/tirededmaxer/zombies/platform/v1_8_R3/WorldProtectionListener.java",
+        "sha256": "5b51ab48e730b9f64f644abef5ffbe14cbe8321e0b63d7d3662069ae0e6e5b3b"
+      }
+    ],
+    "probe_jar_sha256": "4e76c151d18b909873ecf02e48c2653e4db4511f8ddaa761fcf80928a8b4eeb2",
+    "log_sha256": "d874a8bb10b80b9f3985f4fad871eb90edd5a7eb8c89e595ee4568f9b04ca883",
+    "folder": "build/prison/native-scene-power-switch"
+  }
+}

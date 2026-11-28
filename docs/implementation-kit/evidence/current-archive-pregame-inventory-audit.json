@@ -1,0 +1,145 @@
+{
+  "archive": "downloads/Zombies-2017-09-26.zip",
+  "archive_sha256": "60397a2417423ac21d024a6dc421937619620e9bc5b194427988e060b5306e06",
+  "non_region_files": [
+    {
+      "file": "world/data/villages.dat",
+      "bytes": 56
+    },
+    {
+      "file": "world/level.dat",
+      "bytes": 2136
+    },
+    {
+      "file": "world/level.dat_old",
+      "bytes": 2134
+    },
+    {
+      "file": "world/session.lock",
+      "bytes": 8
+    }
+  ],
+  "snapshots": [
+    {
+      "file": "world/level.dat",
+      "bytes": 2136,
+      "sha256": "16c1695592f87ae6bb0568924d03ad72d1326aba2f2f4ee4788a6b109ae8e2fe",
+      "version": {
+        "Snapshot": 0,
+        "Id": 1241,
+        "Name": "1.12.1"
+      },
+      "data_version": 1241,
+      "last_played": 1504706980875,
+      "selected_item_slot": 3,
+      "inventory": [
+        {
+          "Slot": 0,
+          "id": "minecraft:written_book",
+          "Count": 1,
+          "tag": {
+            "generation": 0,
+            "pages": [
+              "{\"text\":\"[\\\"§4§n§lHypixel Zombies\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\"Shoot Zombies to gain §6Coins§0. Use Coins to open §2Doors §0in order to advance throughout the map, gaining access to upgraded weapons and §9Perks§0!\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"extra\\\":[{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"from automatically popping up.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}],\\\"text\\\":\\\"Click to prevent this book\\\\n\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"run_command\\\",\\\"value\\\":\\\"\\\\/hidetutorials\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§4§lHIDE\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"extra\\\":[{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"controls.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}],\\\"text\\\":\\\"Click to see a list of\\\\n\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"change_page\\\",\\\"value\\\":\\\"2\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§2§lCONTROLS\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\"]\"}",
+              "{\"text\":\"[\\\"§n§lControls\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\"§6RIGHT-CLICK §0to shoot.\\\",\\\"\\\\n\\\",\\\"§6LEFT-CLICK §0to reload.\\\",\\\"\\\\n\\\",\\\"§6HOLD SNEAK §0to repair windows and revive teammates.\\\",\\\"\\\\n\\\",\\\"§6RIGHT-CLICK §0to use machines and weapon shops.\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"extra\\\":[{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"from automatically popping up.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}],\\\"text\\\":\\\"Click to prevent this book\\\\n\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"run_command\\\",\\\"value\\\":\\\"\\\\/hidetutorials\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§4§lHIDE\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"Click to go back.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"change_page\\\",\\\"value\\\":\\\"1\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§2§lGO BACK\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\"]\"}"
+            ],
+            "author": "Hypixel",
+            "title": "§c§lZombies",
+            "resolved": 0
+          },
+          "Damage": 0
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:bed",
+          "Count": 1,
+          "tag": {
+            "display": {
+              "Lore": [
+                "§7Right-click to leave to the lobby!"
+              ],
+              "Name": "§c§lReturn to Lobby §7(Right Click)"
+            },
+            "AttributeModifiers": []
+          },
+          "Damage": 14
+        }
+      ],
+      "ender_items": []
+    },
+    {
+      "file": "world/level.dat_old",
+      "bytes": 2134,
+      "sha256": "c9392a297603848d213f911eecd0251fd536be8d76ed061bc57f09e7b79bd33f",
+      "version": {
+        "Snapshot": 0,
+        "Id": 1241,
+        "Name": "1.12.1"
+      },
+      "data_version": 1241,
+      "last_played": 1504706857296,
+      "selected_item_slot": 3,
+      "inventory": [
+        {
+          "Slot": 0,
+          "id": "minecraft:written_book",
+          "Count": 1,
+          "tag": {
+            "generation": 0,
+            "pages": [
+              "{\"text\":\"[\\\"§4§n§lHypixel Zombies\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\"Shoot Zombies to gain §6Coins§0. Use Coins to open §2Doors §0in order to advance throughout the map, gaining access to upgraded weapons and §9Perks§0!\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"extra\\\":[{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"from automatically popping up.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}],\\\"text\\\":\\\"Click to prevent this book\\\\n\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"run_command\\\",\\\"value\\\":\\\"\\\\/hidetutorials\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§4§lHIDE\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"extra\\\":[{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"controls.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}],\\\"text\\\":\\\"Click to see a list of\\\\n\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"change_page\\\",\\\"value\\\":\\\"2\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§2§lCONTROLS\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\"]\"}",
+              "{\"text\":\"[\\\"§n§lControls\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\"§6RIGHT-CLICK §0to shoot.\\\",\\\"\\\\n\\\",\\\"§6LEFT-CLICK §0to reload.\\\",\\\"\\\\n\\\",\\\"§6HOLD SNEAK §0to repair windows and revive teammates.\\\",\\\"\\\\n\\\",\\\"§6RIGHT-CLICK §0to use machines and weapon shops.\\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"extra\\\":[{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"from automatically popping up.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}],\\\"text\\\":\\\"Click to prevent this book\\\\n\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"run_command\\\",\\\"value\\\":\\\"\\\\/hidetutorials\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§4§lHIDE\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",{\\\"hoverEvent\\\":{\\\"action\\\":\\\"show_text\\\",\\\"value\\\":{\\\"color\\\":\\\"yellow\\\",\\\"underlined\\\":false,\\\"text\\\":\\\"Click to go back.\\\",\\\"bold\\\":false,\\\"strikethrough\\\":false,\\\"italic\\\":false,\\\"obfuscated\\\":false}},\\\"clickEvent\\\":{\\\"action\\\":\\\"change_page\\\",\\\"value\\\":\\\"1\\\"},\\\"underlined\\\":true,\\\"text\\\":\\\"§2§lGO BACK\\\",\\\"bold\\\":true,\\\"strikethrough\\\":false},\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\",\\\" \\\",\\\"\\\\n\\\"]\"}"
+            ],
+            "author": "Hypixel",
+            "title": "§c§lZombies",
+            "resolved": 0
+          },
+          "Damage": 0
+        },
+        {
+          "Slot": 8,
+          "id": "minecraft:bed",
+          "Count": 1,
+          "tag": {
+            "display": {
+              "Lore": [
+                "§7Right-click to leave to the lobby!"
+              ],
+              "Name": "§c§lReturn to Lobby §7(Right Click)"
+            },
+            "AttributeModifiers": []
+          },
+          "Damage": 14
+        }
+      ],
+      "ender_items": []
+    }
+  ],
+  "comparison": {
+    "both_versions": "1.12.1 / DataVersion1241",
+    "inventories_identical": true,
+    "ender_items_identical": true,
+    "last_played_difference_ms": 123579,
+    "separate_playerdata_files": false
+  },
+  "bed_candidate": {
+    "slot_zero_based": 8,
+    "item_id": "minecraft:bed",
+    "damage": 14,
+    "count": 1,
+    "name_raw": "§c§lReturn to Lobby §7(Right Click)",
+    "lore_raw": [
+      "§7Right-click to leave to the lobby!"
+    ],
+    "attribute_modifiers": [],
+    "status": "Unauthenticated public snapshot candidate; no DeadEnd bed hover or leave interaction captured."
+  },
+  "boundaries": [
+    "Backup contains the same two items and is not an older1.8.9 build.",
+    "No additional gameplay weapons or spectator inventory found in these two snapshots.",
+    "Two identical files from one archive are not independent source confirmation.",
+    "Exact bytes are certain only for this archive; server provenance and1.8.9 item mapping remain unproven.",
+    "Original archive and both compressed members remain unchanged."
+  ],
+  "minecraft_used": false
+}

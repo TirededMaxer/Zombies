@@ -1,0 +1,56 @@
+{
+  "source_id": "arcade_september",
+  "page_url": "https://hypixel.net/threads/arcade-zombies-update-and-miniwalls-maps.1814731/",
+  "image_url": "https://staticassets.hypixel.net/news/5b916c46b71b4.partyoptions.png",
+  "browser_capture": "sources/official-2018-party-options.png",
+  "remote_natural_dimensions": [
+    550,
+    236
+  ],
+  "visible_title": "Party Options",
+  "visible_inventory_label": "Inventory",
+  "container_rows": 4,
+  "container_columns": 9,
+  "slot_indexing": "zero-based, inferred by visible grid; protocol window packet not captured",
+  "observed_slots": [
+    {
+      "slot": 11,
+      "appearance": "purple block with enchantment-like glint",
+      "item_id": null,
+      "label_hidden": true
+    },
+    {
+      "slot": 13,
+      "appearance": "tan/orange block under hovered Hard tooltip",
+      "item_id": null
+    },
+    {
+      "slot": 31,
+      "appearance": "barrier icon",
+      "item_id": null,
+      "lore_not_shown": true
+    }
+  ],
+  "tooltip_lines": [
+    "Difficulty - Hard",
+    "Harder difficulty recommended",
+    "for players looking for a",
+    "challenge.",
+    "",
+    "Click to select!"
+  ],
+  "visible_colors": {
+    "Difficulty": "bright green, bold",
+    "separator": "gray",
+    "Hard": "red",
+    "description": "gray",
+    "click_instruction": "yellow"
+  },
+  "limitations": [
+    "Right-hand slots obscured by tooltip; no complete contents claim.",
+    "Colors/glyph spacing are visual observations, not exact format codes.",
+    "No client version shown; bottom player inventory cropped.",
+    "Screenshot is official illustration, not packet capture or proof of every permission state.",
+    "Saved file is browser screenshot, not original PNG bytes."
+  ]
+}

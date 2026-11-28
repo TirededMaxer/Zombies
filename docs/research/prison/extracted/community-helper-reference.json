@@ -1,0 +1,181 @@
+{
+  "status": "community_helper_timing_cross_reference_not_original_server_definition",
+  "repository": "https://github.com/GongSunFangYun/NoMoreZombies",
+  "commit": "4b50290a8ce176f81d7424a35d79b0fe96653999",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/GongSunFangYun/NoMoreZombies/4b50290a8ce176f81d7424a35d79b0fe96653999/src/client/resources/assets/nomorezombies/data/wave_times.json",
+      "file": "docs/research/prison/sources/nmz-wave_times.json",
+      "sha256": "e2a03070f5e9ef1eddd2a2e6914148c79a90825f88896c06f56c166343819aa5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/GongSunFangYun/NoMoreZombies/4b50290a8ce176f81d7424a35d79b0fe96653999/src/client/resources/assets/nomorezombies/data/boss_rounds.json",
+      "file": "docs/research/prison/sources/nmz-boss_rounds.json",
+      "sha256": "35986ae011fd2a25941a0904d317b3e8aa22306ba39fb8eacd31e1b63795d360"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/GongSunFangYun/NoMoreZombies/4b50290a8ce176f81d7424a35d79b0fe96653999/src/client/resources/assets/nomorezombies/data/powerup_patterns.json",
+      "file": "docs/research/prison/sources/nmz-powerup_patterns.json",
+      "sha256": "248c6a99775c1c292dd335272d81588fd30289a316f21430adc2cd7af5dad041"
+    }
+  ],
+  "scope": "Client helper static tables can corroborate timing and boss rounds. No per-wave mob quotas or original server parameters are inferred from them.",
+  "prison_wave_times": {
+    "max_round": 30,
+    "rounds": [
+      [
+        10,
+        20
+      ],
+      [
+        10,
+        20,
+        30
+      ],
+      [
+        10,
+        17,
+        24,
+        31
+      ],
+      [
+        10,
+        17,
+        24,
+        31
+      ],
+      [
+        10,
+        20,
+        30
+      ],
+      [
+        10,
+        20,
+        30
+      ],
+      [
+        10,
+        20,
+        30
+      ],
+      [
+        10,
+        25,
+        40
+      ],
+      [
+        10,
+        25,
+        35
+      ],
+      [
+        10,
+        25,
+        45
+      ],
+      [
+        10,
+        25,
+        40
+      ],
+      [
+        10,
+        25,
+        37
+      ],
+      [
+        10,
+        22,
+        34
+      ],
+      [
+        10,
+        25,
+        37
+      ],
+      [
+        10,
+        25,
+        40
+      ],
+      [
+        10,
+        22,
+        37
+      ],
+      [
+        10,
+        22,
+        42
+      ],
+      [
+        10,
+        25,
+        45
+      ],
+      [
+        10,
+        25,
+        45
+      ],
+      [
+        10,
+        25,
+        40
+      ],
+      [
+        10,
+        20,
+        35,
+        55,
+        75
+      ],
+      [
+        10,
+        25,
+        40
+      ],
+      [
+        10,
+        30,
+        50
+      ],
+      [
+        10,
+        30,
+        50
+      ],
+      [
+        10,
+        25,
+        45
+      ],
+      [
+        10,
+        30,
+        50
+      ],
+      [
+        10,
+        25,
+        45
+      ],
+      [
+        10,
+        30,
+        50
+      ],
+      [
+        10,
+        30,
+        55
+      ],
+      [
+        10
+      ]
+    ]
+  },
+  "original_server_validated": false,
+  "released": false
+}

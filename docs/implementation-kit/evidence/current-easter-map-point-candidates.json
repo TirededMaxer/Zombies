@@ -1,0 +1,206 @@
+{
+  "archive": "downloads/Zombies-2017-09-26.zip",
+  "archive_sha256": "60397a2417423ac21d024a6dc421937619620e9bc5b194427988e060b5306e06",
+  "archive_status": "Public uploader candidate saved by 1.12.1, not authenticated original-server or 1.8.9 export.",
+  "coordinate_source": "https://hypixel.net/threads/guide-almost-everything-about-hypixel-zombies.1210823/post-33221764",
+  "coordinate_author": "co5ine",
+  "coordinate_post_date": "2021-10-14",
+  "claim_boundary": "Author reports coords but does not define player position versus block/entity position; dates differ from map.",
+  "points": [
+    {
+      "community_report_name": "drain_head_report",
+      "community_report_xyz": [
+        15,
+        67,
+        30
+      ],
+      "block_at_reported_xyz": {
+        "id": 0,
+        "data": 0
+      },
+      "nearby_selected_blocks_radius2": [],
+      "nearby_entities_axis_distance_lt3": [
+        {
+          "id": "minecraft:armor_stand",
+          "Pos": [
+            12.5,
+            66.09375,
+            31.5
+          ],
+          "Rotation": [
+            45.0,
+            0.0
+          ],
+          "Invisible": 1,
+          "Small": 0,
+          "NoGravity": 1,
+          "ShowArms": 1,
+          "Pose": {
+            "RightArm": [
+              -180.0,
+              0.0,
+              0.0
+            ]
+          },
+          "HandItems": [
+            {
+              "id": "minecraft:paper",
+              "Count": 1,
+              "Damage": 0
+            },
+            {}
+          ],
+          "ArmorItems": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "minecraft:armor_stand",
+          "Pos": [
+            14.59375,
+            66.09375,
+            30.5
+          ],
+          "Rotation": [
+            -90.0,
+            0.0
+          ],
+          "Invisible": 0,
+          "Small": 1,
+          "NoGravity": 1,
+          "ShowArms": 1,
+          "Pose": {
+            "Head": [
+              -20.0,
+              -3.0,
+              -3.0
+            ]
+          },
+          "HandItems": [
+            {},
+            {}
+          ],
+          "ArmorItems": [
+            {},
+            {},
+            {},
+            {
+              "id": "minecraft:skull",
+              "Count": 1,
+              "Damage": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "community_report_name": "bus_button_report",
+      "community_report_xyz": [
+        21,
+        68,
+        31
+      ],
+      "block_at_reported_xyz": {
+        "id": 0,
+        "data": 0
+      },
+      "nearby_selected_blocks_radius2": [
+        {
+          "pos": [
+            21,
+            68,
+            30
+          ],
+          "id": 77,
+          "data": 2
+        },
+        {
+          "pos": [
+            21,
+            69,
+            31
+          ],
+          "id": 77,
+          "data": 2
+        },
+        {
+          "pos": [
+            23,
+            70,
+            31
+          ],
+          "id": 143,
+          "data": 2
+        }
+      ],
+      "nearby_entities_axis_distance_lt3": [
+        {
+          "id": "minecraft:armor_stand",
+          "Pos": [
+            21.69999998807907,
+            67.0,
+            33.78274475715227
+          ],
+          "Rotation": [
+            0.0,
+            0.0
+          ],
+          "Invisible": 1,
+          "Small": 0,
+          "ShowArms": 0,
+          "Pose": {},
+          "HandItems": [
+            {},
+            {}
+          ],
+          "ArmorItems": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "community_report_name": "mushroom_report",
+      "community_report_xyz": [
+        13,
+        68,
+        17
+      ],
+      "block_at_reported_xyz": {
+        "id": 39,
+        "data": 0
+      },
+      "nearby_selected_blocks_radius2": [
+        {
+          "pos": [
+            13,
+            68,
+            17
+          ],
+          "id": 39,
+          "data": 0
+        }
+      ],
+      "nearby_entities_axis_distance_lt3": []
+    }
+  ],
+  "findings": [
+    "Mushroom report exactly matches stored numeric block39/data0 at13,68,17.",
+    "Bus report position is air; nearby numeric button77/data2 at21,68,30 and21,69,31. Do not silently move reported coordinate to either button.",
+    "Head report position is air; nearby small armor stand at14.59375,66.09375,30.5 wears minecraft:skull Damage2; this is archive implementation evidence only."
+  ],
+  "not_proven": [
+    "original interaction hitboxes",
+    "server trigger coordinate sets",
+    "click conditions or rewards",
+    "exact 1.8.9 entity implementation",
+    "map provenance or single coherent build"
+  ],
+  "local_minecraft_used": false
+}

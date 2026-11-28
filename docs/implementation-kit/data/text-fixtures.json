@@ -1,0 +1,1459 @@
+{
+  "entries": [
+    {
+      "id": "historical-visible-text:0",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/0",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-067.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-4_10-58-44-png.978647/",
+        "source_image_label": "upload_2018-8-4_10-58-44.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Fast Revive",
+          "500 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/062d0b0dcd1e-guide-067.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:1",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/1",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-069.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-7-41-png.978655/",
+        "source_image_label": "upload_2018-8-4_11-7-41.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Quick Fire",
+          "1,000 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/0eb93168c1e3-guide-069.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:2",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/2",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-071.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-9-7-png.978657/",
+        "source_image_label": "upload_2018-8-4_11-9-7.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Extra Weapon",
+          "1,500 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/2ee4808fb798-guide-071.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:3",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/3",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-073.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-5-3-png.978653/",
+        "source_image_label": "upload_2018-8-4_11-5-3.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Speed",
+          "500 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/8fe11a4e4ab1-guide-073.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:4",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/4",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-075.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-7-25_23-50-36-png.969871/",
+        "source_image_label": "upload_2018-7-25_23-50-36.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Frozen Bullets",
+          "1,000 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/1e4325685338-guide-075.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:5",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/5",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-077.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-4_10-59-38-png.978650/",
+        "source_image_label": "upload_2018-8-4_10-59-38.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Flame Bullets",
+          "750 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/744baebdcda7-guide-077.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:6",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/6",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-079.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-4_11-2-19-png.978651/",
+        "source_image_label": "upload_2018-8-4_11-2-19.png",
+        "kind": "perk_hologram",
+        "visible_lines": [
+          "Extra Health",
+          "1,000 Gold"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "截图表现为名称加粗；精确格式代码未取到。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/babb98f60a52-guide-079.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:7",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/7",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-00.png",
+        "source_url": "https://i.imgur.com/WINWPef.png",
+        "source_image_label": "WINWPef.png",
+        "kind": "downed_hologram",
+        "visible_lines": [
+          "HOLD SNEAK TO REVIVE!",
+          "14.6s"
+        ],
+        "visible_colors": [
+          "yellow",
+          "red"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "上下有黄色点状装饰。此瞬时倒计时不证明初始倒地期限。玩家模型平躺且持物。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/7fda99a09e19-statistics2017-00.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:8",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/8",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-02.png",
+        "source_url": "https://i.imgur.com/6XxoTgk.png",
+        "source_image_label": "6XxoTgk.png",
+        "kind": "perk_no_power",
+        "visible_lines": [
+          "Frozen Bullets",
+          "Requires Power!"
+        ],
+        "visible_colors": [
+          "aqua/cyan",
+          "gray italic"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": []
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/9320a22289e1-statistics2017-02.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:9",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/9",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-03.png",
+        "source_url": "https://i.imgur.com/dF7JisC.png",
+        "source_image_label": "dF7JisC.png",
+        "kind": "power_switch",
+        "visible_lines": [
+          "Power Switch",
+          "1000 Coins"
+        ],
+        "visible_colors": [
+          "gold",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "逐字保留 Coins；不擅自改为 Gold。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/e9253345d8a4-statistics2017-03.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:10",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/10",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-04.png",
+        "source_url": "https://i.imgur.com/8sDqTtv.png",
+        "source_image_label": "8sDqTtv.png",
+        "kind": "armor_wall",
+        "visible_lines": [
+          "Leather Helmet & Chestplate",
+          "150 Gold"
+        ],
+        "visible_colors": [
+          "green",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "价格为画面读数150，与某些Wiki50不一致；不统一成现服值。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/6f1e053aec3c-statistics2017-04.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:11",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/11",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-05.png",
+        "source_url": "https://i.imgur.com/8xJ6g2P.png",
+        "source_image_label": "8xJ6g2P.png",
+        "kind": "weapon_wall",
+        "visible_lines": [
+          "Rifle",
+          "500 Gold"
+        ],
+        "visible_colors": [
+          "green",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": []
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/116c13f56cb5-statistics2017-05.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:12",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/12",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-06.png",
+        "source_url": "https://i.imgur.com/Irf1VqY.png",
+        "source_image_label": "Irf1VqY.png",
+        "kind": "weapons_chest",
+        "visible_lines": [
+          "Weapons Chest",
+          "1000 Coins"
+        ],
+        "visible_colors": [
+          "purple",
+          "yellow bold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "逐字保留 Coins；非菜单内部证据。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/6e094beeb998-statistics2017-06.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:13",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/13",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-07.png",
+        "source_url": "https://i.imgur.com/4VICf9o.png",
+        "source_image_label": "4VICf9o.png",
+        "kind": "powerup",
+        "visible_lines": [
+          "MAX AMMO"
+        ],
+        "visible_colors": [
+          "blue"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "下方悬浮箭形物品；精确实体和物品ID未证明。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/975c54832325-statistics2017-07.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:14",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/14",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-08.png",
+        "source_url": "https://i.imgur.com/FUFpDlP.png",
+        "source_image_label": "FUFpDlP.png",
+        "kind": "powerup",
+        "visible_lines": [
+          "INSTA KILL"
+        ],
+        "visible_colors": [
+          "red"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "下方悬浮剑形物品；纹理受材质包影响。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/ebb9970d372f-statistics2017-08.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:15",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/15",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-09.png",
+        "source_url": "https://i.imgur.com/fMr4VqD.png",
+        "source_image_label": "fMr4VqD.png",
+        "kind": "powerup",
+        "visible_lines": [
+          "DOUBLE GOLD"
+        ],
+        "visible_colors": [
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "下方悬浮黄色物品；精确原版物品ID未证明。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/8931107d3b13-statistics2017-09.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:16",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/16",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/statistics2017-10.png",
+        "source_url": "https://i.imgur.com/jPIBFNI.png",
+        "source_image_label": "jPIBFNI.png",
+        "kind": "door",
+        "visible_lines": [
+          "Gallery",
+          "750 Gold"
+        ],
+        "visible_colors": [
+          "green",
+          "gold"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": []
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/373bcbb3eb43-statistics2017-10.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:17",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/17",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-004.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-9-9_14-11-28-png.1006567/",
+        "source_image_label": "upload_2018-9-9_14-11-28.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Rifle Ultimate",
+          "Shoots with a high rate of fire."
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/a7fd38bc794c-guide-004.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:18",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/18",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-011.png",
+        "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-2-48-png.783207/",
+        "source_image_label": "upload_2017-12-21_12-2-48.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Sniper Ultimate",
+          "Deals high damage from long",
+          "distances. Bullets can penetrate",
+          "multiple enemies."
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/b0da371726ce-guide-011.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:19",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/19",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-012.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-9-30_22-12-8-png.1018527/",
+        "source_image_label": "upload_2018-9-30_22-12-8.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Flamethrower Ultimate",
+          "Sprays fire on enemies. Less",
+          "effective on fire zombies."
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/b90e6a74f959-guide-012.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:20",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/20",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-013.png",
+        "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-4-56-png.783213/",
+        "source_image_label": "upload_2017-12-21_12-4-56.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Zombie Soaker Ultimate",
+          "Deals bonus damage to fire",
+          "zombies!"
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。",
+          "末行异常字形原样保留于图，Bonus Damage 数值不能可靠转录。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/bdd8d70999ee-guide-013.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:21",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/21",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-014.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-8-8_20-49-18-png.982391/",
+        "source_image_label": "upload_2018-8-8_20-49-18.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Zombie Zapper Ultimate",
+          "When you shoot an enemy, nearby",
+          "enemies are electrified."
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/eaa19e12374e-guide-014.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:22",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/22",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-015.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-35-0-png.1007449/",
+        "source_image_label": "upload_2018-9-10_20-35-0.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "The Puncher Ultimate",
+          "Damages enemies within a small",
+          "radius, knocking them back when",
+          "not cooling down."
+        ],
+        "visible_colors": [
+          "green bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/51fdd2fb2142-guide-015.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:23",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/23",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-016.png",
+        "source_url": "https://hypixel.net/attachments/upload_2017-12-21_12-3-35-png.783209/",
+        "source_image_label": "upload_2017-12-21_12-3-35.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Elder Gun Ultimate",
+          "Shoots a long beam that can",
+          "penetrate multiple enemies,",
+          "stunning them."
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/d1294b0ca437-guide-016.png"
+      ]
+    },
+    {
+      "id": "historical-visible-text:24",
+      "source_snapshot": "evidence/current-historical-visible-text.json",
+      "source_pointer": "/rows/24",
+      "value": {
+        "evidence": "/Users/mac/Documents/Codex/2026-10-02/zai/outputs/zombies-research-v2/images/guide-017.png",
+        "source_url": "https://hypixel.net/attachments/upload_2018-9-10_20-36-6-png.1007451/",
+        "source_image_label": "upload_2018-9-10_20-36-6.png",
+        "kind": "ultimate_tooltip_title_description",
+        "visible_lines": [
+          "Gold Digger Ultimate",
+          "This gun craves Gold. Can be",
+          "upgraded many times!"
+        ],
+        "visible_colors": [
+          "gold bold",
+          "gray"
+        ],
+        "format_codes": null,
+        "world_coordinates": null,
+        "locale": "en",
+        "server_version": null,
+        "notes": [
+          "仅原图可见的标题与描述；并非完整物品lore/NBT。数值另见上一轮historical-weapon-ui.json。"
+        ]
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/ddc66315f457-guide-017.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:0",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/0",
+      "value": {
+        "attachment_id": "632552",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_10-17-58-png.632552/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-team-machine-632552.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Team Machine",
+        "visible_lines": [
+          {
+            "text": "Team Machine",
+            "color": "green",
+            "style": "bold appearance"
+          },
+          {
+            "text": "RIGHT-CLICK TO OPEN!",
+            "color": "yellow",
+            "style": "regular appearance"
+          }
+        ],
+        "state_observed": "open_prompt",
+        "price_displayed": null,
+        "currency_word_visible": null,
+        "room_claim_from_post": "Rooftop",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/e7e10b6d06f5-forum-team-machine-632552.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:1",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/1",
+      "value": {
+        "attachment_id": "634006",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_09-57-31-png.634006/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-634006.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Power Switch",
+        "visible_lines": [
+          {
+            "text": "Power Switch",
+            "color": "gold-orange",
+            "style": "bold appearance"
+          },
+          {
+            "text": "1000 Coins",
+            "color": "gold-orange",
+            "style": "regular appearance"
+          }
+        ],
+        "state_observed": "price_visible",
+        "price_displayed": 1000,
+        "currency_word_visible": "Coins",
+        "room_claim_from_post": "Power Station",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/e85aaaa5a157-forum-machine-634006.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:2",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/2",
+      "value": {
+        "attachment_id": "631567",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_16-07-22-png.631567/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-631567.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Quick Fire",
+        "visible_lines": [
+          {
+            "text": "Quick Fire",
+            "color": "aqua",
+            "style": "bold appearance"
+          },
+          {
+            "text": "1000 Coins",
+            "color": "gold-orange",
+            "style": "regular appearance"
+          }
+        ],
+        "state_observed": "price_visible",
+        "price_displayed": 1000,
+        "currency_word_visible": "Coins",
+        "room_claim_from_post": "Apartments",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/d05e49ba36ab-forum-machine-631567.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:3",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/3",
+      "value": {
+        "attachment_id": "631677",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_18-21-56-png.631677/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-631677.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Flame Bullets",
+        "visible_lines": [
+          {
+            "text": "Flame Bullets",
+            "color": "aqua",
+            "style": "bold appearance"
+          },
+          {
+            "text": "Requires Power!",
+            "color": "gray italic",
+            "style": "italic"
+          }
+        ],
+        "state_observed": "requires_power",
+        "price_displayed": null,
+        "currency_word_visible": null,
+        "room_claim_from_post": "Hotel",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/8942f00b1eaf-forum-machine-631677.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:4",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/4",
+      "value": {
+        "attachment_id": "631676",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_18-22-49-png.631676/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-631676.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Frozen Bullets",
+        "visible_lines": [
+          {
+            "text": "Frozen Bullets",
+            "color": "aqua",
+            "style": "bold appearance"
+          },
+          {
+            "text": "Requires Power!",
+            "color": "gray italic",
+            "style": "italic"
+          }
+        ],
+        "state_observed": "requires_power",
+        "price_displayed": null,
+        "currency_word_visible": null,
+        "room_claim_from_post": "Apartments",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/bea3b4c1ff24-forum-machine-631676.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:5",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/5",
+      "value": {
+        "attachment_id": "631660",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_17-46-58-png.631660/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-631660.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Extra Weapon",
+        "visible_lines": [
+          {
+            "text": "Extra Weapon",
+            "color": "aqua",
+            "style": "bold appearance"
+          },
+          {
+            "text": "Requires Power!",
+            "color": "gray italic",
+            "style": "italic"
+          }
+        ],
+        "state_observed": "requires_power",
+        "price_displayed": null,
+        "currency_word_visible": null,
+        "room_claim_from_post": "Office",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/ebf3ee50f493-forum-machine-631660.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:6",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/6",
+      "value": {
+        "attachment_id": "631616",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_17-06-26-png.631616/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-631616.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Speed",
+        "visible_lines": [
+          {
+            "text": "Speed",
+            "color": "aqua",
+            "style": "bold appearance"
+          },
+          {
+            "text": "500 Coins",
+            "color": "gold-orange",
+            "style": "regular appearance"
+          }
+        ],
+        "state_observed": "price_visible",
+        "price_displayed": 500,
+        "currency_word_visible": "Coins",
+        "room_claim_from_post": "Gallery (post says Art Gallary)",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/0dd5c91e4535-forum-machine-631616.png"
+      ]
+    },
+    {
+      "id": "historical-machine-holograms:7",
+      "source_snapshot": "evidence/current-historical-machine-holograms.json",
+      "source_pointer": "/entries/7",
+      "value": {
+        "attachment_id": "631788",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_17-07-23-png.631788/",
+        "filename_date_claim": "2017-07-08",
+        "screenshot_file": "sources/forum-machine-631788.png",
+        "original_image_dimensions": [
+          1920,
+          986
+        ],
+        "local_capture_kind": "browser viewport screenshot of displayed attachment; not original PNG bytes",
+        "name_visible": "Fast Revive",
+        "visible_lines": [
+          {
+            "text": "Fast Revive",
+            "color": "aqua",
+            "style": "bold appearance"
+          },
+          {
+            "text": "500 Coins",
+            "color": "gold-orange",
+            "style": "regular appearance"
+          }
+        ],
+        "state_observed": "price_visible",
+        "price_displayed": 500,
+        "currency_word_visible": "Coins",
+        "room_claim_from_post": "Alleyway",
+        "room_world_coordinates": null,
+        "hologram_world_coordinates": null,
+        "precise_format_codes": null,
+        "client_version": null,
+        "server_build": null,
+        "difficulty": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/d6af6f44c5fa-forum-machine-631788.png"
+      ]
+    },
+    {
+      "id": "historical-weapon-shop-holograms:0",
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/0",
+      "value": {
+        "weapon": "Shotgun",
+        "source_url": "https://hypixel.net/attachments/2017-07-07_20-27-35-png.633582/",
+        "screenshot": "sources/forum-shotgun-633582.png",
+        "filename_date_claim": "2017-07-07",
+        "visible_lines": [
+          "Shotgun",
+          "500 Gold"
+        ],
+        "colors": [
+          "green",
+          "gold-orange"
+        ],
+        "icon_observed": "floating hoe-shaped item",
+        "world_coordinates": null,
+        "item_id": null,
+        "full_lore": false,
+        "server_version": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/a2155309e63e-forum-shotgun-633582.png"
+      ]
+    },
+    {
+      "id": "historical-weapon-shop-holograms:1",
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/1",
+      "value": {
+        "weapon": "Rifle",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_07-58-16-png.633580/",
+        "screenshot": "sources/forum-rifle-633580.png",
+        "filename_date_claim": "2017-07-08",
+        "visible_lines": [
+          "Rifle",
+          "500 Gold"
+        ],
+        "colors": [
+          "green",
+          "gold-orange"
+        ],
+        "icon_observed": "floating hoe-shaped item",
+        "world_coordinates": null,
+        "item_id": null,
+        "full_lore": false,
+        "server_version": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/6d8a4d5ab317-forum-rifle-633580.png"
+      ]
+    },
+    {
+      "id": "historical-weapon-shop-holograms:2",
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/2",
+      "value": {
+        "weapon": "Sniper",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_14-28-53-png.633578/",
+        "screenshot": "sources/forum-sniper-633578.png",
+        "filename_date_claim": "2017-07-08",
+        "visible_lines": [
+          "Sniper",
+          "900 Gold"
+        ],
+        "colors": [
+          "green",
+          "gold-orange"
+        ],
+        "icon_observed": "floating shovel-shaped item",
+        "world_coordinates": null,
+        "item_id": null,
+        "full_lore": false,
+        "server_version": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/b57eaaa75f7b-forum-sniper-633578.png"
+      ]
+    },
+    {
+      "id": "historical-weapon-shop-holograms:3",
+      "source_snapshot": "evidence/current-historical-weapon-shop-holograms.json",
+      "source_pointer": "/entries/3",
+      "value": {
+        "weapon": "Rocket Launcher",
+        "source_url": "https://hypixel.net/attachments/2017-07-08_09-02-58-png.633579/",
+        "screenshot": "sources/forum-rocket-633579.png",
+        "filename_date_claim": "2017-07-08",
+        "visible_lines": [
+          "Rocket Launcher",
+          "900 Gold"
+        ],
+        "colors": [
+          "green",
+          "gold-orange"
+        ],
+        "icon_observed": "floating shovel-shaped item",
+        "world_coordinates": null,
+        "item_id": null,
+        "full_lore": false,
+        "server_version": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/83e79339ebf2-forum-rocket-633579.png"
+      ]
+    },
+    {
+      "id": "percy-team-machine-observations:chat:0",
+      "source_snapshot": "evidence/current-percy-team-machine-observations.json",
+      "source_pointer": "/chat/0",
+      "value": {
+        "text": "Percy84 was knocked down by Guardian Zombie in Roof Top! You have 25s to get revived!",
+        "scope": "local-player downed wording",
+        "colors": "player aqua; mob aqua; room green bold; 25s red; body yellow"
+      },
+      "use": "visible_text_fixture",
+      "assets": []
+    },
+    {
+      "id": "percy-team-machine-observations:chat:1",
+      "source_snapshot": "evidence/current-percy-team-machine-observations.json",
+      "source_pointer": "/chat/1",
+      "value": {
+        "text": "Percy84 activated Full Revive from the Team Machine!",
+        "colors": "player aqua; activated/from the gray; Full Revive green bold; Team Machine green"
+      },
+      "use": "visible_text_fixture",
+      "assets": []
+    },
+    {
+      "id": "percy-team-machine-observations:chat:2",
+      "source_snapshot": "evidence/current-percy-team-machine-observations.json",
+      "source_pointer": "/chat/2",
+      "value": {
+        "text": "You revived 2 players!",
+        "colors": "yellow, count green"
+      },
+      "use": "visible_text_fixture",
+      "assets": []
+    },
+    {
+      "id": "percy-team-machine-observations:chat:3",
+      "source_snapshot": "evidence/current-percy-team-machine-observations.json",
+      "source_pointer": "/chat/3",
+      "value": {
+        "text": "You revived 1 players!",
+        "colors": "yellow, count green",
+        "preserve_grammar": true
+      },
+      "use": "visible_text_fixture",
+      "assets": []
+    },
+    {
+      "id": "percy-team-machine-observations:chat:4",
+      "source_snapshot": "evidence/current-percy-team-machine-observations.json",
+      "source_pointer": "/chat/4",
+      "value": {
+        "text": "Sangab79 activated Dragon's Wrath from the Team Machine!",
+        "colors": "player green; activated/from the gray; ability green bold; Team Machine green"
+      },
+      "use": "visible_text_fixture",
+      "assets": []
+    },
+    {
+      "id": "lucky-chest-2024-observations:chat:0",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/chat/0",
+      "value": {
+        "normalized_text": "你在幸运箱中获取到火焰发射器你有10秒的时间领取,否则它将消失!",
+        "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+        "colors": {
+          "body": "gray",
+          "幸运箱": "purple",
+          "火焰发射器": "gold",
+          "10秒": "red"
+        },
+        "boundary": "No visible exclamation separator after the item name; do not insert one from a mod regex."
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/555d04a7fbbc-BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:chat:1",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/chat/1",
+      "value": {
+        "normalized_text": "你的物品消失了!",
+        "frame": "images/BV1ZeYYeeEDm-499.711-item-expired-clear.png",
+        "colors": {
+          "whole_message": "red"
+        }
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/b19935b0c237-BV1ZeYYeeEDm-499.711-item-expired-clear.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:chat:2",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/chat/2",
+      "value": {
+        "normalized_text": "你在幸运箱中获取到水枪你有10秒的时间领取,否则它将消失!",
+        "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+        "colors": {
+          "body": "gray",
+          "幸运箱": "purple",
+          "水枪": "gold",
+          "10秒": "red"
+        }
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/46c4553a60ae-BV1ZeYYeeEDm-509.494-soaker-held.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:chat:3",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/chat/3",
+      "value": {
+        "normalized_text": "你在幸运箱中领取了水枪!",
+        "frame": "images/BV1ZeYYeeEDm-509.494-soaker-held.png",
+        "colors": {
+          "body": "gray",
+          "幸运箱": "purple",
+          "水枪": "gold"
+        }
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/46c4553a60ae-BV1ZeYYeeEDm-509.494-soaker-held.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:chat:4",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/chat/4",
+      "value": {
+        "normalized_text": "正在修复窗户。保持潜行状态以继续修复。",
+        "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+        "colors": {
+          "whole_message": "green"
+        }
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/555d04a7fbbc-BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:chat:5",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/chat/5",
+      "value": {
+        "normalized_text": "你已经完全修复此窗户!",
+        "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+        "colors": {
+          "whole_message": "green"
+        }
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/555d04a7fbbc-BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:holograms:0",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/holograms/0",
+      "value": {
+        "frame": "images/BV1ZeYYeeEDm-509.897-lucky-chest-price.png",
+        "lines": [
+          "幸运箱",
+          "1,000金钱"
+        ],
+        "colors": [
+          "purple",
+          "yellow"
+        ],
+        "world_position": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/296ae8c27eed-BV1ZeYYeeEDm-509.897-lucky-chest-price.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:holograms:1",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/holograms/1",
+      "value": {
+        "frame": "images/BV1ZeYYeeEDm-510.526-soaker-claim.png",
+        "visible_text": "Doraemonxhm正在抽取……",
+        "color": "yellow/gold",
+        "ellipsis_codepoints_unverified": true
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/444269a5d1c9-BV1ZeYYeeEDm-510.526-soaker-claim.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:holograms:2",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/holograms/2",
+      "value": {
+        "frame": "images/BV1ZeYYeeEDm-488.214-flamethrower-found.png",
+        "lines": [
+          "8.8s",
+          "幸运箱",
+          "点击领取",
+          "火焰发射器"
+        ],
+        "colors": [
+          "red",
+          "purple",
+          "yellow",
+          "gold"
+        ],
+        "world_position": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/cdff30c64a74-BV1ZeYYeeEDm-488.214-flamethrower-found.png"
+      ]
+    },
+    {
+      "id": "lucky-chest-2024-observations:holograms:3",
+      "source_snapshot": "evidence/current-lucky-chest-2024-observations.json",
+      "source_pointer": "/holograms/3",
+      "value": {
+        "frame": "images/BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png",
+        "lines": [
+          "步枪",
+          "500金钱"
+        ],
+        "colors": [
+          "green",
+          "gold"
+        ],
+        "world_position": null
+      },
+      "use": "visible_text_fixture",
+      "assets": [
+        "assets/reference/555d04a7fbbc-BV1ZeYYeeEDm-487.856-flamethrower-found-clear.png"
+      ]
+    }
+  ],
+  "template_policy": "不把示例姓名数字自动变成已验证占位符；不猜§色码；不把英语剩余文本自行翻成官方中文。",
+  "recognizer_candidates": [
+    "evidence/previous-english-chat-patterns.json",
+    "evidence/previous-bilingual-recognition.json",
+    "evidence/current-formatted-chat-candidates.json"
+  ]
+}

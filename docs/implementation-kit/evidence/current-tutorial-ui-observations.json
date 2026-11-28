@@ -1,0 +1,194 @@
+{
+  "sources": [
+    {
+      "id": "P6MzqRnPpPw",
+      "url": "https://www.youtube.com/watch?v=P6MzqRnPpPw",
+      "title": "Noob's First Time In Zombies - Hypixel Zombies",
+      "uploader": "Gaara Of Benton",
+      "publication_date": "2017-08-12",
+      "date_type": "YouTube visible live start date",
+      "duration_seconds": 2906.9061224489797,
+      "map": "Dead End",
+      "client_version": null,
+      "scoreboard_date_visible": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "Description links a custom Zombies texture pack; visible textures/font are modified.",
+        "Pregame sidebar contains map/server but no calendar date.",
+        "This frame does not establish click events, hover text, raw format codes or official Simplified Chinese."
+      ],
+      "observations": [
+        {
+          "file": "images/tutorial-gaara-page1-030.jpg",
+          "video_time_seconds": 30.619667,
+          "time_precision": "read-only currentTime",
+          "observations": [
+            "Page 1 of 2 with complete English body, HIDE/CONTROLS labels, Done button.",
+            "Selected first hotbar slot is purple book; red bold Zombies above bar; last slot bed, other seven empty.",
+            "PROTOTYPE, Dead End, 4/4, Starting in 20s, mini14H."
+          ],
+          "format_codes": null,
+          "world_coordinates": null
+        }
+      ]
+    },
+    {
+      "id": "R3Mj-SmtwUA",
+      "url": "https://www.youtube.com/watch?v=R3Mj-SmtwUA",
+      "title": "Hypixel Zombies - NEW PROTOTYPE GAME MODE!",
+      "uploader": "sirknightj",
+      "publication_date": "2017-07-16",
+      "scoreboard_date_visible": "07/12/17",
+      "duration_seconds": 1312.441,
+      "map": "Dead End",
+      "client_version": null,
+      "language": "English",
+      "video_downloaded": false,
+      "audio_extracted": false,
+      "limitations": [
+        "No client-version label or inventory hover captured.",
+        "Chapter labels are uploader/YouTube metadata, not original game UI.",
+        "Transient title is partly faded; full sentence is legible in chat."
+      ],
+      "observations": [
+        {
+          "file": "images/tutorial-sirknightj-029.333.jpg",
+          "video_time_seconds": 29.333333,
+          "time_precision": "read-only currentTime",
+          "format_codes": null,
+          "observations": [
+            "Pregame first-slot book, last-slot bed, slots 1–7 empty (zero based), selected slot 1.",
+            "Map Dead End, Players 4/4, Starting in 14s, Server mini171G.",
+            "The game starts in 20 seconds! in chat, yellow words with green numeric countdown."
+          ]
+        },
+        {
+          "file": "images/tutorial-sirknightj-shoot-tip.jpg",
+          "video_time_seconds": 52.857142,
+          "time_precision": "read-only currentTime",
+          "format_codes": null,
+          "observations": [
+            "RIGHT-CLICK with your gun to shoot! repeated in chat; RIGHT-CLICK yellow, remainder light gray.",
+            "Same instruction appears fading across center; no exact duration established.",
+            "Earned 1 Hype to use in the Prototype Lobby! gold/bold, preceded by white arrow.",
+            "Round 1, Zombies Left 8, time 0:10, kills 0, player balances 0.",
+            "Selected pistol-like item in zero-based slot 1, count 10; green experience numeral 300."
+          ]
+        }
+      ]
+    }
+  ],
+  "page_one": {
+    "frame": "images/tutorial-gaara-page1-030.jpg",
+    "page_counter": "Page 1 of 2",
+    "heading": {
+      "text": "Hypixel Zombies",
+      "appearance": "dark red, bold, underlined"
+    },
+    "body_normalized_for_wrapping": "Shoot Zombies to gain Coins. Use Coins to open Doors in order to advance throughout the map, gaining access to upgraded weapons and Perks!",
+    "visible_wrapped_lines": [
+      "Shoot Zombies to gain",
+      "Coins. Use Coins to",
+      "open Doors in order",
+      "to advance",
+      "throughout the map,",
+      "gaining access to",
+      "upgraded weapons",
+      "and Perks!"
+    ],
+    "colored_terms": {
+      "first_Coins": "gold/yellow",
+      "second_Coins": "black",
+      "Doors": "green",
+      "Perks": "blue",
+      "remaining_body": "black"
+    },
+    "labels": [
+      {
+        "text": "HIDE",
+        "appearance": "dark red bold",
+        "underline_certified": null
+      },
+      {
+        "text": "CONTROLS",
+        "appearance": "green bold",
+        "underline_certified": null
+      }
+    ],
+    "other_controls": [
+      "lower-right next-page arrow",
+      "gray Done button below the book"
+    ],
+    "not_captured": [
+      "hover text",
+      "page-two navigation",
+      "HIDE result",
+      "rejoin/persistence behavior"
+    ],
+    "boundary": "Transcription and visual color families, not exact pixel colors or server formatting bytes."
+  },
+  "archive_crosscheck": {
+    "candidate": "data/tutorial-book-candidates.json",
+    "result": "Page-one heading/body and HIDE/CONTROLS text agree after removing color codes and normalizing wrapping.",
+    "newly_corroborated": [
+      "Page-one visible text",
+      "visible color-family placement",
+      "two-page counter",
+      "HIDE and CONTROLS labels",
+      "selected-item Zombies label"
+    ],
+    "still_candidate_only": [
+      "Hypixel author tag",
+      "exact color codes",
+      "button underline flags",
+      "/hidetutorials command",
+      "HIDE hover string",
+      "clickEvent JSON",
+      "native rendering of nested archive page JSON"
+    ],
+    "existing_page_two_image": "https://hypixel.net/attachments/upload_2018-4-28_19-14-18-png.890445/",
+    "version_boundary": "2017-08 video and 2018 controls crop do not establish one complete server build."
+  },
+  "pregame_hotbar": {
+    "zero_based_slots": {
+      "0": "purple book icon",
+      "1": "empty",
+      "2": "empty",
+      "3": "empty",
+      "4": "empty",
+      "5": "empty",
+      "6": "empty",
+      "7": "empty",
+      "8": "red bed icon"
+    },
+    "frames": [
+      "images/tutorial-gaara-page1-030.jpg",
+      "images/tutorial-sirknightj-029.333.jpg"
+    ],
+    "selected_item_label": {
+      "text": "Zombies",
+      "appearance": "red bold",
+      "frame": "images/tutorial-gaara-page1-030.jpg"
+    },
+    "hover_name_lore": null,
+    "contrast": "2021 BV1Fv411P7od captured book0/gun1/bed8. Keep dated layouts separate; no inferred rollout date."
+  },
+  "unresolved": [
+    "complete first/second-page hover and click behavior",
+    "book author/lore in server inventory",
+    "bed name/lore/exit confirmation",
+    "all inventory slots outside hotbar",
+    "tutorial trigger frequency and disable persistence",
+    "countdown timings and all colors",
+    "original sound identifiers/pitch/volume",
+    "official Simplified Chinese",
+    "uniform version baseline"
+  ],
+  "subsequent_followup": {
+    "file": "data/tutorial-ui-followup.json",
+    "result": "2018fullpage2 now captured; GO BACK visible label corroborated, behavior still unverified."
+  },
+  "hover_followup": "data/tutorial-hover-observations.json"
+}

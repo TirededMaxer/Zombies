@@ -1,0 +1,89 @@
+{
+  "status": "source_weapon_tooltip_and_wall_refill_rule_confirmed_motion_parameters_incomplete",
+  "source_video": "docs/research/prison/video/black-hole-original.mp4",
+  "source_video_sha256": "9fbf44fddbcb04678005969bfa84fb41deab64a7b0de25e754c4ad411190f581",
+  "url": "https://www.bilibili.com/video/BV1Vr421F7dg/",
+  "frames": [
+    {
+      "frame": {
+        "ordinal": 4,
+        "source_frame": 2820,
+        "seconds": 94.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0004.png",
+        "sha256": "b90b749cdb743161597228bba934d9614e8cace6ccde6cf0bc65e9151a4f46fd"
+      },
+      "observation": "Wall gun purchase label shows 2150 gold before purchase."
+    },
+    {
+      "frame": {
+        "ordinal": 6,
+        "source_frame": 2880,
+        "seconds": 96.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0006.png",
+        "sha256": "d9655dd6e0552070867a264f6f6c1e69839ceb84ba856a3763b67128ba2e90aa"
+      },
+      "observation": "Dark cubic projectile is visible after purchase and shot; it does not use an ordinary bullet trail."
+    },
+    {
+      "frame": {
+        "ordinal": 10,
+        "source_frame": 3000,
+        "seconds": 100.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0010.png",
+        "sha256": "a3e8ec6b95a9f2b5cde315295b34cd4535181e446b9975cd0820ee83d090591a"
+      },
+      "observation": "Inventory tooltip directly shows damage20 HP, ammo8, magazine1, fire2.00s, reload3.0s and FLINT silhouette. Client Chinese stat translation plus English flavor text."
+    },
+    {
+      "frame": {
+        "ordinal": 16,
+        "source_frame": 3180,
+        "seconds": 106.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0016.png",
+        "sha256": "dd429832bd2d180451e1595686e7e4ff4457c4e7af0ac07f9fca44ac6f6fffac"
+      },
+      "observation": "Original chat says You cannot refill this weapon's ammo! when using owned weapon wall shop; the wall still displays ammo400 gold."
+    },
+    {
+      "frame": {
+        "ordinal": 19,
+        "source_frame": 3270,
+        "seconds": 109.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0019.png",
+        "sha256": "a6766f1cfb755354a376421bed65dcf38cb39f89256ec60fc43bc9d0dcdf734f"
+      },
+      "observation": "Repeated same English refusal; author annotation says to buy Team Machine ammo supply instead. Annotation is guidance, not direct observation of a committed team refill."
+    },
+    {
+      "frame": {
+        "ordinal": 23,
+        "source_frame": 3390,
+        "seconds": 113.0,
+        "file": "build/prison/black-hole-combat-overview/frame-0023.png",
+        "sha256": "09a70098d813b4f329ab86cac3443835c9e84618151cfceadf4b02589163ab4b"
+      },
+      "observation": "A second dark cube remains visible in the narrow passage; camera/edits prevent a world-coordinate or exact lifespan measurement."
+    }
+  ],
+  "wiki_facts": [
+    "JP: slow coal-block projectile stops on terrain, attracts enemies, then explodes; no Ultimate.",
+    "KR full prose: attraction also affects bosses and lasts approximately7 seconds. Approximation is not exact tick timing."
+  ],
+  "source_conflicts_or_limits": [
+    "Wall-specific no-refill is not a global ammo ban; Team Machine refill uses existing shared refill path. Max Ammo original-server behavior not independently observed.",
+    "Lifespan origin, force/radius/collision size, armor/LOS and affected target set at detonation require source measurement.",
+    "Video is edited/sped up in portions; do not convert playback intervals directly to simulation ticks."
+  ],
+  "sources": [
+    {
+      "path": "docs/research/prison/sources/kr-weapons.html",
+      "sha256": "b31d082ab13c62d873ec16e94b2b1db9c2db0db72e655e6545d2cb2ec0aff357"
+    },
+    {
+      "path": "docs/research/prison/extracted/jp-weapons.txt",
+      "sha256": "c724a308a8b4ba67dadf608dc750e47b9e22518fb3de130cd85a775581662a15"
+    }
+  ],
+  "native_weapon_validated": false,
+  "released": false
+}

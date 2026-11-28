@@ -1,0 +1,33 @@
+{
+  "status": "source_warning_verified_and_damage_parameters_explicitly_adopted",
+  "source_video": "docs/research/prison/video/escape-boiler-keanu-20260331.mp4",
+  "source_url": "https://www.youtube.com/watch?v=n6Vd-bv_5E0",
+  "source_date": "2026-03-31",
+  "wiki": "https://w.atwiki.jp/hypixeljp/pages/225.html",
+  "source_frame": {
+    "path": "build/prison/boiler-drain-boundaries/frame-0021.png",
+    "seconds": 103.9,
+    "index": 6234,
+    "sha256": "d1f6a7b57ab206b9322d0c3ef2d76d3e15d427277cdcc3500daaa5aa91e30c4a"
+  },
+  "observed": [
+    "The Deep water is visible around the wooden power machine.",
+    "Chat repeats: You are being electrocuted! Get out of the water!",
+    "Visible full hearts in this sample do not establish damage timing or magnitude; regeneration/status/version differences remain possible.",
+    "JP says continued immersion electrocutes and kills; it does not give exact damage/cadence."
+  ],
+  "adopted": {
+    "damage_hp": 4,
+    "entry_grace_ticks": 20,
+    "damage_period_ticks": 20,
+    "warning_period_ticks": 40,
+    "armor_points_for_damage": 0,
+    "contact": "Player body overlaps a declared dynamic water cell while its actual native block is still9. Ordinary hurt cooldown and revive immunity apply; this is a working contact rule, not original fluid-edge measurement."
+  },
+  "rule_scope": "Continuous immersion; exit/down/disconnect/drain reset exposure. Water remains unsafe for automatic spawn/recovery, but declared Prison water is traversable for live player sampling. Other water and lava keep the original recovery behavior.",
+  "original_damage_certified": false,
+  "original_warning_cadence_certified": false,
+  "full_gameplay_validated": false,
+  "client_render_validated": false,
+  "released": false
+}
