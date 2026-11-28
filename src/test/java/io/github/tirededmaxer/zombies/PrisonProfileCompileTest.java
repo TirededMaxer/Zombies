@@ -65,7 +65,7 @@ public class PrisonProfileCompileTest {
   @Test public void completeIndependentPrisonProfileCompilesAllMapsSystemsAndDifficultyQuotas() {
     ProfileSnapshot p=compile();assertEquals("prison_v1",p.id);assertEquals(15,p.weapons.size());assertEquals(3,p.skills.size());
     assertEquals(35,p.mobs.size());assertEquals(46,p.mobAppearances.size());assertEquals(22,p.spatial.regions.size());assertEquals(25,p.spatial.doors.size());assertEquals(62,p.spatial.windows.size());
-    assertEquals(31,p.shops.products.size());assertNotNull(p.prisonBuildables);assertNotNull(p.prisonWorkbenches);assertNotNull(p.prisonCrafting);assertNotNull(p.prisonParts);
+    assertEquals(32,p.shops.products.size());assertNotNull(p.prisonBuildables);assertNotNull(p.prisonWorkbenches);assertNotNull(p.prisonCrafting);assertNotNull(p.prisonParts);
     assertEquals(96,p.archiveModels.models.size());
     assertNotNull(p.prisonBoiler);assertNotNull(p.prisonEscape);assertNotNull(p.prisonWarden);assertNotNull(p.prisonTurret);
     assertEquals(6,p.prisonTeleporters.pads.size());

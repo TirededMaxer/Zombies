@@ -21,18 +21,20 @@ import org.junit.Test;
  * Real P1/P10, life/combat and player inventory projection with explicit native body/pose ports.
  */
 public class ArenaPlayerBridgeTest {
-  @Test public void declaredPrisonWaterIsTraversableWhileOtherWaterAndLavaStillRecoverToSafety() {
+  @Test public void prisonMovementUsesNativeCollisionForLiquidsInsideMapBounds() {
     Fixture x=new Fixture(PrisonProfileCompileTest.compile());PlayerSession p=x.buyer();
     Vec3 wet=new Vec3(80.5,60,-11.5);BlockPos cell=BlockPos.floor(wet);
     assertTrue(x.f.loop.profile().prisonBoiler.floodCells.contains(cell));
     x.f.world.put(new LegacyBlockState(cell,9,0));x.f.world.shapes.put(cell,Collections.emptyList());x.f.world.hazards.add(cell);
     assertFalse(StandingSpace.safe(x.f.world,wet,.6,1.8));
     x.move(p,wet,0,0,false);x.f.loop.tick();assertEquals(wet,p.feet());assertTrue(x.sampleFailures.toString(),x.sampleFailures.isEmpty());
-    x.f.world.put(new LegacyBlockState(cell,10,0));x.move(p,wet,0,0,false);x.f.loop.tick();assertNotEquals(wet,p.feet());
-    assertFalse(x.latest(p.id).feet.equals(wet));
+    x.f.world.put(new LegacyBlockState(cell,10,0));
+    x.move(p,wet,0,0,false);x.f.loop.tick();assertEquals(wet,p.feet());
     Vec3 foreign=new Vec3(71.5,62,.5);BlockPos outside=BlockPos.floor(foreign);assertFalse(x.f.loop.profile().prisonBoiler.floodCells.contains(outside));
     x.f.world.put(new LegacyBlockState(outside,9,0));x.f.world.shapes.put(outside,Collections.emptyList());x.f.world.hazards.add(outside);
-    x.move(p,foreign,0,0,false);x.f.loop.tick();assertNotEquals(foreign,p.feet());
+    x.move(p,foreign,0,0,false);x.f.loop.tick();assertEquals(foreign,p.feet());
+    Vec3 outOfBounds = x.f.loop.profile().spatial.gameplayBounds.max.add(new Vec3(1, 0, 0));
+    x.move(p,outOfBounds,0,0,false);x.f.loop.tick();assertNotEquals(outOfBounds,p.feet());
   }
   @Test public void witherHallTrapReturnsEntrantsAllowsOutsidePlayersAndClearsAfterDeath() {
     Fixture x = new Fixture(BadBloodCombatTest.P);

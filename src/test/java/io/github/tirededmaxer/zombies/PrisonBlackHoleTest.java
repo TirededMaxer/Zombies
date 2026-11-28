@@ -75,7 +75,8 @@ public class PrisonBlackHoleTest {
   @Test public void wallRestrictionAndSourceFeedbackCannotLeakToOtherProfiles() throws Exception {
     for(String map:Arrays.asList("dead_end_v1","bad_blood_v1"))try {profile(map);fail();}catch(DefinitionException expected) {assertTrue(expected.getMessage().contains("Wall refill restriction requires the Prison"));}
     TextCatalog texts=new TextCatalog(profile("prison_v1"));assertEquals("\u00a7cYou cannot refill this weapon's ammo!",texts.render("prison.weapon.wall_refill_blocked","en_us",Collections.emptyMap()));
-    assertEquals(texts.template("prison.weapon.wall_refill_blocked","en_us"),texts.template("prison.weapon.wall_refill_blocked","zh_cn"));
+    assertEquals("§c这把武器无法在墙购点补充弹药！",
+        texts.render("prison.weapon.wall_refill_blocked","zh_cn",Collections.emptyMap()));
     assertFalse(new TextCatalog(DomainFixtures.PROFILE).keys().contains("prison.weapon.wall_refill_blocked"));
     assertTrue(DomainFixtures.PROFILE.weapon("rifle").wallRefillAllowed);
   }

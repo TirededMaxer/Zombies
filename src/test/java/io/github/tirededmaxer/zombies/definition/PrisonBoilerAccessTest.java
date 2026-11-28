@@ -41,10 +41,10 @@ public class PrisonBoilerAccessTest {
     f.world.unloaded.add(((long)Math.floorDiv(f.content.button.x,16)<<32)|(Math.floorDiv(f.content.button.z,16)&0xffffffffL));
     assertEquals(ReasonCode.INVALID_TARGET,f.access.guard(f.content.stand));
   }
-  @Test public void closedRoomUnsafePoseLongDistanceAndInterveningWallAreRejected() throws Exception {
+  @Test public void openBoilerUsesEyeReachAndLineOfSightIndependentlyOfStandingSurface() throws Exception {
     Fixture f=new Fixture();f.regions.restore(Collections.emptySet(),f.regions.revision()+1);
     assertEquals(ReasonCode.NOT_ACCESSIBLE,f.access.guard(f.content.stand));f.regions.unlock("boiler_room");
-    f.world.hazards.add(BlockPos.floor(f.content.stand));assertEquals(ReasonCode.NO_SAFE_POSITION,f.access.guard(f.content.stand));f.world.hazards.clear();
+    f.world.hazards.add(BlockPos.floor(f.content.stand));assertEquals(ReasonCode.OK,f.access.guard(f.content.stand));f.world.hazards.clear();
     Vec3 far=new Vec3(64.5,62,9.5);f.world.floor(BlockPos.floor(far));assertEquals(ReasonCode.TOO_FAR,f.access.guard(far));
     f.world.put(new LegacyBlockState(new BlockPos(68,64,9),1,0));assertEquals(ReasonCode.NOT_ACCESSIBLE,f.access.guard(f.content.stand));
   }

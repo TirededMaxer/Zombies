@@ -34,12 +34,18 @@ public class PrisonShopBindingsTest {
     TeamMachineContent team=new TeamMachineContent(new SpatialDefinition(read("spatial-adopted")),read("economy-adopted"));
     assertEquals("alleyway",team.region);assertEquals(1000,team.ammoPrice);
   }
-  @Test public void bindingsRetainFortySourceRecordsAndExplicitAmbiguousPanelAssignments() throws Exception {
+  @Test public void bindingsRetainSourceRecordsAndIdentifyTheVideoVerifiedSpeedMachine() throws Exception {
     JsonObject data;
     try(Reader r=Files.newBufferedReader(Paths.get("docs/research/prison/extracted/map-interaction-bindings.json"))){data=JsonParser.parseReader(r).getAsJsonObject();}
     assertEquals(41,data.getAsJsonArray("anchors").size());assertEquals(33,data.getAsJsonArray("interactions").size());
     assertEquals(6,data.getAsJsonArray("unverified_same_room_panel_assignments").size());
     assertFalse(data.get("full_profile_compiled").getAsBoolean());assertFalse(data.get("released").getAsBoolean());
-    for(JsonElement e:data.getAsJsonArray("interactions"))assertFalse(e.getAsJsonObject().getAsJsonObject("evidence").get("original_shop_identity_certified").getAsBoolean());
+    Set<String> verified = new TreeSet<>();
+    for (JsonElement entry : data.getAsJsonArray("interactions")) {
+      JsonObject interaction = entry.getAsJsonObject();
+      if (interaction.getAsJsonObject("evidence").get("original_shop_identity_certified").getAsBoolean())
+        verified.add(interaction.get("id").getAsString());
+    }
+    assertEquals(Collections.singleton("perk_speed"), verified);
   }
 }

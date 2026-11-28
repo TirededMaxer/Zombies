@@ -117,10 +117,14 @@ public class PrisonWardenCombatTest {
     advance(committed,60,65);committed.kill(b,66);committed.mobs.children(66);assertEquals(12,committed.mobs.childAlive());
     advance(committed,66,100);assertEquals(1,Collections.frequency(committed.abilities,"warden/summon"));
   }
-  @Test public void sourceEnglishWarningIsScopedToPrisonEvenForChineseLocale() throws Exception {
+  @Test public void wardenWarningIsLocalizedAndScopedToPrison() throws Exception {
     TextCatalog text=new TextCatalog(profile());Map<String,TextCatalog.Value> args=Collections.singletonMap("ability",TextCatalog.Value.plain("Summon Minions"));
     String warning=text.render("prison.warden.warning","en_us",args);
-    assertEquals(warning,text.render("prison.warden.warning","zh_cn",args));assertEquals("The Warden is about to use Summon Minions!",warning.replaceAll("\u00a7[0-9a-fk-or]",""));
+    Map<String,TextCatalog.Value> chineseArgs=Collections.singletonMap("ability",
+        TextCatalog.Value.plain(profile().prisonWarden.abilityName("summon","zh_cn")));
+    assertEquals("§6典狱长§7即将使用§a召唤仆从§7！",
+        text.render("prison.warden.warning","zh_cn",chineseArgs));
+    assertEquals("The Warden is about to use Summon Minions!",warning.replaceAll("\u00a7[0-9a-fk-or]",""));
     assertFalse(new TextCatalog(DomainFixtures.PROFILE).keys().contains("prison.warden.warning"));
   }
 }
